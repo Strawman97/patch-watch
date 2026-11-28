@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-11-28T17:39:17Z",
+ "generated": "2026-11-28T23:46:36Z",
  "repos": {
   "acer-2006/gyakuten-saiban-2-english-gba-": {
    "assetOs": {},
@@ -702,6 +702,33 @@
     "pushed": "2026-11-09T08:30:36Z",
     "size": 34,
     "stars": 0
+   },
+   "shots": []
+  },
+  "andryniku/rorona-3ds-english-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-11-28T08:11:20Z",
+    "pre": false,
+    "tag": "v1.0.0",
+    "url": "https://github.com/andryniku/rorona-3ds-english-patch/releases/tag/v1.0.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-27T08:18:16Z",
+    "desc": "Atelier Rorona: The Alchemist of Arland 3DS English Patch",
+    "full": "andryniku/rorona-3ds-english-patch",
+    "lang": null,
+    "pushed": "2026-11-28T15:22:32Z",
+    "size": 731,
+    "stars": 2
    },
    "shots": []
   },
@@ -2964,7 +2991,7 @@
     "lang": "Python",
     "pushed": "2026-11-22T18:30:42Z",
     "size": 1723,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/damon-daemon/soeldnerschild-special-english/HEAD/docs/screenshots/01_title.png",
@@ -4250,10 +4277,10 @@
     "filehost"
    ],
    "release": {
-    "date": "2026-09-28T20:13:57Z",
+    "date": "2026-11-28T22:52:06Z",
     "pre": false,
-    "tag": "v1.1.0",
-    "url": "https://github.com/Emertels/PSBBN-Translator/releases/tag/v1.1.0"
+    "tag": "v1.2.0",
+    "url": "https://github.com/Emertels/PSBBN-Translator/releases/tag/v1.2.0"
    },
    "repo": {
     "archived": false,
@@ -4261,8 +4288,8 @@
     "desc": "Suíte corporativa de tradução e localização automatizada para o PSBBN Definitive Project (PlayStation 2) em 40 idiomas.",
     "full": "Emertels/PSBBN-Translator",
     "lang": "PowerShell",
-    "pushed": "2026-11-03T19:17:55Z",
-    "size": 7628,
+    "pushed": "2026-11-28T22:52:03Z",
+    "size": 7808,
     "stars": 1
    },
    "shots": [
@@ -5554,7 +5581,7 @@
     "lang": "C++",
     "pushed": "2026-11-25T19:13:03Z",
     "size": 17251,
-    "stars": 64
+    "stars": 65
    },
    "shots": []
   },
@@ -5633,7 +5660,7 @@
     "desc": "English translation for the PS2 game: Bomberman Land 3",
     "full": "GuiAugusti/bomberman-land-3-english",
     "lang": "Python",
-    "pushed": "2026-11-25T00:27:55Z",
+    "pushed": "2026-11-28T23:07:42Z",
     "size": 1458,
     "stars": 1
    },
@@ -5645,6 +5672,28 @@
     "https://raw.githubusercontent.com/GuiAugusti/bomberman-land-3-english/HEAD/images/screenshots/quiz.webp",
     "https://raw.githubusercontent.com/GuiAugusti/bomberman-land-3-english/HEAD/images/screenshots/stage_show.webp"
    ]
+  },
+  "herske-dot/machi-psp-english-patch": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {},
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-11-28T10:01:53Z",
+    "desc": "Unofficial English translation patch for Machi (街) – PSP Special Edition.",
+    "full": "herske-dot/machi-psp-english-patch",
+    "lang": null,
+    "pushed": "2026-11-28T10:08:31Z",
+    "size": 7,
+    "stars": 0
+   },
+   "shots": []
   },
   "hexerkat/langrisser3-english": {
    "assetOs": {
@@ -6129,7 +6178,7 @@
     "lang": "C",
     "pushed": "2026-11-27T22:37:42Z",
     "size": 36076,
-    "stars": 56
+    "stars": 57
    },
    "shots": []
   },
@@ -7320,26 +7369,28 @@
    "assetOs": {},
    "readme": {
     "patch": {
-     "ex": {},
+     "ex": {
+      "subs": true
+     },
      "mtl": true
     },
     "v": 1
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-27T20:55:57Z",
-    "pre": true,
-    "tag": "v0.9-beta",
-    "url": "https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/tag/v0.9-beta"
+    "date": "2026-11-28T20:36:30Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/tag/v1.0"
    },
    "repo": {
     "archived": false,
     "created": "2026-11-16T00:04:51Z",
-    "desc": "An English fan translation of the PlayStation Kindaichi mystery. Try the 0.9 beta and help make it better.",
+    "desc": "Explore Hihou Island in English: story, choices, evidence graphics and reviewed movie subtitles for the PlayStation mystery.",
     "full": "KodakWizard/kindaichi-hihoutou-english",
     "lang": "Python",
-    "pushed": "2026-11-27T21:04:08Z",
-    "size": 3283,
+    "pushed": "2026-11-28T20:47:10Z",
+    "size": 3310,
     "stars": 0
    },
    "shots": []
@@ -11264,10 +11315,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-24T16:32:13Z",
+    "date": "2026-11-28T23:33:13Z",
     "pre": false,
-    "tag": "v1.1",
-    "url": "https://github.com/moonanon/princess-maker-another-world-en/releases/tag/v1.1"
+    "tag": "v1.2",
+    "url": "https://github.com/moonanon/princess-maker-another-world-en/releases/tag/v1.2"
    },
    "repo": {
     "archived": false,
@@ -11275,7 +11326,7 @@
     "desc": "English translation patch for Princess Maker: Legend of Another World (Super Famicom, 1995), with optional bug-fix and Quest-rework patches.",
     "full": "moonanon/princess-maker-another-world-en",
     "lang": "Python",
-    "pushed": "2026-11-24T16:32:13Z",
+    "pushed": "2026-11-28T23:33:13Z",
     "size": 1656,
     "stars": 0
    },
@@ -11455,8 +11506,8 @@
     "desc": "An attempt at an English Translation of Tokyo Mew Mew – Tojo Shin Mew Mew! – Minna Issho ni Gohoshi Suru Nyan using Claude",
     "full": "Muorosaaa/tokyo-mew-mew-ps1-en",
     "lang": "Python",
-    "pushed": "2026-11-28T01:51:18Z",
-    "size": 8602,
+    "pushed": "2026-11-28T18:46:39Z",
+    "size": 8603,
     "stars": 0
    },
    "shots": []
@@ -12191,8 +12242,8 @@
     "desc": "Who is translating which WonderSwan game right now: check before you start, claim when you start",
     "full": "PokemonGoDB/wonderswan-claims",
     "lang": "Python",
-    "pushed": "2026-11-28T17:17:44Z",
-    "size": 112,
+    "pushed": "2026-11-28T23:22:47Z",
+    "size": 121,
     "stars": 0
    },
    "shots": []
@@ -13534,8 +13585,8 @@
     "desc": "English translation patch for Wizardry: Dimguil (PS1, SLPS-02691 Rev 1)",
     "full": "satelliteoflove/dimguil-english",
     "lang": "Python",
-    "pushed": "2026-11-22T04:52:45Z",
-    "size": 19578,
+    "pushed": "2026-11-28T20:38:54Z",
+    "size": 19672,
     "stars": 0
    },
    "shots": [
@@ -14597,7 +14648,7 @@
     "lang": null,
     "pushed": "2026-11-25T13:09:20Z",
     "size": 1352,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/mitsumete-knight-psx-english/HEAD/screenshots/02-opening-credits.png",
@@ -15093,7 +15144,7 @@
     "lang": "Python",
     "pushed": "2026-11-14T04:01:30Z",
     "size": 5108,
-    "stars": 290
+    "stars": 291
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
@@ -15184,8 +15235,8 @@
     "desc": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original",
     "full": "vVKamiVv/Open-Catbox-Project",
     "lang": "Rust",
-    "pushed": "2026-11-28T17:22:53Z",
-    "size": 5456,
+    "pushed": "2026-11-28T23:30:36Z",
+    "size": 5569,
     "stars": 2
    },
    "shots": []
@@ -15483,6 +15534,29 @@
     "full": "wakabayashy/Sakura-Wars-In-Hot-Blood-PS2-English",
     "lang": null,
     "pushed": "2026-11-27T20:27:34Z",
+    "size": 2,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "wakabayashy/sakura-wars-v-episode-0-ps2-english": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-11-28T16:49:11Z",
+    "desc": "English translation of Sakura Wars V Episode 0 on PS2. Translation complete, private Beta testing.",
+    "full": "wakabayashy/Sakura-Wars-V-Episode-0-PS2-English",
+    "lang": null,
+    "pushed": "2026-11-28T16:49:40Z",
     "size": 2,
     "stars": 0
    },
