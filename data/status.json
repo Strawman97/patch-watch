@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-11-28T23:46:36Z",
+ "generated": "2026-11-29T07:42:33Z",
  "repos": {
   "acer-2006/gyakuten-saiban-2-english-gba-": {
    "assetOs": {},
@@ -14,10 +14,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-10-27T02:37:00Z",
+    "date": "2026-11-28T23:53:49Z",
     "pre": false,
-    "tag": "GS2-English_v3.1",
-    "url": "https://github.com/Acer-2006/Gyakuten-Saiban-2-English-GBA-/releases/tag/GS2-English_v3.1"
+    "tag": "GS2_English_v3.2",
+    "url": "https://github.com/Acer-2006/Gyakuten-Saiban-2-English-GBA-/releases/tag/GS2_English_v3.2"
    },
    "repo": {
     "archived": false,
@@ -25,7 +25,7 @@
     "desc": "A fan translation that inserts the official Capcom localization and graphics into GS2 for the GBA",
     "full": "Acer-2006/Gyakuten-Saiban-2-English-GBA-",
     "lang": "HTML",
-    "pushed": "2026-10-27T03:45:07Z",
+    "pushed": "2026-11-28T23:53:49Z",
     "size": 670,
     "stars": 12
    },
@@ -2341,6 +2341,42 @@
     "https://raw.githubusercontent.com/cmyksoda/Mindseeker-ENG-Patch/HEAD/images/salon_rbi.gif"
    ]
   },
+  "cmyksoda/tingles-balloon-fight-ds-eng-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-11-28T22:53:26Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/cmyksoda/Tingles-Balloon-Fight-DS-ENG-Patch/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-28T22:53:17Z",
+    "desc": "English translation patch for Tingle's Balloon Fight DS, Nintendo's Club Nintendo remake of Balloon Fight for the Nintendo DS",
+    "full": "cmyksoda/Tingles-Balloon-Fight-DS-ENG-Patch",
+    "lang": "Python",
+    "pushed": "2026-11-28T22:53:26Z",
+    "size": 447,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/cmyksoda/Tingles-Balloon-Fight-DS-ENG-Patch/HEAD/images/menu-japanese.png",
+    "https://raw.githubusercontent.com/cmyksoda/Tingles-Balloon-Fight-DS-ENG-Patch/HEAD/images/menu-english.png",
+    "https://raw.githubusercontent.com/cmyksoda/Tingles-Balloon-Fight-DS-ENG-Patch/HEAD/images/options-japanese.png",
+    "https://raw.githubusercontent.com/cmyksoda/Tingles-Balloon-Fight-DS-ENG-Patch/HEAD/images/options-english.png",
+    "https://raw.githubusercontent.com/cmyksoda/Tingles-Balloon-Fight-DS-ENG-Patch/HEAD/images/pause-japanese.png",
+    "https://raw.githubusercontent.com/cmyksoda/Tingles-Balloon-Fight-DS-ENG-Patch/HEAD/images/pause-english.png"
+   ]
+  },
   "conan-patches/ps2": {
    "assetOs": {},
    "readme": {
@@ -4164,8 +4200,8 @@
     "desc": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
     "full": "dyzz/srw64-recomp",
     "lang": "C++",
-    "pushed": "2026-11-28T14:28:18Z",
-    "size": 176429,
+    "pushed": "2026-11-29T05:12:34Z",
+    "size": 176569,
     "stars": 53
    },
    "shots": [
@@ -5661,7 +5697,7 @@
     "full": "GuiAugusti/bomberman-land-3-english",
     "lang": "Python",
     "pushed": "2026-11-28T23:07:42Z",
-    "size": 1458,
+    "size": 1462,
     "stars": 1
    },
    "shots": [
@@ -5869,8 +5905,8 @@
     "desc": "Yo-kai Watch 4++ statically recompiled into native Windows and Linux builds. w/120++ fps, ultrawide support, DLSS FSR XeSS + Framegen, Keyboard and Mouse, Online and Mod support. Bring your own dump: no game files or keys included.",
     "full": "ILFforever/YW4Recomp",
     "lang": "C",
-    "pushed": "2026-11-28T03:31:57Z",
-    "size": 138208,
+    "pushed": "2026-11-29T02:51:27Z",
+    "size": 138455,
     "stars": 52
    },
    "shots": [
@@ -6995,8 +7031,8 @@
     "desc": "English translation for Ys V: Lost Kefin - Kingdom of Sand (PS2)",
     "full": "Kaisaan/lostkefin",
     "lang": "Python",
-    "pushed": "2026-08-08T05:26:20Z",
-    "size": 228198,
+    "pushed": "2026-11-29T06:12:34Z",
+    "size": 228223,
     "stars": 74
    },
    "shots": []
@@ -11327,7 +11363,7 @@
     "full": "moonanon/princess-maker-another-world-en",
     "lang": "Python",
     "pushed": "2026-11-28T23:33:13Z",
-    "size": 1656,
+    "size": 1661,
     "stars": 0
    },
    "shots": [
@@ -12243,7 +12279,7 @@
     "full": "PokemonGoDB/wonderswan-claims",
     "lang": "Python",
     "pushed": "2026-11-28T23:22:47Z",
-    "size": 121,
+    "size": 125,
     "stars": 0
    },
    "shots": []
@@ -13585,8 +13621,8 @@
     "desc": "English translation patch for Wizardry: Dimguil (PS1, SLPS-02691 Rev 1)",
     "full": "satelliteoflove/dimguil-english",
     "lang": "Python",
-    "pushed": "2026-11-28T20:38:54Z",
-    "size": 19672,
+    "pushed": "2026-11-29T03:46:14Z",
+    "size": 20125,
     "stars": 0
    },
    "shots": [
@@ -14943,7 +14979,7 @@
     "lang": "Python",
     "pushed": "2026-11-27T01:37:06Z",
     "size": 84,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -15142,9 +15178,9 @@
     "desc": "Native Windows PC port of God of War (PS2), built by statically recompiling MIPS R5900 code to C++ with PS2Recomp. Includes an installer launcher, one-click build, fan-translation support and a 60 fps target. No game files included: you need your own copy.",
     "full": "Vnnc1/gow-native-pc",
     "lang": "Python",
-    "pushed": "2026-11-14T04:01:30Z",
-    "size": 5108,
-    "stars": 291
+    "pushed": "2026-11-29T02:23:55Z",
+    "size": 5107,
+    "stars": 290
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
@@ -15224,10 +15260,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-28T17:22:53Z",
+    "date": "2026-11-29T05:06:13Z",
     "pre": false,
-    "tag": "v0.3.2",
-    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v0.3.2"
+    "tag": "v0.4.0",
+    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v0.4.0"
    },
    "repo": {
     "archived": false,
@@ -15235,8 +15271,8 @@
     "desc": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original",
     "full": "vVKamiVv/Open-Catbox-Project",
     "lang": "Rust",
-    "pushed": "2026-11-28T23:30:36Z",
-    "size": 5569,
+    "pushed": "2026-11-29T05:50:06Z",
+    "size": 6154,
     "stars": 2
    },
    "shots": []
@@ -15706,6 +15742,27 @@
     "lang": "Python",
     "pushed": "2026-11-05T12:43:39Z",
     "size": 58,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "ziegfriedz/mobile-suit-gundam-blue-destiny-1-eng-patch": {
+   "noRelease": true,
+   "readme": {
+    "none": true,
+    "patch": {
+     "ex": {}
+    }
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-11-28T18:10:38Z",
+    "desc": "English patch for the Sega saturn game Moblie suit gundam Blue destiny side story 1. Played from start to finish on retroarch",
+    "full": "Ziegfriedz/Mobile-Suit-Gundam-Blue-destiny-1-eng-patch",
+    "lang": null,
+    "pushed": "2026-11-28T19:00:27Z",
+    "size": 541,
     "stars": 0
    },
    "shots": []
