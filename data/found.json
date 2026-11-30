@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2026-11-30T00:29:08Z",
+ "generated": "2026-11-30T13:59:55Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9645,6 +9645,17 @@
    "src": "Romhack Plaza"
   },
   {
+   "fa": "2026-11-29T17:58:57Z",
+   "g": "SEGA",
+   "id": "link:https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis",
+   "l": "https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Mega Drive",
+   "src": "Romhack Plaza"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Puyo Puyo BOX",
    "grp": "brandnewscooby",
@@ -16460,6 +16471,97 @@
    "src": "GitHub"
   },
   {
+   "d": "Both MOTHER 1 and MOTHER 2 in English in one GBA patch, in two editions, with bug fixes. Work in progress.",
+   "fa": "2026-11-30T13:59:55Z",
+   "g": "Mother 1 2 Ultimate",
+   "id": "cmyksoda/mother-1-2-ultimate-patch",
+   "k": "cmyksoda/mother-1-2-ultimate-patch",
+   "l": "https://github.com/cmyksoda/Mother-1-2-Ultimate-Patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "GBA",
+   "src": "GitHub"
+  },
+  {
+   "d": "This is a repository of Bandori Fan Translation for Day-Night Switch by shimaebi for Cubari",
+   "fa": "2026-11-30T13:59:55Z",
+   "g": "Day-Night Switch",
+   "id": "anontokyo8/bdr-tl-day-night-switch",
+   "k": "anontokyo8/bdr-tl-day-night-switch",
+   "l": "https://github.com/AnonTokyo8/bdr-tl-day-night-switch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Switch",
+   "src": "GitHub"
+  },
+  {
+   "d": "Undub kit for Sakura Wars: So Long, My Love (Wii). Mirror of the GitLab project.",
+   "fa": "2026-11-30T13:59:55Z",
+   "g": "Sakura Wars V",
+   "id": "johnnydcat/sakura-wars-v-wii-undub",
+   "k": "johnnydcat/sakura-wars-v-wii-undub",
+   "l": "https://github.com/johnnydcat/sakura-wars-v-wii-undub",
+   "lb": [
+    "Undub"
+   ],
+   "p": "Wii",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation patch for Angelique Special 2 on PlayStation",
+   "fa": "2026-11-30T13:59:55Z",
+   "g": "Angelique Special 2",
+   "id": "retro-trans/angelique-special-2",
+   "k": "retro-trans/angelique-special-2",
+   "l": "https://github.com/retro-trans/Angelique-Special-2",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "Restores party chat to Dragon Quest IV DS (Europe) in English, French, German, Spanish and Italian.",
+   "fa": "2026-11-30T13:59:55Z",
+   "g": "Dq4 Partychat Eur",
+   "id": "ivanferrel/dq4-partychat-eur",
+   "k": "ivanferrel/dq4-partychat-eur",
+   "l": "https://github.com/IvanFerrel/dq4-partychat-eur",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "Native Windows & Linux PC port launcher and modular translation pipeline for Kidou Senshi Gundam: Gihren's Greed — Menace of Axis V (PS2, SLPS_259.14).",
+   "fa": "2026-11-30T13:59:55Z",
+   "g": "Native Windows & Linux PC port launcher and modular",
+   "id": "bolidbake/gihren-axis-v-pc-port",
+   "k": "bolidbake/gihren-axis-v-pc-port",
+   "l": "https://github.com/bolidbake/gihren-axis-v-pc-port",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "Hokuto no Ken 5: Tenma Ryuuseiden Ai Zesshou (Super Famicom) - English translation patch",
+   "fa": "2026-11-30T13:59:55Z",
+   "g": "Hokuto5",
+   "id": "segatakenshiro/hokuto5-eng",
+   "k": "segatakenshiro/hokuto5-eng",
+   "l": "https://github.com/SegataKenshiro/hokuto5-eng",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "SNES",
+   "src": "GitHub"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Rockman ZX (Mega Man ZX) DS",
    "grp": "geo-kun",
@@ -18149,30 +18251,6 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Meremanoid English Patch",
-   "fa": "2026-11-29T07:42:33Z",
-   "g": "Meremanoid",
-   "id": "link:https://archive.org/details/meremanoid-english",
-   "l": "https://archive.org/details/meremanoid-english",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "PS1",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "[PC] Mega Man X4 Undub",
-   "fa": "2026-11-29T07:42:33Z",
-   "g": "Mega Man X4",
-   "id": "link:https://archive.org/details/mega-man-x-4_202611",
-   "l": "https://archive.org/details/mega-man-x-4_202611",
-   "lb": [
-    "Undub"
-   ],
-   "p": "PS1",
-   "src": "Internet Archive"
-  },
-  {
    "d": "Square's Tom Sawyer Uncensor English Patch",
    "fa": "2026-11-29T17:58:57Z",
    "g": "Square's Tom Sawyer Uncensor",
@@ -18185,39 +18263,27 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Bulk Slash (English Patch)",
+   "d": "Shining Tears Restoration + Undub v1.2",
    "fa": "2026-11-29T17:58:57Z",
-   "g": "Bulk Slash",
-   "id": "link:https://archive.org/details/bulk-slash-english-patch",
-   "l": "https://archive.org/details/bulk-slash-english-patch",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Saturn",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Sonic Gems Collection (Japan) (English Translation) patch for Nintendo Gamecube",
-   "fa": "2026-11-29T17:58:57Z",
-   "g": "Sonic Gems Collection",
-   "id": "link:https://archive.org/details/SonicGemsCollectionEnglishTranslation",
-   "l": "https://archive.org/details/SonicGemsCollectionEnglishTranslation",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "GameCube",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Shining Tears Restoration + Undub v1.3",
-   "fa": "2026-11-30T00:29:08Z",
    "g": "Shining Tears Restoration +",
-   "id": "link:https://archive.org/details/shining-tears-undub-1.3_202611",
-   "l": "https://archive.org/details/shining-tears-undub-1.3_202611",
+   "id": "link:https://archive.org/details/shining-tears-undub-1.2",
+   "l": "https://archive.org/details/shining-tears-undub-1.2",
    "lb": [
     "Undub"
    ],
    "p": "PS2",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Sengoku BASARA 3 Utage — English Translation Patch (PS3).",
+   "fa": "2026-11-29T17:58:57Z",
+   "g": "Sengoku BASARA 3 Utage —",
+   "id": "link:https://archive.org/details/sengokubasara3utageenglish",
+   "l": "https://archive.org/details/sengokubasara3utageenglish",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS3",
    "src": "Internet Archive"
   },
   {
