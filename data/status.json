@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-11-30T13:59:55Z",
+ "generated": "2026-12-01T05:54:41Z",
  "repos": {
   "acer-2006/gyakuten-saiban-2-english-gba-": {
    "assetOs": {},
@@ -98,7 +98,7 @@
    ]
   },
   "aggc01/phantasy-star-nova-recomp": {
-   "noRelease": true,
+   "assetOs": {},
    "readme": {
     "patch": {
      "ex": {
@@ -109,15 +109,21 @@
     "v": 1
    },
    "readmeLure": [],
+   "release": {
+    "date": "2026-12-01T01:44:14Z",
+    "pre": false,
+    "tag": "v0.1.0-beta.2",
+    "url": "https://github.com/aggc01/phantasy-star-nova-recomp/releases/tag/v0.1.0-beta.2"
+   },
    "repo": {
     "archived": false,
     "created": "2026-11-25T15:26:44Z",
     "desc": "Fork of Project Nativ (TheLostPantheon/nativ) focused on Phantasy Star Nova: the Japanese PS Vita game recompiled as a native Windows program, with English, 60 FPS and HD. Bring your own game.",
     "full": "aggc01/phantasy-star-nova-recomp",
     "lang": "C",
-    "pushed": "2026-11-30T13:21:40Z",
-    "size": 8975,
-    "stars": 26
+    "pushed": "2026-12-01T01:44:14Z",
+    "size": 14283,
+    "stars": 27
    },
    "shots": []
   },
@@ -729,6 +735,27 @@
     "pushed": "2026-11-29T16:04:35Z",
     "size": 746,
     "stars": 2
+   },
+   "shots": []
+  },
+  "anontokyo8/bdr-tl-day-night-switch": {
+   "noRelease": true,
+   "readme": {
+    "none": true,
+    "patch": {
+     "ex": {}
+    }
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-11-30T12:37:12Z",
+    "desc": "This is a repository of Bandori Fan Translation for Day-Night Switch by shimaebi for Cubari",
+    "full": "AnonTokyo8/bdr-tl-day-night-switch",
+    "lang": null,
+    "pushed": "2026-11-30T13:01:39Z",
+    "size": 3,
+    "stars": 0
    },
    "shots": []
   },
@@ -1900,6 +1927,35 @@
    },
    "shots": []
   },
+  "bolidbake/gihren-axis-v-pc-port": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-11-30T04:18:30Z",
+    "pre": false,
+    "tag": "v1.0.0",
+    "url": "https://github.com/bolidbake/gihren-axis-v-pc-port/releases/tag/v1.0.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-29T23:43:38Z",
+    "desc": "Native Windows & Linux PC port launcher and modular translation pipeline for Kidou Senshi Gundam: Gihren's Greed — Menace of Axis V (PS2, SLPS_259.14).",
+    "full": "bolidbake/gihren-axis-v-pc-port",
+    "lang": "Python",
+    "pushed": "2026-11-30T04:18:30Z",
+    "size": 129,
+    "stars": 0
+   },
+   "shots": []
+  },
   "boredgamingph/toh-nds-english-patch": {
    "noRelease": true,
    "readme": {
@@ -2340,6 +2396,30 @@
     "https://raw.githubusercontent.com/cmyksoda/Mindseeker-ENG-Patch/HEAD/images/opening-crawl.gif",
     "https://raw.githubusercontent.com/cmyksoda/Mindseeker-ENG-Patch/HEAD/images/salon_rbi.gif"
    ]
+  },
+  "cmyksoda/mother-1-2-ultimate-patch": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Complete",
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-11-30T07:32:02Z",
+    "desc": "Both MOTHER 1 and MOTHER 2 in English in one GBA patch, in two editions, with bug fixes. Work in progress.",
+    "full": "cmyksoda/Mother-1-2-Ultimate-Patch",
+    "lang": "C",
+    "pushed": "2026-11-30T14:13:41Z",
+    "size": 11482,
+    "stars": 0
+   },
+   "shots": []
   },
   "cmyksoda/tingles-balloon-fight-ds-eng-patch": {
    "assetOs": {},
@@ -3381,10 +3461,10 @@
     "filehost"
    ],
    "release": {
-    "date": "2026-11-17T18:41:25Z",
+    "date": "2026-11-30T16:52:17Z",
     "pre": false,
-    "tag": "1.3",
-    "url": "https://github.com/DerekPascarella/CoolCoolToon-EnglishPatchDreamcast/releases/tag/1.3"
+    "tag": "1.4",
+    "url": "https://github.com/DerekPascarella/CoolCoolToon-EnglishPatchDreamcast/releases/tag/1.4"
    },
    "repo": {
     "archived": false,
@@ -3392,8 +3472,8 @@
     "desc": "English translation patch for the Sega Dreamcast game \"Cool Cool Toon\".",
     "full": "DerekPascarella/CoolCoolToon-EnglishPatchDreamcast",
     "lang": "Perl",
-    "pushed": "2026-11-29T19:31:19Z",
-    "size": 3921,
+    "pushed": "2026-11-30T16:52:17Z",
+    "size": 3927,
     "stars": 27
    },
    "shots": [
@@ -4202,7 +4282,7 @@
     "lang": "C++",
     "pushed": "2026-11-30T12:58:18Z",
     "size": 224488,
-    "stars": 53
+    "stars": 54
    },
    "shots": [
     "https://raw.githubusercontent.com/dyzz/srw64-recomp/HEAD/web/public/brand/readme-video-en.webp",
@@ -4349,9 +4429,9 @@
     "desc": "English fan translation and live CD-DA cutscene subtitles for Aurora Quest: Otaku no Seiza in Another World (PC Engine Super CD-ROM2)",
     "full": "ENjoyBlue2021/AuroraQuest-English",
     "lang": "Python",
-    "pushed": "2026-11-30T08:18:59Z",
-    "size": 1178,
-    "stars": 2
+    "pushed": "2026-12-01T03:15:46Z",
+    "size": 1184,
+    "stars": 3
    },
    "shots": []
   },
@@ -4689,7 +4769,7 @@
     "lang": null,
     "pushed": "2026-11-01T13:02:04Z",
     "size": 31,
-    "stars": 4
+    "stars": 5
    },
    "shots": [
     "https://github.com/user-attachments/assets/34e8dc03-fda1-4d9e-b7c9-5dfceaf85e2b",
@@ -5330,10 +5410,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-30T11:21:35Z",
+    "date": "2026-12-01T01:33:47Z",
     "pre": false,
-    "tag": "v1.1.1",
-    "url": "https://github.com/Ganyu2404/Kiri-3ds-Universal-Translator/releases/tag/v1.1.1"
+    "tag": "v1.1.2",
+    "url": "https://github.com/Ganyu2404/Kiri-3ds-Universal-Translator/releases/tag/v1.1.2"
    },
    "repo": {
     "archived": false,
@@ -5341,8 +5421,8 @@
     "desc": "Kiri 3ds Universal Translator Ver 1.0.0 - traduce juegos de 3DS a cualquier idioma / translate 3DS games into any language",
     "full": "Ganyu2404/Kiri-3ds-Universal-Translator",
     "lang": null,
-    "pushed": "2026-11-30T11:23:56Z",
-    "size": 127700,
+    "pushed": "2026-12-01T01:46:41Z",
+    "size": 129862,
     "stars": 4
    },
    "shots": []
@@ -5605,7 +5685,7 @@
     "lang": "Python",
     "pushed": "2026-10-25T13:39:07Z",
     "size": 1627,
-    "stars": 8
+    "stars": 9
    },
    "shots": [
     "https://github.com/user-attachments/assets/149fcef0-dcd5-4e17-841a-39a48dde3a7f"
@@ -5640,7 +5720,7 @@
     "lang": "C++",
     "pushed": "2026-11-25T19:13:03Z",
     "size": 17251,
-    "stars": 66
+    "stars": 65
    },
    "shots": []
   },
@@ -5708,10 +5788,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-30T01:41:29Z",
+    "date": "2026-11-30T21:51:07Z",
     "pre": false,
-    "tag": "v1.1",
-    "url": "https://github.com/GuiAugusti/bomberman-land-3-english/releases/tag/v1.1"
+    "tag": "v1.2",
+    "url": "https://github.com/GuiAugusti/bomberman-land-3-english/releases/tag/v1.2"
    },
    "repo": {
     "archived": false,
@@ -5719,9 +5799,9 @@
     "desc": "English translation for the PS2 game: Bomberman Land 3",
     "full": "GuiAugusti/bomberman-land-3-english",
     "lang": "Python",
-    "pushed": "2026-11-30T01:41:29Z",
-    "size": 1470,
-    "stars": 1
+    "pushed": "2026-11-30T21:51:07Z",
+    "size": 1475,
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/GuiAugusti/bomberman-land-3-english/HEAD/images/screenshots/fountain.webp",
@@ -5796,10 +5876,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-19T10:04:17Z",
+    "date": "2026-11-30T20:51:34Z",
     "pre": false,
-    "tag": "v0.1.1",
-    "url": "https://github.com/hexporter/advanced-daisenryaku/releases/tag/v0.1.1"
+    "tag": "v0.1.2",
+    "url": "https://github.com/hexporter/advanced-daisenryaku/releases/tag/v0.1.2"
    },
    "repo": {
     "archived": false,
@@ -5807,8 +5887,8 @@
     "desc": "Advanced Daisenryaku (Mega Drive, 1991) as a native Mac and Windows game, translated into English, German, French and Spanish – static recompilation, bring your own ROM",
     "full": "hexporter/advanced-daisenryaku",
     "lang": "Python",
-    "pushed": "2026-11-19T10:04:17Z",
-    "size": 1626,
+    "pushed": "2026-11-30T20:51:34Z",
+    "size": 1632,
     "stars": 3
    },
    "shots": [
@@ -6237,9 +6317,45 @@
     "lang": "C",
     "pushed": "2026-11-29T23:33:25Z",
     "size": 36099,
-    "stars": 76
+    "stars": 80
    },
    "shots": []
+  },
+  "ivanferrel/dq4-partychat-eur": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "restore": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-11-30T04:32:25Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/IvanFerrel/dq4-partychat-eur/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-30T04:25:53Z",
+    "desc": "Restores party chat to Dragon Quest IV DS (Europe) in English, French, German, Spanish and Italian.",
+    "full": "IvanFerrel/dq4-partychat-eur",
+    "lang": null,
+    "pushed": "2026-11-30T04:48:53Z",
+    "size": 1312,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/IvanFerrel/dq4-partychat-eur/HEAD/docs/alena_en.jpg",
+    "https://raw.githubusercontent.com/IvanFerrel/dq4-partychat-eur/HEAD/docs/alena_fr.jpg",
+    "https://raw.githubusercontent.com/IvanFerrel/dq4-partychat-eur/HEAD/docs/alena_de.jpg",
+    "https://raw.githubusercontent.com/IvanFerrel/dq4-partychat-eur/HEAD/docs/alena_es.jpg",
+    "https://raw.githubusercontent.com/IvanFerrel/dq4-partychat-eur/HEAD/docs/alena_it.jpg",
+    "https://raw.githubusercontent.com/IvanFerrel/dq4-partychat-eur/HEAD/docs/town_en.jpg"
+   ]
   },
   "ivin-santhosh/genesis": {
    "noRelease": true,
@@ -6419,6 +6535,32 @@
     "https://raw.githubusercontent.com/jjb781017-arch/detective-conan-nerawareta-tantei-english-gba/HEAD/images/screenshot2_cutscene.png",
     "https://raw.githubusercontent.com/jjb781017-arch/detective-conan-nerawareta-tantei-english-gba/HEAD/images/screenshot3_gameplay.png"
    ]
+  },
+  "johnnydcat/sakura-wars-v-wii-undub": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {
+      "restore": true,
+      "subs": true
+     },
+     "undub": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-11-30T04:29:26Z",
+    "desc": "Undub kit for Sakura Wars: So Long, My Love (Wii). Mirror of the GitLab project.",
+    "full": "johnnydcat/sakura-wars-v-wii-undub",
+    "lang": "Python",
+    "pushed": "2026-11-30T05:36:37Z",
+    "size": 1915,
+    "stars": 0
+   },
+   "shots": []
   },
   "jonny-anime/tokimeki-memorial-2-english-patch": {
    "assetOs": {},
@@ -8772,7 +8914,7 @@
     "lang": "Python",
     "pushed": "2026-11-25T00:54:07Z",
     "size": 3427,
-    "stars": 3
+    "stars": 4
    },
    "shots": []
   },
@@ -9613,7 +9755,7 @@
     "lang": "Python",
     "pushed": "2026-11-15T23:49:35Z",
     "size": 1492,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -9696,7 +9838,7 @@
     "lang": "Python",
     "pushed": "2026-11-17T11:03:31Z",
     "size": 14744,
-    "stars": 3
+    "stars": 4
    },
    "shots": []
   },
@@ -11032,10 +11174,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-27T03:20:24Z",
+    "date": "2026-12-01T04:14:34Z",
     "pre": false,
-    "tag": "v1.1",
-    "url": "https://github.com/mtlgames/tokyo-majin-gakuen-fuju-houroku-en/releases/tag/v1.1"
+    "tag": "v1.2",
+    "url": "https://github.com/mtlgames/tokyo-majin-gakuen-fuju-houroku-en/releases/tag/v1.2"
    },
    "repo": {
     "archived": false,
@@ -11043,8 +11185,8 @@
     "desc": "English fan translation of Tokyo Majin Gakuen: Fuju Houroku (GBA)",
     "full": "mtlgames/tokyo-majin-gakuen-fuju-houroku-en",
     "lang": "Python",
-    "pushed": "2026-11-27T03:20:53Z",
-    "size": 1942,
+    "pushed": "2026-12-01T04:15:24Z",
+    "size": 1988,
     "stars": 1
    },
    "shots": []
@@ -11547,8 +11689,8 @@
     "desc": "An attempt at an English Translation of Tokyo Mew Mew – Tojo Shin Mew Mew! – Minna Issho ni Gohoshi Suru Nyan using Claude",
     "full": "Muorosaaa/tokyo-mew-mew-ps1-en",
     "lang": "Python",
-    "pushed": "2026-11-28T18:46:39Z",
-    "size": 8603,
+    "pushed": "2026-11-30T16:53:53Z",
+    "size": 8617,
     "stars": 0
    },
    "shots": []
@@ -12283,8 +12425,8 @@
     "desc": "Who is translating which WonderSwan game right now: check before you start, claim when you start",
     "full": "PokemonGoDB/wonderswan-claims",
     "lang": "Python",
-    "pushed": "2026-11-28T23:22:47Z",
-    "size": 125,
+    "pushed": "2026-12-01T04:44:53Z",
+    "size": 147,
     "stars": 0
    },
    "shots": []
@@ -12798,6 +12940,37 @@
     "https://raw.githubusercontent.com/RetchERez/Verne-World-English/HEAD/screenshots/06_rodolphe_de_hatz.png"
    ]
   },
+  "retro-trans/angelique-special-2": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-11-30T05:04:13Z",
+    "pre": false,
+    "tag": "v0.8.0",
+    "url": "https://github.com/retro-trans/Angelique-Special-2/releases/tag/v0.8.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-30T05:01:29Z",
+    "desc": "English translation patch for Angelique Special 2 on PlayStation",
+    "full": "retro-trans/Angelique-Special-2",
+    "lang": "Python",
+    "pushed": "2026-11-30T05:04:13Z",
+    "size": 1498,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/retro-trans/Angelique-Special-2/HEAD/docs/social-preview.png"
+   ]
+  },
   "retro-trans/black-matrix-ad": {
    "assetOs": {},
    "readme": {
@@ -13051,10 +13224,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-24T02:22:08Z",
+    "date": "2026-11-30T16:07:44Z",
     "pre": false,
-    "tag": "v0.9.9",
-    "url": "https://github.com/retro-trans/Super-Tokusatsu-Taisen-2001/releases/tag/v0.9.9"
+    "tag": "v0.9.11",
+    "url": "https://github.com/retro-trans/Super-Tokusatsu-Taisen-2001/releases/tag/v0.9.11"
    },
    "repo": {
     "archived": false,
@@ -13062,8 +13235,8 @@
     "desc": "English translation toolchain for Super Tokusatsu Taisen 2001 (PS1, SLPS-02863)",
     "full": "retro-trans/Super-Tokusatsu-Taisen-2001",
     "lang": "Python",
-    "pushed": "2026-11-24T02:23:51Z",
-    "size": 7489,
+    "pushed": "2026-11-30T16:21:45Z",
+    "size": 8940,
     "stars": 2
    },
    "shots": []
@@ -13211,7 +13384,7 @@
     "lang": "C",
     "pushed": "2026-11-29T15:54:54Z",
     "size": 101883,
-    "stars": 163
+    "stars": 164
    },
    "shots": [
     "https://raw.githubusercontent.com/RHAdvance/RhythmHeavenAdvance/HEAD/media/rha.png?raw=true"
@@ -14061,6 +14234,40 @@
     "https://raw.githubusercontent.com/SegataKenshiro/hokuto4-eng/HEAD/images/4-name.png",
     "https://raw.githubusercontent.com/SegataKenshiro/hokuto4-eng/HEAD/images/5-menu.png",
     "https://raw.githubusercontent.com/SegataKenshiro/hokuto4-eng/HEAD/images/6-shop.png"
+   ]
+  },
+  "segatakenshiro/hokuto5-eng": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-11-30T00:44:22Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/SegataKenshiro/hokuto5-eng/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-30T00:44:13Z",
+    "desc": "Hokuto no Ken 5: Tenma Ryuuseiden Ai Zesshou (Super Famicom) - English translation patch",
+    "full": "SegataKenshiro/hokuto5-eng",
+    "lang": null,
+    "pushed": "2026-11-30T00:44:22Z",
+    "size": 88,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/SegataKenshiro/hokuto5-eng/HEAD/images/1-title.png",
+    "https://raw.githubusercontent.com/SegataKenshiro/hokuto5-eng/HEAD/images/2-prologue.png",
+    "https://raw.githubusercontent.com/SegataKenshiro/hokuto5-eng/HEAD/images/3-name.png",
+    "https://raw.githubusercontent.com/SegataKenshiro/hokuto5-eng/HEAD/images/4-menu.png",
+    "https://raw.githubusercontent.com/SegataKenshiro/hokuto5-eng/HEAD/images/5-battle.png",
+    "https://raw.githubusercontent.com/SegataKenshiro/hokuto5-eng/HEAD/images/6-level-up.png"
    ]
   },
   "segatakenshiro/segata-eng": {
@@ -15175,7 +15382,7 @@
     "lang": "Python",
     "pushed": "2026-11-27T19:54:02Z",
     "size": 115,
-    "stars": 3
+    "stars": 4
    },
    "shots": []
   },
@@ -15296,7 +15503,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T02:23:55Z",
     "size": 5107,
-    "stars": 290
+    "stars": 292
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
@@ -15376,10 +15583,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-29T05:06:13Z",
+    "date": "2026-12-01T05:13:00Z",
     "pre": false,
-    "tag": "v0.4.0",
-    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v0.4.0"
+    "tag": "v0.5.1",
+    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v0.5.1"
    },
    "repo": {
     "archived": false,
@@ -15387,8 +15594,8 @@
     "desc": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original",
     "full": "vVKamiVv/Open-Catbox-Project",
     "lang": "Rust",
-    "pushed": "2026-11-29T05:50:06Z",
-    "size": 6154,
+    "pushed": "2026-12-01T05:12:40Z",
+    "size": 6886,
     "stars": 2
    },
    "shots": []
@@ -15575,7 +15782,7 @@
     "lang": null,
     "pushed": "2026-11-27T20:25:43Z",
     "size": 14,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },

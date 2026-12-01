@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2026-11-30T13:59:55Z",
+ "generated": "2026-12-01T05:54:41Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9645,17 +9645,6 @@
    "src": "Romhack Plaza"
   },
   {
-   "fa": "2026-11-29T17:58:57Z",
-   "g": "SEGA",
-   "id": "link:https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis",
-   "l": "https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Mega Drive",
-   "src": "Romhack Plaza"
-  },
-  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Puyo Puyo BOX",
    "grp": "brandnewscooby",
@@ -16562,6 +16551,58 @@
    "src": "GitHub"
   },
   {
+   "d": "English fan translation of Uchuu Senkan Yamato - Eiyuu no Kiseki (PlayStation): Space Battleship Yamato: The Tracks of Heroes",
+   "fa": "2026-12-01T05:54:41Z",
+   "g": "Yamato3 Psx1",
+   "id": "shadwolf-labs/yamato3-psx1-en",
+   "k": "shadwolf-labs/yamato3-psx1-en",
+   "l": "https://github.com/shadwolf-labs/yamato3-psx1-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "Macross Eternal Love Song for PC Engine translation",
+   "fa": "2026-12-01T05:54:41Z",
+   "g": "Macross Eternal Love Song for",
+   "id": "shadwolf-labs/macross-els-pce-en",
+   "k": "shadwolf-labs/macross-els-pce-en",
+   "l": "https://github.com/shadwolf-labs/macross-els-pce-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PC Engine",
+   "src": "GitHub"
+  },
+  {
+   "d": "Native New 3DS port/recompilation of Serial Experiments Lain (PS1) with PICA200 rendering, CD-XA/MDEC playback, SD saves, and English v0.3.7 subtitle support.",
+   "fa": "2026-12-01T05:54:41Z",
+   "g": "Lain",
+   "id": "cheeserlpc/lain-3ds",
+   "k": "cheeserlpc/lain-3ds",
+   "l": "https://github.com/CheeserLPC/lain-3ds",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "White Diamond (PS1) English Translation",
+   "fa": "2026-12-01T05:54:41Z",
+   "g": "White Diamond",
+   "id": "suddenlythis/white-diamond-psx-english",
+   "k": "suddenlythis/white-diamond-psx-english",
+   "l": "https://github.com/suddenlythis/white-diamond-psx-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Rockman ZX (Mega Man ZX) DS",
    "grp": "geo-kun",
@@ -18263,11 +18304,11 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Shining Tears Restoration + Undub v1.2",
-   "fa": "2026-11-29T17:58:57Z",
+   "d": "Shining Tears Restoration + Undub v1.3",
+   "fa": "2026-11-30T00:29:08Z",
    "g": "Shining Tears Restoration +",
-   "id": "link:https://archive.org/details/shining-tears-undub-1.2",
-   "l": "https://archive.org/details/shining-tears-undub-1.2",
+   "id": "link:https://archive.org/details/shining-tears-undub-1.3_202611",
+   "l": "https://archive.org/details/shining-tears-undub-1.3_202611",
    "lb": [
     "Undub"
    ],
@@ -18275,15 +18316,75 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Sengoku BASARA 3 Utage — English Translation Patch (PS3).",
-   "fa": "2026-11-29T17:58:57Z",
-   "g": "Sengoku BASARA 3 Utage —",
-   "id": "link:https://archive.org/details/sengokubasara3utageenglish",
-   "l": "https://archive.org/details/sengokubasara3utageenglish",
+   "d": "Meremanoid English Patch",
+   "fa": "2026-11-30T13:59:55Z",
+   "g": "Meremanoid",
+   "id": "link:https://archive.org/details/meremanoid-english",
+   "l": "https://archive.org/details/meremanoid-english",
    "lb": [
     "Human translation"
    ],
-   "p": "PS3",
+   "p": "PS1",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "[PC] Mega Man X4 Undub",
+   "fa": "2026-11-30T13:59:55Z",
+   "g": "Mega Man X4",
+   "id": "link:https://archive.org/details/mega-man-x-4_202611",
+   "l": "https://archive.org/details/mega-man-x-4_202611",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PS1",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Storm Lover Kai!! English Patch (PSP, jjjewel)",
+   "fa": "2026-12-01T05:54:41Z",
+   "g": "Storm Lover Kai!!",
+   "id": "link:https://archive.org/details/storm-lover-kai-english-patch-psp",
+   "l": "https://archive.org/details/storm-lover-kai-english-patch-psp",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "AIR English Patch (PSP, patr0805)",
+   "fa": "2026-12-01T05:54:41Z",
+   "g": "AIR",
+   "id": "link:https://archive.org/details/air-english-patch-psp",
+   "l": "https://archive.org/details/air-english-patch-psp",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Bulk Slash (English Patch)",
+   "fa": "2026-12-01T05:54:41Z",
+   "g": "Bulk Slash",
+   "id": "link:https://archive.org/details/bulk-slash-english-patch",
+   "l": "https://archive.org/details/bulk-slash-english-patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Saturn",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Sonic Gems Collection (Japan) (English Translation) patch for Nintendo Gamecube",
+   "fa": "2026-12-01T05:54:41Z",
+   "g": "Sonic Gems Collection",
+   "id": "link:https://archive.org/details/SonicGemsCollectionEnglishTranslation",
+   "l": "https://archive.org/details/SonicGemsCollectionEnglishTranslation",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "GameCube",
    "src": "Internet Archive"
   },
   {
