@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-01T05:54:41Z",
+ "generated": "2026-12-02T03:05:34Z",
  "repos": {
   "acer-2006/gyakuten-saiban-2-english-gba-": {
    "assetOs": {},
@@ -123,7 +123,7 @@
     "lang": "C",
     "pushed": "2026-12-01T01:44:14Z",
     "size": 14283,
-    "stars": 27
+    "stars": 28
    },
    "shots": []
   },
@@ -1950,7 +1950,7 @@
     "desc": "Native Windows & Linux PC port launcher and modular translation pipeline for Kidou Senshi Gundam: Gihren's Greed — Menace of Axis V (PS2, SLPS_259.14).",
     "full": "bolidbake/gihren-axis-v-pc-port",
     "lang": "Python",
-    "pushed": "2026-11-30T04:18:30Z",
+    "pushed": "2026-12-01T08:30:20Z",
     "size": 129,
     "stars": 0
    },
@@ -2295,6 +2295,30 @@
    },
    "shots": []
   },
+  "cheeserlpc/lain-3ds": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-11-26T04:40:14Z",
+    "desc": "Native New 3DS port/recompilation of Serial Experiments Lain (PS1) with PICA200 rendering, CD-XA/MDEC playback, SD saves, and English v0.3.7 subtitle support.",
+    "full": "CheeserLPC/lain-3ds",
+    "lang": "C",
+    "pushed": "2026-11-30T22:07:30Z",
+    "size": 541,
+    "stars": 0
+   },
+   "shots": []
+  },
   "chivien99999/khamrai-english": {
    "noRelease": true,
    "readme": {
@@ -2403,7 +2427,9 @@
     "patch": {
      "cov": "Complete",
      "ex": {
-      "subs": true
+      "gfx": true,
+      "subs": true,
+      "uncensor": true
      }
     },
     "v": 1
@@ -2415,8 +2441,8 @@
     "desc": "Both MOTHER 1 and MOTHER 2 in English in one GBA patch, in two editions, with bug fixes. Work in progress.",
     "full": "cmyksoda/Mother-1-2-Ultimate-Patch",
     "lang": "C",
-    "pushed": "2026-11-30T14:13:41Z",
-    "size": 11482,
+    "pushed": "2026-12-02T01:37:14Z",
+    "size": 12801,
     "stars": 0
    },
    "shots": []
@@ -3923,7 +3949,7 @@
     "lang": "Perl",
     "pushed": "2026-05-04T14:36:12Z",
     "size": 5470,
-    "stars": 10
+    "stars": 11
    },
    "shots": [
     "https://raw.githubusercontent.com/DerekPascarella/UniversalDreamcastPatcher/main/screenshots/screenshot.png",
@@ -4280,8 +4306,8 @@
     "desc": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
     "full": "dyzz/srw64-recomp",
     "lang": "C++",
-    "pushed": "2026-11-30T12:58:18Z",
-    "size": 224488,
+    "pushed": "2026-12-01T13:48:15Z",
+    "size": 225133,
     "stars": 54
    },
    "shots": [
@@ -5685,7 +5711,7 @@
     "lang": "Python",
     "pushed": "2026-10-25T13:39:07Z",
     "size": 1627,
-    "stars": 9
+    "stars": 10
    },
    "shots": [
     "https://github.com/user-attachments/assets/149fcef0-dcd5-4e17-841a-39a48dde3a7f"
@@ -5799,8 +5825,8 @@
     "desc": "English translation for the PS2 game: Bomberman Land 3",
     "full": "GuiAugusti/bomberman-land-3-english",
     "lang": "Python",
-    "pushed": "2026-11-30T21:51:07Z",
-    "size": 1475,
+    "pushed": "2026-12-01T12:29:27Z",
+    "size": 1479,
     "stars": 2
    },
    "shots": [
@@ -6008,7 +6034,7 @@
     "desc": "Yo-kai Watch 4++ statically recompiled into native Windows and Linux builds. w/120++ fps, ultrawide support, DLSS FSR XeSS + Framegen, Keyboard and Mouse, Online and Mod support. Bring your own dump: no game files or keys included.",
     "full": "ILFforever/YW4Recomp",
     "lang": "C",
-    "pushed": "2026-11-29T02:51:27Z",
+    "pushed": "2026-12-02T02:37:10Z",
     "size": 138455,
     "stars": 51
    },
@@ -6317,7 +6343,7 @@
     "lang": "C",
     "pushed": "2026-11-29T23:33:25Z",
     "size": 36099,
-    "stars": 80
+    "stars": 82
    },
    "shots": []
   },
@@ -6688,8 +6714,8 @@
     "desc": "Static recompilation of Sailor Moon: Another Story (SNES) for Windows 10 and 11. English translation v2.08 required; ROM not included.",
     "full": "Junior-Jones/Sailor-Moon-Another-Story-SNES-Static-Recomp",
     "lang": "C",
-    "pushed": "2026-11-19T08:06:56Z",
-    "size": 30109,
+    "pushed": "2026-12-01T20:00:01Z",
+    "size": 29988,
     "stars": 4
    },
    "shots": []
@@ -7468,8 +7494,8 @@
     "desc": "Chiaki-ng fork for PS4/PS5 Remote Play with multiple OCR engines and Thai/English translation for game dialogue.",
     "full": "kidpeterpan/chiaki-ngx",
     "lang": "C++",
-    "pushed": "2026-11-29T09:26:45Z",
-    "size": 66343,
+    "pushed": "2026-12-01T06:43:21Z",
+    "size": 66387,
     "stars": 0
    },
    "shots": [
@@ -11845,7 +11871,7 @@
     "lang": null,
     "pushed": "2026-11-16T19:53:02Z",
     "size": 1384,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/neriv18711/QQ-FivePromises-English/HEAD/images/1-title-ja.jpg",
@@ -12360,7 +12386,7 @@
    "shots": []
   },
   "pismax/tpp-pm4ps2": {
-   "noRelease": true,
+   "assetOs": {},
    "readme": {
     "patch": {
      "ex": {
@@ -12371,14 +12397,20 @@
     "v": 1
    },
    "readmeLure": [],
+   "release": {
+    "date": "2026-12-01T14:09:23Z",
+    "pre": false,
+    "tag": "patch-en-v1.0.0",
+    "url": "https://github.com/Retromon-chan/tpp-pm4Ps2/releases/tag/patch-en-v1.0.0"
+   },
    "repo": {
     "archived": false,
     "created": "2026-11-25T01:57:16Z",
     "desc": "Translator++ add-on: Princess Maker 4 (PS2) parser",
     "full": "Retromon-chan/tpp-pm4Ps2",
     "lang": "JavaScript",
-    "pushed": "2026-11-27T08:16:38Z",
-    "size": 42469,
+    "pushed": "2026-12-01T14:08:51Z",
+    "size": 42472,
     "stars": 0
    },
    "shots": []
@@ -12425,8 +12457,8 @@
     "desc": "Who is translating which WonderSwan game right now: check before you start, claim when you start",
     "full": "PokemonGoDB/wonderswan-claims",
     "lang": "Python",
-    "pushed": "2026-12-01T04:44:53Z",
-    "size": 147,
+    "pushed": "2026-12-01T21:30:26Z",
+    "size": 173,
     "stars": 0
    },
    "shots": []
@@ -12707,8 +12739,8 @@
     "desc": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements.",
     "full": "rams95blue/rawdanger-recomp",
     "lang": "C++",
-    "pushed": "2026-11-27T22:20:41Z",
-    "size": 18880,
+    "pushed": "2026-12-01T18:50:55Z",
+    "size": 20243,
     "stars": 2
    },
    "shots": []
@@ -12844,7 +12876,7 @@
     "lang": "Python",
     "pushed": "2026-11-12T22:05:18Z",
     "size": 3965,
-    "stars": 18
+    "stars": 19
    },
    "shots": [
     "https://raw.githubusercontent.com/Redeted/megami-ibunroku-persona-ps1-translation/HEAD/screenshots/1.png",
@@ -14046,8 +14078,8 @@
    "release": {
     "date": "2026-11-27T08:58:48Z",
     "pre": true,
-    "tag": "v0.9.1-hw",
-    "url": "https://github.com/second-save/tengai-makyou-2-pce-cd/releases/tag/v0.9.1-hw"
+    "tag": "v0.9.1",
+    "url": "https://github.com/second-save/tengai-makyou-2-pce-cd/releases/tag/v0.9.1"
    },
    "repo": {
     "archived": false,
@@ -14055,9 +14087,9 @@
     "desc": "English translation patch for Tengai Makyou II: Manji Maru (PC Engine Super CD-ROM², 1992): xdelta patch, notes and early tools. No game data included.",
     "full": "second-save/tengai-makyou-2-pce-cd",
     "lang": "C++",
-    "pushed": "2026-11-27T08:58:48Z",
+    "pushed": "2026-12-01T10:31:18Z",
     "size": 7069,
-    "stars": 3
+    "stars": 4
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/tengai-makyou-2-pce-cd/HEAD/docs/dialogue.gif",
@@ -14331,6 +14363,38 @@
    },
    "shots": []
   },
+  "shadwolf-labs/macross-els-pce-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-01T02:19:15Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/shadwolf-labs/macross-els-pce-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-27T01:57:29Z",
+    "desc": "Macross Eternal Love Song for PC Engine translation",
+    "full": "shadwolf-labs/macross-els-pce-en",
+    "lang": "Python",
+    "pushed": "2026-12-01T02:19:15Z",
+    "size": 459,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/shadwolf-labs/macross-els-pce-en/HEAD/screenshots/title_comparison.png",
+    "https://raw.githubusercontent.com/shadwolf-labs/macross-els-pce-en/HEAD/screenshots/cutscene_subtitles.png"
+   ]
+  },
   "shadwolf-labs/yamato-pce-en": {
    "assetOs": {},
    "readme": {
@@ -14361,6 +14425,42 @@
    "shots": [
     "https://raw.githubusercontent.com/shadwolf-labs/yamato-pce-en/HEAD/screenshots/title_comparison.png",
     "https://raw.githubusercontent.com/shadwolf-labs/yamato-pce-en/HEAD/screenshots/cutscene_subtitles.png"
+   ]
+  },
+  "shadwolf-labs/yamato3-psx1-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-01T03:58:57Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/shadwolf-labs/yamato3-psx1-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-01T03:58:38Z",
+    "desc": "English fan translation of Uchuu Senkan Yamato - Eiyuu no Kiseki (PlayStation): Space Battleship Yamato: The Tracks of Heroes",
+    "full": "shadwolf-labs/yamato3-psx1-en",
+    "lang": "Python",
+    "pushed": "2026-12-01T04:00:57Z",
+    "size": 2173,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/shadwolf-labs/yamato3-psx1-en/HEAD/screenshots/title.png",
+    "https://raw.githubusercontent.com/shadwolf-labs/yamato3-psx1-en/HEAD/screenshots/jura_dialogue.png",
+    "https://raw.githubusercontent.com/shadwolf-labs/yamato3-psx1-en/HEAD/screenshots/battle_menu.png",
+    "https://raw.githubusercontent.com/shadwolf-labs/yamato3-psx1-en/HEAD/screenshots/battle_voice.png",
+    "https://raw.githubusercontent.com/shadwolf-labs/yamato3-psx1-en/HEAD/screenshots/repair.png",
+    "https://raw.githubusercontent.com/shadwolf-labs/yamato3-psx1-en/HEAD/screenshots/gallery_caption.png"
    ]
   },
   "silentheii/outbreak-translation": {
@@ -14933,7 +15033,7 @@
     "lang": null,
     "pushed": "2026-11-29T16:10:34Z",
     "size": 602,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/maten-densetsu-snes-english/HEAD/screenshots/02-hero-select.png",
@@ -15093,6 +15193,43 @@
     "https://raw.githubusercontent.com/suddenlythis/robinlloyd-psx-english/HEAD/screenshots/07-museum.png"
    ]
   },
+  "suddenlythis/white-diamond-psx-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-11-29T22:19:21Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/suddenlythis/white-diamond-psx-english/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-29T22:09:08Z",
+    "desc": "White Diamond (PS1) English Translation",
+    "full": "suddenlythis/white-diamond-psx-english",
+    "lang": null,
+    "pushed": "2026-11-30T01:02:14Z",
+    "size": 11351,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/suddenlythis/white-diamond-psx-english/HEAD/screenshots/02-title-menu.png",
+    "https://raw.githubusercontent.com/suddenlythis/white-diamond-psx-english/HEAD/screenshots/03-black-dragon.png",
+    "https://raw.githubusercontent.com/suddenlythis/white-diamond-psx-english/HEAD/screenshots/04-opening.png",
+    "https://raw.githubusercontent.com/suddenlythis/white-diamond-psx-english/HEAD/screenshots/05-mell.png",
+    "https://raw.githubusercontent.com/suddenlythis/white-diamond-psx-english/HEAD/screenshots/07-status.png",
+    "https://raw.githubusercontent.com/suddenlythis/white-diamond-psx-english/HEAD/screenshots/08-profile.png"
+   ]
+  },
   "symphonialauren/tales-of-rebirth": {
    "assetOs": {},
    "readme": {
@@ -15185,16 +15322,16 @@
     "date": "2022-12-24T12:56:47Z",
     "pre": false,
     "tag": "v3.8_Hotfix",
-    "url": "https://github.com/Tellilum/.hack-fragment-Definitive-Translation/releases/tag/v3.8_Hotfix"
+    "url": "https://github.com/nyukuvt/.hack-fragment-Definitive-Translation/releases/tag/v3.8_Hotfix"
    },
    "repo": {
     "archived": false,
     "created": "2020-09-28T04:26:23Z",
     "desc": "The Definitive Translation For .hack//frägment!",
-    "full": "Tellilum/.hack-fragment-Definitive-Translation",
+    "full": "nyukuvt/.hack-fragment-Definitive-Translation",
     "lang": null,
-    "pushed": "2026-10-03T14:01:12Z",
-    "size": 5147,
+    "pushed": "2026-12-01T15:21:59Z",
+    "size": 5156,
     "stars": 24
    },
    "shots": []
@@ -15572,9 +15709,7 @@
    ]
   },
   "vvkamivv/open-catbox-project": {
-   "assetOs": {
-    "Windows": true
-   },
+   "assetOs": {},
    "readme": {
     "patch": {
      "ex": {}
@@ -15583,10 +15718,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-01T05:13:00Z",
-    "pre": false,
-    "tag": "v0.5.1",
-    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v0.5.1"
+    "date": "2026-12-02T01:15:05Z",
+    "pre": true,
+    "tag": "ios-beta",
+    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/ios-beta"
    },
    "repo": {
     "archived": false,
@@ -15594,9 +15729,9 @@
     "desc": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original",
     "full": "vVKamiVv/Open-Catbox-Project",
     "lang": "Rust",
-    "pushed": "2026-12-01T05:12:40Z",
-    "size": 6886,
-    "stars": 2
+    "pushed": "2026-12-02T03:05:21Z",
+    "size": 8265,
+    "stars": 1
    },
    "shots": []
   },
@@ -15695,7 +15830,7 @@
     "lang": null,
     "pushed": "2026-11-22T01:27:40Z",
     "size": 16421,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/waifoof/Koukidou-Gensou-Gunparade-March-MTL-English-Patch/HEAD/screenshots/title.png",

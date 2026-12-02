@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2026-12-01T05:54:41Z",
+ "generated": "2026-12-02T03:05:34Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9645,6 +9645,17 @@
    "src": "Romhack Plaza"
   },
   {
+   "fa": "2026-12-01T05:54:41Z",
+   "g": "SEGA",
+   "id": "link:https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis",
+   "l": "https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Mega Drive",
+   "src": "Romhack Plaza"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Puyo Puyo BOX",
    "grp": "brandnewscooby",
@@ -16603,6 +16614,123 @@
    "src": "GitHub"
   },
   {
+   "d": "Macross Delta Scramble PS Vita English Patch",
+   "fa": "2026-12-02T03:05:34Z",
+   "g": "Macross Delta Scramble PS Vita",
+   "id": "irxd/macross-vita-en",
+   "k": "irxd/macross-vita-en",
+   "l": "https://github.com/irxd/macross-vita-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS Vita",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation patch and tooling for Time Travelers (PSP). Patch only, no game files.",
+   "fa": "2026-12-02T03:05:34Z",
+   "g": "Time Travelers Psp Vita",
+   "id": "herske-dot/time_travelers_psp_vita_en",
+   "k": "herske-dot/time_travelers_psp_vita_en",
+   "l": "https://github.com/herske-dot/time_travelers_psp_vita_en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of 3x3 Eyes: Seima Kourinden (SNES)",
+   "fa": "2026-12-02T03:05:34Z",
+   "g": "3x3 Eyes: Seima Kourinden",
+   "id": "jaot/3x3eyes-seima-kourinden-en",
+   "k": "jaot/3x3eyes-seima-kourinden-en",
+   "l": "https://github.com/JAOT/3x3eyes-seima-kourinden-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "SNES",
+   "src": "GitHub"
+  },
+  {
+   "d": "Sentimental Graffiti (PS1) English translation",
+   "fa": "2026-12-02T03:05:34Z",
+   "g": "Sentimental Graffiti",
+   "id": "suddenlythis/sentimental-graffiti-psx-english",
+   "k": "suddenlythis/sentimental-graffiti-psx-english",
+   "l": "https://github.com/suddenlythis/sentimental-graffiti-psx-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for Game de Demashita! Powerpuff Girls Z (Nintendo DS, Japan) – bring your own ROM",
+   "fa": "2026-12-02T03:05:34Z",
+   "g": "Ppgz Ds",
+   "id": "visions85/ppgz-ds-english",
+   "k": "visions85/ppgz-ds-english",
+   "l": "https://github.com/visions85/ppgz-ds-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "An AI-assisted translation patch for the PSP version of Shin Megami Tensei Devil Summoner (PSP)",
+   "fa": "2026-12-02T03:05:34Z",
+   "g": "Shin Megami Tensei Devil Summoner",
+   "id": "suicvne/smt-devil-summoner-psp-en-patch",
+   "k": "suicvne/smt-devil-summoner-psp-en-patch",
+   "l": "https://github.com/suicvne/smt-devil-summoner-psp-en-patch",
+   "lb": [
+    "Machine translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "Unofficial fan translation of Ragnarok Battle Offline (RBO) Extra Scenario 3, You need your own installed copy of RBO 1, 2 and 3. English,Indonesian,Filipino (Taglish), Thai(hybrid), Arabic(hybrid), French, Spanish(Latin American), Traditio",
+   "fa": "2026-12-02T03:05:34Z",
+   "g": "Ragnarok Battle Offline",
+   "id": "radenalviano/ragnarokbattleofflinetranslation",
+   "k": "radenalviano/ragnarokbattleofflinetranslation",
+   "l": "https://github.com/radenalviano/ragnarokbattleofflinetranslation",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Switch",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation of Evangelion: Evangelions for PS2!",
+   "fa": "2026-12-02T03:05:34Z",
+   "g": "Eva2",
+   "id": "basilrum/eva2_ps2_eng_translation",
+   "k": "basilrum/eva2_ps2_eng_translation",
+   "l": "https://github.com/basilrum/eva2_ps2_eng_translation",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "Hajime no Ippo 2: Victorious Road (PS2) - English & German fan translation, HD textures for PCSX2",
+   "fa": "2026-12-02T03:05:34Z",
+   "g": "Hn I2 VR",
+   "id": "snake356/hni2-vr-translation",
+   "k": "snake356/hni2-vr-translation",
+   "l": "https://github.com/Snake356/HnI2-VR-Translation",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Rockman ZX (Mega Man ZX) DS",
    "grp": "geo-kun",
@@ -18304,11 +18432,11 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Shining Tears Restoration + Undub v1.3",
-   "fa": "2026-11-30T00:29:08Z",
+   "d": "Shining Tears Restoration + Undub v1.2",
+   "fa": "2026-12-01T05:54:41Z",
    "g": "Shining Tears Restoration +",
-   "id": "link:https://archive.org/details/shining-tears-undub-1.3_202611",
-   "l": "https://archive.org/details/shining-tears-undub-1.3_202611",
+   "id": "link:https://archive.org/details/shining-tears-undub-1.2",
+   "l": "https://archive.org/details/shining-tears-undub-1.2",
    "lb": [
     "Undub"
    ],
@@ -18316,75 +18444,15 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Meremanoid English Patch",
-   "fa": "2026-11-30T13:59:55Z",
-   "g": "Meremanoid",
-   "id": "link:https://archive.org/details/meremanoid-english",
-   "l": "https://archive.org/details/meremanoid-english",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "PS1",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "[PC] Mega Man X4 Undub",
-   "fa": "2026-11-30T13:59:55Z",
-   "g": "Mega Man X4",
-   "id": "link:https://archive.org/details/mega-man-x-4_202611",
-   "l": "https://archive.org/details/mega-man-x-4_202611",
-   "lb": [
-    "Undub"
-   ],
-   "p": "PS1",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Storm Lover Kai!! English Patch (PSP, jjjewel)",
+   "d": "Sengoku BASARA 3 Utage — English Translation Patch (PS3).",
    "fa": "2026-12-01T05:54:41Z",
-   "g": "Storm Lover Kai!!",
-   "id": "link:https://archive.org/details/storm-lover-kai-english-patch-psp",
-   "l": "https://archive.org/details/storm-lover-kai-english-patch-psp",
+   "g": "Sengoku BASARA 3 Utage —",
+   "id": "link:https://archive.org/details/sengokubasara3utageenglish",
+   "l": "https://archive.org/details/sengokubasara3utageenglish",
    "lb": [
     "Human translation"
    ],
-   "p": "PSP",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "AIR English Patch (PSP, patr0805)",
-   "fa": "2026-12-01T05:54:41Z",
-   "g": "AIR",
-   "id": "link:https://archive.org/details/air-english-patch-psp",
-   "l": "https://archive.org/details/air-english-patch-psp",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "PSP",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Bulk Slash (English Patch)",
-   "fa": "2026-12-01T05:54:41Z",
-   "g": "Bulk Slash",
-   "id": "link:https://archive.org/details/bulk-slash-english-patch",
-   "l": "https://archive.org/details/bulk-slash-english-patch",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Saturn",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Sonic Gems Collection (Japan) (English Translation) patch for Nintendo Gamecube",
-   "fa": "2026-12-01T05:54:41Z",
-   "g": "Sonic Gems Collection",
-   "id": "link:https://archive.org/details/SonicGemsCollectionEnglishTranslation",
-   "l": "https://archive.org/details/SonicGemsCollectionEnglishTranslation",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "GameCube",
+   "p": "PS3",
    "src": "Internet Archive"
   },
   {
