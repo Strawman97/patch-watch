@@ -654,6 +654,19 @@
    ],
    "tv": 3
   },
+  "and kensaku|5": {
+   "checked": "2026-12-03T02:41:50Z",
+   "cover": "co6mgu",
+   "id": 4953,
+   "match": 1.0,
+   "name": "And-Kensaku",
+   "shots": [
+    "sc14d4h",
+    "sc14d4i",
+    "sc14d4g"
+   ],
+   "tv": 3
+  },
   "angelique special 2|7": {
    "checked": "2026-11-30T13:59:55Z",
    "cover": "co50q3",
@@ -2526,6 +2539,11 @@
    ],
    "tv": 3
   },
+  "brave saga|7": {
+   "checked": "2026-12-03T02:41:50Z",
+   "shots": [],
+   "tv": 3
+  },
   "breath of fire ii the fated child|19": {
    "checked": "2026-10-21T07:14:34Z",
    "cover": "co9m7u",
@@ -4007,7 +4025,7 @@
    "tv": 3
   },
   "cyberbots|32": {
-   "checked": "2026-11-02T19:37:10Z",
+   "checked": "2026-12-03T02:41:50Z",
    "shots": [],
    "tv": 3
   },
@@ -6778,6 +6796,15 @@
    "shots": [
     "aqhkqd2z8rfmzp9peobz"
    ],
+   "tv": 3
+  },
+  "end sector|7": {
+   "checked": "2026-12-03T02:41:50Z",
+   "cover": "co8nt5",
+   "id": 296535,
+   "match": 1.0,
+   "name": "End Sector",
+   "shots": [],
    "tv": 3
   },
   "energy breaker|19": {
@@ -14860,6 +14887,15 @@
    ],
    "tv": 3
   },
+  "minna no joushiki ryoku tv|5": {
+   "checked": "2026-12-03T02:41:50Z",
+   "cover": "co74tq",
+   "id": 268372,
+   "match": 1.0,
+   "name": "Minna no Joushiki-ryoku TV",
+   "shots": [],
+   "tv": 3
+  },
   "miracle girls festival|46": {
    "checked": "2026-10-21T07:14:34Z",
    "cover": "co4a1s",
@@ -19168,6 +19204,11 @@
    ],
    "tv": 3
   },
+  "saiki k historys greatest disaster|37": {
+   "checked": "2026-12-03T02:41:50Z",
+   "shots": [],
+   "tv": 3
+  },
   "saikoro psycho seventh heaven|130": {
    "checked": "2026-11-20T11:55:04Z",
    "shots": [],
@@ -19514,6 +19555,11 @@
     "sc6waj",
     "sc6wai"
    ],
+   "tv": 3
+  },
+  "sangokushi 11 with power up kit|8": {
+   "checked": "2026-12-03T02:41:50Z",
+   "shots": [],
    "tv": 3
   },
   "sangokushi ds 3|20": {
@@ -21478,7 +21524,7 @@
    "tv": 3
   },
   "srw64 recomp|130": {
-   "checked": "2026-11-02T06:26:48Z",
+   "checked": "2026-12-03T02:41:50Z",
    "shots": [],
    "tv": 3
   },
@@ -21764,7 +21810,7 @@
    "tv": 3
   },
   "strahlocalization|130": {
-   "checked": "2026-11-02T06:26:48Z",
+   "checked": "2026-12-03T02:41:50Z",
    "shots": [],
    "tv": 3
   },
@@ -25203,6 +25249,11 @@
    "shots": [],
    "tv": 3
   },
+  "vp cotp voice restoration|20": {
+   "checked": "2026-12-03T02:41:50Z",
+   "shots": [],
+   "tv": 3
+  },
   "waga ryuu o miyo pride of the dragon peace|8": {
    "checked": "2026-11-30T13:59:55Z",
    "shots": [],
@@ -25857,7 +25908,7 @@
    "tv": 3
   },
   "xmen vs sf|32": {
-   "checked": "2026-11-02T19:37:10Z",
+   "checked": "2026-12-03T02:41:50Z",
    "shots": [],
    "tv": 3
   },
@@ -26625,7 +26676,7 @@
    "tv": 3
   }
  },
- "generated": "2026-12-02T03:05:34Z",
+ "generated": "2026-12-03T02:41:50Z",
  "map": {
   "acer-2006/gyakuten-saiban-2-english-gba-": "gyakuten saiban 2|24",
   "acer-2006/gyakuten-saiban_1_gba-english-translation": "gyakuten saiban|24",
@@ -26736,6 +26787,7 @@
   "damon-daemon/nobunaga-reppuuden-puk-english": "nobunaga no yabou reppuuden with power up kit|7",
   "damon-daemon/nobunaga-soutenroku-puk-english": "nobunaga no yabou soutenroku with power up kit|8",
   "damon-daemon/oda-nobunaga-den-english": "oda nobunaga den|7",
+  "damon-daemon/sangokushi-11-puk-english": "sangokushi 11 with power up kit|8",
   "damon-daemon/sangokushi-5-puk-english": "sangokushi v with power up kit|7",
   "damon-daemon/sangokushi-6-puk-english": "sangokushi vi with power up kit|7",
   "damon-daemon/sangokushi-ds-3-english": "sangokushi ds 3|20",
@@ -27001,9 +27053,11 @@
   "link:https://agtteam.net/mushishi": "mushishi ame furu sato|20",
   "link:https://akurasu.net/wiki/Super_Robot_Wars/J/Bugs": "super robot taisen j|24",
   "link:https://archive.org/details/10000_bullets_undub_patch": "10 000 bullets|8",
+  "link:https://archive.org/details/SonicGemsCollectionEnglishTranslation": "sonic gems collection|21",
   "link:https://archive.org/details/ace-combat-zero-ntsc-undub-patch": "ace combat zero the belkan war|8",
   "link:https://archive.org/details/aerowings_2_undub_patch": "aerowings 2 air strike|23",
   "link:https://archive.org/details/aerowings_undub_patch": "aerowings|23",
+  "link:https://archive.org/details/air-english-patch-psp": "air|38",
   "link:https://archive.org/details/airforce_delta_strike_undub_patch": "airforce delta strike|8",
   "link:https://archive.org/details/ape_escape_3_undub_patch": "ape escape 3|8",
   "link:https://archive.org/details/ape_escape_portable_undub_patch": "ape escape on the loose|38",
@@ -27039,6 +27093,7 @@
   "link:https://archive.org/details/bomberman_jetters_undub_patch": "bomberman jetters|21",
   "link:https://archive.org/details/budokai-1-gc-undub-patch": "dragon ball z budokai|8",
   "link:https://archive.org/details/bujingai_undub_patch": "bujingai the forsaken city|8",
+  "link:https://archive.org/details/bulk-slash-english-patch": "bulk slash|32",
   "link:https://archive.org/details/castle_of_shikigami_iii_undub_patch": "castle of shikigami iii|5",
   "link:https://archive.org/details/castle_shikigami_2_undub_patch": "castle shikigami 2|8",
   "link:https://archive.org/details/castlevania_order_of_ecclesia_undub_patch": "castlevania order of ecclesia|20",
@@ -27138,11 +27193,13 @@
   "link:https://archive.org/details/maken_x_undub_patch": "maken x|23",
   "link:https://archive.org/details/maximo_undub_patch": "maximo ghosts to glory|8",
   "link:https://archive.org/details/medarot-ds-kabuto-ver.-english-patch": "medarot ds kabuto ver|37",
+  "link:https://archive.org/details/mega-man-x-4_202611": "mega man x4|7",
   "link:https://archive.org/details/mega_man_mhx_undub_patch": "mega man maverick hunter x|38",
   "link:https://archive.org/details/mega_man_pu_undub_patch": "mega man powered up|38",
   "link:https://archive.org/details/mega_man_x7_ps2_undub_patch": "mega man x7|8",
   "link:https://archive.org/details/mega_man_x_cm_ps2_undub_patch": "mega man x command mission|8",
   "link:https://archive.org/details/megami-tensei-2-materials": "digital devil story megami tensei ii|18",
+  "link:https://archive.org/details/meremanoid-english": "meremanoid|7",
   "link:https://archive.org/details/metal-max-2-eng-1.0": "metal max 2|19",
   "link:https://archive.org/details/mgf-english-patch-v-1.00": "mgf|46",
   "link:https://archive.org/details/miho-nakayamas-tokimeki-high-school-manual": "nakayama miho no tokimeki high school|51",
@@ -27183,14 +27240,13 @@
   "link:https://archive.org/details/samurai_warriors_2_ps2_undub_patch": "samurai warriors 2|8",
   "link:https://archive.org/details/samurai_warriors_2_xl_ps2_undub_patch": "samurai warriors 2 xtreme legends|8",
   "link:https://archive.org/details/samurai_warriors_sow_undub_patch": "samurai warriors state of war|38",
-  "link:https://archive.org/details/sengokubasara3utageenglish": "sengoku basara 3 utage|9",
   "link:https://archive.org/details/seven_samurai_20XX_undub_patch": "seven samurai 20xx|8",
   "link:https://archive.org/details/shadow_hearts_undub_patch": "shadow hearts|8",
   "link:https://archive.org/details/shadow_tower_abyss_hardsub": "shadow tower abyss|8",
   "link:https://archive.org/details/shadow_tower_undub_patch": "shadow tower|7",
   "link:https://archive.org/details/shining-tears-undub": "shining tears|8",
   "link:https://archive.org/details/shining-tears-undub-1.1": "shining tears restoration|8",
-  "link:https://archive.org/details/shining-tears-undub-1.2": "shining tears restoration|8",
+  "link:https://archive.org/details/shining-tears-undub-1.3_202611": "shining tears restoration|8",
   "link:https://archive.org/details/shining_force_exa_undub_patch": "shining force exa|8",
   "link:https://archive.org/details/shining_force_neo_undub_patch": "shining force neo|8",
   "link:https://archive.org/details/shinobido_2_roz_undub_patch": "shinobido 2 revenge of zen|46",
@@ -27206,6 +27262,7 @@
   "link:https://archive.org/details/spyro-the-dragon-japanese-illustrated-story-english": "spyro the dragon|7",
   "link:https://archive.org/details/steambot_chronicles_undub_patch": "steambot chronicles|8",
   "link:https://archive.org/details/stella_deus_undub_patch": "stella deus the gate of eternity|8",
+  "link:https://archive.org/details/storm-lover-kai-english-patch-psp": "storm lover kai|38",
   "link:https://archive.org/details/street-fighter-ii-manual-jp-translated": "street fighter ii|19",
   "link:https://archive.org/details/strikeforce-2-english-patch-v-0-0-1": "dynasty warriors strikeforce 2|38",
   "link:https://archive.org/details/suikoden_tactics_undub_patch": "suikoden tactics|8",
@@ -27235,6 +27292,7 @@
   "link:https://archive.org/details/valhalla_knights_eldar_saga_undub_patch": "valhalla knights eldar saga|5",
   "link:https://archive.org/details/valis-iv-eng-dub.-7z": "valis iv|150",
   "link:https://archive.org/details/virtua_quest_ps2_undub_patch": "virtua quest|8",
+  "link:https://archive.org/details/vpcot-p-usa-undub": "vp cotp voice restoration|20",
   "link:https://archive.org/details/warriors_orochi_2_ps2_undub_patch": "warriors orochi 2|8",
   "link:https://archive.org/details/warriors_orochi_ps2_undub_patch": "warriors orochi|8",
   "link:https://archive.org/details/way_of_the_samurai_2_undub_patch": "way of the samurai 2|8",
@@ -27422,7 +27480,6 @@
   "link:https://romhackplaza.org/translations/pocket-muumuu-english-translation-playstation": "pocket muumuu|7",
   "link:https://romhackplaza.org/translations/popolocrois-monogatari-ii-english-translation-playstation": "popolocrois monogatari ii|7",
   "link:https://romhackplaza.org/translations/prisoner-english-translation-playstation": "prisoner|7",
-  "link:https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis": "sega|29",
   "link:https://romhackplaza.org/translations/quackshot-starring-donald-duck-force-english-text-english-translation-sega-genesis": "sega|29",
   "link:https://romhackplaza.org/translations/robbit-mon-dieu-english-translation-playstation": "playstation|7",
   "link:https://romhackplaza.org/translations/shadowrun-english-translation-sega-cd": "sega cd|78",
@@ -28784,6 +28841,7 @@
   "minhnhattonthat/yu-yu-hakusho-2-english": "yu yu hakusho 2 kakutou no shou|19",
   "minhnhattonthat/zero-one-sp-english": "zero one sp|24",
   "misty-dive/duel-masters-botsd-english-patch": "duel masters birth of the super dragon|8",
+  "mlastes1987/brave-saga-psx": "brave saga|7",
   "mlastes1987/namida": "namida|8",
   "mlastes1987/odysselya-eng": "shinseiki odysselya|19",
   "moiseseliaquim/bakuten_shoot_beyblade_gekitou_saikyou_blader_english": "bakuten shoot beyblade gekitou saikyou blader|24",
@@ -28807,6 +28865,7 @@
   "nrlemo/shining-wind-en-patch": "shining wind|8",
   "nrlemo/super-robot-wars-alpha-psx-english-ver": "super robot taisen alpha|7",
   "nrlemo/super-robot-wars-og-gaiden-english-ver": "super robot wars og gaiden|8",
+  "omarxi/saiki-k-historys-greatest-disaster-en": "saiki k historys greatest disaster|37",
   "ooa113y/umineko-catbox-english": "umineko no naku koro ni saku|130",
   "ozz0ab/tsukihime-plus-disc-vita": "tsukihime plus disc vita|46",
   "ozz0ab/tsukihime-vita": "tsukihime vita|46",
@@ -28905,6 +28964,7 @@
   "struktured/trinea-dx": "enhancement project for the super famicom game trinea complete|19",
   "suddenlythis/bloodgearpce-english": "blood gear|86",
   "suddenlythis/doki-doki-poyatchio-psx-english": "doki doki poyatchio|7",
+  "suddenlythis/end-sector-psx-english": "end sector|7",
   "suddenlythis/houshin-engi-aizouban-psx-english": "houshin engi aizouban|7",
   "suddenlythis/linda3pce-english": "linda3pce|86",
   "suddenlythis/maten-densetsu-snes-english": "maten densetsu senritsu no ooparts|19",
@@ -28921,6 +28981,7 @@
   "tellilum/.hack-fragment-definitive-translation": "hack fragment|8",
   "thallhattancafe/shiritsu-justice-gakuen-nekketsu-seishun-nikki-2": "shiritsu justice gakuen nekketsu seishun nikki 2|7",
   "thedynamicpupil/ys4-english-patcher": "ys4 patcher|150",
+  "theoldnile/niles-super-heroine-chronicle-en-patch": "super heroine chronicle|46",
   "thesola10/yc_english": "laid back camp have a nice day|130",
   "toastybuns3939/shinepostbeyoursloptl_en": "shine post be your slop|130",
   "topcatromhacking-lgtm/dragon-quest-heroes-switch-english-undub": "dragon quest heroes i ii|130",
@@ -28949,6 +29010,8 @@
   "wakabayashy/sengoku-basara-4-sumeragi-english": "sengoku basara 4 sumeragi|9",
   "wakabayashy/sengoku-basara-hd-collection-english": "sengoku basara hd collection|9",
   "wandering-heiho/vantage_master_portable_psp": "vantage master portable|38",
+  "wii-patches/and-kensaku-english": "and kensaku|5",
+  "wii-patches/joushiki-patch": "minna no joushiki ryoku tv|5",
   "wolfmanonly/we6fe-english-patch-for-ngc-": "we6fe for ngc|21",
   "xentros/saki_mahjong_translation": "saki mahjong|38",
   "yingyangtongxue/detective-conan-kakokara-nds-en-patch": "detective conan|20",

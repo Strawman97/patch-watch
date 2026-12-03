@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-02T03:05:34Z",
+ "generated": "2026-12-03T02:41:50Z",
  "repos": {
   "acer-2006/gyakuten-saiban-2-english-gba-": {
    "assetOs": {},
@@ -27,7 +27,7 @@
     "lang": "HTML",
     "pushed": "2026-11-28T23:53:49Z",
     "size": 670,
-    "stars": 12
+    "stars": 14
    },
    "shots": [
     "https://github.com/user-attachments/assets/e781cbda-5eb8-4cb4-99fd-e0458e520c21"
@@ -56,7 +56,7 @@
     "lang": "C",
     "pushed": "2026-11-14T17:59:17Z",
     "size": 36199,
-    "stars": 21
+    "stars": 23
    },
    "shots": [
     "https://github.com/user-attachments/assets/b0044f05-d641-4705-8bd4-0b9d4a69b693",
@@ -929,6 +929,36 @@
    },
    "shots": []
   },
+  "basilrum/eva2_ps2_eng_translation": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-09-30T04:33:08Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/basilrum/eva2_ps2_eng_translation/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-09-22T23:05:40Z",
+    "desc": "English translation of Evangelion: Evangelions for PS2!",
+    "full": "basilrum/eva2_ps2_eng_translation",
+    "lang": null,
+    "pushed": "2026-12-01T09:42:19Z",
+    "size": 7429,
+    "stars": 3
+   },
+   "shots": []
+  },
   "baslqc/steins-gate-psp-patch": {
    "noRelease": true,
    "readme": {
@@ -1025,7 +1055,7 @@
     "lang": null,
     "pushed": "2026-11-15T19:57:35Z",
     "size": 4329,
-    "stars": 3
+    "stars": 4
    },
    "shots": []
   },
@@ -1939,10 +1969,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-30T04:18:30Z",
+    "date": "2026-12-02T10:55:50Z",
     "pre": false,
-    "tag": "v1.0.0",
-    "url": "https://github.com/bolidbake/gihren-axis-v-pc-port/releases/tag/v1.0.0"
+    "tag": "v1.1.1",
+    "url": "https://github.com/bolidbake/gihren-axis-v-pc-port/releases/tag/v1.1.1"
    },
    "repo": {
     "archived": false,
@@ -1950,8 +1980,8 @@
     "desc": "Native Windows & Linux PC port launcher and modular translation pipeline for Kidou Senshi Gundam: Gihren's Greed — Menace of Axis V (PS2, SLPS_259.14).",
     "full": "bolidbake/gihren-axis-v-pc-port",
     "lang": "Python",
-    "pushed": "2026-12-01T08:30:20Z",
-    "size": 129,
+    "pushed": "2026-12-02T10:55:18Z",
+    "size": 172,
     "stars": 0
    },
    "shots": []
@@ -2441,8 +2471,8 @@
     "desc": "Both MOTHER 1 and MOTHER 2 in English in one GBA patch, in two editions, with bug fixes. Work in progress.",
     "full": "cmyksoda/Mother-1-2-Ultimate-Patch",
     "lang": "C",
-    "pushed": "2026-12-02T01:37:14Z",
-    "size": 12801,
+    "pushed": "2026-12-02T09:28:14Z",
+    "size": 13013,
     "stars": 0
    },
    "shots": []
@@ -3898,10 +3928,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2025-02-12T19:57:15Z",
+    "date": "2026-12-02T16:44:23Z",
     "pre": false,
-    "tag": "0.9.1",
-    "url": "https://github.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/releases/tag/0.9.1"
+    "tag": "1.0",
+    "url": "https://github.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/releases/tag/1.0"
    },
    "repo": {
     "archived": false,
@@ -3909,17 +3939,17 @@
     "desc": "English translation patch for the NEC PC-FX game \"Team Innocent: The Point of No Return\".",
     "full": "DerekPascarella/TeamInnocent-EnglishPatchPCFX",
     "lang": null,
-    "pushed": "2026-08-13T21:31:24Z",
-    "size": 46166,
-    "stars": 55
+    "pushed": "2026-12-02T17:21:08Z",
+    "size": 46188,
+    "stars": 57
    },
    "shots": [
-    "https://raw.githubusercontent.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/main/images/instructions_1.png",
+    "https://i.imgur.com/r4b04e7.png",
     "https://raw.githubusercontent.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/main/images/whats_changed.png",
     "https://raw.githubusercontent.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/main/images/about_the_game.png",
     "https://raw.githubusercontent.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/main/images/controls.png",
-    "https://raw.githubusercontent.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/main/images/subtitled_fmvs.png",
-    "https://raw.githubusercontent.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/main/images/maps.png"
+    "https://raw.githubusercontent.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/main/images/maps.png",
+    "https://raw.githubusercontent.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/main/images/walkthrough.png"
    ]
   },
   "derekpascarella/triggerheartexelica-englishpatchdreamcast": {
@@ -4306,9 +4336,9 @@
     "desc": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
     "full": "dyzz/srw64-recomp",
     "lang": "C++",
-    "pushed": "2026-12-01T13:48:15Z",
+    "pushed": "2026-12-03T02:17:47Z",
     "size": 225133,
-    "stars": 54
+    "stars": 55
    },
    "shots": [
     "https://raw.githubusercontent.com/dyzz/srw64-recomp/HEAD/web/public/brand/readme-video-en.webp",
@@ -4484,7 +4514,7 @@
     "lang": null,
     "pushed": "2026-11-15T21:14:46Z",
     "size": 4177,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/ericmaddox/monster-gate-en/HEAD/docs/images/01_title_screen.png",
@@ -5860,6 +5890,31 @@
    },
    "shots": []
   },
+  "herske-dot/time_travelers_psp_vita_en": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-01T22:50:03Z",
+    "desc": "English translation patch and tooling for Time Travelers (PSP). Patch only, no game files.",
+    "full": "herske-dot/time_travelers_psp_vita_en",
+    "lang": null,
+    "pushed": "2026-12-01T23:14:15Z",
+    "size": 20,
+    "stars": 0
+   },
+   "shots": []
+  },
   "hexerkat/langrisser3-english": {
    "assetOs": {
     "Windows": true
@@ -6023,10 +6078,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-28T02:45:38Z",
+    "date": "2026-12-02T09:00:39Z",
     "pre": false,
-    "tag": "v2.3.1",
-    "url": "https://github.com/ILFforever/YW4Recomp/releases/tag/v2.3.1"
+    "tag": "v2.4.0",
+    "url": "https://github.com/ILFforever/YW4Recomp/releases/tag/v2.4.0"
    },
    "repo": {
     "archived": false,
@@ -6034,8 +6089,8 @@
     "desc": "Yo-kai Watch 4++ statically recompiled into native Windows and Linux builds. w/120++ fps, ultrawide support, DLSS FSR XeSS + Framegen, Keyboard and Mouse, Online and Mod support. Bring your own dump: no game files or keys included.",
     "full": "ILFforever/YW4Recomp",
     "lang": "C",
-    "pushed": "2026-12-02T02:37:10Z",
-    "size": 138455,
+    "pushed": "2026-12-02T09:04:08Z",
+    "size": 135585,
     "stars": 51
    },
    "shots": [
@@ -6206,6 +6261,43 @@
     "https://raw.githubusercontent.com/irxd/gundam-breaker-vita-en/HEAD/docs/screenshots/05-hangar-dialogue.png"
    ]
   },
+  "irxd/macross-vita-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-02T00:02:02Z",
+    "pre": false,
+    "tag": "v0.2.3",
+    "url": "https://github.com/irxd/macross-vita-en/releases/tag/v0.2.3"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-21T05:00:55Z",
+    "desc": "Macross Delta Scramble PS Vita English Patch",
+    "full": "irxd/macross-vita-en",
+    "lang": "Python",
+    "pushed": "2026-12-02T00:01:57Z",
+    "size": 5838,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/irxd/macross-vita-en/HEAD/docs/screenshots/01-top-menu.png",
+    "https://raw.githubusercontent.com/irxd/macross-vita-en/HEAD/docs/screenshots/09-mission-select.png",
+    "https://raw.githubusercontent.com/irxd/macross-vita-en/HEAD/docs/screenshots/03-hangar-skills.png",
+    "https://raw.githubusercontent.com/irxd/macross-vita-en/HEAD/docs/screenshots/02-story-intro.png",
+    "https://raw.githubusercontent.com/irxd/macross-vita-en/HEAD/docs/screenshots/04-briefing.png",
+    "https://raw.githubusercontent.com/irxd/macross-vita-en/HEAD/docs/screenshots/08-battle.png"
+   ]
+  },
   "irxd/shin-gundam-musou-en": {
    "assetOs": {},
    "readme": {
@@ -6343,7 +6435,7 @@
     "lang": "C",
     "pushed": "2026-11-29T23:33:25Z",
     "size": 36099,
-    "stars": 82
+    "stars": 83
    },
    "shots": []
   },
@@ -6462,6 +6554,40 @@
    },
    "shots": []
   },
+  "jaot/3x3eyes-seima-kourinden-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-10-18T21:08:09Z",
+    "pre": true,
+    "tag": "v0.2.3-beta",
+    "url": "https://github.com/JAOT/3x3eyes-seima-kourinden-en/releases/tag/v0.2.3-beta"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-10-10T11:39:32Z",
+    "desc": "English fan translation of 3x3 Eyes: Seima Kourinden (SNES)",
+    "full": "JAOT/3x3eyes-seima-kourinden-en",
+    "lang": "Python",
+    "pushed": "2026-12-01T21:03:25Z",
+    "size": 460,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/JAOT/3x3eyes-seima-kourinden-en/HEAD/docs/screenshots/intro.png",
+    "https://raw.githubusercontent.com/JAOT/3x3eyes-seima-kourinden-en/HEAD/docs/screenshots/dialogue.png",
+    "https://raw.githubusercontent.com/JAOT/3x3eyes-seima-kourinden-en/HEAD/docs/screenshots/battle.png",
+    "https://raw.githubusercontent.com/JAOT/3x3eyes-seima-kourinden-en/HEAD/docs/screenshots/items.png",
+    "https://raw.githubusercontent.com/JAOT/3x3eyes-seima-kourinden-en/HEAD/docs/screenshots/game_over.png"
+   ]
+  },
   "jeremydecola/mystic-nights-translation": {
    "assetOs": {},
    "readme": {
@@ -6496,7 +6622,8 @@
    "readme": {
     "patch": {
      "ex": {
-      "fixes": true
+      "fixes": true,
+      "restore": true
      },
      "mtl": true
     },
@@ -6506,10 +6633,10 @@
     "filehost"
    ],
    "release": {
-    "date": "2026-11-27T11:55:12Z",
+    "date": "2026-12-02T04:33:15Z",
     "pre": false,
-    "tag": "v1.5.1",
-    "url": "https://github.com/jignx/SRWL-English/releases/tag/v1.5.1"
+    "tag": "v1.5.2",
+    "url": "https://github.com/jignx/SRWL-English/releases/tag/v1.5.2"
    },
    "repo": {
     "archived": false,
@@ -6517,17 +6644,17 @@
     "desc": "AI-assisted translation of Super Robot Wars L for the Nintendo DS",
     "full": "jignx/SRWL-English",
     "lang": "Python",
-    "pushed": "2026-11-27T11:30:27Z",
-    "size": 1855,
+    "pushed": "2026-12-02T03:54:51Z",
+    "size": 2131,
     "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/jignx/SRWL-English/HEAD/screenshots/v15-title-screen.png",
     "https://raw.githubusercontent.com/jignx/SRWL-English/HEAD/screenshots/v15-story-1.png",
-    "https://raw.githubusercontent.com/jignx/SRWL-English/HEAD/screenshots/v15-story-2.png",
-    "https://raw.githubusercontent.com/jignx/SRWL-English/HEAD/screenshots/v15-upgrades.png",
-    "https://raw.githubusercontent.com/jignx/SRWL-English/HEAD/screenshots/v15-battle-forecast.png",
-    "https://raw.githubusercontent.com/jignx/SRWL-English/HEAD/screenshots/v15-battle-quote.png"
+    "https://raw.githubusercontent.com/jignx/SRWL-English/HEAD/screenshots/v152-jeeg-overview.png",
+    "https://raw.githubusercontent.com/jignx/SRWL-English/HEAD/screenshots/v152-godannar-overview.png",
+    "https://raw.githubusercontent.com/jignx/SRWL-English/HEAD/screenshots/v152-gaiking-cutin.png",
+    "https://raw.githubusercontent.com/jignx/SRWL-English/HEAD/screenshots/v152-gaiking-beam.png"
    ]
   },
   "jjb781017-arch/detective-conan-nerawareta-tantei-english-gba": {
@@ -8377,8 +8504,8 @@
     "desc": "DynaBroCollection - Dyna Brothers 1 + 2: native Windows x64 recompilation and English fan translation (alpha)",
     "full": "MatyMeatBoy/DynaBroCollection",
     "lang": "C",
-    "pushed": "2026-11-25T03:59:41Z",
-    "size": 49440,
+    "pushed": "2026-12-03T00:55:32Z",
+    "size": 49910,
     "stars": 2
    },
    "shots": []
@@ -8407,8 +8534,8 @@
     "desc": "DynaBroCollection - Dyna Brothers 1 + 2: native Windows x64 recompilation and English fan translation (alpha)",
     "full": "MatyMeatBoy/DynaBroCollection",
     "lang": "C",
-    "pushed": "2026-11-25T03:59:41Z",
-    "size": 49440,
+    "pushed": "2026-12-03T00:55:32Z",
+    "size": 49910,
     "stars": 2
    },
    "shots": []
@@ -8911,8 +9038,8 @@
     "desc": "English fan translation of Blade Arts: Tasogare no Miyako R'lyeh (PSX)",
     "full": "mtlgames/blade-arts-tasogare-no-miyako-r-lyeh-en",
     "lang": "Python",
-    "pushed": "2026-11-25T00:53:12Z",
-    "size": 1942,
+    "pushed": "2026-12-02T22:30:37Z",
+    "size": 1952,
     "stars": 1
    },
    "shots": []
@@ -9529,7 +9656,7 @@
     "lang": "Python",
     "pushed": "2026-11-25T01:05:22Z",
     "size": 437,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -10193,10 +10320,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-10-19T11:42:15Z",
+    "date": "2026-12-02T23:13:06Z",
     "pre": false,
-    "tag": "v1.0",
-    "url": "https://github.com/mtlgames/kidou-senshi-gundam-seed-destiny/releases/tag/v1.0"
+    "tag": "v1.1",
+    "url": "https://github.com/mtlgames/kidou-senshi-gundam-seed-destiny/releases/tag/v1.1"
    },
    "repo": {
     "archived": false,
@@ -10204,8 +10331,8 @@
     "desc": "English fan translation of Mobile Suit Gundam SEED Destiny (GBA)",
     "full": "mtlgames/kidou-senshi-gundam-seed-destiny",
     "lang": "Python",
-    "pushed": "2026-11-25T01:37:57Z",
-    "size": 178,
+    "pushed": "2026-12-02T23:14:05Z",
+    "size": 609,
     "stars": 1
    },
    "shots": []
@@ -10222,10 +10349,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-02T06:19:36Z",
+    "date": "2026-12-02T23:24:21Z",
     "pre": false,
-    "tag": "v1.1",
-    "url": "https://github.com/mtlgames/kuro-no-ken-blade-of-the-darkness-en/releases/tag/v1.1"
+    "tag": "v1.2",
+    "url": "https://github.com/mtlgames/kuro-no-ken-blade-of-the-darkness-en/releases/tag/v1.2"
    },
    "repo": {
     "archived": false,
@@ -10233,8 +10360,8 @@
     "desc": "English fan translation of Kuro no Ken: Blade of the Darkness (PSX)",
     "full": "mtlgames/kuro-no-ken-blade-of-the-darkness-en",
     "lang": "Python",
-    "pushed": "2026-11-17T11:03:40Z",
-    "size": 2282,
+    "pushed": "2026-12-02T23:25:02Z",
+    "size": 2309,
     "stars": 3
    },
    "shots": []
@@ -10905,7 +11032,7 @@
     "lang": "Python",
     "pushed": "2026-11-25T02:01:49Z",
     "size": 1358,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -10932,7 +11059,7 @@
     "lang": "Python",
     "pushed": "2026-11-25T02:02:00Z",
     "size": 793,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
@@ -11537,7 +11664,7 @@
     "lang": "Python",
     "pushed": "2026-11-28T23:33:13Z",
     "size": 1661,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/moonanon/princess-maker-another-world-en/HEAD/docs/screenshots/talk-menu.png",
@@ -12070,7 +12197,7 @@
     "lang": null,
     "pushed": "2026-11-28T11:59:26Z",
     "size": 16796,
-    "stars": 4
+    "stars": 5
    },
    "shots": [
     "https://raw.githubusercontent.com/Nrlemo/Super-Robot-Wars-OG-Gaiden-English-Ver/HEAD/screenshots/gallery/11-special-menu.png",
@@ -12236,8 +12363,8 @@
     "desc": "Source to rebuild the Starfy GBA trilogy patches. An assembly of the original translators' work (Starfy Translation Team, SomeUselessTranslations, Dimedime, Luckylodeon98, RayCarrot, Normmatt); all credit to them. See README for full credits.",
     "full": "Pat227-spc/stafy-source",
     "lang": "Python",
-    "pushed": "2026-11-09T22:53:21Z",
-    "size": 2555,
+    "pushed": "2026-12-02T17:28:02Z",
+    "size": 2628,
     "stars": 1
    },
    "shots": []
@@ -12457,8 +12584,8 @@
     "desc": "Who is translating which WonderSwan game right now: check before you start, claim when you start",
     "full": "PokemonGoDB/wonderswan-claims",
     "lang": "Python",
-    "pushed": "2026-12-01T21:30:26Z",
-    "size": 173,
+    "pushed": "2026-12-03T00:59:48Z",
+    "size": 202,
     "stars": 0
    },
    "shots": []
@@ -12677,6 +12804,27 @@
     "https://raw.githubusercontent.com/Qi-Busiyi-Hanhuazu/PersonaQ2ChsLocalization/HEAD/assets/images/screenshot-02.png",
     "https://raw.githubusercontent.com/Qi-Busiyi-Hanhuazu/PersonaQ2ChsLocalization/HEAD/assets/images/screenshot-03.png"
    ]
+  },
+  "radenalviano/ragnarokbattleofflinetranslation": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-01T10:14:43Z",
+    "desc": "Unofficial fan translation of Ragnarok Battle Offline (RBO) Extra Scenario 3, You need your own installed copy of RBO 1, 2 and 3. English,Indonesian,Filipino (Taglish), Thai(hybrid), Arabic(hybrid), French, Spanish(Latin American), Traditional Chinese, Turkish, German and Russian. The original Japanese is also included so you can switch back.",
+    "full": "radenalviano/ragnarokbattleofflinetranslation",
+    "lang": null,
+    "pushed": "2026-12-01T14:17:30Z",
+    "size": 140795,
+    "stars": 0
+   },
+   "shots": []
   },
   "radmageirl/dq1_2_snes_patch": {
    "assetOs": {},
@@ -14076,10 +14224,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-27T08:58:48Z",
+    "date": "2026-12-02T10:44:35Z",
     "pre": true,
-    "tag": "v0.9.1",
-    "url": "https://github.com/second-save/tengai-makyou-2-pce-cd/releases/tag/v0.9.1"
+    "tag": "v0.9.2",
+    "url": "https://github.com/second-save/tengai-makyou-2-pce-cd/releases/tag/v0.9.2"
    },
    "repo": {
     "archived": false,
@@ -14087,7 +14235,7 @@
     "desc": "English translation patch for Tengai Makyou II: Manji Maru (PC Engine Super CD-ROM², 1992): xdelta patch, notes and early tools. No game data included.",
     "full": "second-save/tengai-makyou-2-pce-cd",
     "lang": "C++",
-    "pushed": "2026-12-01T10:31:18Z",
+    "pushed": "2026-12-02T10:44:35Z",
     "size": 7069,
     "stars": 4
    },
@@ -14552,6 +14700,39 @@
     "https://raw.githubusercontent.com/SmokeJ-Git/letsgo-eternal-wings-english/HEAD/screenshots/screenshot-3-mode-select.png"
    ]
   },
+  "snake356/hni2-vr-translation": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Complete",
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-01T09:13:25Z",
+    "pre": false,
+    "tag": "v1.0.0",
+    "url": "https://github.com/Snake356/HnI2-VR-Translation/releases/tag/v1.0.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-01T09:13:14Z",
+    "desc": "Hajime no Ippo 2: Victorious Road (PS2) - English & German fan translation, HD textures for PCSX2",
+    "full": "Snake356/HnI2-VR-Translation",
+    "lang": null,
+    "pushed": "2026-12-01T09:18:12Z",
+    "size": 47,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Snake356/HnI2-VR-Translation/HEAD/images/patcher_en.png",
+    "https://raw.githubusercontent.com/Snake356/HnI2-VR-Translation/HEAD/images/patcher_de.png"
+   ]
+  },
   "sneekymellon/zoids-saga-gba-english-patch": {
    "noRelease": true,
    "readme": {
@@ -14996,7 +15177,7 @@
     "lang": null,
     "pushed": "2026-11-24T19:27:12Z",
     "size": 228,
-    "stars": 7
+    "stars": 8
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/linda3pce-english/HEAD/screenshots/01-title.png",
@@ -15193,6 +15374,42 @@
     "https://raw.githubusercontent.com/suddenlythis/robinlloyd-psx-english/HEAD/screenshots/07-museum.png"
    ]
   },
+  "suddenlythis/sentimental-graffiti-psx-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-01T19:29:20Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/suddenlythis/sentimental-graffiti-psx-english/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-01T19:06:25Z",
+    "desc": "Sentimental Graffiti (PS1) English translation",
+    "full": "suddenlythis/sentimental-graffiti-psx-english",
+    "lang": null,
+    "pushed": "2026-12-01T19:29:20Z",
+    "size": 1171,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/suddenlythis/sentimental-graffiti-psx-english/HEAD/screenshots/02-title-menu.png",
+    "https://raw.githubusercontent.com/suddenlythis/sentimental-graffiti-psx-english/HEAD/screenshots/03-name-entry.png",
+    "https://raw.githubusercontent.com/suddenlythis/sentimental-graffiti-psx-english/HEAD/screenshots/04-opening.png",
+    "https://raw.githubusercontent.com/suddenlythis/sentimental-graffiti-psx-english/HEAD/screenshots/05-travel-map.png",
+    "https://raw.githubusercontent.com/suddenlythis/sentimental-graffiti-psx-english/HEAD/screenshots/06-transport.png",
+    "https://raw.githubusercontent.com/suddenlythis/sentimental-graffiti-psx-english/HEAD/screenshots/07-city-map.png"
+   ]
+  },
   "suddenlythis/white-diamond-psx-english": {
    "assetOs": {},
    "readme": {
@@ -15229,6 +15446,34 @@
     "https://raw.githubusercontent.com/suddenlythis/white-diamond-psx-english/HEAD/screenshots/07-status.png",
     "https://raw.githubusercontent.com/suddenlythis/white-diamond-psx-english/HEAD/screenshots/08-profile.png"
    ]
+  },
+  "suicvne/smt-devil-summoner-psp-en-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-01T13:55:11Z",
+    "pre": true,
+    "tag": "v2026.09.17",
+    "url": "https://github.com/suicvne/smt-devil-summoner-psp-en-patch/releases/tag/v2026.09.17"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-01T13:34:19Z",
+    "desc": "An AI-assisted translation patch for the PSP version of Shin Megami Tensei Devil Summoner (PSP)",
+    "full": "suicvne/smt-devil-summoner-psp-en-patch",
+    "lang": "Python",
+    "pushed": "2026-12-01T16:34:08Z",
+    "size": 1729,
+    "stars": 0
+   },
+   "shots": []
   },
   "symphonialauren/tales-of-rebirth": {
    "assetOs": {},
@@ -15489,7 +15734,7 @@
     "lang": null,
     "pushed": "2026-11-20T22:32:44Z",
     "size": 1266,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -15587,6 +15832,39 @@
     "https://raw.githubusercontent.com/viruztt/snatcher-pce-english/HEAD/docs/screenshots/menu.png"
    ]
   },
+  "visions85/ppgz-ds-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-01T17:56:45Z",
+    "pre": false,
+    "tag": "v1.1",
+    "url": "https://github.com/visions85/ppgz-ds-english/releases/tag/v1.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-01T17:56:29Z",
+    "desc": "English fan translation patch for Game de Demashita! Powerpuff Girls Z (Nintendo DS, Japan) – bring your own ROM",
+    "full": "visions85/ppgz-ds-english",
+    "lang": "Python",
+    "pushed": "2026-12-01T18:10:09Z",
+    "size": 625,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/visions85/ppgz-ds-english/HEAD/screenshots/overview.png",
+    "https://raw.githubusercontent.com/visions85/ppgz-ds-english/HEAD/screenshots/title.png",
+    "https://raw.githubusercontent.com/visions85/ppgz-ds-english/HEAD/screenshots/story.png",
+    "https://raw.githubusercontent.com/visions85/ppgz-ds-english/HEAD/screenshots/board.png",
+    "https://raw.githubusercontent.com/visions85/ppgz-ds-english/HEAD/screenshots/minigame.png"
+   ]
+  },
   "vnayar/final-fantasy-iii-neoclassical": {
    "noRelease": true,
    "readme": {
@@ -15640,7 +15918,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T02:23:55Z",
     "size": 5107,
-    "stars": 292
+    "stars": 293
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
@@ -15709,7 +15987,9 @@
    ]
   },
   "vvkamivv/open-catbox-project": {
-   "assetOs": {},
+   "assetOs": {
+    "Windows": true
+   },
    "readme": {
     "patch": {
      "ex": {}
@@ -15718,10 +15998,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-02T01:15:05Z",
-    "pre": true,
-    "tag": "ios-beta",
-    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/ios-beta"
+    "date": "2026-12-02T22:25:30Z",
+    "pre": false,
+    "tag": "v1.1.0",
+    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.1.0"
    },
    "repo": {
     "archived": false,
@@ -15729,11 +16009,16 @@
     "desc": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original",
     "full": "vVKamiVv/Open-Catbox-Project",
     "lang": "Rust",
-    "pushed": "2026-12-02T03:05:21Z",
-    "size": 8265,
+    "pushed": "2026-12-02T23:31:35Z",
+    "size": 9206,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/vVKamiVv/Open-Catbox-Project/HEAD/site/screenshots/ep3-beatrice-red-truth.webp",
+    "https://raw.githubusercontent.com/vVKamiVv/Open-Catbox-Project/HEAD/site/screenshots/ep1-battler-and-jessica.webp",
+    "https://raw.githubusercontent.com/vVKamiVv/Open-Catbox-Project/HEAD/site/screenshots/ep1-the-family.webp",
+    "https://raw.githubusercontent.com/vVKamiVv/Open-Catbox-Project/HEAD/site/screenshots/ep5-battler-red-truth.webp"
+   ]
   },
   "waifoof/city-shrouded-in-shadow-english-translation-": {
    "assetOs": {},

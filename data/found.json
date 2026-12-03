@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2026-12-02T03:05:34Z",
+ "generated": "2026-12-03T02:41:50Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9645,17 +9645,6 @@
    "src": "Romhack Plaza"
   },
   {
-   "fa": "2026-12-01T05:54:41Z",
-   "g": "SEGA",
-   "id": "link:https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis",
-   "l": "https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Mega Drive",
-   "src": "Romhack Plaza"
-  },
-  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Puyo Puyo BOX",
    "grp": "brandnewscooby",
@@ -16731,6 +16720,97 @@
    "src": "GitHub"
   },
   {
+   "d": "English translation patch for And-Kensaku (Wii)",
+   "fa": "2026-12-03T02:41:50Z",
+   "g": "And-Kensaku",
+   "id": "wii-patches/and-kensaku-english",
+   "k": "wii-patches/and-kensaku-english",
+   "l": "https://github.com/Wii-Patches/And-Kensaku-English",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Wii",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for Sangokushi 11 with Power-Up Kit (PS2)",
+   "fa": "2026-12-03T02:41:50Z",
+   "g": "Sangokushi 11 with Power-Up Kit",
+   "id": "damon-daemon/sangokushi-11-puk-english",
+   "k": "damon-daemon/sangokushi-11-puk-english",
+   "l": "https://github.com/damon-daemon/sangokushi-11-puk-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "AI-assisted English translation patch for Super Heroine Chronicle (PS3 & PS Vita).",
+   "fa": "2026-12-03T02:41:50Z",
+   "g": "Super Heroine Chronicle",
+   "id": "theoldnile/niles-super-heroine-chronicle-en-patch",
+   "k": "theoldnile/niles-super-heroine-chronicle-en-patch",
+   "l": "https://github.com/Theoldnile/niles-super-heroine-chronicle-en-patch",
+   "lb": [
+    "Machine translation"
+   ],
+   "p": "PS Vita",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation patch for Minna no Joushiki Ryoku TV (Wii)",
+   "fa": "2026-12-03T02:41:50Z",
+   "g": "Minna no Joushiki Ryoku TV",
+   "id": "wii-patches/joushiki-patch",
+   "k": "wii-patches/joushiki-patch",
+   "l": "https://github.com/Wii-Patches/Joushiki-Patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Wii",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation for Shin Sedai Robot Senki - Brave Saga and Brave Saga II for PSX",
+   "fa": "2026-12-03T02:41:50Z",
+   "g": "Brave Saga",
+   "id": "mlastes1987/brave-saga-psx",
+   "k": "mlastes1987/brave-saga-psx",
+   "l": "https://github.com/mlastes1987/brave-saga-psx",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "End Sector (PS1) English translation",
+   "fa": "2026-12-03T02:41:50Z",
+   "g": "End Sector",
+   "id": "suddenlythis/end-sector-psx-english",
+   "k": "suddenlythis/end-sector-psx-english",
+   "l": "https://github.com/suddenlythis/end-sector-psx-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "Full English translation patch (xdelta3) for The Disastrous Life of Saiki K.: History's Greatest Disaster?! (Nintendo 3DS) — all 31 quests, menus, settings, tutorials, minigames, and system text.",
+   "fa": "2026-12-03T02:41:50Z",
+   "g": "Saiki K Historys Greatest Disaster",
+   "id": "omarxi/saiki-k-historys-greatest-disaster-en",
+   "k": "omarxi/saiki-k-historys-greatest-disaster-en",
+   "l": "https://github.com/omarxi/saiki-k-historys-greatest-disaster-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "3DS",
+   "src": "GitHub"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Rockman ZX (Mega Man ZX) DS",
    "grp": "geo-kun",
@@ -18432,11 +18512,59 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Shining Tears Restoration + Undub v1.2",
+   "d": "Storm Lover Kai!! English Patch (PSP, jjjewel)",
    "fa": "2026-12-01T05:54:41Z",
+   "g": "Storm Lover Kai!!",
+   "id": "link:https://archive.org/details/storm-lover-kai-english-patch-psp",
+   "l": "https://archive.org/details/storm-lover-kai-english-patch-psp",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "AIR English Patch (PSP, patr0805)",
+   "fa": "2026-12-01T05:54:41Z",
+   "g": "AIR",
+   "id": "link:https://archive.org/details/air-english-patch-psp",
+   "l": "https://archive.org/details/air-english-patch-psp",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Bulk Slash (English Patch)",
+   "fa": "2026-12-01T05:54:41Z",
+   "g": "Bulk Slash",
+   "id": "link:https://archive.org/details/bulk-slash-english-patch",
+   "l": "https://archive.org/details/bulk-slash-english-patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Saturn",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Sonic Gems Collection (Japan) (English Translation) patch for Nintendo Gamecube",
+   "fa": "2026-12-01T05:54:41Z",
+   "g": "Sonic Gems Collection",
+   "id": "link:https://archive.org/details/SonicGemsCollectionEnglishTranslation",
+   "l": "https://archive.org/details/SonicGemsCollectionEnglishTranslation",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "GameCube",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Shining Tears Restoration + Undub v1.3",
+   "fa": "2026-12-02T03:05:34Z",
    "g": "Shining Tears Restoration +",
-   "id": "link:https://archive.org/details/shining-tears-undub-1.2",
-   "l": "https://archive.org/details/shining-tears-undub-1.2",
+   "id": "link:https://archive.org/details/shining-tears-undub-1.3_202611",
+   "l": "https://archive.org/details/shining-tears-undub-1.3_202611",
    "lb": [
     "Undub"
    ],
@@ -18444,15 +18572,39 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Sengoku BASARA 3 Utage — English Translation Patch (PS3).",
-   "fa": "2026-12-01T05:54:41Z",
-   "g": "Sengoku BASARA 3 Utage —",
-   "id": "link:https://archive.org/details/sengokubasara3utageenglish",
-   "l": "https://archive.org/details/sengokubasara3utageenglish",
+   "d": "VP CotP Voice Restoration + Undub Patch",
+   "fa": "2026-12-03T02:41:50Z",
+   "g": "VP CotP Voice Restoration +",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub",
+   "l": "https://archive.org/details/vpcot-p-usa-undub",
+   "lb": [
+    "Undub"
+   ],
+   "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Meremanoid English Patch",
+   "fa": "2026-12-03T02:41:50Z",
+   "g": "Meremanoid",
+   "id": "link:https://archive.org/details/meremanoid-english",
+   "l": "https://archive.org/details/meremanoid-english",
    "lb": [
     "Human translation"
    ],
-   "p": "PS3",
+   "p": "PS1",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "[PC] Mega Man X4 Undub",
+   "fa": "2026-12-03T02:41:50Z",
+   "g": "Mega Man X4",
+   "id": "link:https://archive.org/details/mega-man-x-4_202611",
+   "l": "https://archive.org/details/mega-man-x-4_202611",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PS1",
    "src": "Internet Archive"
   },
   {
