@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-03T02:41:50Z",
+ "generated": "2026-12-04T04:34:37Z",
  "repos": {
   "acer-2006/gyakuten-saiban-2-english-gba-": {
    "assetOs": {},
@@ -54,8 +54,8 @@
     "desc": "An English translation of GS1 using the official English script, featuring 3 line text, VWF and of course, English!",
     "full": "Acer-2006/Gyakuten-Saiban_1_GBA-English-translation",
     "lang": "C",
-    "pushed": "2026-11-14T17:59:17Z",
-    "size": 36199,
+    "pushed": "2026-12-03T16:38:43Z",
+    "size": 36200,
     "stars": 23
    },
    "shots": [
@@ -121,8 +121,8 @@
     "desc": "Fork of Project Nativ (TheLostPantheon/nativ) focused on Phantasy Star Nova: the Japanese PS Vita game recompiled as a native Windows program, with English, 60 FPS and HD. Bring your own game.",
     "full": "aggc01/phantasy-star-nova-recomp",
     "lang": "C",
-    "pushed": "2026-12-01T01:44:14Z",
-    "size": 14283,
+    "pushed": "2026-12-03T15:28:33Z",
+    "size": 14317,
     "stars": 28
    },
    "shots": []
@@ -440,7 +440,7 @@
     "lang": "Python",
     "pushed": "2026-10-12T06:20:38Z",
     "size": 129,
-    "stars": 10
+    "stars": 11
    },
    "shots": []
   },
@@ -897,7 +897,7 @@
     "lang": "Python",
     "pushed": "2026-11-25T06:52:35Z",
     "size": 7441,
-    "stars": 10
+    "stars": 11
    },
    "shots": []
   },
@@ -955,7 +955,7 @@
     "lang": null,
     "pushed": "2026-12-01T09:42:19Z",
     "size": 7429,
-    "stars": 3
+    "stars": 5
    },
    "shots": []
   },
@@ -1969,10 +1969,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-02T10:55:50Z",
+    "date": "2026-12-04T01:42:58Z",
     "pre": false,
-    "tag": "v1.1.1",
-    "url": "https://github.com/bolidbake/gihren-axis-v-pc-port/releases/tag/v1.1.1"
+    "tag": "v1.1.3",
+    "url": "https://github.com/bolidbake/gihren-axis-v-pc-port/releases/tag/v1.1.3"
    },
    "repo": {
     "archived": false,
@@ -1980,9 +1980,9 @@
     "desc": "Native Windows & Linux PC port launcher and modular translation pipeline for Kidou Senshi Gundam: Gihren's Greed — Menace of Axis V (PS2, SLPS_259.14).",
     "full": "bolidbake/gihren-axis-v-pc-port",
     "lang": "Python",
-    "pushed": "2026-12-02T10:55:18Z",
-    "size": 172,
-    "stars": 0
+    "pushed": "2026-12-04T03:42:26Z",
+    "size": 193,
+    "stars": 1
    },
    "shots": []
   },
@@ -2951,6 +2951,44 @@
     "https://raw.githubusercontent.com/damon-daemon/oda-nobunaga-den-english/HEAD/docs/screenshots/06_merchant.png"
    ]
   },
+  "damon-daemon/sangokushi-11-puk-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-03T00:16:30Z",
+    "pre": true,
+    "tag": "v0.9.0",
+    "url": "https://github.com/damon-daemon/sangokushi-11-puk-english/releases/tag/v0.9.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-03T00:13:18Z",
+    "desc": "English fan translation patch for Sangokushi 11 with Power-Up Kit (PS2)",
+    "full": "damon-daemon/sangokushi-11-puk-english",
+    "lang": "Python",
+    "pushed": "2026-12-03T00:16:30Z",
+    "size": 2523,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/damon-daemon/sangokushi-11-puk-english/HEAD/docs/screenshots/01_title.png",
+    "https://raw.githubusercontent.com/damon-daemon/sangokushi-11-puk-english/HEAD/docs/screenshots/02_main_menu.png",
+    "https://raw.githubusercontent.com/damon-daemon/sangokushi-11-puk-english/HEAD/docs/screenshots/03_scenario_select.png",
+    "https://raw.githubusercontent.com/damon-daemon/sangokushi-11-puk-english/HEAD/docs/screenshots/04_event.png",
+    "https://raw.githubusercontent.com/damon-daemon/sangokushi-11-puk-english/HEAD/docs/screenshots/05_city_commands.png",
+    "https://raw.githubusercontent.com/damon-daemon/sangokushi-11-puk-english/HEAD/docs/screenshots/06_council.png"
+   ]
+  },
   "damon-daemon/sangokushi-5-puk-english": {
    "assetOs": {},
    "readme": {
@@ -3386,7 +3424,7 @@
     "lang": "C++",
     "pushed": "2026-06-04T16:09:19Z",
     "size": 1168,
-    "stars": 42
+    "stars": 43
    },
    "shots": [
     "https://raw.githubusercontent.com/DerekPascarella/UniversalDreamcastPatcher/main/screenshots/screenshot.png",
@@ -3460,7 +3498,7 @@
     "lang": "Perl",
     "pushed": "2026-11-09T15:30:40Z",
     "size": 43933,
-    "stars": 6
+    "stars": 7
    },
    "shots": [
     "https://raw.githubusercontent.com/DerekPascarella/UniversalDreamcastPatcher/main/screenshots/screenshot.png",
@@ -3941,7 +3979,7 @@
     "lang": null,
     "pushed": "2026-12-02T17:21:08Z",
     "size": 46188,
-    "stars": 57
+    "stars": 60
    },
    "shots": [
     "https://i.imgur.com/r4b04e7.png",
@@ -4336,8 +4374,8 @@
     "desc": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
     "full": "dyzz/srw64-recomp",
     "lang": "C++",
-    "pushed": "2026-12-03T02:17:47Z",
-    "size": 225133,
+    "pushed": "2026-12-03T05:23:53Z",
+    "size": 230776,
     "stars": 55
    },
    "shots": [
@@ -4372,7 +4410,7 @@
     "lang": "C++",
     "pushed": "2026-08-23T21:31:44Z",
     "size": 17680,
-    "stars": 248
+    "stars": 249
    },
    "shots": [
     "https://raw.githubusercontent.com/eadmaster/pcrown/refs/heads/master/shots/demo1.png",
@@ -5024,7 +5062,7 @@
     "lang": "Python",
     "pushed": "2026-11-19T17:11:12Z",
     "size": 23193,
-    "stars": 5
+    "stars": 6
    },
    "shots": []
   },
@@ -5401,7 +5439,7 @@
     "lang": null,
     "pushed": "2026-10-21T03:49:55Z",
     "size": 193,
-    "stars": 4
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/gagnonpl/spriggan-en/HEAD/screenshots/title-screen.png",
@@ -5575,10 +5613,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-26T00:22:35Z",
+    "date": "2026-12-03T23:48:28Z",
     "pre": false,
-    "tag": "v1.1",
-    "url": "https://github.com/gingerbeardman/rakugaki-showtime-en/releases/tag/v1.1"
+    "tag": "v1.2",
+    "url": "https://github.com/gingerbeardman/rakugaki-showtime-en/releases/tag/v1.2"
    },
    "repo": {
     "archived": false,
@@ -5586,8 +5624,8 @@
     "desc": "English patch for Rakugaki Showtime (PlayStation, SLPM-86272)",
     "full": "gingerbeardman/rakugaki-showtime-en",
     "lang": "Python",
-    "pushed": "2026-11-26T00:22:32Z",
-    "size": 53,
+    "pushed": "2026-12-03T23:48:28Z",
+    "size": 62,
     "stars": 2
    },
    "shots": []
@@ -5738,9 +5776,9 @@
     "created": "2026-10-11T01:30:07Z",
     "desc": "English Patch for the PS1 version of Tokimeki Memorial: Forever With You",
     "full": "gothamor/tokimeki-memorial-english-patch",
-    "lang": "Python",
-    "pushed": "2026-10-25T13:39:07Z",
-    "size": 1627,
+    "lang": "Jai",
+    "pushed": "2026-12-03T21:49:41Z",
+    "size": 10385,
     "stars": 10
    },
    "shots": [
@@ -5776,7 +5814,7 @@
     "lang": "C++",
     "pushed": "2026-11-25T19:13:03Z",
     "size": 17251,
-    "stars": 65
+    "stars": 66
    },
    "shots": []
   },
@@ -6002,7 +6040,7 @@
     "lang": "Python",
     "pushed": "2024-11-16T22:04:42Z",
     "size": 2671,
-    "stars": 18
+    "stars": 19
    },
    "shots": [
     "https://raw.githubusercontent.com/hypermegacrash/MMTextGadget/HEAD/docs/img1.png",
@@ -6089,9 +6127,9 @@
     "desc": "Yo-kai Watch 4++ statically recompiled into native Windows and Linux builds. w/120++ fps, ultrawide support, DLSS FSR XeSS + Framegen, Keyboard and Mouse, Online and Mod support. Bring your own dump: no game files or keys included.",
     "full": "ILFforever/YW4Recomp",
     "lang": "C",
-    "pushed": "2026-12-02T09:04:08Z",
-    "size": 135585,
-    "stars": 51
+    "pushed": "2026-12-03T11:13:39Z",
+    "size": 135696,
+    "stars": 52
    },
    "shots": [
     "https://raw.githubusercontent.com/ILFforever/YW4Recomp/HEAD/docs/screenshots/05-title-screen-en.jpg",
@@ -6435,7 +6473,7 @@
     "lang": "C",
     "pushed": "2026-11-29T23:33:25Z",
     "size": 36099,
-    "stars": 83
+    "stars": 84
    },
    "shots": []
   },
@@ -6741,7 +6779,7 @@
     "lang": "Python",
     "pushed": "2026-11-23T02:27:47Z",
     "size": 15052,
-    "stars": 13
+    "stars": 14
    },
    "shots": [
     "https://raw.githubusercontent.com/jonny-anime/tokimeki-memorial-2-english-patch/HEAD/translated_screenshots/Screenshot%202026-10-14%20215828.png"
@@ -7478,7 +7516,7 @@
     "lang": "Python",
     "pushed": "2023-07-23T13:47:59Z",
     "size": 203,
-    "stars": 19
+    "stars": 20
    },
    "shots": [
     "https://raw.githubusercontent.com/karas84/ProjectZeroUndub/HEAD/docs/undub.gif"
@@ -7723,6 +7761,7 @@
    "assetOs": {},
    "readme": {
     "patch": {
+     "cov": "Complete",
      "ex": {
       "subs": true
      },
@@ -7732,22 +7771,29 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-28T20:36:30Z",
+    "date": "2026-12-03T17:06:41Z",
     "pre": false,
-    "tag": "v1.0",
-    "url": "https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/tag/v1.0"
+    "tag": "v1.1",
+    "url": "https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/tag/v1.1"
    },
    "repo": {
     "archived": false,
     "created": "2026-11-16T00:04:51Z",
-    "desc": "Explore Hihou Island in English: story, choices, evidence graphics and reviewed movie subtitles for the PlayStation mystery.",
+    "desc": "Complete English fan translation of the PlayStation detective adventure, with an extensively revised script, localised graphics, subtitled movies, and an optional translation Workbench.",
     "full": "KodakWizard/kindaichi-hihoutou-english",
     "lang": "Python",
-    "pushed": "2026-11-28T20:47:10Z",
-    "size": 3310,
+    "pushed": "2026-12-03T17:33:23Z",
+    "size": 5809,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/HEAD/docs/screenshots/miyuki-exploring.png",
+    "https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/HEAD/docs/screenshots/opening-subtitles.png",
+    "https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/HEAD/docs/screenshots/manor-hallway.png",
+    "https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/HEAD/docs/screenshots/black-torii.png",
+    "https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/HEAD/docs/screenshots/tomyo-hut.png",
+    "https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/HEAD/docs/screenshots/cave-dialogue.png"
+   ]
   },
   "kotcrab/umineko-portable-english": {
    "assetOs": {},
@@ -8289,10 +8335,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-15T23:35:42Z",
+    "date": "2026-12-03T18:03:27Z",
     "pre": false,
-    "tag": "1.2",
-    "url": "https://github.com/Loco-Motive/GLC-English-Translation/releases/tag/1.2"
+    "tag": "1.3",
+    "url": "https://github.com/Loco-Motive/GLC-English-Translation/releases/tag/1.3"
    },
    "repo": {
     "archived": false,
@@ -8300,9 +8346,9 @@
     "desc": "A 100% English translation of the  Japanese GBA game Guru Logic Champ",
     "full": "Loco-Motive/GLC-English-Translation",
     "lang": null,
-    "pushed": "2026-11-22T22:27:46Z",
-    "size": 1060,
-    "stars": 9
+    "pushed": "2026-12-03T18:05:32Z",
+    "size": 1327,
+    "stars": 10
    },
    "shots": []
   },
@@ -8493,10 +8539,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-25T03:59:41Z",
-    "pre": true,
-    "tag": "v0.5.6-ga36-diag-pre1",
-    "url": "https://github.com/MatyMeatBoy/DynaBroCollection/releases/tag/v0.5.6-ga36-diag-pre1"
+    "date": "2026-11-21T23:22:36Z",
+    "pre": false,
+    "tag": "v0.5.5-beta",
+    "url": "https://github.com/MatyMeatBoy/DynaBroCollection/releases/tag/v0.5.5-beta"
    },
    "repo": {
     "archived": false,
@@ -8504,8 +8550,8 @@
     "desc": "DynaBroCollection - Dyna Brothers 1 + 2: native Windows x64 recompilation and English fan translation (alpha)",
     "full": "MatyMeatBoy/DynaBroCollection",
     "lang": "C",
-    "pushed": "2026-12-03T00:55:32Z",
-    "size": 49910,
+    "pushed": "2026-12-03T22:58:41Z",
+    "size": 49406,
     "stars": 2
    },
    "shots": []
@@ -8523,10 +8569,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-25T03:59:41Z",
-    "pre": true,
-    "tag": "v0.5.6-ga36-diag-pre1",
-    "url": "https://github.com/MatyMeatBoy/DynaBroCollection/releases/tag/v0.5.6-ga36-diag-pre1"
+    "date": "2026-11-21T23:22:36Z",
+    "pre": false,
+    "tag": "v0.5.5-beta",
+    "url": "https://github.com/MatyMeatBoy/DynaBroCollection/releases/tag/v0.5.5-beta"
    },
    "repo": {
     "archived": false,
@@ -8534,8 +8580,8 @@
     "desc": "DynaBroCollection - Dyna Brothers 1 + 2: native Windows x64 recompilation and English fan translation (alpha)",
     "full": "MatyMeatBoy/DynaBroCollection",
     "lang": "C",
-    "pushed": "2026-12-03T00:55:32Z",
-    "size": 49910,
+    "pushed": "2026-12-03T22:58:41Z",
+    "size": 49406,
     "stars": 2
    },
    "shots": []
@@ -8614,7 +8660,7 @@
     "lang": "Python",
     "pushed": "2026-11-14T13:09:55Z",
     "size": 1316,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -10349,10 +10395,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-02T23:24:21Z",
+    "date": "2026-12-03T06:32:51Z",
     "pre": false,
-    "tag": "v1.2",
-    "url": "https://github.com/mtlgames/kuro-no-ken-blade-of-the-darkness-en/releases/tag/v1.2"
+    "tag": "v1.3",
+    "url": "https://github.com/mtlgames/kuro-no-ken-blade-of-the-darkness-en/releases/tag/v1.3"
    },
    "repo": {
     "archived": false,
@@ -10360,8 +10406,8 @@
     "desc": "English fan translation of Kuro no Ken: Blade of the Darkness (PSX)",
     "full": "mtlgames/kuro-no-ken-blade-of-the-darkness-en",
     "lang": "Python",
-    "pushed": "2026-12-02T23:25:02Z",
-    "size": 2309,
+    "pushed": "2026-12-03T06:33:40Z",
+    "size": 2357,
     "stars": 3
    },
    "shots": []
@@ -11543,6 +11589,34 @@
    },
    "shots": []
   },
+  "mlastes1987/brave-saga-psx": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-02T19:45:06Z",
+    "desc": "English translation for Shin Sedai Robot Senki - Brave Saga and Brave Saga II for PSX",
+    "full": "mlastes1987/brave-saga-psx",
+    "lang": null,
+    "pushed": "2026-12-04T03:29:30Z",
+    "size": 245,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/mlastes1987/brave-saga-psx/HEAD/screenshots/grandark-prologue.png",
+    "https://raw.githubusercontent.com/mlastes1987/brave-saga-psx/HEAD/screenshots/chapter-1-battle.png",
+    "https://raw.githubusercontent.com/mlastes1987/brave-saga-psx/HEAD/screenshots/chapter-2-briefing.png",
+    "https://raw.githubusercontent.com/mlastes1987/brave-saga-psx/HEAD/screenshots/chapter-3-yuta.png",
+    "https://raw.githubusercontent.com/mlastes1987/brave-saga-psx/HEAD/screenshots/chapter-4-carla.png",
+    "https://raw.githubusercontent.com/mlastes1987/brave-saga-psx/HEAD/screenshots/chapter-5-rooftop.png"
+   ]
+  },
   "mlastes1987/namida": {
    "notFound": true
   },
@@ -11567,7 +11641,7 @@
     "desc": "English translation for Shinseiki Odysselya and Shinseiki Odysselya II for SNES, only the patch, no game files or tools.",
     "full": "mlastes1987/odysselya-eng",
     "lang": null,
-    "pushed": "2026-11-24T03:20:12Z",
+    "pushed": "2026-12-03T03:08:57Z",
     "size": 621,
     "stars": 1
    },
@@ -11919,8 +11993,8 @@
     "desc": "Super Robot Wars BX English Patch ",
     "full": "NekoGun45/-3DS-Super-Robot-Wars-BX-Full-English-Translation-Patch-Release-Experimental--",
     "lang": null,
-    "pushed": "2026-11-22T22:43:49Z",
-    "size": 11416,
+    "pushed": "2026-12-03T19:52:13Z",
+    "size": 13958,
     "stars": 0
    },
    "shots": []
@@ -12206,6 +12280,39 @@
     "https://raw.githubusercontent.com/Nrlemo/Super-Robot-Wars-OG-Gaiden-English-Ver/HEAD/screenshots/gallery/39-cutscene-excellen.png",
     "https://raw.githubusercontent.com/Nrlemo/Super-Robot-Wars-OG-Gaiden-English-Ver/HEAD/screenshots/gallery/41-battle-excellen-2.png",
     "https://raw.githubusercontent.com/Nrlemo/Super-Robot-Wars-OG-Gaiden-English-Ver/HEAD/screenshots/gallery/12-library-valsione.png"
+   ]
+  },
+  "omarxi/saiki-k-historys-greatest-disaster-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-02T14:26:04Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/omarxi/saiki-k-historys-greatest-disaster-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-02T14:22:29Z",
+    "desc": "Full English translation patch (xdelta3) for The Disastrous Life of Saiki K.: History's Greatest Disaster?! (Nintendo 3DS) — all 31 quests, menus, settings, tutorials, minigames, and system text.",
+    "full": "omarxi/saiki-k-historys-greatest-disaster-en",
+    "lang": "Python",
+    "pushed": "2026-12-02T14:30:43Z",
+    "size": 10577,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/omarxi/saiki-k-historys-greatest-disaster-en/HEAD/screenshots/dialogue.jpg",
+    "https://raw.githubusercontent.com/omarxi/saiki-k-historys-greatest-disaster-en/HEAD/screenshots/menu_status.jpg",
+    "https://raw.githubusercontent.com/omarxi/saiki-k-historys-greatest-disaster-en/HEAD/screenshots/tutorial_hud.jpg"
    ]
   },
   "ooa113y/umineko-catbox-english": {
@@ -12584,8 +12691,8 @@
     "desc": "Who is translating which WonderSwan game right now: check before you start, claim when you start",
     "full": "PokemonGoDB/wonderswan-claims",
     "lang": "Python",
-    "pushed": "2026-12-03T00:59:48Z",
-    "size": 202,
+    "pushed": "2026-12-04T01:28:24Z",
+    "size": 126,
     "stars": 0
    },
    "shots": []
@@ -12887,9 +12994,9 @@
     "desc": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements.",
     "full": "rams95blue/rawdanger-recomp",
     "lang": "C++",
-    "pushed": "2026-12-01T18:50:55Z",
-    "size": 20243,
-    "stars": 2
+    "pushed": "2026-12-03T10:20:42Z",
+    "size": 20884,
+    "stars": 5
    },
    "shots": []
   },
@@ -12986,7 +13093,7 @@
     "lang": "Python",
     "pushed": "2026-11-17T05:46:19Z",
     "size": 1885,
-    "stars": 9
+    "stars": 8
    },
    "shots": [
     "https://raw.githubusercontent.com/randomprojectsfactory/xak-i-ii-pce-english/HEAD/subtitle-king.png",
@@ -13251,10 +13358,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-28T13:27:40Z",
+    "date": "2026-12-03T19:12:02Z",
     "pre": false,
-    "tag": "v0.8.32",
-    "url": "https://github.com/retro-trans/Getter-Robo-Daikessen/releases/tag/v0.8.32"
+    "tag": "v0.8.33",
+    "url": "https://github.com/retro-trans/Getter-Robo-Daikessen/releases/tag/v0.8.33"
    },
    "repo": {
     "archived": false,
@@ -13262,8 +13369,8 @@
     "desc": "Translation patch of Getter Robo Daikessen! (PS1, SLPS-02232)",
     "full": "retro-trans/Getter-Robo-Daikessen",
     "lang": "Python",
-    "pushed": "2026-11-28T13:29:28Z",
-    "size": 802,
+    "pushed": "2026-12-03T19:14:28Z",
+    "size": 861,
     "stars": 0
    },
    "shots": []
@@ -13404,10 +13511,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-30T16:07:44Z",
+    "date": "2026-12-04T01:47:04Z",
     "pre": false,
-    "tag": "v0.9.11",
-    "url": "https://github.com/retro-trans/Super-Tokusatsu-Taisen-2001/releases/tag/v0.9.11"
+    "tag": "v0.9.12",
+    "url": "https://github.com/retro-trans/Super-Tokusatsu-Taisen-2001/releases/tag/v0.9.12"
    },
    "repo": {
     "archived": false,
@@ -13415,8 +13522,8 @@
     "desc": "English translation toolchain for Super Tokusatsu Taisen 2001 (PS1, SLPS-02863)",
     "full": "retro-trans/Super-Tokusatsu-Taisen-2001",
     "lang": "Python",
-    "pushed": "2026-11-30T16:21:45Z",
-    "size": 8940,
+    "pushed": "2026-12-04T01:49:19Z",
+    "size": 9601,
     "stars": 2
    },
    "shots": []
@@ -13562,9 +13669,9 @@
     "desc": "Rhythm Heaven Advance: A project set to localize and translate the GBA game \"Rhythm Tengoku\" to English",
     "full": "RHAdvance/RhythmHeavenAdvance",
     "lang": "C",
-    "pushed": "2026-11-29T15:54:54Z",
-    "size": 101883,
-    "stars": 164
+    "pushed": "2026-12-03T17:57:42Z",
+    "size": 102032,
+    "stars": 166
    },
    "shots": [
     "https://raw.githubusercontent.com/RHAdvance/RhythmHeavenAdvance/HEAD/media/rha.png?raw=true"
@@ -13650,7 +13757,7 @@
     "lang": "Python",
     "pushed": "2026-11-21T02:12:28Z",
     "size": 5885,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/rlcodi/bokunatsu-portable-en/HEAD/docs/screenshots/opening-01.png",
@@ -14237,7 +14344,7 @@
     "lang": "C++",
     "pushed": "2026-12-02T10:44:35Z",
     "size": 7069,
-    "stars": 4
+    "stars": 5
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/tengai-makyou-2-pce-cd/HEAD/docs/dialogue.gif",
@@ -15112,6 +15219,42 @@
     "https://raw.githubusercontent.com/suddenlythis/doki-doki-poyatchio-psx-english/HEAD/screenshots/08-pocket.png"
    ]
   },
+  "suddenlythis/end-sector-psx-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-02T16:28:22Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/suddenlythis/end-sector-psx-english/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-02T15:50:06Z",
+    "desc": "End Sector (PS1) English translation",
+    "full": "suddenlythis/end-sector-psx-english",
+    "lang": null,
+    "pushed": "2026-12-02T20:03:35Z",
+    "size": 4731,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/suddenlythis/end-sector-psx-english/HEAD/screenshots/02-name-entry.png",
+    "https://raw.githubusercontent.com/suddenlythis/end-sector-psx-english/HEAD/screenshots/03-chapter-title.png",
+    "https://raw.githubusercontent.com/suddenlythis/end-sector-psx-english/HEAD/screenshots/04-sara.png",
+    "https://raw.githubusercontent.com/suddenlythis/end-sector-psx-english/HEAD/screenshots/05-try-whatever.png",
+    "https://raw.githubusercontent.com/suddenlythis/end-sector-psx-english/HEAD/screenshots/06-voice-from-above.png",
+    "https://raw.githubusercontent.com/suddenlythis/end-sector-psx-english/HEAD/screenshots/07-card-hand.png"
+   ]
+  },
   "suddenlythis/houshin-engi-aizouban-psx-english": {
    "assetOs": {},
    "readme": {
@@ -15636,6 +15779,34 @@
    },
    "shots": []
   },
+  "theoldnile/niles-super-heroine-chronicle-en-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {},
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-04T01:25:40Z",
+    "pre": false,
+    "tag": "1.2.2",
+    "url": "https://github.com/Theoldnile/niles-super-heroine-chronicle-en-patch/releases/tag/1.2.2"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-02T22:01:51Z",
+    "desc": "AI-assisted English translation patch for Super Heroine Chronicle (PS3 & PS Vita).",
+    "full": "Theoldnile/niles-super-heroine-chronicle-en-patch",
+    "lang": null,
+    "pushed": "2026-12-04T01:25:40Z",
+    "size": 19,
+    "stars": 3
+   },
+   "shots": []
+  },
   "thesola10/yc_english": {
    "noRelease": true,
    "readme": {
@@ -15918,7 +16089,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T02:23:55Z",
     "size": 5107,
-    "stars": 293
+    "stars": 297
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
@@ -15998,10 +16169,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-02T22:25:30Z",
+    "date": "2026-12-04T03:13:28Z",
     "pre": false,
-    "tag": "v1.1.0",
-    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.1.0"
+    "tag": "v1.2.0",
+    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.2.0"
    },
    "repo": {
     "archived": false,
@@ -16009,11 +16180,12 @@
     "desc": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original",
     "full": "vVKamiVv/Open-Catbox-Project",
     "lang": "Rust",
-    "pushed": "2026-12-02T23:31:35Z",
-    "size": 9206,
-    "stars": 1
+    "pushed": "2026-12-04T03:25:25Z",
+    "size": 19601,
+    "stars": 2
    },
    "shots": [
+    "https://raw.githubusercontent.com/vVKamiVv/Open-Catbox-Project/HEAD/site/name.png",
     "https://raw.githubusercontent.com/vVKamiVv/Open-Catbox-Project/HEAD/site/screenshots/ep3-beatrice-red-truth.webp",
     "https://raw.githubusercontent.com/vVKamiVv/Open-Catbox-Project/HEAD/site/screenshots/ep1-battler-and-jessica.webp",
     "https://raw.githubusercontent.com/vVKamiVv/Open-Catbox-Project/HEAD/site/screenshots/ep1-the-family.webp",
@@ -16410,6 +16582,48 @@
     "pushed": "2026-11-09T22:31:55Z",
     "size": 197904,
     "stars": 3
+   },
+   "shots": []
+  },
+  "wii-patches/and-kensaku-english": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-02T14:19:12Z",
+    "desc": "English translation patch for And-Kensaku (Wii)",
+    "full": "Wii-Patches/And-Kensaku-English",
+    "lang": "Python",
+    "pushed": "2026-12-03T15:11:56Z",
+    "size": 1722,
+    "stars": 1
+   },
+   "shots": []
+  },
+  "wii-patches/joushiki-patch": {
+   "noRelease": true,
+   "readme": {
+    "none": true,
+    "patch": {
+     "ex": {}
+    }
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-02T16:16:25Z",
+    "desc": "English translation patch for Minna no Joushiki Ryoku TV (Wii)",
+    "full": "Wii-Patches/Joushiki-Patch",
+    "lang": "Python",
+    "pushed": "2026-12-02T21:33:57Z",
+    "size": 4282,
+    "stars": 0
    },
    "shots": []
   },
