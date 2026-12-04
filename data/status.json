@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-04T04:34:37Z",
+ "generated": "2026-12-04T15:05:20Z",
  "repos": {
   "acer-2006/gyakuten-saiban-2-english-gba-": {
    "assetOs": {},
@@ -121,8 +121,8 @@
     "desc": "Fork of Project Nativ (TheLostPantheon/nativ) focused on Phantasy Star Nova: the Japanese PS Vita game recompiled as a native Windows program, with English, 60 FPS and HD. Bring your own game.",
     "full": "aggc01/phantasy-star-nova-recomp",
     "lang": "C",
-    "pushed": "2026-12-03T15:28:33Z",
-    "size": 14317,
+    "pushed": "2026-12-04T05:11:19Z",
+    "size": 14323,
     "stars": 28
    },
    "shots": []
@@ -1981,7 +1981,7 @@
     "full": "bolidbake/gihren-axis-v-pc-port",
     "lang": "Python",
     "pushed": "2026-12-04T03:42:26Z",
-    "size": 193,
+    "size": 199,
     "stars": 1
    },
    "shots": []
@@ -3979,7 +3979,7 @@
     "lang": null,
     "pushed": "2026-12-02T17:21:08Z",
     "size": 46188,
-    "stars": 60
+    "stars": 61
    },
    "shots": [
     "https://i.imgur.com/r4b04e7.png",
@@ -4374,8 +4374,8 @@
     "desc": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
     "full": "dyzz/srw64-recomp",
     "lang": "C++",
-    "pushed": "2026-12-03T05:23:53Z",
-    "size": 230776,
+    "pushed": "2026-12-04T13:21:55Z",
+    "size": 231164,
     "stars": 55
    },
    "shots": [
@@ -4649,7 +4649,7 @@
     "lang": "Python",
     "pushed": "2026-11-24T03:01:45Z",
     "size": 132131,
-    "stars": 49
+    "stars": 50
    },
    "shots": [
     "https://img.youtube.com/vi/JagQnseBXvo/maxresdefault.jpg"
@@ -5630,6 +5630,29 @@
    },
    "shots": []
   },
+  "gingerwolfongit/dobutsu-no-mori-english-translation-patch": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {
+      "fixes": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-04T02:58:21Z",
+    "desc": "Updated version of Dobutsu no Mori for the N64 that uses most of the same language pulled right from the American Gamecube version.",
+    "full": "GingerWolfOnGit/Dobutsu-no-Mori-English-Translation-Patch",
+    "lang": null,
+    "pushed": "2026-12-04T13:42:08Z",
+    "size": 1428,
+    "stars": 0
+   },
+   "shots": []
+  },
   "gingka8233/aquarium.-nintendo-switch-english-patch": {
    "noRelease": true,
    "readme": {
@@ -5723,7 +5746,7 @@
     "lang": "C++",
     "pushed": "2026-11-30T05:23:39Z",
     "size": 134,
-    "stars": 6
+    "stars": 7
    },
    "shots": []
   },
@@ -5777,8 +5800,8 @@
     "desc": "English Patch for the PS1 version of Tokimeki Memorial: Forever With You",
     "full": "gothamor/tokimeki-memorial-english-patch",
     "lang": "Jai",
-    "pushed": "2026-12-03T21:49:41Z",
-    "size": 10385,
+    "pushed": "2026-12-04T11:37:32Z",
+    "size": 10645,
     "stars": 10
    },
    "shots": [
@@ -5814,7 +5837,7 @@
     "lang": "C++",
     "pushed": "2026-11-25T19:13:03Z",
     "size": 17251,
-    "stars": 66
+    "stars": 67
    },
    "shots": []
   },
@@ -6473,7 +6496,7 @@
     "lang": "C",
     "pushed": "2026-11-29T23:33:25Z",
     "size": 36099,
-    "stars": 84
+    "stars": 85
    },
    "shots": []
   },
@@ -7410,7 +7433,7 @@
     "lang": "Python",
     "pushed": "2026-09-28T01:16:43Z",
     "size": 1095,
-    "stars": 6
+    "stars": 7
    },
    "shots": []
   },
@@ -8349,6 +8372,37 @@
     "pushed": "2026-12-03T18:05:32Z",
     "size": 1327,
     "stars": 10
+   },
+   "shots": []
+  },
+  "lukabratzee/boku-no-natsuyasumi-3-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Complete",
+     "ex": {
+      "gfx": true,
+      "restore": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-03T17:37:47Z",
+    "pre": true,
+    "tag": "v0.9.0-playtest",
+    "url": "https://github.com/Lukabratzee/boku-no-natsuyasumi-3-english/releases/tag/v0.9.0-playtest"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-03T17:37:29Z",
+    "desc": "English translation patch and open-source toolchain for Boku no Natsuyasumi 3 (PS3, BCJS30010).",
+    "full": "Lukabratzee/boku-no-natsuyasumi-3-english",
+    "lang": "Python",
+    "pushed": "2026-12-03T17:37:47Z",
+    "size": 469,
+    "stars": 0
    },
    "shots": []
   },
@@ -10066,7 +10120,7 @@
     "lang": "Python",
     "pushed": "2026-11-25T01:09:14Z",
     "size": 464,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -10379,7 +10433,7 @@
     "lang": "Python",
     "pushed": "2026-12-02T23:14:05Z",
     "size": 609,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -11749,6 +11803,82 @@
     "https://raw.githubusercontent.com/moonanon/princess-maker-another-world-en/HEAD/docs/screenshots/cardinal.png"
    ]
   },
+  "moonanon/princess-maker-pocket-daisakusen-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-04T02:28:54Z",
+    "pre": false,
+    "tag": "v0.8",
+    "url": "https://github.com/moonanon/princess-maker-pocket-daisakusen-en/releases/tag/v0.8"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-04T02:28:31Z",
+    "desc": "English translation patch for Princess Maker: Pocket Daisakusen (PlayStation, 1998)",
+    "full": "moonanon/princess-maker-pocket-daisakusen-en",
+    "lang": "Python",
+    "pushed": "2026-12-04T02:28:54Z",
+    "size": 667,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/moonanon/princess-maker-pocket-daisakusen-en/HEAD/docs/screenshots/title.png",
+    "https://raw.githubusercontent.com/moonanon/princess-maker-pocket-daisakusen-en/HEAD/docs/screenshots/menu.png",
+    "https://raw.githubusercontent.com/moonanon/princess-maker-pocket-daisakusen-en/HEAD/docs/screenshots/select-player.png",
+    "https://raw.githubusercontent.com/moonanon/princess-maker-pocket-daisakusen-en/HEAD/docs/screenshots/opening.png",
+    "https://raw.githubusercontent.com/moonanon/princess-maker-pocket-daisakusen-en/HEAD/docs/screenshots/ariel.png",
+    "https://raw.githubusercontent.com/moonanon/princess-maker-pocket-daisakusen-en/HEAD/docs/screenshots/battle.png"
+   ]
+  },
+  "moonanon/princess-maker-yumemiru-yousei-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {
+      "gfx": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-04T14:40:45Z",
+    "pre": false,
+    "tag": "v1.2",
+    "url": "https://github.com/moonanon/princess-maker-yumemiru-yousei-en/releases/tag/v1.2"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-03T18:49:10Z",
+    "desc": "English translation patch for Princess Maker: Yumemiru Yousei (Princess Maker 3, PlayStation)",
+    "full": "moonanon/princess-maker-yumemiru-yousei-en",
+    "lang": "Python",
+    "pushed": "2026-12-04T14:40:45Z",
+    "size": 825,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/moonanon/princess-maker-yumemiru-yousei-en/HEAD/docs/screenshots/execute-schedule.png",
+    "https://raw.githubusercontent.com/moonanon/princess-maker-yumemiru-yousei-en/HEAD/docs/screenshots/classes.png",
+    "https://raw.githubusercontent.com/moonanon/princess-maker-yumemiru-yousei-en/HEAD/docs/screenshots/mrs-rose.png",
+    "https://raw.githubusercontent.com/moonanon/princess-maker-yumemiru-yousei-en/HEAD/docs/screenshots/imp.png",
+    "https://raw.githubusercontent.com/moonanon/princess-maker-yumemiru-yousei-en/HEAD/docs/screenshots/the-king.png",
+    "https://raw.githubusercontent.com/moonanon/princess-maker-yumemiru-yousei-en/HEAD/docs/screenshots/faery-queen.png"
+   ]
+  },
   "mr-shizzy/everybodys-golf-coca-cola-psp-english-patch": {
    "assetOs": {},
    "readme": {
@@ -12315,6 +12445,35 @@
     "https://raw.githubusercontent.com/omarxi/saiki-k-historys-greatest-disaster-en/HEAD/screenshots/tutorial_hud.jpg"
    ]
   },
+  "onionringostar/pys-2010-ps2-translation-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-03T15:21:40Z",
+    "pre": false,
+    "tag": "v1.0.0_beta",
+    "url": "https://github.com/onionringostar/PYS-2010-ps2-translation-patch/releases/tag/v1.0.0_beta"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-03T14:56:41Z",
+    "desc": "PYS 2010 ps2 translation patch",
+    "full": "onionringostar/PYS-2010-ps2-translation-patch",
+    "lang": "Python",
+    "pushed": "2026-12-03T15:21:39Z",
+    "size": 4944,
+    "stars": 0
+   },
+   "shots": []
+  },
   "ooa113y/umineko-catbox-english": {
    "assetOs": {},
    "readme": {
@@ -12586,8 +12745,8 @@
     "desc": "English Patch for The Quintessential Quintuplets: Five Promises Made With Her (Switch)",
     "full": "phamkv/gotokano",
     "lang": null,
-    "pushed": "2026-11-13T17:33:35Z",
-    "size": 106019,
+    "pushed": "2026-12-04T12:40:47Z",
+    "size": 106027,
     "stars": 0
    },
    "shots": []
@@ -12817,6 +12976,38 @@
     "https://raw.githubusercontent.com/promptpirate-x/evangelion-64-english/HEAD/screenshots/mainmenu.png"
    ]
   },
+  "pugemon/ps2-multigame-launcher": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-03T23:59:45Z",
+    "pre": false,
+    "tag": "v2.0.1",
+    "url": "https://github.com/Pugemon/ps2-multigame-launcher/releases/tag/v2.0.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-03T23:26:49Z",
+    "desc": "Build \"N in 1\" PlayStation 2 discs from original images and translation patches: slider menu, title music, intro screens. GUI + CLI, EN/RU.",
+    "full": "Pugemon/ps2-multigame-launcher",
+    "lang": "Python",
+    "pushed": "2026-12-04T00:11:14Z",
+    "size": 1588,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Pugemon/ps2-multigame-launcher/HEAD/docs/images/pcsx2-menu-a.png",
+    "https://raw.githubusercontent.com/Pugemon/ps2-multigame-launcher/HEAD/docs/images/pcsx2-menu-b.png",
+    "https://raw.githubusercontent.com/Pugemon/ps2-multigame-launcher/HEAD/docs/images/slider.gif",
+    "https://raw.githubusercontent.com/Pugemon/ps2-multigame-launcher/HEAD/docs/images/pcsx2-demo-game.png"
+   ]
+  },
   "pumpkinhasapatch/dokodemo-psp-english": {
    "assetOs": {},
    "readme": {
@@ -12904,7 +13095,7 @@
     "lang": "Python",
     "pushed": "2026-11-27T16:51:51Z",
     "size": 115286,
-    "stars": 24
+    "stars": 25
    },
    "shots": [
     "https://raw.githubusercontent.com/Qi-Busiyi-Hanhuazu/PersonaQ2ChsLocalization/HEAD/assets/images/screenshot-01.png",
@@ -12970,6 +13161,27 @@
     "https://raw.githubusercontent.com/RadMageIRL/dq1_2_snes_patch/HEAD/screenshots/victory-speech.png"
    ]
   },
+  "rafalaidlaw/a-taxing-woman-review": {
+   "noRelease": true,
+   "readme": {
+    "none": true,
+    "patch": {
+     "ex": {}
+    }
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-03T21:54:38Z",
+    "desc": "Dialogue review app for an English fan translation of Marusa no Onna (Famicom)",
+    "full": "rafalaidlaw/a-taxing-woman-review",
+    "lang": "JavaScript",
+    "pushed": "2026-12-03T21:56:51Z",
+    "size": 4657,
+    "stars": 0
+   },
+   "shots": []
+  },
   "rams95blue/rawdanger-recomp": {
    "assetOs": {},
    "readme": {
@@ -12994,8 +13206,8 @@
     "desc": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements.",
     "full": "rams95blue/rawdanger-recomp",
     "lang": "C++",
-    "pushed": "2026-12-03T10:20:42Z",
-    "size": 20884,
+    "pushed": "2026-12-04T10:11:23Z",
+    "size": 21299,
     "stars": 5
    },
    "shots": []
@@ -14682,6 +14894,42 @@
     "https://raw.githubusercontent.com/shadwolf-labs/yamato-pce-en/HEAD/screenshots/cutscene_subtitles.png"
    ]
   },
+  "shadwolf-labs/yamato2-psx1-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-04T04:09:05Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/shadwolf-labs/yamato2-psx1-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-04T04:08:28Z",
+    "desc": "English fan translation of Saraba Uchuu Senkan Yamato: Ai no Senshi-tachi (PlayStation, 3 discs) - xdelta patches",
+    "full": "shadwolf-labs/yamato2-psx1-en",
+    "lang": "Python",
+    "pushed": "2026-12-04T04:09:05Z",
+    "size": 1946,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/shadwolf-labs/yamato2-psx1-en/HEAD/screenshots/title.png",
+    "https://raw.githubusercontent.com/shadwolf-labs/yamato2-psx1-en/HEAD/screenshots/dialogue.png",
+    "https://raw.githubusercontent.com/shadwolf-labs/yamato2-psx1-en/HEAD/screenshots/movie_subtitles.png",
+    "https://raw.githubusercontent.com/shadwolf-labs/yamato2-psx1-en/HEAD/screenshots/battle_menu.png",
+    "https://raw.githubusercontent.com/shadwolf-labs/yamato2-psx1-en/HEAD/screenshots/recap.png"
+   ]
+  },
   "shadwolf-labs/yamato3-psx1-en": {
    "assetOs": {},
    "readme": {
@@ -14820,10 +15068,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-01T09:13:25Z",
+    "date": "2026-12-04T05:19:33Z",
     "pre": false,
-    "tag": "v1.0.0",
-    "url": "https://github.com/Snake356/HnI2-VR-Translation/releases/tag/v1.0.0"
+    "tag": "v1.0.1",
+    "url": "https://github.com/Snake356/HnI2-VR-Translation/releases/tag/v1.0.1"
    },
    "repo": {
     "archived": false,
@@ -14831,8 +15079,8 @@
     "desc": "Hajime no Ippo 2: Victorious Road (PS2) - English & German fan translation, HD textures for PCSX2",
     "full": "Snake356/HnI2-VR-Translation",
     "lang": null,
-    "pushed": "2026-12-01T09:18:12Z",
-    "size": 47,
+    "pushed": "2026-12-04T05:56:02Z",
+    "size": 93,
     "stars": 1
    },
    "shots": [
@@ -16089,7 +16337,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T02:23:55Z",
     "size": 5107,
-    "stars": 297
+    "stars": 299
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
@@ -16180,9 +16428,9 @@
     "desc": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original",
     "full": "vVKamiVv/Open-Catbox-Project",
     "lang": "Rust",
-    "pushed": "2026-12-04T03:25:25Z",
-    "size": 19601,
-    "stars": 2
+    "pushed": "2026-12-04T14:46:02Z",
+    "size": 19681,
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/vVKamiVv/Open-Catbox-Project/HEAD/site/name.png",
