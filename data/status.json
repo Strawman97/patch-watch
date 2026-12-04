@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-04T15:05:20Z",
+ "generated": "2026-12-04T22:36:52Z",
  "repos": {
   "acer-2006/gyakuten-saiban-2-english-gba-": {
    "assetOs": {},
@@ -5647,7 +5647,7 @@
     "desc": "Updated version of Dobutsu no Mori for the N64 that uses most of the same language pulled right from the American Gamecube version.",
     "full": "GingerWolfOnGit/Dobutsu-no-Mori-English-Translation-Patch",
     "lang": null,
-    "pushed": "2026-12-04T13:42:08Z",
+    "pushed": "2026-12-04T22:09:50Z",
     "size": 1428,
     "stars": 0
    },
@@ -6031,7 +6031,7 @@
     "lang": "Python",
     "pushed": "2026-11-30T20:51:34Z",
     "size": 1632,
-    "stars": 3
+    "stars": 4
    },
    "shots": [
     "https://raw.githubusercontent.com/hexporter/advanced-daisenryaku/HEAD/docs/images/zoomed-map.png",
@@ -6139,10 +6139,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-02T09:00:39Z",
+    "date": "2026-12-04T18:38:13Z",
     "pre": false,
-    "tag": "v2.4.0",
-    "url": "https://github.com/ILFforever/YW4Recomp/releases/tag/v2.4.0"
+    "tag": "v2.4.1",
+    "url": "https://github.com/ILFforever/YW4Recomp/releases/tag/v2.4.1"
    },
    "repo": {
     "archived": false,
@@ -6150,9 +6150,9 @@
     "desc": "Yo-kai Watch 4++ statically recompiled into native Windows and Linux builds. w/120++ fps, ultrawide support, DLSS FSR XeSS + Framegen, Keyboard and Mouse, Online and Mod support. Bring your own dump: no game files or keys included.",
     "full": "ILFforever/YW4Recomp",
     "lang": "C",
-    "pushed": "2026-12-03T11:13:39Z",
-    "size": 135696,
-    "stars": 52
+    "pushed": "2026-12-04T18:38:13Z",
+    "size": 135786,
+    "stars": 53
    },
    "shots": [
     "https://raw.githubusercontent.com/ILFforever/YW4Recomp/HEAD/docs/screenshots/05-title-screen-en.jpg",
@@ -7660,6 +7660,40 @@
     "https://raw.githubusercontent.com/KenYates88/Wild-Card-English/HEAD/screenshots/shop.png"
    ]
   },
+  "kenzie-1377/dqxi-3ds-english-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-11-29T14:53:44Z",
+    "pre": true,
+    "tag": "1.0-info-font-test1",
+    "url": "https://github.com/Kenzie-1377/dqxi-3ds-english-patch/releases/tag/1.0-info-font-test1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-09-17T01:03:12Z",
+    "desc": "Work in progress",
+    "full": "Kenzie-1377/dqxi-3ds-english-patch",
+    "lang": "Python",
+    "pushed": "2026-11-29T14:53:43Z",
+    "size": 53008,
+    "stars": 39
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/conversation-3d.png",
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/equipment-menu.png",
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/snaerfelt-2d.png",
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/battle-2d.png"
+   ]
+  },
   "kidpeterpan/chiaki-ngx": {
    "assetOs": {},
    "readme": {
@@ -7867,7 +7901,7 @@
     "lang": null,
     "pushed": "2026-10-26T19:08:59Z",
     "size": 8191,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -8334,7 +8368,7 @@
     "lang": "Assembly",
     "pushed": "2026-11-24T18:10:42Z",
     "size": 95725,
-    "stars": 104
+    "stars": 105
    },
    "shots": [
     "https://raw.githubusercontent.com/liliambean/s3unlocked/HEAD/assets/title.png",
@@ -9140,7 +9174,7 @@
     "lang": "Python",
     "pushed": "2026-12-02T22:30:37Z",
     "size": 1952,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -9196,7 +9230,7 @@
     "lang": "Python",
     "pushed": "2026-11-25T00:55:24Z",
     "size": 4777,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -10433,7 +10467,7 @@
     "lang": "Python",
     "pushed": "2026-12-02T23:14:05Z",
     "size": 609,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
@@ -10462,7 +10496,7 @@
     "lang": "Python",
     "pushed": "2026-12-03T06:33:40Z",
     "size": 2357,
-    "stars": 3
+    "stars": 4
    },
    "shots": []
   },
@@ -10545,7 +10579,7 @@
     "lang": "Python",
     "pushed": "2026-11-27T02:55:28Z",
     "size": 2209,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -11440,7 +11474,7 @@
     "lang": "Python",
     "pushed": "2026-12-01T04:15:24Z",
     "size": 1988,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -11523,7 +11557,7 @@
     "lang": "Python",
     "pushed": "2026-11-25T02:26:30Z",
     "size": 2035,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -11817,10 +11851,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-04T02:28:54Z",
+    "date": "2026-12-04T16:18:21Z",
     "pre": false,
-    "tag": "v0.8",
-    "url": "https://github.com/moonanon/princess-maker-pocket-daisakusen-en/releases/tag/v0.8"
+    "tag": "v0.9",
+    "url": "https://github.com/moonanon/princess-maker-pocket-daisakusen-en/releases/tag/v0.9"
    },
    "repo": {
     "archived": false,
@@ -11828,8 +11862,8 @@
     "desc": "English translation patch for Princess Maker: Pocket Daisakusen (PlayStation, 1998)",
     "full": "moonanon/princess-maker-pocket-daisakusen-en",
     "lang": "Python",
-    "pushed": "2026-12-04T02:28:54Z",
-    "size": 667,
+    "pushed": "2026-12-04T16:18:19Z",
+    "size": 718,
     "stars": 0
    },
    "shots": [
@@ -11867,7 +11901,7 @@
     "full": "moonanon/princess-maker-yumemiru-yousei-en",
     "lang": "Python",
     "pushed": "2026-12-04T14:40:45Z",
-    "size": 825,
+    "size": 832,
     "stars": 0
    },
    "shots": [
@@ -11937,7 +11971,7 @@
     "desc": "Tsumu Light (Japan) recompiled for the Sony PlayStation using psxrecomp, with an English fan-translation · Part of the R.A.I.D. community",
     "full": "mstan/TsumuLightRecomp",
     "lang": "Shell",
-    "pushed": "2026-11-23T15:43:15Z",
+    "pushed": "2026-12-04T17:57:47Z",
     "size": 450,
     "stars": 7
    },
@@ -12850,8 +12884,8 @@
     "desc": "Who is translating which WonderSwan game right now: check before you start, claim when you start",
     "full": "PokemonGoDB/wonderswan-claims",
     "lang": "Python",
-    "pushed": "2026-12-04T01:28:24Z",
-    "size": 126,
+    "pushed": "2026-12-04T22:10:23Z",
+    "size": 153,
     "stars": 0
    },
    "shots": []
@@ -13208,7 +13242,7 @@
     "lang": "C++",
     "pushed": "2026-12-04T10:11:23Z",
     "size": 21299,
-    "stars": 5
+    "stars": 7
    },
    "shots": []
   },
@@ -13823,7 +13857,7 @@
     "lang": null,
     "pushed": "2026-11-07T22:23:17Z",
     "size": 45,
-    "stars": 7
+    "stars": 8
    },
    "shots": []
   },
@@ -14993,6 +15027,40 @@
    },
    "shots": []
   },
+  "simaitis-arturas/machi-ing-maker-3-tousouchuu-english-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-04T15:08:41Z",
+    "pre": false,
+    "tag": "1.0.1",
+    "url": "https://github.com/simaitis-arturas/machi-ing-maker-3-tousouchuu-english-patch/releases/tag/1.0.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-04T11:47:26Z",
+    "desc": "English translation patch for the PSP game Machi-ing Maker 3 x Tousouchuu (街ingメーカー3×逃走中, ULJS00242): City Maker 3 × On the Run. One command turns your own ISO into an English one. Contains no game files.",
+    "full": "simaitis-arturas/machi-ing-maker-3-tousouchuu-english-patch",
+    "lang": "Python",
+    "pushed": "2026-12-04T15:08:41Z",
+    "size": 5940,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/simaitis-arturas/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/title.png",
+    "https://raw.githubusercontent.com/simaitis-arturas/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/town.png",
+    "https://raw.githubusercontent.com/simaitis-arturas/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/menu.png",
+    "https://raw.githubusercontent.com/simaitis-arturas/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/build-list.png",
+    "https://raw.githubusercontent.com/simaitis-arturas/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/building.png",
+    "https://raw.githubusercontent.com/simaitis-arturas/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/dialogue.png"
+   ]
+  },
   "sja-processes/bebop-translation": {
    "assetOs": {},
    "readme": {
@@ -15419,7 +15487,7 @@
     "lang": null,
     "pushed": "2026-11-16T22:58:42Z",
     "size": 221,
-    "stars": 3
+    "stars": 4
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/bloodgearpce-english/HEAD/screenshots/01-title.png",
@@ -16417,10 +16485,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-04T03:13:28Z",
+    "date": "2026-12-04T15:35:12Z",
     "pre": false,
-    "tag": "v1.2.0",
-    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.2.0"
+    "tag": "v1.2.1",
+    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.2.1"
    },
    "repo": {
     "archived": false,
@@ -16428,8 +16496,8 @@
     "desc": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original",
     "full": "vVKamiVv/Open-Catbox-Project",
     "lang": "Rust",
-    "pushed": "2026-12-04T14:46:02Z",
-    "size": 19681,
+    "pushed": "2026-12-04T17:44:06Z",
+    "size": 19811,
     "stars": 3
    },
    "shots": [
@@ -16465,7 +16533,7 @@
     "lang": "Python",
     "pushed": "2026-10-22T21:48:49Z",
     "size": 13940,
-    "stars": 8
+    "stars": 9
    },
    "shots": [
     "https://img.youtube.com/vi/lB-wLC9MY5E/hqdefault.jpg",
@@ -16834,7 +16902,7 @@
    "shots": []
   },
   "wii-patches/and-kensaku-english": {
-   "noRelease": true,
+   "assetOs": {},
    "readme": {
     "patch": {
      "ex": {}
@@ -16842,14 +16910,20 @@
     "v": 1
    },
    "readmeLure": [],
+   "release": {
+    "date": "2026-12-04T21:49:30Z",
+    "pre": false,
+    "tag": "v1.0.3",
+    "url": "https://github.com/Wii-Patches/And-Kensaku-Patch/releases/tag/v1.0.3"
+   },
    "repo": {
     "archived": false,
     "created": "2026-12-02T14:19:12Z",
-    "desc": "English translation patch for And-Kensaku (Wii)",
-    "full": "Wii-Patches/And-Kensaku-English",
+    "desc": "WIP: English translation patch for And-Kensaku (Wii)",
+    "full": "Wii-Patches/And-Kensaku-Patch",
     "lang": "Python",
-    "pushed": "2026-12-03T15:11:56Z",
-    "size": 1722,
+    "pushed": "2026-12-04T21:48:05Z",
+    "size": 1761,
     "stars": 1
    },
    "shots": []

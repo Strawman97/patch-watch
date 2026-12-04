@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2026-12-04T15:05:20Z",
+ "generated": "2026-12-04T22:36:52Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9645,6 +9645,28 @@
    "src": "Romhack Plaza"
   },
   {
+   "fa": "2026-12-04T04:34:37Z",
+   "g": "SEGA",
+   "id": "link:https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis",
+   "l": "https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Mega Drive",
+   "src": "Romhack Plaza"
+  },
+  {
+   "fa": "2026-12-04T22:36:52Z",
+   "g": "SEGA",
+   "id": "link:https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
+   "l": "https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Saturn",
+   "src": "Romhack Plaza"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Puyo Puyo BOX",
    "grp": "brandnewscooby",
@@ -16928,16 +16950,55 @@
    "src": "GitHub"
   },
   {
-   "d": "Work in progress",
-   "fa": "2026-12-04T15:05:20Z",
-   "g": "Dqxi",
-   "id": "kenzie-1377/dqxi-3ds-english-patch",
-   "k": "kenzie-1377/dqxi-3ds-english-patch",
-   "l": "https://github.com/Kenzie-1377/dqxi-3ds-english-patch",
+   "d": "English translation for Ridegear Guybrave and Ridegear Guybrave II for PSX",
+   "fa": "2026-12-04T22:36:52Z",
+   "g": "Ridegear Guybrave and Ridegear Guybrave II",
+   "id": "mlastes1987/ridegear-guybrave-psx",
+   "k": "mlastes1987/ridegear-guybrave-psx",
+   "l": "https://github.com/mlastes1987/ridegear-guybrave-psx",
    "lb": [
     "Human translation"
    ],
-   "p": "3DS",
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation patch for Sorcery Blade (WiiWare)",
+   "fa": "2026-12-04T22:36:52Z",
+   "g": "Sorcery Blade",
+   "id": "wii-patches/sorcery-blade-patch",
+   "k": "wii-patches/sorcery-blade-patch",
+   "l": "https://github.com/Wii-Patches/Sorcery-Blade-Patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Wii",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation patch for Brave Saga 2 on PlayStation",
+   "fa": "2026-12-04T22:36:52Z",
+   "g": "Brave Saga 2",
+   "id": "retro-trans/brave-saga-2",
+   "k": "retro-trans/brave-saga-2",
+   "l": "https://github.com/retro-trans/Brave-Saga-2",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation patch for Chindōchū!! Pōru no Daibōken (珍道中!!ポールの大冒険) (WiiWare)",
+   "fa": "2026-12-04T22:36:52Z",
+   "g": "Pauls Great Adventure",
+   "id": "wii-patches/pauls-great-adventure-patch",
+   "k": "wii-patches/pauls-great-adventure-patch",
+   "l": "https://github.com/Wii-Patches/Pauls-Great-Adventure-Patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Wii",
    "src": "GitHub"
   },
   {
@@ -18654,27 +18715,15 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Meremanoid English Patch",
-   "fa": "2026-12-03T02:41:50Z",
-   "g": "Meremanoid",
-   "id": "link:https://archive.org/details/meremanoid-english",
-   "l": "https://archive.org/details/meremanoid-english",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "PS1",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "[PC] Mega Man X4 Undub",
-   "fa": "2026-12-03T02:41:50Z",
-   "g": "Mega Man X4",
-   "id": "link:https://archive.org/details/mega-man-x-4_202611",
-   "l": "https://archive.org/details/mega-man-x-4_202611",
+   "d": "Shining Tears Restoration + Undub v1.2",
+   "fa": "2026-12-04T04:34:37Z",
+   "g": "Shining Tears Restoration +",
+   "id": "link:https://archive.org/details/shining-tears-undub-1.2",
+   "l": "https://archive.org/details/shining-tears-undub-1.2",
    "lb": [
     "Undub"
    ],
-   "p": "PS1",
+   "p": "PS2",
    "src": "Internet Archive"
   },
   {
@@ -18687,18 +18736,6 @@
     "Undub"
    ],
    "p": "DS",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Shining Tears Restoration + Undub v1.3",
-   "fa": "2026-12-04T15:05:20Z",
-   "g": "Shining Tears Restoration +",
-   "id": "link:https://archive.org/details/shining-tears-undub-1.3_202611",
-   "l": "https://archive.org/details/shining-tears-undub-1.3_202611",
-   "lb": [
-    "Undub"
-   ],
-   "p": "PS2",
    "src": "Internet Archive"
   },
   {
