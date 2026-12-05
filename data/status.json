@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-05T08:03:35Z",
+ "generated": "2026-12-05T18:11:41Z",
  "repos": {
   "acer-2006/gyakuten-saiban-2-english-gba-": {
    "assetOs": {},
@@ -884,10 +884,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-23T06:11:57Z",
+    "date": "2026-12-05T13:13:43Z",
     "pre": false,
-    "tag": "2026-11-23",
-    "url": "https://github.com/ayla6/megami-ibunroku-persona-translation/releases/tag/2026-11-23"
+    "tag": "2026-12-05",
+    "url": "https://github.com/ayla6/megami-ibunroku-persona-translation/releases/tag/2026-12-05"
    },
    "repo": {
     "archived": false,
@@ -895,8 +895,8 @@
     "desc": "Megami Ibunroku Persona English translation patch that ports the PSP translation to the PS1. Plus some extra mods.",
     "full": "ayla6/megami-ibunroku-persona-translation",
     "lang": "Python",
-    "pushed": "2026-12-05T06:55:55Z",
-    "size": 8294,
+    "pushed": "2026-12-05T13:13:42Z",
+    "size": 8372,
     "stars": 12
    },
    "shots": []
@@ -2082,10 +2082,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-07T00:24:23Z",
+    "date": "2026-12-05T08:19:56Z",
     "pre": false,
-    "tag": "v0.11",
-    "url": "https://github.com/brianblakely/slapstick-english-translation/releases/tag/v0.11"
+    "tag": "v0.12",
+    "url": "https://github.com/brianblakely/slapstick-english-translation/releases/tag/v0.12"
    },
    "repo": {
     "archived": false,
@@ -2093,8 +2093,8 @@
     "desc": "An English translation of the Super Famicom title \"Slapstick\"",
     "full": "brianblakely/slapstick-english-translation",
     "lang": "JavaScript",
-    "pushed": "2026-11-24T17:57:48Z",
-    "size": 37753,
+    "pushed": "2026-12-05T08:19:56Z",
+    "size": 38060,
     "stars": 1
    },
    "shots": []
@@ -5352,7 +5352,7 @@
     "lang": null,
     "pushed": "2026-11-26T20:31:35Z",
     "size": 7,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
@@ -5627,7 +5627,7 @@
     "lang": "Python",
     "pushed": "2026-12-03T23:48:28Z",
     "size": 62,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
@@ -5787,7 +5787,9 @@
    ]
   },
   "gothamor/tokimeki-memorial-english-patch": {
-   "noRelease": true,
+   "assetOs": {
+    "Windows": true
+   },
    "readme": {
     "patch": {
      "ex": {}
@@ -5795,14 +5797,20 @@
     "v": 1
    },
    "readmeLure": [],
+   "release": {
+    "date": "2026-12-05T14:41:16Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/gothamor/tokimeki-memorial-english-patch/releases/tag/v1.0"
+   },
    "repo": {
     "archived": false,
     "created": "2026-10-11T01:30:07Z",
     "desc": "English Patch for the PS1 version of Tokimeki Memorial: Forever With You",
     "full": "gothamor/tokimeki-memorial-english-patch",
     "lang": "Jai",
-    "pushed": "2026-12-05T07:16:49Z",
-    "size": 10645,
+    "pushed": "2026-12-05T14:40:15Z",
+    "size": 12557,
     "stars": 10
    },
    "shots": [
@@ -5919,7 +5927,7 @@
     "lang": "Python",
     "pushed": "2026-12-01T12:29:27Z",
     "size": 1479,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/GuiAugusti/bomberman-land-3-english/HEAD/images/screenshots/fountain.webp",
@@ -6064,7 +6072,7 @@
     "lang": "Python",
     "pushed": "2024-11-16T22:04:42Z",
     "size": 2671,
-    "stars": 19
+    "stars": 18
    },
    "shots": [
     "https://raw.githubusercontent.com/hypermegacrash/MMTextGadget/HEAD/docs/img1.png",
@@ -7661,6 +7669,40 @@
     "https://raw.githubusercontent.com/KenYates88/Wild-Card-English/HEAD/screenshots/shop.png"
    ]
   },
+  "kenzie-1377/dqxi-3ds-english-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-11-29T14:53:44Z",
+    "pre": true,
+    "tag": "1.0-info-font-test1",
+    "url": "https://github.com/Kenzie-1377/dqxi-3ds-english-patch/releases/tag/1.0-info-font-test1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-09-17T01:03:12Z",
+    "desc": "Work in progress",
+    "full": "Kenzie-1377/dqxi-3ds-english-patch",
+    "lang": "Python",
+    "pushed": "2026-11-29T14:53:43Z",
+    "size": 53008,
+    "stars": 39
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/conversation-3d.png",
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/equipment-menu.png",
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/snaerfelt-2d.png",
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/battle-2d.png"
+   ]
+  },
   "kidpeterpan/chiaki-ngx": {
    "assetOs": {},
    "readme": {
@@ -8087,7 +8129,7 @@
     "lang": "Assembly",
     "pushed": "2026-08-26T01:37:35Z",
     "size": 91371,
-    "stars": 226
+    "stars": 227
    },
    "shots": [
     "https://user-images.githubusercontent.com/77897370/117694591-50db8180-b18d-11eb-852d-7aaedf63c962.png",
@@ -8268,7 +8310,7 @@
     "lang": "Assembly",
     "pushed": "2026-10-13T20:12:27Z",
     "size": 15729,
-    "stars": 104
+    "stars": 105
    },
    "shots": [
     "https://github.com/user-attachments/assets/ab140158-20b1-45fc-8f32-b877cb3aafec",
@@ -9184,10 +9226,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-21T05:30:42Z",
+    "date": "2026-12-05T10:01:55Z",
     "pre": false,
-    "tag": "v1.1",
-    "url": "https://github.com/mtlgames/bouken-ou-beet-busters-road-en/releases/tag/v1.1"
+    "tag": "v1.2",
+    "url": "https://github.com/mtlgames/bouken-ou-beet-busters-road-en/releases/tag/v1.2"
    },
    "repo": {
     "archived": false,
@@ -9195,8 +9237,8 @@
     "desc": "English fan translation of Bouken-Ou Beet: Busters Road (GBA)",
     "full": "mtlgames/bouken-ou-beet-busters-road-en",
     "lang": "Python",
-    "pushed": "2026-11-25T00:55:24Z",
-    "size": 4777,
+    "pushed": "2026-12-05T10:03:18Z",
+    "size": 4819,
     "stars": 1
    },
    "shots": []
@@ -10092,7 +10134,7 @@
     "lang": "Python",
     "pushed": "2026-11-17T11:03:31Z",
     "size": 14744,
-    "stars": 4
+    "stars": 5
    },
    "shots": []
   },
@@ -11660,7 +11702,7 @@
     "full": "mlastes1987/brave-saga-psx",
     "lang": null,
     "pushed": "2026-12-05T07:29:23Z",
-    "size": 245,
+    "size": 284,
     "stars": 0
    },
    "shots": [
@@ -12330,6 +12372,40 @@
    },
    "shots": []
   },
+  "nrlemo/dungeon-travelers-2-psp-english-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-05T01:18:50Z",
+    "pre": true,
+    "tag": "v1.0-rc4",
+    "url": "https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc4"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-05T00:21:37Z",
+    "desc": "Dungeon Travelers 2 (PSP, NPJH-50744) English fan patch (xdelta)",
+    "full": "Nrlemo/Dungeon-Travelers-2-PSP-English-Patch",
+    "lang": "Shell",
+    "pushed": "2026-12-05T01:30:04Z",
+    "size": 15160,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/HEAD/screenshots/gallery/00-dedication.png",
+    "https://raw.githubusercontent.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/HEAD/screenshots/gallery/01-title.png",
+    "https://raw.githubusercontent.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/HEAD/screenshots/gallery/NPJH50744_00003.png",
+    "https://raw.githubusercontent.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/HEAD/screenshots/gallery/NPJH50744_00004.png",
+    "https://raw.githubusercontent.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/HEAD/screenshots/gallery/NPJH50744_00005.png",
+    "https://raw.githubusercontent.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/HEAD/screenshots/gallery/NPJH50744_00006.png"
+   ]
+  },
   "nrlemo/shining-wind-en-patch": {
    "assetOs": {},
    "readme": {
@@ -12877,8 +12953,8 @@
     "desc": "Who is translating which WonderSwan game right now: check before you start, claim when you start",
     "full": "PokemonGoDB/wonderswan-claims",
     "lang": "Python",
-    "pushed": "2026-12-04T23:02:50Z",
-    "size": 162,
+    "pushed": "2026-12-05T13:49:10Z",
+    "size": 166,
     "stars": 0
    },
    "shots": []
@@ -13082,10 +13158,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-10-31T15:14:09Z",
+    "date": "2026-12-05T14:16:50Z",
     "pre": false,
-    "tag": "v0.9.0",
-    "url": "https://github.com/Qi-Busiyi-Hanhuazu/GyakutenSaibanDSChsLocalization/releases/tag/v0.9.0"
+    "tag": "v1.0.0",
+    "url": "https://github.com/Qi-Busiyi-Hanhuazu/GyakutenSaibanDSChsLocalization/releases/tag/v1.0.0"
    },
    "repo": {
     "archived": false,
@@ -13093,8 +13169,8 @@
     "desc": "NDS《逆转裁判》三部作品汉化",
     "full": "Qi-Busiyi-Hanhuazu/GyakutenSaibanDSChsLocalization",
     "lang": "Python",
-    "pushed": "2026-10-31T15:10:18Z",
-    "size": 65994,
+    "pushed": "2026-12-05T14:13:08Z",
+    "size": 73101,
     "stars": 1
    },
    "shots": []
@@ -13370,7 +13446,7 @@
     "lang": "Python",
     "pushed": "2026-11-12T22:05:18Z",
     "size": 3965,
-    "stars": 19
+    "stars": 20
    },
    "shots": [
     "https://raw.githubusercontent.com/Redeted/megami-ibunroku-persona-ps1-translation/HEAD/screenshots/1.png",
@@ -15893,6 +15969,42 @@
     "https://raw.githubusercontent.com/suddenlythis/sentimental-graffiti-psx-english/HEAD/screenshots/07-city-map.png"
    ]
   },
+  "suddenlythis/sentimental-journey-psx-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-04T23:31:44Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/suddenlythis/sentimental-journey-psx-english/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-04T22:28:57Z",
+    "desc": "Sentimental Journey (PS1) English translation",
+    "full": "suddenlythis/sentimental-journey-psx-english",
+    "lang": null,
+    "pushed": "2026-12-04T23:33:14Z",
+    "size": 8403,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/suddenlythis/sentimental-journey-psx-english/HEAD/screenshots/02-players.png",
+    "https://raw.githubusercontent.com/suddenlythis/sentimental-journey-psx-english/HEAD/screenshots/03-name-entry.png",
+    "https://raw.githubusercontent.com/suddenlythis/sentimental-journey-psx-english/HEAD/screenshots/04-turn-order.png",
+    "https://raw.githubusercontent.com/suddenlythis/sentimental-journey-psx-english/HEAD/screenshots/05-cards.png",
+    "https://raw.githubusercontent.com/suddenlythis/sentimental-journey-psx-english/HEAD/screenshots/06-board.png",
+    "https://raw.githubusercontent.com/suddenlythis/sentimental-journey-psx-english/HEAD/screenshots/07-heroine-start.png"
+   ]
+  },
   "suddenlythis/white-diamond-psx-english": {
    "assetOs": {},
    "readme": {
@@ -15981,7 +16093,7 @@
     "lang": "C",
     "pushed": "2025-10-08T01:51:02Z",
     "size": 91902,
-    "stars": 25
+    "stars": 26
    },
    "shots": [
     "https://raw.githubusercontent.com/SymphoniaLauren/Tales-of-Rebirth/main/assets_archives/readme/tor_base.png",
@@ -16429,7 +16541,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T02:23:55Z",
     "size": 5107,
-    "stars": 298
+    "stars": 299
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
@@ -16998,7 +17110,7 @@
     "lang": "Python",
     "pushed": "2026-12-05T05:01:56Z",
     "size": 37,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
