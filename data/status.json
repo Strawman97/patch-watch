@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-04T22:36:52Z",
+ "generated": "2026-12-05T08:03:35Z",
  "repos": {
   "acer-2006/gyakuten-saiban-2-english-gba-": {
    "assetOs": {},
@@ -470,7 +470,7 @@
     "lang": "Python",
     "pushed": "2026-11-05T06:07:15Z",
     "size": 1057,
-    "stars": 10
+    "stars": 11
    },
    "shots": []
   },
@@ -895,9 +895,9 @@
     "desc": "Megami Ibunroku Persona English translation patch that ports the PSP translation to the PS1. Plus some extra mods.",
     "full": "ayla6/megami-ibunroku-persona-translation",
     "lang": "Python",
-    "pushed": "2026-11-25T06:52:35Z",
-    "size": 7441,
-    "stars": 11
+    "pushed": "2026-12-05T06:55:55Z",
+    "size": 8294,
+    "stars": 12
    },
    "shots": []
   },
@@ -4410,7 +4410,7 @@
     "lang": "C++",
     "pushed": "2026-08-23T21:31:44Z",
     "size": 17680,
-    "stars": 249
+    "stars": 250
    },
    "shots": [
     "https://raw.githubusercontent.com/eadmaster/pcrown/refs/heads/master/shots/demo1.png",
@@ -5294,6 +5294,7 @@
     "patch": {
      "ex": {
       "gfx": true,
+      "restore": true,
       "subs": true
      },
      "undub": true
@@ -5302,10 +5303,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-20T15:37:39Z",
+    "date": "2026-12-05T01:25:15Z",
     "pre": false,
-    "tag": "v1.1",
-    "url": "https://github.com/fluttergust/valkyrie-undub/releases/tag/v1.1"
+    "tag": "v1.2",
+    "url": "https://github.com/fluttergust/valkyrie-undub/releases/tag/v1.2"
    },
    "repo": {
     "archived": false,
@@ -5313,17 +5314,17 @@
     "desc": "Valkyrie Profile (PS1, USA) undub and single-disc xdelta3 patches",
     "full": "fluttergust/valkyrie-undub",
     "lang": "Python",
-    "pushed": "2026-11-20T15:37:35Z",
-    "size": 1668,
+    "pushed": "2026-12-05T01:25:15Z",
+    "size": 7190,
     "stars": 7
    },
    "shots": [
     "https://raw.githubusercontent.com/fluttergust/valkyrie-undub/HEAD/docs/images/vision_before.png",
     "https://raw.githubusercontent.com/fluttergust/valkyrie-undub/HEAD/docs/images/vision_after.png",
+    "https://raw.githubusercontent.com/fluttergust/valkyrie-undub/HEAD/docs/images/bsub_us.png",
+    "https://raw.githubusercontent.com/fluttergust/valkyrie-undub/HEAD/docs/images/bsub_undub.png",
     "https://raw.githubusercontent.com/fluttergust/valkyrie-undub/HEAD/docs/images/fmv_before.png",
-    "https://raw.githubusercontent.com/fluttergust/valkyrie-undub/HEAD/docs/images/fmv_after.png",
-    "https://raw.githubusercontent.com/fluttergust/valkyrie-undub/HEAD/docs/images/portrait_before.png",
-    "https://raw.githubusercontent.com/fluttergust/valkyrie-undub/HEAD/docs/images/portrait_after.png"
+    "https://raw.githubusercontent.com/fluttergust/valkyrie-undub/HEAD/docs/images/fmv_after.png"
    ]
   },
   "fuchikomared/samurai-spirits-rpg_samurai-sodown-rpg-english-translate": {
@@ -5504,10 +5505,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-01T01:33:47Z",
+    "date": "2026-12-05T01:14:06Z",
     "pre": false,
-    "tag": "v1.1.2",
-    "url": "https://github.com/Ganyu2404/Kiri-3ds-Universal-Translator/releases/tag/v1.1.2"
+    "tag": "v1.1.3",
+    "url": "https://github.com/Ganyu2404/Kiri-3ds-Universal-Translator/releases/tag/v1.1.3"
    },
    "repo": {
     "archived": false,
@@ -5515,8 +5516,8 @@
     "desc": "Kiri 3ds Universal Translator Ver 1.0.0 - traduce juegos de 3DS a cualquier idioma / translate 3DS games into any language",
     "full": "Ganyu2404/Kiri-3ds-Universal-Translator",
     "lang": null,
-    "pushed": "2026-12-01T01:46:41Z",
-    "size": 129862,
+    "pushed": "2026-12-05T01:13:59Z",
+    "size": 132889,
     "stars": 4
    },
    "shots": []
@@ -5648,8 +5649,8 @@
     "full": "GingerWolfOnGit/Dobutsu-no-Mori-English-Translation-Patch",
     "lang": null,
     "pushed": "2026-12-04T22:09:50Z",
-    "size": 1428,
-    "stars": 0
+    "size": 2846,
+    "stars": 1
    },
    "shots": []
   },
@@ -5800,7 +5801,7 @@
     "desc": "English Patch for the PS1 version of Tokimeki Memorial: Forever With You",
     "full": "gothamor/tokimeki-memorial-english-patch",
     "lang": "Jai",
-    "pushed": "2026-12-04T11:37:32Z",
+    "pushed": "2026-12-05T07:16:49Z",
     "size": 10645,
     "stars": 10
    },
@@ -6152,7 +6153,7 @@
     "lang": "C",
     "pushed": "2026-12-04T18:38:13Z",
     "size": 135786,
-    "stars": 53
+    "stars": 54
    },
    "shots": [
     "https://raw.githubusercontent.com/ILFforever/YW4Recomp/HEAD/docs/screenshots/05-title-screen-en.jpg",
@@ -7660,40 +7661,6 @@
     "https://raw.githubusercontent.com/KenYates88/Wild-Card-English/HEAD/screenshots/shop.png"
    ]
   },
-  "kenzie-1377/dqxi-3ds-english-patch": {
-   "assetOs": {},
-   "readme": {
-    "patch": {
-     "ex": {
-      "subs": true
-     }
-    },
-    "v": 1
-   },
-   "readmeLure": [],
-   "release": {
-    "date": "2026-11-29T14:53:44Z",
-    "pre": true,
-    "tag": "1.0-info-font-test1",
-    "url": "https://github.com/Kenzie-1377/dqxi-3ds-english-patch/releases/tag/1.0-info-font-test1"
-   },
-   "repo": {
-    "archived": false,
-    "created": "2026-09-17T01:03:12Z",
-    "desc": "Work in progress",
-    "full": "Kenzie-1377/dqxi-3ds-english-patch",
-    "lang": "Python",
-    "pushed": "2026-11-29T14:53:43Z",
-    "size": 53008,
-    "stars": 39
-   },
-   "shots": [
-    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/conversation-3d.png",
-    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/equipment-menu.png",
-    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/snaerfelt-2d.png",
-    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/battle-2d.png"
-   ]
-  },
   "kidpeterpan/chiaki-ngx": {
    "assetOs": {},
    "readme": {
@@ -8301,7 +8268,7 @@
     "lang": "Assembly",
     "pushed": "2026-10-13T20:12:27Z",
     "size": 15729,
-    "stars": 105
+    "stars": 104
    },
    "shots": [
     "https://github.com/user-attachments/assets/ab140158-20b1-45fc-8f32-b877cb3aafec",
@@ -10483,10 +10450,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-03T06:32:51Z",
+    "date": "2026-12-05T04:56:38Z",
     "pre": false,
-    "tag": "v1.3",
-    "url": "https://github.com/mtlgames/kuro-no-ken-blade-of-the-darkness-en/releases/tag/v1.3"
+    "tag": "v1.5",
+    "url": "https://github.com/mtlgames/kuro-no-ken-blade-of-the-darkness-en/releases/tag/v1.5"
    },
    "repo": {
     "archived": false,
@@ -10494,8 +10461,8 @@
     "desc": "English fan translation of Kuro no Ken: Blade of the Darkness (PSX)",
     "full": "mtlgames/kuro-no-ken-blade-of-the-darkness-en",
     "lang": "Python",
-    "pushed": "2026-12-03T06:33:40Z",
-    "size": 2357,
+    "pushed": "2026-12-05T04:56:21Z",
+    "size": 2446,
     "stars": 4
    },
    "shots": []
@@ -11692,7 +11659,7 @@
     "desc": "English translation for Shin Sedai Robot Senki - Brave Saga and Brave Saga II for PSX",
     "full": "mlastes1987/brave-saga-psx",
     "lang": null,
-    "pushed": "2026-12-04T03:29:30Z",
+    "pushed": "2026-12-05T07:29:23Z",
     "size": 245,
     "stars": 0
    },
@@ -11718,10 +11685,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-24T03:11:36Z",
+    "date": "2026-12-05T06:43:27Z",
     "pre": false,
-    "tag": "v0.9",
-    "url": "https://github.com/mlastes1987/odysselya-eng/releases/tag/v0.9"
+    "tag": "v0.91",
+    "url": "https://github.com/mlastes1987/odysselya-eng/releases/tag/v0.91"
    },
    "repo": {
     "archived": false,
@@ -11729,11 +11696,37 @@
     "desc": "English translation for Shinseiki Odysselya and Shinseiki Odysselya II for SNES, only the patch, no game files or tools.",
     "full": "mlastes1987/odysselya-eng",
     "lang": null,
-    "pushed": "2026-12-03T03:08:57Z",
-    "size": 621,
+    "pushed": "2026-12-05T06:52:30Z",
+    "size": 622,
     "stars": 1
    },
    "shots": []
+  },
+  "mlastes1987/ridegear-guybrave-psx": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-05T00:42:31Z",
+    "desc": "English fan translation progress and screenshots for Ridegear Guybrave and Ridegear Guybrave II on PlayStation.",
+    "full": "mlastes1987/ridegear-guybrave-psx",
+    "lang": null,
+    "pushed": "2026-12-05T05:41:10Z",
+    "size": 341,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/mlastes1987/ridegear-guybrave-psx/HEAD/screenshots/lil-manster-training.png",
+    "https://raw.githubusercontent.com/mlastes1987/ridegear-guybrave-psx/HEAD/screenshots/lil-manster-colosseum.png",
+    "https://raw.githubusercontent.com/mlastes1987/ridegear-guybrave-psx/HEAD/screenshots/original-title.png",
+    "https://raw.githubusercontent.com/mlastes1987/ridegear-guybrave-psx/HEAD/screenshots/original-opening.png"
+   ]
   },
   "moiseseliaquim/bakuten_shoot_beyblade_gekitou_saikyou_blader_english": {
    "assetOs": {},
@@ -12884,8 +12877,8 @@
     "desc": "Who is translating which WonderSwan game right now: check before you start, claim when you start",
     "full": "PokemonGoDB/wonderswan-claims",
     "lang": "Python",
-    "pushed": "2026-12-04T22:10:23Z",
-    "size": 153,
+    "pushed": "2026-12-04T23:02:50Z",
+    "size": 162,
     "stars": 0
    },
    "shots": []
@@ -13560,6 +13553,37 @@
     "stars": 1
    },
    "shots": []
+  },
+  "retro-trans/brave-saga-2": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-04T20:13:20Z",
+    "pre": false,
+    "tag": "v0.8.0",
+    "url": "https://github.com/retro-trans/Brave-Saga-2/releases/tag/v0.8.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-04T20:07:09Z",
+    "desc": "English translation patch for Brave Saga 2 on PlayStation",
+    "full": "retro-trans/Brave-Saga-2",
+    "lang": "Python",
+    "pushed": "2026-12-04T20:20:45Z",
+    "size": 1711,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/retro-trans/Brave-Saga-2/HEAD/work/ui/social-preview/brave-saga-2-github-social-preview.png"
+   ]
   },
   "retro-trans/gakkou-de-atta-kowai-hanashi-s": {
    "assetOs": {},
@@ -15115,7 +15139,7 @@
     "lang": null,
     "pushed": "2026-09-27T07:35:11Z",
     "size": 1688,
-    "stars": 6
+    "stars": 7
    },
    "shots": [
     "https://raw.githubusercontent.com/SmokeJ-Git/letsgo-eternal-wings-english/HEAD/screenshots/screenshot-1-dialogue.png",
@@ -15636,7 +15660,7 @@
     "lang": null,
     "pushed": "2026-11-24T19:27:12Z",
     "size": 228,
-    "stars": 8
+    "stars": 7
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/linda3pce-english/HEAD/screenshots/01-title.png",
@@ -15785,7 +15809,7 @@
     "lang": null,
     "pushed": "2026-11-30T13:07:27Z",
     "size": 13540,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/purumui-purumui-psx-english/HEAD/screenshots/02-title-menu.png",
@@ -16117,8 +16141,8 @@
     "desc": "AI-assisted English translation patch for Super Heroine Chronicle (PS3 & PS Vita).",
     "full": "Theoldnile/niles-super-heroine-chronicle-en-patch",
     "lang": null,
-    "pushed": "2026-12-04T01:25:40Z",
-    "size": 19,
+    "pushed": "2026-12-04T23:03:51Z",
+    "size": 21,
     "stars": 3
    },
    "shots": []
@@ -16171,7 +16195,7 @@
     "lang": "Python",
     "pushed": "2026-11-27T01:37:06Z",
     "size": 84,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
@@ -16405,7 +16429,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T02:23:55Z",
     "size": 5107,
-    "stars": 299
+    "stars": 298
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
@@ -16498,7 +16522,7 @@
     "lang": "Rust",
     "pushed": "2026-12-04T17:44:06Z",
     "size": 19811,
-    "stars": 3
+    "stars": 4
    },
    "shots": [
     "https://raw.githubusercontent.com/vVKamiVv/Open-Catbox-Project/HEAD/site/name.png",
@@ -16655,8 +16679,8 @@
     "desc": "English translation and editing project for Hundred Swords on Sega Dreamcast.",
     "full": "wakabayashy/Hundred-Swords-Dreamcast-English",
     "lang": null,
-    "pushed": "2026-11-22T23:35:18Z",
-    "size": 2,
+    "pushed": "2026-12-04T23:19:49Z",
+    "size": 3,
     "stars": 0
    },
    "shots": []
@@ -16823,8 +16847,8 @@
     "desc": "English translation of Sakura Wars V Episode 0 on PS2. Translation complete, private Beta testing.",
     "full": "wakabayashy/Sakura-Wars-V-Episode-0-PS2-English",
     "lang": null,
-    "pushed": "2026-11-28T16:49:40Z",
-    "size": 2,
+    "pushed": "2026-12-04T23:19:46Z",
+    "size": 4,
     "stars": 0
    },
    "shots": []
@@ -16911,10 +16935,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-04T21:49:30Z",
+    "date": "2026-12-05T00:31:33Z",
     "pre": false,
-    "tag": "v1.0.3",
-    "url": "https://github.com/Wii-Patches/And-Kensaku-Patch/releases/tag/v1.0.3"
+    "tag": "v1.0.5",
+    "url": "https://github.com/Wii-Patches/And-Kensaku-Patch/releases/tag/v1.0.5"
    },
    "repo": {
     "archived": false,
@@ -16922,8 +16946,8 @@
     "desc": "WIP: English translation patch for And-Kensaku (Wii)",
     "full": "Wii-Patches/And-Kensaku-Patch",
     "lang": "Python",
-    "pushed": "2026-12-04T21:48:05Z",
-    "size": 1761,
+    "pushed": "2026-12-05T05:01:52Z",
+    "size": 1798,
     "stars": 1
    },
    "shots": []
@@ -16945,6 +16969,65 @@
     "lang": "Python",
     "pushed": "2026-12-02T21:33:57Z",
     "size": 4282,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "wii-patches/pauls-great-adventure-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-04T17:29:07Z",
+    "pre": false,
+    "tag": "v1.0.1",
+    "url": "https://github.com/Wii-Patches/Pauls-Great-Adventure-Patch/releases/tag/v1.0.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-04T16:19:22Z",
+    "desc": "English translation patch for Chindōchū!! Pōru no Daibōken (珍道中!!ポールの大冒険) (WiiWare)",
+    "full": "Wii-Patches/Pauls-Great-Adventure-Patch",
+    "lang": "Python",
+    "pushed": "2026-12-05T05:01:56Z",
+    "size": 37,
+    "stars": 1
+   },
+   "shots": []
+  },
+  "wii-patches/sorcery-blade-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-04T21:47:49Z",
+    "pre": false,
+    "tag": "v0.1",
+    "url": "https://github.com/Wii-Patches/Sorcery-Blade-Patch/releases/tag/v0.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-04T21:47:31Z",
+    "desc": "English translation patch for Sorcery Blade (WiiWare)",
+    "full": "Wii-Patches/Sorcery-Blade-Patch",
+    "lang": "Python",
+    "pushed": "2026-12-05T05:01:55Z",
+    "size": 71,
     "stars": 0
    },
    "shots": []

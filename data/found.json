@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2026-12-04T22:36:52Z",
+ "generated": "2026-12-05T08:03:35Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9645,28 +9645,6 @@
    "src": "Romhack Plaza"
   },
   {
-   "fa": "2026-12-04T04:34:37Z",
-   "g": "SEGA",
-   "id": "link:https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis",
-   "l": "https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Mega Drive",
-   "src": "Romhack Plaza"
-  },
-  {
-   "fa": "2026-12-04T22:36:52Z",
-   "g": "SEGA",
-   "id": "link:https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
-   "l": "https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Saturn",
-   "src": "Romhack Plaza"
-  },
-  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Puyo Puyo BOX",
    "grp": "brandnewscooby",
@@ -16950,6 +16928,19 @@
    "src": "GitHub"
   },
   {
+   "d": "Work in progress",
+   "fa": "2026-12-04T15:05:20Z",
+   "g": "Dqxi",
+   "id": "kenzie-1377/dqxi-3ds-english-patch",
+   "k": "kenzie-1377/dqxi-3ds-english-patch",
+   "l": "https://github.com/Kenzie-1377/dqxi-3ds-english-patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "3DS",
+   "src": "GitHub"
+  },
+  {
    "d": "English translation for Ridegear Guybrave and Ridegear Guybrave II for PSX",
    "fa": "2026-12-04T22:36:52Z",
    "g": "Ridegear Guybrave and Ridegear Guybrave II",
@@ -16999,6 +16990,32 @@
     "Human translation"
    ],
    "p": "Wii",
+   "src": "GitHub"
+  },
+  {
+   "d": "Dungeon Travelers 2 (PSP, NPJH-50744) English fan patch (xdelta)",
+   "fa": "2026-12-05T08:03:35Z",
+   "g": "Dungeon Travelers 2",
+   "id": "nrlemo/dungeon-travelers-2-psp-english-patch",
+   "k": "nrlemo/dungeon-travelers-2-psp-english-patch",
+   "l": "https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "Sentimental Journey (PS1) English translation",
+   "fa": "2026-12-05T08:03:35Z",
+   "g": "Sentimental Journey",
+   "id": "suddenlythis/sentimental-journey-psx-english",
+   "k": "suddenlythis/sentimental-journey-psx-english",
+   "l": "https://github.com/suddenlythis/sentimental-journey-psx-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
    "src": "GitHub"
   },
   {
@@ -18715,18 +18732,6 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Shining Tears Restoration + Undub v1.2",
-   "fa": "2026-12-04T04:34:37Z",
-   "g": "Shining Tears Restoration +",
-   "id": "link:https://archive.org/details/shining-tears-undub-1.2",
-   "l": "https://archive.org/details/shining-tears-undub-1.2",
-   "lb": [
-    "Undub"
-   ],
-   "p": "PS2",
-   "src": "Internet Archive"
-  },
-  {
    "d": "VP:COTP Story Undub/Restoration + English Battle Voices",
    "fa": "2026-12-04T15:05:20Z",
    "g": "VP:COTP Story",
@@ -18736,6 +18741,42 @@
     "Undub"
    ],
    "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Shining Tears Restoration + Undub v1.3",
+   "fa": "2026-12-04T15:05:20Z",
+   "g": "Shining Tears Restoration +",
+   "id": "link:https://archive.org/details/shining-tears-undub-1.3_202611",
+   "l": "https://archive.org/details/shining-tears-undub-1.3_202611",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PS2",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Meremanoid English Patch",
+   "fa": "2026-12-04T22:36:52Z",
+   "g": "Meremanoid",
+   "id": "link:https://archive.org/details/meremanoid-english",
+   "l": "https://archive.org/details/meremanoid-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "[PC] Mega Man X4 Undub",
+   "fa": "2026-12-04T22:36:52Z",
+   "g": "Mega Man X4",
+   "id": "link:https://archive.org/details/mega-man-x-4_202611",
+   "l": "https://archive.org/details/mega-man-x-4_202611",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PS1",
    "src": "Internet Archive"
   },
   {
