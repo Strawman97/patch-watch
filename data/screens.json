@@ -2427,6 +2427,11 @@
    ],
    "tv": 3
   },
+  "book of names and attributes kitab al asma wa l sifat al bayhaqi|20": {
+   "checked": "2026-12-06T18:00:08Z",
+   "shots": [],
+   "tv": 3
+  },
   "bouken ou beet busters road|24": {
    "checked": "2026-11-15T06:49:55Z",
    "id": 49524,
@@ -3972,6 +3977,20 @@
    "match": 1.0,
    "name": "Culdcept DS",
    "shots": [],
+   "tv": 3
+  },
+  "culdcept|7": {
+   "anyPlat": true,
+   "checked": "2026-12-06T18:00:08Z",
+   "cover": "co8byu",
+   "id": 78415,
+   "match": 1.0,
+   "name": "Culdcept",
+   "shots": [
+    "scsp0o",
+    "scsp0p",
+    "scsp0n"
+   ],
    "tv": 3
   },
   "custom robo|4": {
@@ -10538,6 +10557,11 @@
   },
   "hokuto5|19": {
    "checked": "2026-11-30T13:59:55Z",
+   "shots": [],
+   "tv": 3
+  },
+  "hokuto|7": {
+   "checked": "2026-12-06T18:00:08Z",
    "shots": [],
    "tv": 3
   },
@@ -26829,11 +26853,12 @@
    "tv": 3
   }
  },
- "generated": "2026-12-06T07:50:42Z",
+ "generated": "2026-12-06T18:00:08Z",
  "map": {
   "acer-2006/gyakuten-saiban-2-english-gba-": "gyakuten saiban 2|24",
   "acer-2006/gyakuten-saiban_1_gba-english-translation": "gyakuten saiban|24",
   "acr-gd/tengai-makyou-2-english": "tengai makyou ii manji maru|20",
+  "aferr/culdcept-english": "culdcept|7",
   "aggc01/phantasy-star-nova-recomp": "phantasy star nova recomp|46",
   "agtteam/fmakamitranslation": "fullmetal alchemist 3 kami wo tsugu shoujo|8",
   "agtteam/geasstranslation": "code geass hangyaku no lelouch|20",
@@ -27213,6 +27238,7 @@
   "link:https://archive.org/details/aerowings_2_undub_patch": "aerowings 2 air strike|23",
   "link:https://archive.org/details/aerowings_undub_patch": "aerowings|23",
   "link:https://archive.org/details/airforce_delta_strike_undub_patch": "airforce delta strike|8",
+  "link:https://archive.org/details/al-asma-wa-l-sifat-bayhaqi-english": "book of names and attributes kitab al asma wa l sifat al bayhaqi|20",
   "link:https://archive.org/details/ape_escape_3_undub_patch": "ape escape 3|8",
   "link:https://archive.org/details/ape_escape_portable_undub_patch": "ape escape on the loose|38",
   "link:https://archive.org/details/arc_rise_fantasia_undub_patch": "arc rise fantasia|5",
@@ -27346,12 +27372,12 @@
   "link:https://archive.org/details/maken_x_undub_patch": "maken x|23",
   "link:https://archive.org/details/maximo_undub_patch": "maximo ghosts to glory|8",
   "link:https://archive.org/details/medarot-ds-kabuto-ver.-english-patch": "medarot ds kabuto ver|37",
-  "link:https://archive.org/details/mega-man-x-4_202611": "mega man x4|7",
   "link:https://archive.org/details/mega_man_mhx_undub_patch": "mega man maverick hunter x|38",
   "link:https://archive.org/details/mega_man_pu_undub_patch": "mega man powered up|38",
   "link:https://archive.org/details/mega_man_x7_ps2_undub_patch": "mega man x7|8",
   "link:https://archive.org/details/mega_man_x_cm_ps2_undub_patch": "mega man x command mission|8",
   "link:https://archive.org/details/megami-tensei-2-materials": "digital devil story megami tensei ii|18",
+  "link:https://archive.org/details/meremanoid-english": "meremanoid|7",
   "link:https://archive.org/details/metal-max-2-eng-1.0": "metal max 2|19",
   "link:https://archive.org/details/mgf-english-patch-v-1.00": "mgf|46",
   "link:https://archive.org/details/miho-nakayamas-tokimeki-high-school-manual": "nakayama miho no tokimeki high school|51",
@@ -27398,7 +27424,7 @@
   "link:https://archive.org/details/shadow_tower_undub_patch": "shadow tower|7",
   "link:https://archive.org/details/shining-tears-undub": "shining tears|8",
   "link:https://archive.org/details/shining-tears-undub-1.1": "shining tears restoration|8",
-  "link:https://archive.org/details/shining-tears-undub-1.2": "shining tears restoration|8",
+  "link:https://archive.org/details/shining-tears-undub-1.3_202611": "shining tears restoration|8",
   "link:https://archive.org/details/shining_force_exa_undub_patch": "shining force exa|8",
   "link:https://archive.org/details/shining_force_neo_undub_patch": "shining force neo|8",
   "link:https://archive.org/details/shinobido_2_roz_undub_patch": "shinobido 2 revenge of zen|46",
@@ -27445,6 +27471,8 @@
   "link:https://archive.org/details/virtua_quest_ps2_undub_patch": "virtua quest|8",
   "link:https://archive.org/details/vpcot-p-usa-story-undub-english-battles": "vp cotp story|20",
   "link:https://archive.org/details/vpcot-p-usa-undub": "vp cotp voice restoration|20",
+  "link:https://archive.org/details/vpcot-p-usa-undub-v-1.1": "vp cotp voice restoration|20",
+  "link:https://archive.org/details/vpcot-p-usa-undub-v-1.2": "vp cotp voice restoration|20",
   "link:https://archive.org/details/warriors_orochi_2_ps2_undub_patch": "warriors orochi 2|8",
   "link:https://archive.org/details/warriors_orochi_ps2_undub_patch": "warriors orochi|8",
   "link:https://archive.org/details/way_of_the_samurai_2_undub_patch": "way of the samurai 2|8",
@@ -27632,7 +27660,6 @@
   "link:https://romhackplaza.org/translations/pocket-muumuu-english-translation-playstation": "pocket muumuu|7",
   "link:https://romhackplaza.org/translations/popolocrois-monogatari-ii-english-translation-playstation": "popolocrois monogatari ii|7",
   "link:https://romhackplaza.org/translations/prisoner-english-translation-playstation": "prisoner|7",
-  "link:https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis": "sega|29",
   "link:https://romhackplaza.org/translations/quackshot-starring-donald-duck-force-english-text-english-translation-sega-genesis": "sega|29",
   "link:https://romhackplaza.org/translations/robbit-mon-dieu-english-translation-playstation": "playstation|7",
   "link:https://romhackplaza.org/translations/shadowrun-english-translation-sega-cd": "sega cd|78",
@@ -27647,7 +27674,6 @@
   "link:https://romhackplaza.org/translations/super-fire-pro-wrestling-special-story-mode-translation-english-translation-snes": "super fire pro wrestling special|19",
   "link:https://romhackplaza.org/translations/super-uno-english-translation-snes": "super uno|19",
   "link:https://romhackplaza.org/translations/the-adventure-of-little-ralph-english-translation-english-translation-playstation": "chippoke ralph no daibouken the adventure of little ralph|7",
-  "link:https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn": "sega|32",
   "link:https://romhackplaza.org/translations/tiny-bullets-english-translation-playstation": "tiny bullets|7",
   "link:https://romhackplaza.org/translations/welcome-house-2-keaton-and-his-uncle-english-translation-playstation": "welcome house 2 keaton and his uncle|7",
   "link:https://romhackplaza.org/translations/wizardry-7-english-japanese-translation-playstation": "wizardry vii guardia no houju|7",
@@ -29105,6 +29131,7 @@
   "second-save/tengai-makyou-collection-psp": "pc engine best collection tengai makyou collection|38",
   "second-save/tengai-makyou-kabuki-den-pce-cd": "tengai makyou kabuki den pce cd|150",
   "second-save/tengai-makyou-ziria-psp": "tengai makyou ziria|38",
+  "segatakenshiro/hokuto-ps1-eng": "hokuto|7",
   "segatakenshiro/hokuto4-eng": "hokuto4|18",
   "segatakenshiro/hokuto5-eng": "hokuto5|19",
   "segatakenshiro/segata-eng": "segata sanshiro shinken yugi|32",

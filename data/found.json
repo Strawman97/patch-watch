@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2026-12-06T07:50:42Z",
+ "generated": "2026-12-06T18:00:08Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9645,28 +9645,6 @@
    "src": "Romhack Plaza"
   },
   {
-   "fa": "2026-12-06T00:16:53Z",
-   "g": "SEGA",
-   "id": "link:https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
-   "l": "https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Saturn",
-   "src": "Romhack Plaza"
-  },
-  {
-   "fa": "2026-12-06T07:50:42Z",
-   "g": "SEGA",
-   "id": "link:https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis",
-   "l": "https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Mega Drive",
-   "src": "Romhack Plaza"
-  },
-  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Puyo Puyo BOX",
    "grp": "brandnewscooby",
@@ -17080,6 +17058,32 @@
    "src": "GitHub"
   },
   {
+   "d": " Fan English translation builder for Culdcept (Sega Saturn) and Culdcept Expansion (PlayStation). Builds a patched disc image from your own game disc and your Culdcept The First (PC) install. Contains no game data.",
+   "fa": "2026-12-06T18:00:08Z",
+   "g": "Culdcept",
+   "id": "aferr/culdcept-english",
+   "k": "aferr/culdcept-english",
+   "l": "https://github.com/aferr/culdcept-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "Hokuto no Ken (PlayStation, 1996) — English translation patch with subtitles",
+   "fa": "2026-12-06T18:00:08Z",
+   "g": "Hokuto",
+   "id": "segatakenshiro/hokuto-ps1-eng",
+   "k": "segatakenshiro/hokuto-ps1-eng",
+   "l": "https://github.com/SegataKenshiro/hokuto-ps1-eng",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Rockman ZX (Mega Man ZX) DS",
    "grp": "geo-kun",
@@ -18805,27 +18809,63 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Shining Tears Restoration + Undub v1.2",
-   "fa": "2026-12-06T07:50:42Z",
+   "d": "VP CotP Voice Restoration + Undub Patch v1.2",
+   "fa": "2026-12-06T00:16:53Z",
+   "g": "VP CotP Voice Restoration +",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.2",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.2",
+   "lb": [
+    "Undub"
+   ],
+   "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "VP CotP Voice Restoration + Undub Patch v1.1",
+   "fa": "2026-12-06T00:16:53Z",
+   "g": "VP CotP Voice Restoration +",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.1",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.1",
+   "lb": [
+    "Undub"
+   ],
+   "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Meremanoid English Patch",
+   "fa": "2026-12-06T00:16:53Z",
+   "g": "Meremanoid",
+   "id": "link:https://archive.org/details/meremanoid-english",
+   "l": "https://archive.org/details/meremanoid-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "The Book of Names and Attributes (Kitāb al-Asmāʾ wa-l-Ṣifāt) - Al-Bayhaqī (English Translation)",
+   "fa": "2026-12-06T18:00:08Z",
+   "g": "The Book of Names and Attributes (Kitāb al-Asmāʾ wa-l-Ṣifāt) - Al-Bayhaqī",
+   "id": "link:https://archive.org/details/al-asma-wa-l-sifat-bayhaqi-english",
+   "l": "https://archive.org/details/al-asma-wa-l-sifat-bayhaqi-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Shining Tears Restoration + Undub v1.3",
+   "fa": "2026-12-06T18:00:08Z",
    "g": "Shining Tears Restoration +",
-   "id": "link:https://archive.org/details/shining-tears-undub-1.2",
-   "l": "https://archive.org/details/shining-tears-undub-1.2",
+   "id": "link:https://archive.org/details/shining-tears-undub-1.3_202611",
+   "l": "https://archive.org/details/shining-tears-undub-1.3_202611",
    "lb": [
     "Undub"
    ],
    "p": "PS2",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "[PC] Mega Man X4 Undub",
-   "fa": "2026-12-06T07:50:42Z",
-   "g": "Mega Man X4",
-   "id": "link:https://archive.org/details/mega-man-x-4_202611",
-   "l": "https://archive.org/details/mega-man-x-4_202611",
-   "lb": [
-    "Undub"
-   ],
-   "p": "PS1",
    "src": "Internet Archive"
   },
   {
