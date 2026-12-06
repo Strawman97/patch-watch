@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-05T18:11:41Z",
+ "generated": "2026-12-06T00:16:53Z",
  "repos": {
   "acer-2006/gyakuten-saiban-2-english-gba-": {
    "assetOs": {},
@@ -123,7 +123,7 @@
     "lang": "C",
     "pushed": "2026-12-04T05:11:19Z",
     "size": 14323,
-    "stars": 28
+    "stars": 29
    },
    "shots": []
   },
@@ -4122,6 +4122,43 @@
    },
    "shots": []
   },
+  "diazifara/unchained-blades-exxiv-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-05T12:55:54Z",
+    "pre": false,
+    "tag": "v1.0.0",
+    "url": "https://github.com/diazifara/unchained-blades-exxiv-en/releases/tag/v1.0.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-05T10:34:54Z",
+    "desc": "Full English patch (v1.0.0) for Unchained Blades Exxiv (PSP) — 100% story, Link Talk, items/skills, menus & tutorials, with 138 localized textures and symbol Anima orbs.",
+    "full": "diazifara/unchained-blades-exxiv-en",
+    "lang": "Python",
+    "pushed": "2026-12-05T13:18:52Z",
+    "size": 829,
+    "stars": 1
+   },
+   "shots": [
+    "https://github.com/user-attachments/assets/7adae883-da58-4766-988a-f79d7f2f060f",
+    "https://github.com/user-attachments/assets/7aeb3e35-12db-4e8c-a2bf-a8cb2ad578ed",
+    "https://github.com/user-attachments/assets/fac0ffed-38f2-4c4e-8820-190a247a9819",
+    "https://github.com/user-attachments/assets/0c5ec77d-b77f-42fa-8d5f-075eaf75135b",
+    "https://github.com/user-attachments/assets/4074227d-e3a8-419c-b16e-d94ec405f3fb",
+    "https://github.com/user-attachments/assets/17a37f78-51f9-4fa6-9a56-13b6d8443244"
+   ]
+  },
   "dickdebonair/brightis-fan-translation": {
    "assetOs": {},
    "readme": {
@@ -4718,7 +4755,7 @@
     "lang": null,
     "pushed": "2026-10-27T03:49:26Z",
     "size": 148,
-    "stars": 33
+    "stars": 34
    },
    "shots": [
     "https://github.com/user-attachments/assets/06ba3a7e-c970-4f23-a39a-09dd583ceb5b",
@@ -5492,6 +5529,28 @@
     "pushed": "2021-03-28T06:45:01Z",
     "size": 21964,
     "stars": 8
+   },
+   "shots": []
+  },
+  "gamingfanboy365/itadakistreetds-disasm": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Menus only",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-05T12:51:33Z",
+    "desc": "Disassembly of Itadaki Street DS, and also an English patch for whoever wants it.",
+    "full": "GamingFanboy365/itadakistreetds-disasm",
+    "lang": "Assembly",
+    "pushed": "2026-12-05T22:12:15Z",
+    "size": 3399,
+    "stars": 0
    },
    "shots": []
   },
@@ -6809,8 +6868,8 @@
     "desc": "Fan translation of Tokimeki Memorial 2 for PS1",
     "full": "jonny-anime/tokimeki-memorial-2-english-patch",
     "lang": "Python",
-    "pushed": "2026-11-23T02:27:47Z",
-    "size": 15052,
+    "pushed": "2026-12-05T23:00:01Z",
+    "size": 15008,
     "stars": 14
    },
    "shots": [
@@ -7667,40 +7726,6 @@
     "https://raw.githubusercontent.com/KenYates88/Wild-Card-English/HEAD/screenshots/battle.png",
     "https://raw.githubusercontent.com/KenYates88/Wild-Card-English/HEAD/screenshots/inspect.png",
     "https://raw.githubusercontent.com/KenYates88/Wild-Card-English/HEAD/screenshots/shop.png"
-   ]
-  },
-  "kenzie-1377/dqxi-3ds-english-patch": {
-   "assetOs": {},
-   "readme": {
-    "patch": {
-     "ex": {
-      "subs": true
-     }
-    },
-    "v": 1
-   },
-   "readmeLure": [],
-   "release": {
-    "date": "2026-11-29T14:53:44Z",
-    "pre": true,
-    "tag": "1.0-info-font-test1",
-    "url": "https://github.com/Kenzie-1377/dqxi-3ds-english-patch/releases/tag/1.0-info-font-test1"
-   },
-   "repo": {
-    "archived": false,
-    "created": "2026-09-17T01:03:12Z",
-    "desc": "Work in progress",
-    "full": "Kenzie-1377/dqxi-3ds-english-patch",
-    "lang": "Python",
-    "pushed": "2026-11-29T14:53:43Z",
-    "size": 53008,
-    "stars": 39
-   },
-   "shots": [
-    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/conversation-3d.png",
-    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/equipment-menu.png",
-    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/snaerfelt-2d.png",
-    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/battle-2d.png"
    ]
   },
   "kidpeterpan/chiaki-ngx": {
@@ -10463,10 +10488,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-02T23:13:06Z",
+    "date": "2026-12-05T21:53:24Z",
     "pre": false,
-    "tag": "v1.1",
-    "url": "https://github.com/mtlgames/kidou-senshi-gundam-seed-destiny/releases/tag/v1.1"
+    "tag": "v1.2",
+    "url": "https://github.com/mtlgames/kidou-senshi-gundam-seed-destiny/releases/tag/v1.2"
    },
    "repo": {
     "archived": false,
@@ -10474,8 +10499,8 @@
     "desc": "English fan translation of Mobile Suit Gundam SEED Destiny (GBA)",
     "full": "mtlgames/kidou-senshi-gundam-seed-destiny",
     "lang": "Python",
-    "pushed": "2026-12-02T23:14:05Z",
-    "size": 609,
+    "pushed": "2026-12-05T21:53:58Z",
+    "size": 645,
     "stars": 3
    },
    "shots": []
@@ -10492,10 +10517,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-05T04:56:38Z",
+    "date": "2026-12-05T22:00:10Z",
     "pre": false,
-    "tag": "v1.5",
-    "url": "https://github.com/mtlgames/kuro-no-ken-blade-of-the-darkness-en/releases/tag/v1.5"
+    "tag": "v1.6",
+    "url": "https://github.com/mtlgames/kuro-no-ken-blade-of-the-darkness-en/releases/tag/v1.6"
    },
    "repo": {
     "archived": false,
@@ -10503,8 +10528,8 @@
     "desc": "English fan translation of Kuro no Ken: Blade of the Darkness (PSX)",
     "full": "mtlgames/kuro-no-ken-blade-of-the-darkness-en",
     "lang": "Python",
-    "pushed": "2026-12-05T04:56:21Z",
-    "size": 2446,
+    "pushed": "2026-12-05T22:04:36Z",
+    "size": 2494,
     "stars": 4
    },
    "shots": []
@@ -11687,32 +11712,7 @@
    "shots": []
   },
   "mlastes1987/brave-saga-psx": {
-   "noRelease": true,
-   "readme": {
-    "patch": {
-     "ex": {}
-    },
-    "v": 1
-   },
-   "readmeLure": [],
-   "repo": {
-    "archived": false,
-    "created": "2026-12-02T19:45:06Z",
-    "desc": "English translation for Shin Sedai Robot Senki - Brave Saga and Brave Saga II for PSX",
-    "full": "mlastes1987/brave-saga-psx",
-    "lang": null,
-    "pushed": "2026-12-05T07:29:23Z",
-    "size": 284,
-    "stars": 0
-   },
-   "shots": [
-    "https://raw.githubusercontent.com/mlastes1987/brave-saga-psx/HEAD/screenshots/grandark-prologue.png",
-    "https://raw.githubusercontent.com/mlastes1987/brave-saga-psx/HEAD/screenshots/chapter-1-battle.png",
-    "https://raw.githubusercontent.com/mlastes1987/brave-saga-psx/HEAD/screenshots/chapter-2-briefing.png",
-    "https://raw.githubusercontent.com/mlastes1987/brave-saga-psx/HEAD/screenshots/chapter-3-yuta.png",
-    "https://raw.githubusercontent.com/mlastes1987/brave-saga-psx/HEAD/screenshots/chapter-4-carla.png",
-    "https://raw.githubusercontent.com/mlastes1987/brave-saga-psx/HEAD/screenshots/chapter-5-rooftop.png"
-   ]
+   "notFound": true
   },
   "mlastes1987/namida": {
    "notFound": true
@@ -12953,8 +12953,8 @@
     "desc": "Who is translating which WonderSwan game right now: check before you start, claim when you start",
     "full": "PokemonGoDB/wonderswan-claims",
     "lang": "Python",
-    "pushed": "2026-12-05T13:49:10Z",
-    "size": 166,
+    "pushed": "2026-12-05T22:04:29Z",
+    "size": 184,
     "stars": 0
    },
    "shots": []
@@ -14378,6 +14378,29 @@
     "https://raw.githubusercontent.com/RulevoiBanan/kita-e-white-illumination-english-patch/HEAD/screenshots/screenshot-05.png",
     "https://raw.githubusercontent.com/RulevoiBanan/kita-e-white-illumination-english-patch/HEAD/screenshots/screenshot-06.png"
    ]
+  },
+  "sakurasymphonyretranslation/da-capo-4-switch_shinenginever": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-05T14:32:46Z",
+    "desc": "D.C.4 ~Da Capo 4~ Nintendo Switch (Shin Engine) Translation & Patch Builder (GUI & CLI)",
+    "full": "SakuraSymphonyReTranslation/Da-Capo-4-Switch_ShinEngineVer",
+    "lang": "Python",
+    "pushed": "2026-12-05T15:17:49Z",
+    "size": 46,
+    "stars": 0
+   },
+   "shots": []
   },
   "sam2wow/fukufuku-no-shima-english-patch": {
    "assetOs": {},
@@ -16869,8 +16892,8 @@
     "desc": "English translation and editing project for Sakura Wars 2 on Sega Dreamcast.",
     "full": "wakabayashy/Sakura-Wars-2-Dreamcast-English",
     "lang": null,
-    "pushed": "2026-11-27T20:25:27Z",
-    "size": 3,
+    "pushed": "2026-12-05T21:40:36Z",
+    "size": 5,
     "stars": 0
    },
    "shots": []
@@ -17058,8 +17081,8 @@
     "desc": "WIP: English translation patch for And-Kensaku (Wii)",
     "full": "Wii-Patches/And-Kensaku-Patch",
     "lang": "Python",
-    "pushed": "2026-12-05T05:01:52Z",
-    "size": 1798,
+    "pushed": "2026-12-05T21:23:14Z",
+    "size": 1835,
     "stars": 1
    },
    "shots": []
