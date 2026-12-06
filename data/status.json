@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-06T00:16:53Z",
+ "generated": "2026-12-06T07:50:42Z",
  "repos": {
   "acer-2006/gyakuten-saiban-2-english-gba-": {
    "assetOs": {},
@@ -867,7 +867,7 @@
     "lang": null,
     "pushed": "2026-08-09T02:56:49Z",
     "size": 49656,
-    "stars": 18
+    "stars": 19
    },
    "shots": []
   },
@@ -3395,7 +3395,7 @@
     "lang": "C",
     "pushed": "2026-05-03T04:25:02Z",
     "size": 624741,
-    "stars": 105
+    "stars": 104
    },
    "shots": []
   },
@@ -4135,10 +4135,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-05T12:55:54Z",
+    "date": "2026-12-06T05:02:56Z",
     "pre": false,
-    "tag": "v1.0.0",
-    "url": "https://github.com/diazifara/unchained-blades-exxiv-en/releases/tag/v1.0.0"
+    "tag": "v1.0.1",
+    "url": "https://github.com/diazifara/unchained-blades-exxiv-en/releases/tag/v1.0.1"
    },
    "repo": {
     "archived": false,
@@ -4146,8 +4146,8 @@
     "desc": "Full English patch (v1.0.0) for Unchained Blades Exxiv (PSP) — 100% story, Link Talk, items/skills, menus & tutorials, with 138 localized textures and symbol Anima orbs.",
     "full": "diazifara/unchained-blades-exxiv-en",
     "lang": "Python",
-    "pushed": "2026-12-05T13:18:52Z",
-    "size": 829,
+    "pushed": "2026-12-06T05:02:55Z",
+    "size": 840,
     "stars": 1
    },
    "shots": [
@@ -4686,7 +4686,7 @@
     "lang": "Python",
     "pushed": "2026-11-24T03:01:45Z",
     "size": 132131,
-    "stars": 50
+    "stars": 51
    },
    "shots": [
     "https://img.youtube.com/vi/JagQnseBXvo/maxresdefault.jpg"
@@ -5548,8 +5548,8 @@
     "desc": "Disassembly of Itadaki Street DS, and also an English patch for whoever wants it.",
     "full": "GamingFanboy365/itadakistreetds-disasm",
     "lang": "Assembly",
-    "pushed": "2026-12-05T22:12:15Z",
-    "size": 3399,
+    "pushed": "2026-12-06T02:18:01Z",
+    "size": 3417,
     "stars": 0
    },
    "shots": []
@@ -5575,8 +5575,8 @@
     "desc": "Kiri 3ds Universal Translator Ver 1.0.0 - traduce juegos de 3DS a cualquier idioma / translate 3DS games into any language",
     "full": "Ganyu2404/Kiri-3ds-Universal-Translator",
     "lang": null,
-    "pushed": "2026-12-05T01:13:59Z",
-    "size": 132889,
+    "pushed": "2026-12-06T00:41:19Z",
+    "size": 135866,
     "stars": 4
    },
    "shots": []
@@ -6340,8 +6340,8 @@
     "desc": "Kamen Rider: Battride War Sousei PS Vita English Patch",
     "full": "irxd/battride-vita-en",
     "lang": "Python",
-    "pushed": "2026-11-24T10:18:08Z",
-    "size": 248098,
+    "pushed": "2026-12-06T01:26:29Z",
+    "size": 248100,
     "stars": 1
    },
    "shots": [
@@ -6377,8 +6377,8 @@
     "desc": "Gundam Breaker PS Vita English Patch",
     "full": "irxd/gundam-breaker-vita-en",
     "lang": "Python",
-    "pushed": "2026-11-27T01:36:45Z",
-    "size": 282053,
+    "pushed": "2026-12-06T01:27:10Z",
+    "size": 282059,
     "stars": 1
    },
    "shots": [
@@ -6414,8 +6414,8 @@
     "desc": "Macross Delta Scramble PS Vita English Patch",
     "full": "irxd/macross-vita-en",
     "lang": "Python",
-    "pushed": "2026-12-02T00:01:57Z",
-    "size": 5838,
+    "pushed": "2026-12-06T01:28:02Z",
+    "size": 5840,
     "stars": 0
    },
    "shots": [
@@ -6451,8 +6451,8 @@
     "desc": "Shin Gundam Musou (PS Vita) English Patch",
     "full": "irxd/shin-gundam-musou-en",
     "lang": "Python",
-    "pushed": "2026-11-27T16:42:15Z",
-    "size": 8288,
+    "pushed": "2026-12-06T01:25:17Z",
+    "size": 8298,
     "stars": 7
    },
    "shots": [
@@ -6564,7 +6564,7 @@
     "lang": "C",
     "pushed": "2026-11-29T23:33:25Z",
     "size": 36099,
-    "stars": 85
+    "stars": 86
    },
    "shots": []
   },
@@ -6868,8 +6868,8 @@
     "desc": "Fan translation of Tokimeki Memorial 2 for PS1",
     "full": "jonny-anime/tokimeki-memorial-2-english-patch",
     "lang": "Python",
-    "pushed": "2026-12-05T23:00:01Z",
-    "size": 15008,
+    "pushed": "2026-12-06T00:41:28Z",
+    "size": 15026,
     "stars": 14
    },
    "shots": [
@@ -7728,6 +7728,40 @@
     "https://raw.githubusercontent.com/KenYates88/Wild-Card-English/HEAD/screenshots/shop.png"
    ]
   },
+  "kenzie-1377/dqxi-3ds-english-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-11-29T14:53:44Z",
+    "pre": true,
+    "tag": "1.0-info-font-test1",
+    "url": "https://github.com/Kenzie-1377/dqxi-3ds-english-patch/releases/tag/1.0-info-font-test1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-09-17T01:03:12Z",
+    "desc": "Work in progress",
+    "full": "Kenzie-1377/dqxi-3ds-english-patch",
+    "lang": "Python",
+    "pushed": "2026-11-29T14:53:43Z",
+    "size": 53008,
+    "stars": 39
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/conversation-3d.png",
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/equipment-menu.png",
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/snaerfelt-2d.png",
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/battle-2d.png"
+   ]
+  },
   "kidpeterpan/chiaki-ngx": {
    "assetOs": {},
    "readme": {
@@ -7862,10 +7896,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-03T17:06:41Z",
+    "date": "2026-12-06T01:21:11Z",
     "pre": false,
-    "tag": "v1.1",
-    "url": "https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/tag/v1.1"
+    "tag": "v1.1.1",
+    "url": "https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/tag/v1.1.1"
    },
    "repo": {
     "archived": false,
@@ -7873,8 +7907,8 @@
     "desc": "Complete English fan translation of the PlayStation detective adventure, with an extensively revised script, localised graphics, subtitled movies, and an optional translation Workbench.",
     "full": "KodakWizard/kindaichi-hihoutou-english",
     "lang": "Python",
-    "pushed": "2026-12-03T17:33:23Z",
-    "size": 5809,
+    "pushed": "2026-12-06T01:21:11Z",
+    "size": 5834,
     "stars": 0
    },
    "shots": [
@@ -8402,7 +8436,7 @@
     "lang": "Assembly",
     "pushed": "2026-11-24T18:10:42Z",
     "size": 95725,
-    "stars": 105
+    "stars": 106
    },
    "shots": [
     "https://raw.githubusercontent.com/liliambean/s3unlocked/HEAD/assets/title.png",
@@ -10317,10 +10351,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-22T19:47:49Z",
+    "date": "2026-12-06T05:20:24Z",
     "pre": false,
-    "tag": "v1.1",
-    "url": "https://github.com/mtlgames/gungho-brigade-en/releases/tag/v1.1"
+    "tag": "v1.2",
+    "url": "https://github.com/mtlgames/gungho-brigade-en/releases/tag/v1.2"
    },
    "repo": {
     "archived": false,
@@ -10328,8 +10362,8 @@
     "desc": "English fan translation of gungho-brigade-en (PSX)",
     "full": "mtlgames/gungho-brigade-en",
     "lang": "Python",
-    "pushed": "2026-11-25T01:31:11Z",
-    "size": 1300,
+    "pushed": "2026-12-06T05:20:24Z",
+    "size": 1351,
     "stars": 1
    },
    "shots": []
@@ -10488,10 +10522,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-05T21:53:24Z",
+    "date": "2026-12-06T02:42:04Z",
     "pre": false,
-    "tag": "v1.2",
-    "url": "https://github.com/mtlgames/kidou-senshi-gundam-seed-destiny/releases/tag/v1.2"
+    "tag": "v1.3",
+    "url": "https://github.com/mtlgames/kidou-senshi-gundam-seed-destiny/releases/tag/v1.3"
    },
    "repo": {
     "archived": false,
@@ -10499,8 +10533,8 @@
     "desc": "English fan translation of Mobile Suit Gundam SEED Destiny (GBA)",
     "full": "mtlgames/kidou-senshi-gundam-seed-destiny",
     "lang": "Python",
-    "pushed": "2026-12-05T21:53:58Z",
-    "size": 645,
+    "pushed": "2026-12-06T02:42:51Z",
+    "size": 656,
     "stars": 3
    },
    "shots": []
@@ -12082,10 +12116,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-27T06:19:37Z",
+    "date": "2026-12-06T02:59:22Z",
     "pre": false,
-    "tag": "v1.0.2",
-    "url": "https://github.com/mtlgames/tokyo-mono-hara-shi-karasu-no-mori-gakuen-kitan-en/releases/tag/v1.0.2"
+    "tag": "v1.0.3",
+    "url": "https://github.com/mtlgames/tokyo-mono-hara-shi-karasu-no-mori-gakuen-kitan-en/releases/tag/v1.0.3"
    },
    "repo": {
     "archived": false,
@@ -12093,8 +12127,8 @@
     "desc": "English fan translation of Tokyo Mono Hara Shi: Karasu no Mori Gakuen Kitan (PSP)",
     "full": "mtlgames/tokyo-mono-hara-shi-karasu-no-mori-gakuen-kitan-en",
     "lang": "Python",
-    "pushed": "2026-11-27T06:19:45Z",
-    "size": 12003,
+    "pushed": "2026-12-06T02:58:31Z",
+    "size": 6963,
     "stars": 1
    },
    "shots": []
@@ -12382,10 +12416,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-05T01:18:50Z",
+    "date": "2026-12-06T01:32:29Z",
     "pre": true,
-    "tag": "v1.0-rc4",
-    "url": "https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc4"
+    "tag": "v1.0-rc6",
+    "url": "https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc6"
    },
    "repo": {
     "archived": false,
@@ -12393,8 +12427,8 @@
     "desc": "Dungeon Travelers 2 (PSP, NPJH-50744) English fan patch (xdelta)",
     "full": "Nrlemo/Dungeon-Travelers-2-PSP-English-Patch",
     "lang": "Shell",
-    "pushed": "2026-12-05T01:30:04Z",
-    "size": 15160,
+    "pushed": "2026-12-06T01:32:28Z",
+    "size": 15164,
     "stars": 0
    },
    "shots": [
@@ -13311,7 +13345,7 @@
     "lang": "C++",
     "pushed": "2026-12-04T10:11:23Z",
     "size": 21299,
-    "stars": 7
+    "stars": 8
    },
    "shots": []
   },
@@ -14457,7 +14491,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T03:46:14Z",
     "size": 20125,
-    "stars": 0
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/satelliteoflove/dimguil-english/HEAD/docs/screenshots/combat.png",
@@ -14686,6 +14720,41 @@
     "https://raw.githubusercontent.com/second-save/deden-no-kabuki-den-english/HEAD/screenshots/3.png",
     "https://raw.githubusercontent.com/second-save/deden-no-kabuki-den-english/HEAD/screenshots/4.png",
     "https://raw.githubusercontent.com/second-save/deden-no-kabuki-den-english/HEAD/screenshots/5.png"
+   ]
+  },
+  "second-save/tengai-iv-psp": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-05T23:48:57Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/second-save/tengai-iv-psp/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-25T22:39:47Z",
+    "desc": "English fan translation of Tengai Makyou: Daiyon no Mokushiroku - The Apocalypse IV (PSP)",
+    "full": "second-save/tengai-iv-psp",
+    "lang": "Python",
+    "pushed": "2026-12-06T00:21:03Z",
+    "size": 4345,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/second-save/tengai-iv-psp/HEAD/docs/screenshots/4_dialogue.gif",
+    "https://raw.githubusercontent.com/second-save/tengai-iv-psp/HEAD/docs/screenshots/1_title.png",
+    "https://raw.githubusercontent.com/second-save/tengai-iv-psp/HEAD/docs/screenshots/2_dialogue.png",
+    "https://raw.githubusercontent.com/second-save/tengai-iv-psp/HEAD/docs/screenshots/3_battle.png"
    ]
   },
   "second-save/tengai-makyou-2-pce-cd": {
@@ -16265,10 +16334,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-04T01:25:40Z",
+    "date": "2026-12-06T00:57:21Z",
     "pre": false,
-    "tag": "1.2.2",
-    "url": "https://github.com/Theoldnile/niles-super-heroine-chronicle-en-patch/releases/tag/1.2.2"
+    "tag": "1.2.3",
+    "url": "https://github.com/Theoldnile/niles-super-heroine-chronicle-en-patch/releases/tag/1.2.3"
    },
    "repo": {
     "archived": false,
@@ -16276,7 +16345,7 @@
     "desc": "AI-assisted English translation patch for Super Heroine Chronicle (PS3 & PS Vita).",
     "full": "Theoldnile/niles-super-heroine-chronicle-en-patch",
     "lang": null,
-    "pushed": "2026-12-04T23:03:51Z",
+    "pushed": "2026-12-06T00:59:18Z",
     "size": 21,
     "stars": 3
    },
@@ -16397,10 +16466,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-27T19:54:13Z",
+    "date": "2026-12-06T07:46:23Z",
     "pre": false,
-    "tag": "v0.1.0",
-    "url": "https://github.com/Tzeentchnet/Macross-VFX2-Recomp/releases/tag/v0.1.0"
+    "tag": "v0.1.1",
+    "url": "https://github.com/Tzeentchnet/Macross-VFX2-Recomp/releases/tag/v0.1.1"
    },
    "repo": {
     "archived": false,
@@ -16408,7 +16477,7 @@
     "desc": "Modern Macross VF-X2 PSX recompilation with Vulkan, PGXP, fast loading, English localization tooling, and diagnostic support",
     "full": "Tzeentchnet/Macross-VFX2-Recomp",
     "lang": "Python",
-    "pushed": "2026-11-27T19:54:02Z",
+    "pushed": "2026-12-06T07:46:33Z",
     "size": 115,
     "stars": 4
    },
@@ -16564,7 +16633,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T02:23:55Z",
     "size": 5107,
-    "stars": 299
+    "stars": 300
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
@@ -17083,7 +17152,7 @@
     "lang": "Python",
     "pushed": "2026-12-05T21:23:14Z",
     "size": 1835,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -17104,7 +17173,7 @@
     "lang": "Python",
     "pushed": "2026-12-02T21:33:57Z",
     "size": 4282,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -17133,7 +17202,7 @@
     "lang": "Python",
     "pushed": "2026-12-05T05:01:56Z",
     "size": 37,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
@@ -17163,7 +17232,7 @@
     "lang": "Python",
     "pushed": "2026-12-05T05:01:55Z",
     "size": 71,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
