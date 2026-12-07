@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-06T18:00:08Z",
+ "generated": "2026-12-07T00:24:12Z",
  "repos": {
   "acer-2006/gyakuten-saiban-2-english-gba-": {
    "assetOs": {},
@@ -43,10 +43,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-14T17:59:17Z",
+    "date": "2026-12-07T00:23:37Z",
     "pre": false,
-    "tag": "GS1_English0.7.58",
-    "url": "https://github.com/Acer-2006/Gyakuten-Saiban_1_GBA-English-translation/releases/tag/GS1_English0.7.58"
+    "tag": "GS1_English0.7.59",
+    "url": "https://github.com/Acer-2006/Gyakuten-Saiban_1_GBA-English-translation/releases/tag/GS1_English0.7.59"
    },
    "repo": {
     "archived": false,
@@ -54,7 +54,7 @@
     "desc": "An English translation of GS1 using the official English script, featuring 3 line text, VWF and of course, English!",
     "full": "Acer-2006/Gyakuten-Saiban_1_GBA-English-translation",
     "lang": "C",
-    "pushed": "2026-12-03T16:38:43Z",
+    "pushed": "2026-12-07T00:23:36Z",
     "size": 36200,
     "stars": 24
    },
@@ -96,6 +96,27 @@
    "shots": [
     "https://raw.githubusercontent.com/second-save/tengai-makyou-2-english/HEAD/docs/screenshot.png"
    ]
+  },
+  "aferr/culdcept-english": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-06T17:45:53Z",
+    "desc": " Fan English translation builder for Culdcept (Sega Saturn) and Culdcept Expansion (PlayStation). Builds a patched disc image from your own game disc and your Culdcept The First (PC) install. Contains no game data.",
+    "full": "aferr/culdcept-english",
+    "lang": "Python",
+    "pushed": "2026-12-06T18:56:07Z",
+    "size": 6458,
+    "stars": 3
+   },
+   "shots": []
   },
   "aggc01/phantasy-star-nova-recomp": {
    "assetOs": {},
@@ -2033,7 +2054,7 @@
     "lang": "Rust",
     "pushed": "2026-11-27T18:34:28Z",
     "size": 5457,
-    "stars": 25
+    "stars": 26
    },
    "shots": [
     "https://raw.githubusercontent.com/bquenin/ventris/HEAD/docs/images/tod2-dialogue.png",
@@ -3395,7 +3416,7 @@
     "lang": "C",
     "pushed": "2026-05-03T04:25:02Z",
     "size": 624741,
-    "stars": 104
+    "stars": 105
    },
    "shots": []
   },
@@ -4642,10 +4663,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-15T21:47:38Z",
+    "date": "2026-12-06T18:58:12Z",
     "pre": false,
-    "tag": "v1.06",
-    "url": "https://github.com/ExcalZ/ps4-retranslation/releases/tag/v1.06"
+    "tag": "v1.07",
+    "url": "https://github.com/ExcalZ/ps4-retranslation/releases/tag/v1.07"
    },
    "repo": {
     "archived": false,
@@ -4653,9 +4674,9 @@
     "desc": "A retranslation project for Phantasy Star IV for the Sega Genesis.",
     "full": "ExcalZ/ps4-retranslation",
     "lang": "Assembly",
-    "pushed": "2026-12-06T16:56:12Z",
-    "size": 34731,
-    "stars": 11
+    "pushed": "2026-12-06T18:57:57Z",
+    "size": 39338,
+    "stars": 10
    },
    "shots": []
   },
@@ -5548,8 +5569,8 @@
     "desc": "Disassembly of Itadaki Street DS, and also an English patch for whoever wants it.",
     "full": "GamingFanboy365/itadakistreetds-disasm",
     "lang": "Assembly",
-    "pushed": "2026-12-06T02:18:01Z",
-    "size": 3417,
+    "pushed": "2026-12-06T19:31:15Z",
+    "size": 3485,
     "stars": 0
    },
    "shots": []
@@ -5707,8 +5728,8 @@
     "desc": "Updated version of Dobutsu no Mori for the N64 that uses most of the same language pulled right from the American Gamecube version.",
     "full": "GingerWolfOnGit/Dobutsu-no-Mori-English-Translation-Patch",
     "lang": null,
-    "pushed": "2026-12-04T22:09:50Z",
-    "size": 2846,
+    "pushed": "2026-12-06T20:46:00Z",
+    "size": 4247,
     "stars": 1
    },
    "shots": []
@@ -6256,7 +6277,7 @@
     "lang": null,
     "pushed": "2026-11-05T01:30:40Z",
     "size": 21665,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/imphostil/kamen-rider-agito-ps1-ai-english-translation/HEAD/gif/01_kra_menu.gif",
@@ -6564,7 +6585,7 @@
     "lang": "C",
     "pushed": "2026-11-29T23:33:25Z",
     "size": 36099,
-    "stars": 86
+    "stars": 87
    },
    "shots": []
   },
@@ -8470,7 +8491,7 @@
     "lang": "Python",
     "pushed": "2026-12-03T17:37:47Z",
     "size": 469,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -10287,10 +10308,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-24T09:14:55Z",
+    "date": "2026-12-06T23:45:42Z",
     "pre": false,
-    "tag": "v1.0.2",
-    "url": "https://github.com/mtlgames/growlanser-psp-en/releases/tag/v1.0.2"
+    "tag": "v1.0.3",
+    "url": "https://github.com/mtlgames/growlanser-psp-en/releases/tag/v1.0.3"
    },
    "repo": {
     "archived": false,
@@ -10298,7 +10319,7 @@
     "desc": "English fan translation of Growlanser (PSP)",
     "full": "mtlgames/growlanser-psp-en",
     "lang": "Python",
-    "pushed": "2026-11-25T01:27:26Z",
+    "pushed": "2026-12-06T23:45:56Z",
     "size": 5986,
     "stars": 1
    },
@@ -10517,10 +10538,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-06T09:57:13Z",
+    "date": "2026-12-06T23:57:36Z",
     "pre": false,
-    "tag": "v1.7",
-    "url": "https://github.com/mtlgames/kuro-no-ken-blade-of-the-darkness-en/releases/tag/v1.7"
+    "tag": "v1.8",
+    "url": "https://github.com/mtlgames/kuro-no-ken-blade-of-the-darkness-en/releases/tag/v1.8"
    },
    "repo": {
     "archived": false,
@@ -10528,7 +10549,7 @@
     "desc": "English fan translation of Kuro no Ken: Blade of the Darkness (PSX)",
     "full": "mtlgames/kuro-no-ken-blade-of-the-darkness-en",
     "lang": "Python",
-    "pushed": "2026-12-06T09:57:12Z",
+    "pushed": "2026-12-06T23:57:35Z",
     "size": 2538,
     "stars": 4
    },
@@ -11859,7 +11880,7 @@
     "desc": "English translation patch for Princess Maker: Legend of Another World (Super Famicom, 1995), with optional bug-fix and Quest-rework patches.",
     "full": "moonanon/princess-maker-another-world-en",
     "lang": "Python",
-    "pushed": "2026-11-28T23:33:13Z",
+    "pushed": "2026-12-07T00:23:08Z",
     "size": 1661,
     "stars": 1
    },
@@ -11886,10 +11907,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-04T16:18:21Z",
+    "date": "2026-12-07T00:08:02Z",
     "pre": false,
-    "tag": "v0.9",
-    "url": "https://github.com/moonanon/princess-maker-pocket-daisakusen-en/releases/tag/v0.9"
+    "tag": "v0.9.1",
+    "url": "https://github.com/moonanon/princess-maker-pocket-daisakusen-en/releases/tag/v0.9.1"
    },
    "repo": {
     "archived": false,
@@ -11897,7 +11918,7 @@
     "desc": "English translation patch for Princess Maker: Pocket Daisakusen (PlayStation, 1998)",
     "full": "moonanon/princess-maker-pocket-daisakusen-en",
     "lang": "Python",
-    "pushed": "2026-12-04T16:18:19Z",
+    "pushed": "2026-12-07T00:08:02Z",
     "size": 718,
     "stars": 0
    },
@@ -12006,8 +12027,8 @@
     "desc": "Tsumu Light (Japan) recompiled for the Sony PlayStation using psxrecomp, with an English fan-translation · Part of the R.A.I.D. community",
     "full": "mstan/TsumuLightRecomp",
     "lang": "Shell",
-    "pushed": "2026-12-06T09:51:57Z",
-    "size": 460,
+    "pushed": "2026-12-06T21:23:43Z",
+    "size": 464,
     "stars": 7
    },
    "shots": []
@@ -12095,7 +12116,7 @@
     "lang": "Python",
     "pushed": "2026-12-06T02:58:31Z",
     "size": 6963,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -14457,7 +14478,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T03:46:14Z",
     "size": 20125,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/satelliteoflove/dimguil-english/HEAD/docs/screenshots/combat.png",
@@ -14891,6 +14912,43 @@
     "https://raw.githubusercontent.com/second-save/tengai-makyou-ziria-psp/HEAD/docs/media/prompt-autosave.png"
    ]
   },
+  "segatakenshiro/hokuto-ps1-eng": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-06T16:35:19Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/SegataKenshiro/hokuto-ps1-eng/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-06T16:35:01Z",
+    "desc": "Hokuto no Ken (PlayStation, 1996) — English translation patch with subtitles",
+    "full": "SegataKenshiro/hokuto-ps1-eng",
+    "lang": null,
+    "pushed": "2026-12-06T16:35:19Z",
+    "size": 1447,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/SegataKenshiro/hokuto-ps1-eng/HEAD/images/01-title.png",
+    "https://raw.githubusercontent.com/SegataKenshiro/hokuto-ps1-eng/HEAD/images/02-menu.png",
+    "https://raw.githubusercontent.com/SegataKenshiro/hokuto-ps1-eng/HEAD/images/03-chapter.png",
+    "https://raw.githubusercontent.com/SegataKenshiro/hokuto-ps1-eng/HEAD/images/04-story.png",
+    "https://raw.githubusercontent.com/SegataKenshiro/hokuto-ps1-eng/HEAD/images/05-vs.png",
+    "https://raw.githubusercontent.com/SegataKenshiro/hokuto-ps1-eng/HEAD/images/06-fight.png"
+   ]
+  },
   "segatakenshiro/hokuto4-eng": {
    "assetOs": {},
    "readme": {
@@ -15198,25 +15256,25 @@
     "date": "2026-12-04T15:08:41Z",
     "pre": false,
     "tag": "1.0.1",
-    "url": "https://github.com/simaitis-arturas/machi-ing-maker-3-tousouchuu-english-patch/releases/tag/1.0.1"
+    "url": "https://github.com/RetroKingArthur/machi-ing-maker-3-tousouchuu-english-patch/releases/tag/1.0.1"
    },
    "repo": {
     "archived": false,
     "created": "2026-12-04T11:47:26Z",
     "desc": "English translation patch for the PSP game Machi-ing Maker 3 x Tousouchuu (街ingメーカー3×逃走中, ULJS00242): City Maker 3 × On the Run. One command turns your own ISO into an English one. Contains no game files.",
-    "full": "simaitis-arturas/machi-ing-maker-3-tousouchuu-english-patch",
+    "full": "RetroKingArthur/machi-ing-maker-3-tousouchuu-english-patch",
     "lang": "Python",
-    "pushed": "2026-12-04T15:08:41Z",
-    "size": 5940,
+    "pushed": "2026-12-06T22:38:15Z",
+    "size": 6043,
     "stars": 0
    },
    "shots": [
-    "https://raw.githubusercontent.com/simaitis-arturas/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/title.png",
-    "https://raw.githubusercontent.com/simaitis-arturas/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/town.png",
-    "https://raw.githubusercontent.com/simaitis-arturas/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/menu.png",
-    "https://raw.githubusercontent.com/simaitis-arturas/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/build-list.png",
-    "https://raw.githubusercontent.com/simaitis-arturas/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/building.png",
-    "https://raw.githubusercontent.com/simaitis-arturas/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/dialogue.png"
+    "https://raw.githubusercontent.com/RetroKingArthur/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/title.png",
+    "https://raw.githubusercontent.com/RetroKingArthur/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/town.png",
+    "https://raw.githubusercontent.com/RetroKingArthur/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/menu.png",
+    "https://raw.githubusercontent.com/RetroKingArthur/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/build-list.png",
+    "https://raw.githubusercontent.com/RetroKingArthur/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/building.png",
+    "https://raw.githubusercontent.com/RetroKingArthur/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/dialogue.png"
    ]
   },
   "sja-processes/bebop-translation": {
@@ -16692,7 +16750,7 @@
     "lang": "Rust",
     "pushed": "2026-12-04T17:44:06Z",
     "size": 19811,
-    "stars": 4
+    "stars": 5
    },
    "shots": [
     "https://raw.githubusercontent.com/vVKamiVv/Open-Catbox-Project/HEAD/site/name.png",
@@ -17040,7 +17098,7 @@
     "lang": null,
     "pushed": "2026-11-27T20:25:38Z",
     "size": 3,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -17061,7 +17119,7 @@
     "lang": null,
     "pushed": "2026-11-27T20:25:40Z",
     "size": 3,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
