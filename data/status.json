@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-08T04:29:27Z",
+ "generated": "2026-12-08T18:48:11Z",
  "repos": {
   "acer-2006/gyakuten-saiban-2-english-gba-": {
    "assetOs": {},
@@ -143,7 +143,7 @@
     "lang": "C",
     "pushed": "2026-12-07T14:28:07Z",
     "size": 19577,
-    "stars": 30
+    "stars": 35
    },
    "shots": []
   },
@@ -383,19 +383,19 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-08T04:14:43Z",
-    "pre": false,
-    "tag": "tester-build-2.1",
-    "url": "https://github.com/Akoi89/ie123-3ds-english-patch/releases/tag/tester-build-2.1"
+    "date": "2026-12-08T18:02:48Z",
+    "pre": true,
+    "tag": "tester-build-3",
+    "url": "https://github.com/Akoi89/ie123-3ds-english-patch/releases/tag/tester-build-3"
    },
    "repo": {
     "archived": false,
     "created": "2026-12-07T05:49:46Z",
     "desc": "English patch for Inazuma Eleven 1, 2, 3!! on 3DS (all three games, English or Japanese voices)",
     "full": "Akoi89/ie123-3ds-english-patch",
-    "lang": null,
-    "pushed": "2026-12-08T04:14:42Z",
-    "size": 39,
+    "lang": "C",
+    "pushed": "2026-12-08T18:02:47Z",
+    "size": 104,
     "stars": 2
    },
    "shots": []
@@ -990,10 +990,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-09-30T04:33:08Z",
+    "date": "2026-12-08T06:48:23Z",
     "pre": false,
-    "tag": "v1.0",
-    "url": "https://github.com/basilrum/eva2_ps2_eng_translation/releases/tag/v1.0"
+    "tag": "v1.1",
+    "url": "https://github.com/basilrum/eva2_ps2_eng_translation/releases/tag/v1.1"
    },
    "repo": {
     "archived": false,
@@ -1001,8 +1001,8 @@
     "desc": "English translation of Evangelion: Evangelions for PS2!",
     "full": "basilrum/eva2_ps2_eng_translation",
     "lang": null,
-    "pushed": "2026-12-01T09:42:19Z",
-    "size": 7429,
+    "pushed": "2026-12-08T07:08:45Z",
+    "size": 10044,
     "stars": 6
    },
    "shots": []
@@ -2812,6 +2812,43 @@
     "https://raw.githubusercontent.com/damon-daemon/ishin-no-arashi-bakumatsu-shishiden-english/HEAD/docs/screenshots/06_status.png"
    ]
   },
+  "damon-daemon/ishin-no-arashi-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-08T02:00:37Z",
+    "pre": true,
+    "tag": "v0.9.0",
+    "url": "https://github.com/damon-daemon/ishin-no-arashi-english/releases/tag/v0.9.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-07T02:33:25Z",
+    "desc": "English fan translation patch for Ishin no Arashi (Koei, PlayStation, 1995)",
+    "full": "damon-daemon/ishin-no-arashi-english",
+    "lang": "Python",
+    "pushed": "2026-12-08T02:00:37Z",
+    "size": 1542,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/damon-daemon/ishin-no-arashi-english/HEAD/docs/screenshots/01_scenario.png",
+    "https://raw.githubusercontent.com/damon-daemon/ishin-no-arashi-english/HEAD/docs/screenshots/02_ideology.png",
+    "https://raw.githubusercontent.com/damon-daemon/ishin-no-arashi-english/HEAD/docs/screenshots/03_character.png",
+    "https://raw.githubusercontent.com/damon-daemon/ishin-no-arashi-english/HEAD/docs/screenshots/04_dialogue.png",
+    "https://raw.githubusercontent.com/damon-daemon/ishin-no-arashi-english/HEAD/docs/screenshots/05_map.png",
+    "https://raw.githubusercontent.com/damon-daemon/ishin-no-arashi-english/HEAD/docs/screenshots/06_lord.png"
+   ]
+  },
   "damon-daemon/mouri-motonari-english": {
    "assetOs": {},
    "readme": {
@@ -4100,7 +4137,7 @@
     "lang": "Perl",
     "pushed": "2026-05-04T14:36:12Z",
     "size": 5470,
-    "stars": 11
+    "stars": 12
    },
    "shots": [
     "https://raw.githubusercontent.com/DerekPascarella/UniversalDreamcastPatcher/main/screenshots/screenshot.png",
@@ -5634,8 +5671,8 @@
     "desc": "Disassembly of Itadaki Street DS, and also an English patch for whoever wants it.",
     "full": "GamingFanboy365/itadakistreetds-disasm",
     "lang": "Assembly",
-    "pushed": "2026-12-08T03:46:19Z",
-    "size": 8937,
+    "pushed": "2026-12-08T18:45:17Z",
+    "size": 7543,
     "stars": 0
    },
    "shots": []
@@ -5772,7 +5809,7 @@
     "lang": "Python",
     "pushed": "2026-12-03T23:48:28Z",
     "size": 62,
-    "stars": 3
+    "stars": 4
    },
    "shots": []
   },
@@ -5795,7 +5832,7 @@
     "lang": null,
     "pushed": "2026-12-07T12:54:24Z",
     "size": 5644,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -6304,8 +6341,8 @@
     "desc": "Yo-kai Watch 4++ statically recompiled into native Windows and Linux builds. w/120++ fps, ultrawide support, DLSS FSR XeSS + Framegen, Keyboard and Mouse, Online and Mod support. Bring your own dump: no game files or keys included.",
     "full": "ILFforever/YW4Recomp",
     "lang": "C",
-    "pushed": "2026-12-04T18:38:13Z",
-    "size": 135786,
+    "pushed": "2026-12-08T16:50:34Z",
+    "size": 135958,
     "stars": 56
    },
    "shots": [
@@ -6648,8 +6685,8 @@
     "desc": "Unofficial native PC port of Ryu ga Gotoku Kenzan! (PS3, BLJM60064) for Linux and Windows. Statically recompiled with ps3recomp and rendered with Vulkan, with the English fan translation, 30/60/120 FPS options and a launcher that installs from your own copy of the game. No game files included.",
     "full": "IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
     "lang": "C",
-    "pushed": "2026-12-08T01:59:00Z",
-    "size": 36099,
+    "pushed": "2026-12-08T11:14:59Z",
+    "size": 36665,
     "stars": 88
    },
    "shots": []
@@ -6765,7 +6802,7 @@
     "lang": "C++",
     "pushed": "2026-10-13T21:39:28Z",
     "size": 1010,
-    "stars": 3
+    "stars": 4
    },
    "shots": []
   },
@@ -7839,8 +7876,8 @@
     "desc": "Uncensored English fan translation & open-source zero-ASM build toolchain for Gdleen (SNES / Super Famicom, SETA 1991). Download .bps patch via Releases.",
     "full": "Kermys/gdleen-snes-english",
     "lang": "Python",
-    "pushed": "2026-12-07T11:44:16Z",
-    "size": 340,
+    "pushed": "2026-12-08T09:32:11Z",
+    "size": 342,
     "stars": 1
    },
    "shots": [
@@ -9780,7 +9817,7 @@
     "lang": "Python",
     "pushed": "2026-11-25T01:04:10Z",
     "size": 89,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -10410,10 +10447,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-07T23:08:46Z",
+    "date": "2026-12-08T06:45:24Z",
     "pre": true,
-    "tag": "issue2-test",
-    "url": "https://github.com/mtlgames/growlanser-psp-en/releases/tag/issue2-test"
+    "tag": "issue2-test2",
+    "url": "https://github.com/mtlgames/growlanser-psp-en/releases/tag/issue2-test2"
    },
    "repo": {
     "archived": false,
@@ -10421,8 +10458,8 @@
     "desc": "English fan translation of Growlanser (PSP)",
     "full": "mtlgames/growlanser-psp-en",
     "lang": "Python",
-    "pushed": "2026-12-07T23:08:45Z",
-    "size": 6026,
+    "pushed": "2026-12-08T06:45:55Z",
+    "size": 6055,
     "stars": 1
    },
    "shots": []
@@ -10611,10 +10648,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-07T09:57:22Z",
+    "date": "2026-12-08T10:41:47Z",
     "pre": false,
-    "tag": "v1.4",
-    "url": "https://github.com/mtlgames/kidou-senshi-gundam-seed-destiny/releases/tag/v1.4"
+    "tag": "v1.5",
+    "url": "https://github.com/mtlgames/kidou-senshi-gundam-seed-destiny/releases/tag/v1.5"
    },
    "repo": {
     "archived": false,
@@ -10622,8 +10659,8 @@
     "desc": "English fan translation of Mobile Suit Gundam SEED Destiny (GBA)",
     "full": "mtlgames/kidou-senshi-gundam-seed-destiny",
     "lang": "Python",
-    "pushed": "2026-12-07T09:57:55Z",
-    "size": 673,
+    "pushed": "2026-12-08T10:44:31Z",
+    "size": 702,
     "stars": 3
    },
    "shots": []
@@ -12130,8 +12167,8 @@
     "desc": "Tsumu Light (Japan) recompiled for the Sony PlayStation using psxrecomp, with an English fan-translation · Part of the R.A.I.D. community",
     "full": "mstan/TsumuLightRecomp",
     "lang": "Shell",
-    "pushed": "2026-12-07T23:18:28Z",
-    "size": 465,
+    "pushed": "2026-12-08T09:11:19Z",
+    "size": 468,
     "stars": 7
    },
    "shots": []
@@ -12506,10 +12543,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-06T01:32:29Z",
+    "date": "2026-12-08T12:43:44Z",
     "pre": true,
-    "tag": "v1.0-rc6",
-    "url": "https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc6"
+    "tag": "v1.0-rc7",
+    "url": "https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc7"
    },
    "repo": {
     "archived": false,
@@ -12517,8 +12554,8 @@
     "desc": "Dungeon Travelers 2 (PSP, NPJH-50744) English fan patch (xdelta)",
     "full": "Nrlemo/Dungeon-Travelers-2-PSP-English-Patch",
     "lang": "Shell",
-    "pushed": "2026-12-06T01:32:28Z",
-    "size": 15164,
+    "pushed": "2026-12-08T12:43:43Z",
+    "size": 15165,
     "stars": 0
    },
    "shots": [
@@ -12738,10 +12775,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-08T08:30:04Z",
+    "date": "2026-12-08T09:10:50Z",
     "pre": false,
-    "tag": "v1.01",
-    "url": "https://github.com/OZZ0AB/tsukihime-plus-disc-vita/releases/tag/v1.01"
+    "tag": "v1.02",
+    "url": "https://github.com/OZZ0AB/tsukihime-plus-disc-vita/releases/tag/v1.02"
    },
    "repo": {
     "archived": false,
@@ -12749,8 +12786,8 @@
     "desc": "Native PS Vita adaptation of Tsukihime Plus Disc English, with save slots, word wrapping, text-size controls, and custom LiveArea artwork. Game data is prepared locally.",
     "full": "OZZ0AB/tsukihime-plus-disc-vita",
     "lang": "C++",
-    "pushed": "2026-11-08T08:30:03Z",
-    "size": 1094,
+    "pushed": "2026-12-08T09:10:50Z",
+    "size": 1126,
     "stars": 0
    },
    "shots": [
@@ -12767,10 +12804,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-10-27T11:52:11Z",
+    "date": "2026-12-08T08:40:15Z",
     "pre": false,
-    "tag": "v1.06",
-    "url": "https://github.com/OZZ0AB/tsukihime-vita/releases/tag/v1.06"
+    "tag": "v1.07",
+    "url": "https://github.com/OZZ0AB/tsukihime-vita/releases/tag/v1.07"
    },
    "repo": {
     "archived": false,
@@ -12778,8 +12815,8 @@
     "desc": "Native PS Vita port of the original Tsukihime English release, with working saves and custom LiveArea artwork. Game data is supplied separately.",
     "full": "OZZ0AB/tsukihime-vita",
     "lang": "C++",
-    "pushed": "2026-10-27T11:52:11Z",
-    "size": 993,
+    "pushed": "2026-12-08T08:40:14Z",
+    "size": 1020,
     "stars": 6
    },
    "shots": [
@@ -13077,8 +13114,8 @@
     "desc": "Who is translating which WonderSwan game right now: check before you start, claim when you start",
     "full": "PokemonGoDB/wonderswan-claims",
     "lang": "Python",
-    "pushed": "2026-12-08T01:14:44Z",
-    "size": 204,
+    "pushed": "2026-12-08T14:26:56Z",
+    "size": 224,
     "stars": 0
    },
    "shots": []
@@ -14552,7 +14589,7 @@
     "lang": "Python",
     "pushed": "2026-11-15T10:23:44Z",
     "size": 7345,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/SAM2WOW/fukufuku-no-shima-english-patch/HEAD/docs/screenshots/fukufuku-no-shima-english-patch-preview.png",
@@ -15111,7 +15148,7 @@
     "lang": null,
     "pushed": "2026-12-06T16:35:19Z",
     "size": 1447,
-    "stars": 0
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/SegataKenshiro/hokuto-ps1-eng/HEAD/images/01-title.png",
@@ -15317,6 +15354,40 @@
     "https://raw.githubusercontent.com/shadwolf-labs/yamato-pce-en/HEAD/screenshots/cutscene_subtitles.png"
    ]
   },
+  "shadwolf-labs/yamato2-ps2-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-07T22:35:29Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/shadwolf-labs/yamato2-ps2-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-04T06:08:39Z",
+    "desc": "English fan translation of Uchuu Senkan Yamato: Ankoku Seidan Teikoku no Gyakushuu (PS2) - Counterattack of the Dark Nebula Empire - xdelta patch",
+    "full": "shadwolf-labs/yamato2-ps2-en",
+    "lang": "Python",
+    "pushed": "2026-12-07T22:35:29Z",
+    "size": 2654,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/shadwolf-labs/yamato2-ps2-en/HEAD/screenshots/title.png",
+    "https://raw.githubusercontent.com/shadwolf-labs/yamato2-ps2-en/HEAD/screenshots/dialogue.png",
+    "https://raw.githubusercontent.com/shadwolf-labs/yamato2-ps2-en/HEAD/screenshots/movie_subtitles.png"
+   ]
+  },
   "shadwolf-labs/yamato2-psx1-en": {
    "assetOs": {},
    "readme": {
@@ -15343,7 +15414,7 @@
     "lang": "Python",
     "pushed": "2026-12-04T04:09:05Z",
     "size": 1946,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/shadwolf-labs/yamato2-psx1-en/HEAD/screenshots/title.png",
@@ -15461,10 +15532,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-04T15:08:41Z",
+    "date": "2026-12-08T17:53:28Z",
     "pre": false,
-    "tag": "1.0.1",
-    "url": "https://github.com/RetroKingArthur/machi-ing-maker-3-tousouchuu-english-patch/releases/tag/1.0.1"
+    "tag": "1.1.0",
+    "url": "https://github.com/RetroKingArthur/machi-ing-maker-3-tousouchuu-english-patch/releases/tag/1.1.0"
    },
    "repo": {
     "archived": false,
@@ -15472,8 +15543,8 @@
     "desc": "English translation patch for the PSP game Machi-ing Maker 3 x Tousouchuu (街ingメーカー3×逃走中, ULJS00242): City Maker 3 × On the Run. One command turns your own ISO into an English one. Contains no game files.",
     "full": "RetroKingArthur/machi-ing-maker-3-tousouchuu-english-patch",
     "lang": "Python",
-    "pushed": "2026-12-06T22:38:15Z",
-    "size": 6043,
+    "pushed": "2026-12-08T18:26:33Z",
+    "size": 6093,
     "stars": 0
    },
    "shots": [
@@ -15573,7 +15644,7 @@
     "lang": null,
     "pushed": "2026-12-04T05:56:02Z",
     "size": 93,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/Snake356/HnI2-VR-Translation/HEAD/images/patcher_en.png",
@@ -16566,10 +16637,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-06T14:08:19Z",
+    "date": "2026-12-08T15:35:05Z",
     "pre": false,
-    "tag": "1.2.4",
-    "url": "https://github.com/Theoldnile/niles-super-heroine-chronicle-en-patch/releases/tag/1.2.4"
+    "tag": "1.2.5",
+    "url": "https://github.com/Theoldnile/niles-super-heroine-chronicle-en-patch/releases/tag/1.2.5"
    },
    "repo": {
     "archived": false,
@@ -16577,9 +16648,9 @@
     "desc": "AI-assisted English translation patch for Super Heroine Chronicle (PS3 & PS Vita).",
     "full": "Theoldnile/niles-super-heroine-chronicle-en-patch",
     "lang": null,
-    "pushed": "2026-12-06T14:08:47Z",
+    "pushed": "2026-12-08T15:35:05Z",
     "size": 23,
-    "stars": 4
+    "stars": 5
    },
    "shots": []
   },
@@ -16865,7 +16936,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T02:23:55Z",
     "size": 5107,
-    "stars": 303
+    "stars": 304
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
@@ -17371,10 +17442,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-05T00:31:33Z",
+    "date": "2026-12-08T18:46:48Z",
     "pre": false,
-    "tag": "v1.0.5",
-    "url": "https://github.com/Wii-Patches/And-Kensaku-Patch/releases/tag/v1.0.5"
+    "tag": "v1.0.8",
+    "url": "https://github.com/Wii-Patches/And-Kensaku-Patch/releases/tag/v1.0.8"
    },
    "repo": {
     "archived": false,
@@ -17382,8 +17453,8 @@
     "desc": "WIP: English translation patch for And-Kensaku (Wii)",
     "full": "Wii-Patches/And-Kensaku-Patch",
     "lang": "Python",
-    "pushed": "2026-12-05T21:23:14Z",
-    "size": 1835,
+    "pushed": "2026-12-08T18:45:15Z",
+    "size": 1836,
     "stars": 2
    },
    "shots": []
