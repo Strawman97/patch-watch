@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2026-12-09T05:55:57Z",
+ "generated": "2026-12-09T21:23:52Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9645,17 +9645,6 @@
    "src": "Romhack Plaza"
   },
   {
-   "fa": "2026-12-08T18:48:11Z",
-   "g": "SEGA",
-   "id": "link:https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
-   "l": "https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Saturn",
-   "src": "Romhack Plaza"
-  },
-  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Puyo Puyo BOX",
    "grp": "brandnewscooby",
@@ -17563,6 +17552,123 @@
    "src": "GitHub"
   },
   {
+   "d": "A basic Cave Story+ Mod to bring over the fan-favorite Aeon Genesis Translation Patch",
+   "fa": "2026-12-09T21:23:52Z",
+   "g": "Agtp Csplus",
+   "id": "aarmastah/agtp-csplus",
+   "k": "aarmastah/agtp-csplus",
+   "l": "https://github.com/aarmastah/agtp-csplus",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Mega Drive",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation tools and patcher for Kenka Banchou (PS2, SLPM-66035). Work in progress.",
+   "fa": "2026-12-09T21:23:52Z",
+   "g": "Ps2 Kenka Banchou",
+   "id": "cleberbrns/ps2-kenka-banchou-translation",
+   "k": "cleberbrns/ps2-kenka-banchou-translation",
+   "l": "https://github.com/CleberBrns/ps2-kenka-banchou-translation",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "English localization of Captain Tsubasa: Challenge of the Golden Generation for Nintendo GameCube.",
+   "fa": "2026-12-09T21:23:52Z",
+   "g": "Captain Tsubasa: Challenge of the Golden Generation",
+   "id": "wakabayashy/captain-tsubasa-gamecube-english",
+   "k": "wakabayashy/captain-tsubasa-gamecube-english",
+   "l": "https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "GameCube",
+   "src": "GitHub"
+  },
+  {
+   "d": "English localization project for Hokuto no Ken (Fist of the North Star) on PlayStation 2.",
+   "fa": "2026-12-09T21:23:52Z",
+   "g": "Hokuto no Ken",
+   "id": "wakabayashy/hokuto-no-ken-ps2-english",
+   "k": "wakabayashy/hokuto-no-ken-ps2-english",
+   "l": "https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "Official PC English localization port from Blade Arcus Battle Arena to Rebellion on Nintendo Switch, with translation of additional content.",
+   "fa": "2026-12-09T21:23:52Z",
+   "g": "Blade Arcus Rebellion Switch",
+   "id": "wakabayashy/blade-arcus-rebellion-switch-english",
+   "k": "wakabayashy/blade-arcus-rebellion-switch-english",
+   "l": "https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Switch",
+   "src": "GitHub"
+  },
+  {
+   "d": "Port of the official English localization to Inazuma Eleven 1-2-3 on Nintendo 3DS.",
+   "fa": "2026-12-09T21:23:52Z",
+   "g": "Inazuma Eleven 1 2 3",
+   "id": "wakabayashy/inazuma-eleven-1-2-3-3ds-english",
+   "k": "wakabayashy/inazuma-eleven-1-2-3-3ds-english",
+   "l": "https://github.com/wakabayashy/Inazuma-Eleven-1-2-3-3DS-English",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "3DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for Medarot Cardrobottle (GBC), aka Medabots Card Robattle. Full script with a variable-width font, Medabots dub names, and an English title logo. IPS patch, no ROM included.",
+   "fa": "2026-12-09T21:23:52Z",
+   "g": "Medarot Cardrobottle",
+   "id": "gorillakenobi/medarot-cardrobottle-en",
+   "k": "gorillakenobi/medarot-cardrobottle-en",
+   "l": "https://github.com/GorillaKenobi/medarot-cardrobottle-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Game Boy Color",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for Suikoden: Tendou 108 Stars (Suikoden: Tendou Hyaku Hachi-sei, PlayStation, Koei)",
+   "fa": "2026-12-09T21:23:52Z",
+   "g": "Suikoden: Tendou 108 Stars",
+   "id": "damon-daemon/suikoden-tendou-108-stars-english",
+   "k": "damon-daemon/suikoden-tendou-108-stars-english",
+   "l": "https://github.com/damon-daemon/suikoden-tendou-108-stars-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation patch for Princess Maker (PS2, Japan, SLPS-20361). Machine translated with AI, playtested and hand-corrected.",
+   "fa": "2026-12-09T21:23:52Z",
+   "g": "Princess Maker",
+   "id": "mataxia/princess-maker-ps2-english",
+   "k": "mataxia/princess-maker-ps2-english",
+   "l": "https://github.com/Mataxia/princess-maker-ps2-english",
+   "lb": [
+    "Machine translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Rockman ZX (Mega Man ZX) DS",
    "grp": "geo-kun",
@@ -19300,11 +19406,11 @@
    "src": "Internet Archive"
   },
   {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.4",
-   "fa": "2026-12-08T04:29:27Z",
+   "d": "VP CotP Voice Restoration + Undub Patch v1.2",
+   "fa": "2026-12-08T18:48:11Z",
    "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.4",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.2",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.2",
    "lb": [
     "Undub"
    ],
@@ -19312,11 +19418,11 @@
    "src": "Internet Archive"
   },
   {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.3",
-   "fa": "2026-12-08T04:29:27Z",
+   "d": "VP CotP Voice Restoration + Undub Patch v1.1",
+   "fa": "2026-12-08T18:48:11Z",
    "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.3",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.3",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.1",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.1",
    "lb": [
     "Undub"
    ],
@@ -19324,27 +19430,39 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Shining Tears Restoration + Undub v1.2",
+   "d": "Meremanoid English Patch",
+   "fa": "2026-12-08T18:48:11Z",
+   "g": "Meremanoid",
+   "id": "link:https://archive.org/details/meremanoid-english",
+   "l": "https://archive.org/details/meremanoid-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Operation Phoenix: English 1.0 fan translation patch for Bakusou Dekotora Densetsu (PS1)",
    "fa": "2026-12-09T05:55:57Z",
+   "g": "Operation Phoenix",
+   "id": "link:https://archive.org/details/operation-phoenix-english-1.0",
+   "l": "https://archive.org/details/operation-phoenix-english-1.0",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Shining Tears Restoration + Undub v1.3",
+   "fa": "2026-12-09T21:23:52Z",
    "g": "Shining Tears Restoration +",
-   "id": "link:https://archive.org/details/shining-tears-undub-1.2",
-   "l": "https://archive.org/details/shining-tears-undub-1.2",
+   "id": "link:https://archive.org/details/shining-tears-undub-1.3_202611",
+   "l": "https://archive.org/details/shining-tears-undub-1.3_202611",
    "lb": [
     "Undub"
    ],
    "p": "PS2",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "[PC] Mega Man X4 Undub",
-   "fa": "2026-12-09T05:55:57Z",
-   "g": "Mega Man X4",
-   "id": "link:https://archive.org/details/mega-man-x-4_202611",
-   "l": "https://archive.org/details/mega-man-x-4_202611",
-   "lb": [
-    "Undub"
-   ],
-   "p": "PS1",
    "src": "Internet Archive"
   },
   {
