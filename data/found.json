@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2026-12-09T21:23:52Z",
+ "generated": "2026-12-10T14:36:56Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9645,6 +9645,17 @@
    "src": "Romhack Plaza"
   },
   {
+   "fa": "2026-12-10T14:36:56Z",
+   "g": "SEGA",
+   "id": "link:https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
+   "l": "https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Saturn",
+   "src": "Romhack Plaza"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Puyo Puyo BOX",
    "grp": "brandnewscooby",
@@ -17669,6 +17680,123 @@
    "src": "GitHub"
   },
   {
+   "d": "English translation of Atelier Elkrone: Dear for Otomate (PSP), built from your own disc",
+   "fa": "2026-12-10T14:36:56Z",
+   "g": "Atelier Elkrone: Dear for Otomate",
+   "id": "moonanon/elkrone-no-atelier-en",
+   "k": "moonanon/elkrone-no-atelier-en",
+   "l": "https://github.com/moonanon/elkrone-no-atelier-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Odo Odo Oddity (PS1, SLPS-00754): subtitled movies, menus, tutorial. No game data included.",
+   "fa": "2026-12-10T14:36:56Z",
+   "g": "Odo Odo Oddity",
+   "id": "second-save/odo-odo-oddity-en",
+   "k": "second-save/odo-odo-oddity-en",
+   "l": "https://github.com/second-save/odo-odo-oddity-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "Work in progress",
+   "fa": "2026-12-10T14:36:56Z",
+   "g": "Dqxi",
+   "id": "kenzie-1377/dqxi-3ds-english-patch",
+   "k": "kenzie-1377/dqxi-3ds-english-patch",
+   "l": "https://github.com/Kenzie-1377/dqxi-3ds-english-patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "3DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "Hokuto no Ken - Raoh Gaiden - Ten no Haoh (PSP) - English translation patch (v0.9 beta)",
+   "fa": "2026-12-10T14:36:56Z",
+   "g": "Raoh Gaiden",
+   "id": "segatakenshiro/raoh-gaiden-eng",
+   "k": "segatakenshiro/raoh-gaiden-eng",
+   "l": "https://github.com/SegataKenshiro/raoh-gaiden-eng",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "For Kamen Rider Battride War Sousei Memorial TV Sound Edition (BLJS10324) with update 1.04. This is a patch, so you must have the original game.",
+   "fa": "2026-12-10T14:36:56Z",
+   "g": "Kamen Rider Battride War PS3",
+   "id": "j0emamma/kamen-rider-battride-war-ps3-english-patch",
+   "k": "j0emamma/kamen-rider-battride-war-ps3-english-patch",
+   "l": "https://github.com/J0Emamma/Kamen-Rider-Battride-War-PS3-English-Patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS3",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Kaisoku Tenshi - The Rapid Angel (PS1)",
+   "fa": "2026-12-10T14:36:56Z",
+   "g": "Kaisoku Tenshi",
+   "id": "second-save/kaisoku-tenshi-en",
+   "k": "second-save/kaisoku-tenshi-en",
+   "l": "https://github.com/second-save/kaisoku-tenshi-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "NES: an English translation of the Japanese Double Dragon III, and Redeemed, a small fix for its difficulty. Patches only.",
+   "fa": "2026-12-10T14:36:56Z",
+   "g": "Double Dragon III",
+   "id": "neonparallax/double-dragon-iii-redeemed",
+   "k": "neonparallax/double-dragon-iii-redeemed",
+   "l": "https://github.com/neonparallax/double-dragon-iii-redeemed",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "NES",
+   "src": "GitHub"
+  },
+  {
+   "d": "Every text in Metal Max 2: Reloaded (Nintendo DS) located and documented for fan translations: formats, control codes, guide, tools. No game text included.",
+   "fa": "2026-12-10T14:36:56Z",
+   "g": "Metal Max 2 Reloaded Text Localization",
+   "id": "kernelltozi/metal-max-2-reloaded-text-localization",
+   "k": "kernelltozi/metal-max-2-reloaded-text-localization",
+   "l": "https://github.com/KernellTozi/metal-max-2-reloaded-text-localization",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "Unofficial English fan translation patch for Boku no Natsuyasumi 4 (PSP). Bring your own ISO; no game data included.",
+   "fa": "2026-12-10T14:36:56Z",
+   "g": "Boku no Natsuyasumi 4",
+   "id": "boku4-translation/boku-psp4",
+   "k": "boku4-translation/boku-psp4",
+   "l": "https://github.com/boku4-translation/boku-psp4",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Rockman ZX (Mega Man ZX) DS",
    "grp": "geo-kun",
@@ -19406,63 +19534,51 @@
    "src": "Internet Archive"
   },
   {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.2",
-   "fa": "2026-12-08T18:48:11Z",
-   "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.2",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.2",
-   "lb": [
-    "Undub"
-   ],
-   "p": "DS",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.1",
-   "fa": "2026-12-08T18:48:11Z",
-   "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.1",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.1",
-   "lb": [
-    "Undub"
-   ],
-   "p": "DS",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Meremanoid English Patch",
-   "fa": "2026-12-08T18:48:11Z",
-   "g": "Meremanoid",
-   "id": "link:https://archive.org/details/meremanoid-english",
-   "l": "https://archive.org/details/meremanoid-english",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "PS1",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Operation Phoenix: English 1.0 fan translation patch for Bakusou Dekotora Densetsu (PS1)",
+   "d": "Shining Tears Restoration + Undub v1.2",
    "fa": "2026-12-09T05:55:57Z",
-   "g": "Operation Phoenix",
-   "id": "link:https://archive.org/details/operation-phoenix-english-1.0",
-   "l": "https://archive.org/details/operation-phoenix-english-1.0",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "PS1",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Shining Tears Restoration + Undub v1.3",
-   "fa": "2026-12-09T21:23:52Z",
    "g": "Shining Tears Restoration +",
-   "id": "link:https://archive.org/details/shining-tears-undub-1.3_202611",
-   "l": "https://archive.org/details/shining-tears-undub-1.3_202611",
+   "id": "link:https://archive.org/details/shining-tears-undub-1.2",
+   "l": "https://archive.org/details/shining-tears-undub-1.2",
    "lb": [
     "Undub"
    ],
    "p": "PS2",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "[PC] Mega Man X4 Undub",
+   "fa": "2026-12-09T05:55:57Z",
+   "g": "Mega Man X4",
+   "id": "link:https://archive.org/details/mega-man-x-4_202611",
+   "l": "https://archive.org/details/mega-man-x-4_202611",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PS1",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "VP CotP Voice Restoration + Undub Patch v1.4",
+   "fa": "2026-12-09T21:23:52Z",
+   "g": "VP CotP Voice Restoration +",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.4",
+   "lb": [
+    "Undub"
+   ],
+   "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "VP CotP Voice Restoration + Undub Patch v1.3",
+   "fa": "2026-12-09T21:23:52Z",
+   "g": "VP CotP Voice Restoration +",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.3",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.3",
+   "lb": [
+    "Undub"
+   ],
+   "p": "DS",
    "src": "Internet Archive"
   },
   {
