@@ -1,7 +1,45 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-12T02:37:17Z",
+ "generated": "2026-12-12T18:34:20Z",
  "repos": {
+  "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "restore": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-11T10:12:38Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/0megadestr0yer/gundam-breaker-2-english-patch-1.0/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-11T09:52:57Z",
+    "desc": "English patch for the ps3 version of gundam breaker 2",
+    "full": "0megadestr0yer/gundam-breaker-2-english-patch-1.0",
+    "lang": "Python",
+    "pushed": "2026-12-11T10:59:01Z",
+    "size": 11266,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/0megadestr0yer/gundam-breaker-2-english-patch-1.0/HEAD/docs/screenshots/assemble_head.png",
+    "https://raw.githubusercontent.com/0megadestr0yer/gundam-breaker-2-english-patch-1.0/HEAD/docs/screenshots/shop.png",
+    "https://raw.githubusercontent.com/0megadestr0yer/gundam-breaker-2-english-patch-1.0/HEAD/docs/screenshots/assemble_weapon.png",
+    "https://raw.githubusercontent.com/0megadestr0yer/gundam-breaker-2-english-patch-1.0/HEAD/docs/screenshots/battle.png",
+    "https://raw.githubusercontent.com/0megadestr0yer/gundam-breaker-2-english-patch-1.0/HEAD/docs/screenshots/startup_prompt.png",
+    "https://raw.githubusercontent.com/0megadestr0yer/gundam-breaker-2-english-patch-1.0/HEAD/docs/ui_before_after_1.png"
+   ]
+  },
   "aarmastah/agtp-csplus": {
    "noRelease": true,
    "readme": {
@@ -82,7 +120,7 @@
     "lang": "C",
     "pushed": "2026-12-07T00:23:36Z",
     "size": 36200,
-    "stars": 24
+    "stars": 25
    },
    "shots": [
     "https://github.com/user-attachments/assets/b0044f05-d641-4705-8bd4-0b9d4a69b693",
@@ -146,7 +184,7 @@
     "lang": "Python",
     "pushed": "2026-12-09T16:13:01Z",
     "size": 6464,
-    "stars": 4
+    "stars": 5
    },
    "shots": []
   },
@@ -175,7 +213,7 @@
     "lang": "C",
     "pushed": "2026-12-10T05:03:41Z",
     "size": 24824,
-    "stars": 39
+    "stars": 40
    },
    "shots": []
   },
@@ -397,9 +435,9 @@
     "created": "2026-09-13T18:01:15Z",
     "desc": "Dragon Quest Monsters: Joker 3 Professional (3DS), the 2021 English fan translation rebuilt with its defects fixed. Two xdelta patches for the Japanese game.",
     "full": "Akoi89/DQMJ3P-english-fixed",
-    "lang": "Batchfile",
+    "lang": "PowerShell",
     "pushed": "2026-12-12T01:42:31Z",
-    "size": 523924,
+    "size": 523929,
     "stars": 24
    },
    "shots": []
@@ -550,7 +588,7 @@
     "lang": "Python",
     "pushed": "2026-11-05T06:07:15Z",
     "size": 1057,
-    "stars": 11
+    "stars": 12
    },
    "shots": []
   },
@@ -686,6 +724,33 @@
     "pushed": "2026-10-10T19:15:59Z",
     "size": 7791,
     "stars": 1
+   },
+   "shots": []
+  },
+  "amogoosed/photokano-psp-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-12T07:42:30Z",
+    "pre": false,
+    "tag": "v0.12-alpha",
+    "url": "https://github.com/Amogoosed/PhotoKano-PSP-EN/releases/tag/v0.12-alpha"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-11T16:45:52Z",
+    "desc": "Unofficial English fan translation patch for PhotoKano (PSP)",
+    "full": "Amogoosed/PhotoKano-PSP-EN",
+    "lang": null,
+    "pushed": "2026-12-12T07:42:29Z",
+    "size": 21033,
+    "stars": 0
    },
    "shots": []
   },
@@ -2150,7 +2215,7 @@
     "lang": "Rust",
     "pushed": "2026-12-10T22:12:41Z",
     "size": 5560,
-    "stars": 27
+    "stars": 28
    },
    "shots": [
     "https://raw.githubusercontent.com/bquenin/ventris/HEAD/docs/images/tod2-dialogue.png",
@@ -3223,10 +3288,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-04T19:59:04Z",
+    "date": "2026-12-12T17:58:39Z",
     "pre": true,
-    "tag": "v0.9.2",
-    "url": "https://github.com/damon-daemon/sangokushi-5-puk-english/releases/tag/v0.9.2"
+    "tag": "v0.9.3",
+    "url": "https://github.com/damon-daemon/sangokushi-5-puk-english/releases/tag/v0.9.3"
    },
    "repo": {
     "archived": false,
@@ -3234,7 +3299,7 @@
     "desc": "English fan translation patch for Sangokushi V with Power-Up Kit (PS1)",
     "full": "damon-daemon/sangokushi-5-puk-english",
     "lang": "Python",
-    "pushed": "2026-11-08T00:03:57Z",
+    "pushed": "2026-12-12T17:58:38Z",
     "size": 1513,
     "stars": 4
    },
@@ -3446,10 +3511,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-09T12:35:20Z",
+    "date": "2026-12-12T16:11:01Z",
     "pre": true,
-    "tag": "v0.9.0",
-    "url": "https://github.com/damon-daemon/suikoden-tendou-108-stars-english/releases/tag/v0.9.0"
+    "tag": "v0.9.1",
+    "url": "https://github.com/damon-daemon/suikoden-tendou-108-stars-english/releases/tag/v0.9.1"
    },
    "repo": {
     "archived": false,
@@ -3457,8 +3522,8 @@
     "desc": "English fan translation patch for Suikoden: Tendou 108 Stars (Suikoden: Tendou Hyaku Hachi-sei, PlayStation, Koei)",
     "full": "damon-daemon/suikoden-tendou-108-stars-english",
     "lang": "Python",
-    "pushed": "2026-12-09T12:35:19Z",
-    "size": 1879,
+    "pushed": "2026-12-12T16:11:00Z",
+    "size": 1884,
     "stars": 1
    },
    "shots": [
@@ -4399,10 +4464,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-06T05:02:56Z",
+    "date": "2026-12-12T13:21:45Z",
     "pre": false,
-    "tag": "v1.0.1",
-    "url": "https://github.com/diazifara/unchained-blades-exxiv-en/releases/tag/v1.0.1"
+    "tag": "v1.0.2",
+    "url": "https://github.com/diazifara/unchained-blades-exxiv-en/releases/tag/v1.0.2"
    },
    "repo": {
     "archived": false,
@@ -4410,8 +4475,8 @@
     "desc": "Full English patch (v1.0.0) for Unchained Blades Exxiv (PSP) — 100% story, Link Talk, items/skills, menus & tutorials, with 138 localized textures and symbol Anima orbs.",
     "full": "diazifara/unchained-blades-exxiv-en",
     "lang": "Python",
-    "pushed": "2026-12-06T05:02:55Z",
-    "size": 840,
+    "pushed": "2026-12-12T13:21:45Z",
+    "size": 843,
     "stars": 1
    },
    "shots": [
@@ -4803,42 +4868,7 @@
    "shots": []
   },
   "elehex/dragon-quest-young-yangus": {
-   "assetOs": {},
-   "readme": {
-    "patch": {
-     "ex": {
-      "fixes": true,
-      "gfx": true
-     },
-     "mtl": true
-    },
-    "v": 1
-   },
-   "readmeLure": [],
-   "release": {
-    "date": "2026-12-11T23:00:04Z",
-    "pre": false,
-    "tag": "0.9.0b",
-    "url": "https://github.com/elehex/Dragon-Quest-Young-Yangus/releases/tag/0.9.0b"
-   },
-   "repo": {
-    "archived": false,
-    "created": "2026-12-09T05:49:13Z",
-    "desc": "English translation for the PS2 game Dragon Quest: Young Yangus and the Mystery Dungeon",
-    "full": "elehex/Dragon-Quest-Young-Yangus",
-    "lang": null,
-    "pushed": "2026-12-11T23:49:15Z",
-    "size": 17881,
-    "stars": 0
-   },
-   "shots": [
-    "https://raw.githubusercontent.com/elehex/Dragon-Quest-Young-Yangus/HEAD/images/gallery-000.png",
-    "https://raw.githubusercontent.com/elehex/Dragon-Quest-Young-Yangus/HEAD/images/gallery-002.png",
-    "https://raw.githubusercontent.com/elehex/Dragon-Quest-Young-Yangus/HEAD/images/gallery-003.png",
-    "https://raw.githubusercontent.com/elehex/Dragon-Quest-Young-Yangus/HEAD/images/gallery-004.png",
-    "https://raw.githubusercontent.com/elehex/Dragon-Quest-Young-Yangus/HEAD/images/gallery-005.png",
-    "https://raw.githubusercontent.com/elehex/Dragon-Quest-Young-Yangus/HEAD/images/gallery-006.png"
-   ]
+   "notFound": true
   },
   "emertels/psbbn-translator": {
    "assetOs": {},
@@ -5593,7 +5623,7 @@
     "lang": "Python",
     "pushed": "2026-11-19T09:21:56Z",
     "size": 41,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -5897,10 +5927,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-09T00:31:02Z",
+    "date": "2026-12-12T12:57:39Z",
     "pre": false,
-    "tag": "v1.1.4",
-    "url": "https://github.com/Ganyu2404/Kiri-3ds-Universal-Translator/releases/tag/v1.1.4"
+    "tag": "v1.1.5",
+    "url": "https://github.com/Ganyu2404/Kiri-3ds-Universal-Translator/releases/tag/v1.1.5"
    },
    "repo": {
     "archived": false,
@@ -5908,8 +5938,8 @@
     "desc": "Kiri 3ds Universal Translator Ver 1.0.0 - traduce juegos de 3DS a cualquier idioma / translate 3DS games into any language",
     "full": "Ganyu2404/Kiri-3ds-Universal-Translator",
     "lang": null,
-    "pushed": "2026-12-09T00:30:56Z",
-    "size": 138969,
+    "pushed": "2026-12-12T12:57:31Z",
+    "size": 142594,
     "stars": 4
    },
    "shots": []
@@ -6117,6 +6147,27 @@
     "lang": null,
     "pushed": "2026-11-02T21:31:19Z",
     "size": 3,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "gingka8233/metal-fight-beyblade-nds-english-patch": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-11T20:10:42Z",
+    "desc": "English patch for Metal Fight Beyblade on Nintendo DS.",
+    "full": "gingka8233/Metal-Fight-Beyblade-NDS-English-Patch",
+    "lang": null,
+    "pushed": "2026-12-11T20:23:06Z",
+    "size": 7,
     "stars": 0
    },
    "shots": []
@@ -6531,6 +6582,30 @@
     "https://raw.githubusercontent.com/hexporter/advanced-daisenryaku/HEAD/docs/images/briefing.png"
    ]
   },
+  "hideonocean/i-am-alive-localization-kit": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "restore": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-11T10:17:44Z",
+    "desc": "I Am Alive (LEAD Engine) localization toolkit: .umd container formats, text/font pipelines and ASI runtime patch for PC and PS3",
+    "full": "HideonOcean/I-Am-Alive-Localization-Kit",
+    "lang": "Python",
+    "pushed": "2026-12-11T10:33:30Z",
+    "size": 142,
+    "stars": 0
+   },
+   "shots": []
+  },
   "hypermegacrash/mmtextgadget": {
    "assetOs": {},
    "readme": {
@@ -6615,7 +6690,7 @@
     "lang": "Python",
     "pushed": "2026-11-23T22:54:48Z",
     "size": 218,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -6988,7 +7063,7 @@
     "lang": "C",
     "pushed": "2026-12-09T19:29:26Z",
     "size": 36668,
-    "stars": 94
+    "stars": 96
    },
    "shots": []
   },
@@ -8067,7 +8142,7 @@
     "lang": "Python",
     "pushed": "2023-07-23T13:47:59Z",
     "size": 203,
-    "stars": 20
+    "stars": 21
    },
    "shots": [
     "https://raw.githubusercontent.com/karas84/ProjectZeroUndub/HEAD/docs/undub.gif"
@@ -8188,6 +8263,42 @@
     "https://raw.githubusercontent.com/KenYates88/Wild-Card-English/HEAD/screenshots/shop.png"
    ]
   },
+  "kenzie-1377/dqxi-3ds-english-patch": {
+   "assetOs": {
+    "Windows": true
+   },
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-10T13:06:04Z",
+    "pre": false,
+    "tag": "1.0.1",
+    "url": "https://github.com/Kenzie-1377/dqxi-3ds-english-patch/releases/tag/1.0.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-09-17T01:03:12Z",
+    "desc": "Work in progress",
+    "full": "Kenzie-1377/dqxi-3ds-english-patch",
+    "lang": "Python",
+    "pushed": "2026-12-10T13:06:04Z",
+    "size": 55104,
+    "stars": 42
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/conversation-3d.png",
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/equipment-menu.png",
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/snaerfelt-2d.png",
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/battle-2d.png"
+   ]
+  },
   "kermys/gdleen-snes-english": {
    "assetOs": {},
    "readme": {
@@ -8249,7 +8360,37 @@
     "full": "KernellTozi/metal-max-2-reloaded-text-localization",
     "lang": "Python",
     "pushed": "2026-12-12T02:03:09Z",
-    "size": 1577,
+    "size": 2543,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "kernelltozi/metal-max-3-text-localization": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-12T02:03:05Z",
+    "pre": false,
+    "tag": "v1.0.1",
+    "url": "https://github.com/KernellTozi/metal-max-3-text-localization/releases/tag/v1.0.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-12T00:28:48Z",
+    "desc": "Every text in Metal Max 3 (Nintendo DS) located and documented for fan translations: formats, control codes, guide, tools. No game text included.",
+    "full": "KernellTozi/metal-max-3-text-localization",
+    "lang": "Python",
+    "pushed": "2026-12-12T02:03:05Z",
+    "size": 1413,
     "stars": 0
    },
    "shots": []
@@ -12997,7 +13138,7 @@
     "lang": "Python",
     "pushed": "2026-11-01T21:52:59Z",
     "size": 934,
-    "stars": 9
+    "stars": 10
    },
    "shots": [
     "https://raw.githubusercontent.com/Netrunner12/Popful-Mail-SFC-English-Translation/HEAD/docs/images/title.png",
@@ -13073,10 +13214,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-08T12:43:44Z",
+    "date": "2026-12-12T11:50:31Z",
     "pre": true,
-    "tag": "v1.0-rc7",
-    "url": "https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc7"
+    "tag": "v1.0-rc8",
+    "url": "https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc8"
    },
    "repo": {
     "archived": false,
@@ -13084,8 +13225,8 @@
     "desc": "Dungeon Travelers 2 (PSP, NPJH-50744) English fan patch (xdelta)",
     "full": "Nrlemo/Dungeon-Travelers-2-PSP-English-Patch",
     "lang": "Shell",
-    "pushed": "2026-12-08T12:43:43Z",
-    "size": 15165,
+    "pushed": "2026-12-12T11:50:30Z",
+    "size": 15169,
     "stars": 0
    },
    "shots": [
@@ -13860,8 +14001,8 @@
     "desc": "A work-in-progress English translation patch for the Japanese virtual pet/storytelling game, Doko Demo Issyo on the PlayStation Portable.",
     "full": "pumpkinhasapatch/dokodemo-psp-english",
     "lang": "Python",
-    "pushed": "2026-11-29T23:56:55Z",
-    "size": 4181,
+    "pushed": "2026-12-12T07:23:35Z",
+    "size": 4921,
     "stars": 101
    },
    "shots": [
@@ -13965,10 +14106,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-11T11:44:45Z",
+    "date": "2026-12-12T04:56:40Z",
     "pre": false,
-    "tag": "v0.4.0",
-    "url": "https://github.com/RadMageIRL/dq1_2_snes_patch/releases/tag/v0.4.0"
+    "tag": "v0.4.1",
+    "url": "https://github.com/RadMageIRL/dq1_2_snes_patch/releases/tag/v0.4.1"
    },
    "repo": {
     "archived": false,
@@ -13976,8 +14117,8 @@
     "desc": "Fixed English patch for Dragon Quest I+II (SFC): RPGOne v2.0 + mziab title fix + bug fixes, including most of Rod Mérida's DQ1n2Fix fixes and bugs his patch still has",
     "full": "RadMageIRL/dq1_2_snes_patch",
     "lang": "Python",
-    "pushed": "2026-11-11T11:44:22Z",
-    "size": 1269,
+    "pushed": "2026-12-12T04:56:25Z",
+    "size": 1323,
     "stars": 1
    },
    "shots": [
@@ -13986,7 +14127,7 @@
     "https://raw.githubusercontent.com/RadMageIRL/dq1_2_snes_patch/HEAD/screenshots/status-menu.png",
     "https://raw.githubusercontent.com/RadMageIRL/dq1_2_snes_patch/HEAD/screenshots/level-30-save.png",
     "https://raw.githubusercontent.com/RadMageIRL/dq1_2_snes_patch/HEAD/screenshots/princess-love.png",
-    "https://raw.githubusercontent.com/RadMageIRL/dq1_2_snes_patch/HEAD/screenshots/victory-speech.png"
+    "https://raw.githubusercontent.com/RadMageIRL/dq1_2_snes_patch/HEAD/screenshots/king-continue.png"
    ]
   },
   "rafalaidlaw/a-taxing-woman-review": {
@@ -14035,8 +14176,8 @@
     "desc": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements.",
     "full": "rams95blue/rawdanger-recomp",
     "lang": "C++",
-    "pushed": "2026-12-11T23:01:24Z",
-    "size": 25711,
+    "pushed": "2026-12-12T16:49:41Z",
+    "size": 26626,
     "stars": 8
    },
    "shots": [
@@ -15600,7 +15741,7 @@
     "lang": "Python",
     "pushed": "2026-12-10T08:42:13Z",
     "size": 3826,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/kaisoku-tenshi-en/HEAD/docs/media/intro.gif",
@@ -16445,10 +16586,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-09T05:05:19Z",
+    "date": "2026-12-12T13:24:38Z",
     "pre": false,
-    "tag": "v1.1",
-    "url": "https://github.com/shadwolf-labs/yamato2-ps2-en/releases/tag/v1.1"
+    "tag": "v1.2",
+    "url": "https://github.com/shadwolf-labs/yamato2-ps2-en/releases/tag/v1.2"
    },
    "repo": {
     "archived": false,
@@ -16456,8 +16597,8 @@
     "desc": "English fan translation of Uchuu Senkan Yamato: Ankoku Seidan Teikoku no Gyakushuu (PS2) - Counterattack of the Dark Nebula Empire - xdelta patch",
     "full": "shadwolf-labs/yamato2-ps2-en",
     "lang": "Python",
-    "pushed": "2026-12-09T05:05:37Z",
-    "size": 3425,
+    "pushed": "2026-12-12T13:24:37Z",
+    "size": 3478,
     "stars": 1
    },
    "shots": [
@@ -16515,10 +16656,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-07T05:09:34Z",
+    "date": "2026-12-12T13:09:18Z",
     "pre": false,
-    "tag": "v1.1",
-    "url": "https://github.com/shadwolf-labs/yamato3-ps2-en/releases/tag/v1.1"
+    "tag": "v1.2",
+    "url": "https://github.com/shadwolf-labs/yamato3-ps2-en/releases/tag/v1.2"
    },
    "repo": {
     "archived": false,
@@ -16526,8 +16667,8 @@
     "desc": "English fan translation of Uchuu Senkan Yamato: Nijuu Ginga no Houkai (PS2) - Collapse of the Double Galaxies - xdelta patch",
     "full": "shadwolf-labs/yamato3-ps2-en",
     "lang": "Python",
-    "pushed": "2026-12-07T05:09:48Z",
-    "size": 4074,
+    "pushed": "2026-12-12T13:09:30Z",
+    "size": 4100,
     "stars": 1
    },
    "shots": [
@@ -17144,6 +17285,40 @@
     "https://raw.githubusercontent.com/suddenlythis/end-sector-psx-english/HEAD/screenshots/07-card-hand.png"
    ]
   },
+  "suddenlythis/famicom-bunko-hajimari-no-mori-snes-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-11T15:16:06Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/suddenlythis/famicom-bunko-hajimari-no-mori-snes-english/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-11T06:47:30Z",
+    "desc": "Famicom Bunko: Hajimari no Mori (SNES) English translation",
+    "full": "suddenlythis/famicom-bunko-hajimari-no-mori-snes-english",
+    "lang": null,
+    "pushed": "2026-12-11T15:30:24Z",
+    "size": 206,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/suddenlythis/famicom-bunko-hajimari-no-mori-snes-english/HEAD/screenshots/02-name-entry.png",
+    "https://raw.githubusercontent.com/suddenlythis/famicom-bunko-hajimari-no-mori-snes-english/HEAD/screenshots/03-intro.png",
+    "https://raw.githubusercontent.com/suddenlythis/famicom-bunko-hajimari-no-mori-snes-english/HEAD/screenshots/04-station-menu.png",
+    "https://raw.githubusercontent.com/suddenlythis/famicom-bunko-hajimari-no-mori-snes-english/HEAD/screenshots/05-look-menu.png",
+    "https://raw.githubusercontent.com/suddenlythis/famicom-bunko-hajimari-no-mori-snes-english/HEAD/screenshots/06-station.png",
+    "https://raw.githubusercontent.com/suddenlythis/famicom-bunko-hajimari-no-mori-snes-english/HEAD/screenshots/07-fireflies.png"
+   ]
+  },
   "suddenlythis/houshin-engi-aizouban-psx-english": {
    "assetOs": {},
    "readme": {
@@ -17693,10 +17868,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-11T16:56:52Z",
+    "date": "2026-12-12T17:36:16Z",
     "pre": false,
-    "tag": "v2",
-    "url": "https://github.com/Surematu88/macross-ps2-en/releases/tag/v2"
+    "tag": "v3",
+    "url": "https://github.com/Surematu88/macross-ps2-en/releases/tag/v3"
    },
    "repo": {
     "archived": false,
@@ -17704,8 +17879,8 @@
     "desc": "English translation patch for Chou Jikuu Yousai Macross (PS2, SLPM-654.05)",
     "full": "Surematu88/macross-ps2-en",
     "lang": "Python",
-    "pushed": "2026-12-11T16:56:51Z",
-    "size": 30511,
+    "pushed": "2026-12-12T17:36:42Z",
+    "size": 30516,
     "stars": 2
    },
    "shots": [
@@ -18268,10 +18443,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-04T15:35:12Z",
+    "date": "2026-12-12T17:15:59Z",
     "pre": false,
-    "tag": "v1.2.1",
-    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.2.1"
+    "tag": "v1.2.2",
+    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.2.2"
    },
    "repo": {
     "archived": false,
@@ -18279,8 +18454,8 @@
     "desc": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original",
     "full": "vVKamiVv/Open-Catbox-Project",
     "lang": "Rust",
-    "pushed": "2026-12-11T19:46:48Z",
-    "size": 20354,
+    "pushed": "2026-12-12T17:15:59Z",
+    "size": 20466,
     "stars": 4
    },
    "shots": [
@@ -18961,7 +19136,7 @@
     "lang": "Python",
     "pushed": "2026-12-08T20:05:47Z",
     "size": 1892,
-    "stars": 2
+    "stars": 4
    },
    "shots": []
   },
@@ -18982,7 +19157,7 @@
     "lang": "Python",
     "pushed": "2026-12-02T21:33:57Z",
     "size": 4282,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -19011,7 +19186,7 @@
     "lang": "Python",
     "pushed": "2026-12-05T05:01:56Z",
     "size": 37,
-    "stars": 3
+    "stars": 4
    },
    "shots": []
   },
@@ -19041,7 +19216,7 @@
     "lang": "Python",
     "pushed": "2026-12-05T05:01:55Z",
     "size": 71,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
