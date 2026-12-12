@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2026-12-11T07:40:59Z",
+ "generated": "2026-12-12T02:37:17Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9645,6 +9645,28 @@
    "src": "Romhack Plaza"
   },
   {
+   "fa": "2026-12-10T14:36:56Z",
+   "g": "SEGA",
+   "id": "link:https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
+   "l": "https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Saturn",
+   "src": "Romhack Plaza"
+  },
+  {
+   "fa": "2026-12-12T02:37:17Z",
+   "g": "SEGA",
+   "id": "link:https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis",
+   "l": "https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Mega Drive",
+   "src": "Romhack Plaza"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Puyo Puyo BOX",
    "grp": "brandnewscooby",
@@ -17773,6 +17795,19 @@
    "src": "GitHub"
   },
   {
+   "d": "Work in progress",
+   "fa": "2026-12-10T14:36:56Z",
+   "g": "Dqxi",
+   "id": "kenzie-1377/dqxi-3ds-english-patch",
+   "k": "kenzie-1377/dqxi-3ds-english-patch",
+   "l": "https://github.com/Kenzie-1377/dqxi-3ds-english-patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "3DS",
+   "src": "GitHub"
+  },
+  {
    "d": "English translation patch for Chou Jikuu Yousai Macross (PS2, SLPM-654.05)",
    "fa": "2026-12-11T07:40:59Z",
    "g": "Chou Jikuu Yousai Macross",
@@ -17809,6 +17844,84 @@
     "Human translation"
    ],
    "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "Every text in Metal Max 3 (Nintendo DS) located and documented for fan translations: formats, control codes, guide, tools. No game text included.",
+   "fa": "2026-12-12T02:37:17Z",
+   "g": "Metal Max 3 Text Localization",
+   "id": "kernelltozi/metal-max-3-text-localization",
+   "k": "kernelltozi/metal-max-3-text-localization",
+   "l": "https://github.com/KernellTozi/metal-max-3-text-localization",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "English patch for Metal Fight Beyblade on Nintendo DS.",
+   "fa": "2026-12-12T02:37:17Z",
+   "g": "Metal Fight Beyblade",
+   "id": "gingka8233/metal-fight-beyblade-nds-english-patch",
+   "k": "gingka8233/metal-fight-beyblade-nds-english-patch",
+   "l": "https://github.com/gingka8233/Metal-Fight-Beyblade-NDS-English-Patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "Unofficial English fan translation patch for PhotoKano (PSP)",
+   "fa": "2026-12-12T02:37:17Z",
+   "g": "PhotoKano",
+   "id": "amogoosed/photokano-psp-en",
+   "k": "amogoosed/photokano-psp-en",
+   "l": "https://github.com/Amogoosed/PhotoKano-PSP-EN",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "Famicom Bunko: Hajimari no Mori (SNES) English translation",
+   "fa": "2026-12-12T02:37:17Z",
+   "g": "Famicom Bunko: Hajimari no Mori",
+   "id": "suddenlythis/famicom-bunko-hajimari-no-mori-snes-english",
+   "k": "suddenlythis/famicom-bunko-hajimari-no-mori-snes-english",
+   "l": "https://github.com/suddenlythis/famicom-bunko-hajimari-no-mori-snes-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "SNES",
+   "src": "GitHub"
+  },
+  {
+   "d": "English patch for the ps3 version of gundam breaker 2",
+   "fa": "2026-12-12T02:37:17Z",
+   "g": "Gundam Breaker 2",
+   "id": "0megadestr0yer/gundam-breaker-2-english-patch-1.0",
+   "k": "0megadestr0yer/gundam-breaker-2-english-patch-1.0",
+   "l": "https://github.com/0megadestr0yer/gundam-breaker-2-english-patch-1.0",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS3",
+   "src": "GitHub"
+  },
+  {
+   "d": "I Am Alive (LEAD Engine) localization toolkit: .umd container formats, text/font pipelines and ASI runtime patch for PC and PS3",
+   "fa": "2026-12-12T02:37:17Z",
+   "g": "I Am Alive Localization Kit",
+   "id": "hideonocean/i-am-alive-localization-kit",
+   "k": "hideonocean/i-am-alive-localization-kit",
+   "l": "https://github.com/HideonOcean/I-Am-Alive-Localization-Kit",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS3",
    "src": "GitHub"
   },
   {
@@ -19549,11 +19662,11 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Shining Tears Restoration + Undub v1.3",
-   "fa": "2026-12-09T21:23:52Z",
+   "d": "Shining Tears Restoration + Undub v1.2",
+   "fa": "2026-12-11T07:40:59Z",
    "g": "Shining Tears Restoration +",
-   "id": "link:https://archive.org/details/shining-tears-undub-1.3_202611",
-   "l": "https://archive.org/details/shining-tears-undub-1.3_202611",
+   "id": "link:https://archive.org/details/shining-tears-undub-1.2",
+   "l": "https://archive.org/details/shining-tears-undub-1.2",
    "lb": [
     "Undub"
    ],
@@ -19561,51 +19674,39 @@
    "src": "Internet Archive"
   },
   {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.2",
-   "fa": "2026-12-10T14:36:56Z",
-   "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.2",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.2",
-   "lb": [
-    "Undub"
-   ],
-   "p": "DS",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.1",
-   "fa": "2026-12-10T14:36:56Z",
-   "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.1",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.1",
-   "lb": [
-    "Undub"
-   ],
-   "p": "DS",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Meremanoid English Patch",
-   "fa": "2026-12-10T14:36:56Z",
-   "g": "Meremanoid",
-   "id": "link:https://archive.org/details/meremanoid-english",
-   "l": "https://archive.org/details/meremanoid-english",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "PS1",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Operation Phoenix: English 1.0 fan translation patch for Bakusou Dekotora Densetsu (PS1)",
+   "d": "[PC] Mega Man X4 Undub",
    "fa": "2026-12-11T07:40:59Z",
-   "g": "Operation Phoenix",
-   "id": "link:https://archive.org/details/operation-phoenix-english-1.0",
-   "l": "https://archive.org/details/operation-phoenix-english-1.0",
+   "g": "Mega Man X4",
+   "id": "link:https://archive.org/details/mega-man-x-4_202611",
+   "l": "https://archive.org/details/mega-man-x-4_202611",
    "lb": [
-    "Human translation"
+    "Undub"
    ],
    "p": "PS1",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "VP CotP Voice Restoration + Undub Patch v1.4",
+   "fa": "2026-12-12T02:37:17Z",
+   "g": "VP CotP Voice Restoration +",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.4",
+   "lb": [
+    "Undub"
+   ],
+   "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "VP CotP Voice Restoration + Undub Patch v1.3",
+   "fa": "2026-12-12T02:37:17Z",
+   "g": "VP CotP Voice Restoration +",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.3",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.3",
+   "lb": [
+    "Undub"
+   ],
+   "p": "DS",
    "src": "Internet Archive"
   },
   {

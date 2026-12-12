@@ -7276,6 +7276,23 @@
    "shots": [],
    "tv": 3
   },
+  "famicom bunko hajimari no mori|19": {
+   "anyPlat": true,
+   "checked": "2026-12-12T02:37:17Z",
+   "cover": "co3902",
+   "id": 42245,
+   "match": 1.0,
+   "name": "Famicom Bunko: Hajimari no Mori",
+   "shots": [
+    "scee40",
+    "scee41",
+    "scee43",
+    "scee42",
+    "scefof",
+    "scefoh"
+   ],
+   "tv": 3
+  },
   "famicom detective club part ii|19": {
    "anyPlat": true,
    "checked": "2026-10-21T07:14:34Z",
@@ -9947,6 +9964,15 @@
    "shots": [],
    "tv": 3
   },
+  "gundam breaker 2|9": {
+   "checked": "2026-12-12T02:37:17Z",
+   "cover": "co9h40",
+   "id": 44552,
+   "match": 1.0,
+   "name": "Gundam Breaker 2",
+   "shots": [],
+   "tv": 3
+  },
   "gundam breaker ps vita|46": {
    "checked": "2026-11-27T01:48:52Z",
    "shots": [],
@@ -10882,6 +10908,11 @@
     "alf5navlbdfujfznodwu",
     "cqgvi6vx0nnlbtqeeiph"
    ],
+   "tv": 3
+  },
+  "i am alive localization kit|9": {
+   "checked": "2026-12-12T02:37:17Z",
+   "shots": [],
    "tv": 3
   },
   "i am setsuna|46": {
@@ -14968,6 +14999,11 @@
    "shots": [],
    "tv": 3
   },
+  "metal fight beyblade|20": {
+   "checked": "2026-12-12T02:37:17Z",
+   "shots": [],
+   "tv": 3
+  },
   "metal gear solid 3 snake eater hd edition|9": {
    "checked": "2026-10-21T12:14:43Z",
    "cover": "co98hv",
@@ -15013,6 +15049,11 @@
     "scp1xy",
     "scp1xz"
    ],
+   "tv": 3
+  },
+  "metal max 3 text localization|20": {
+   "checked": "2026-12-12T02:37:17Z",
+   "shots": [],
    "tv": 3
   },
   "metal max 3|20": {
@@ -17405,6 +17446,11 @@
    "id": 42702,
    "match": 1.0,
    "name": "Photo Kano Kiss",
+   "shots": [],
+   "tv": 3
+  },
+  "photokano|38": {
+   "checked": "2026-12-12T02:37:17Z",
    "shots": [],
    "tv": 3
   },
@@ -27375,8 +27421,9 @@
    "tv": 3
   }
  },
- "generated": "2026-12-11T07:40:59Z",
+ "generated": "2026-12-12T02:37:17Z",
  "map": {
+  "0megadestr0yer/gundam-breaker-2-english-patch-1.0": "gundam breaker 2|9",
   "aarmastah/agtp-csplus": "agtp csplus|29",
   "acer-2006/gyakuten-saiban-2-english-gba-": "gyakuten saiban 2|24",
   "acer-2006/gyakuten-saiban_1_gba-english-translation": "gyakuten saiban|24",
@@ -27402,6 +27449,7 @@
   "alexbeavs-ps1-ports/persona-2-innocent-sin-recomp": "persona 2 innocent sin recomp|7",
   "alexbl9x/samurai-shodown-3-sega-saturn-english-activation-patch": "samurai spirits zankurou musouken|32",
   "alunonymoose/sengoku-basara-3---utage-translation": "sengoku basara 3 utage|9",
+  "amogoosed/photokano-psp-en": "photokano|38",
   "andrewjacop/captain-tsubasa-eikou-no-kiseki-en": "captain tsubasa eikou no kiseki|24",
   "andrewjose/uw2-ps1-english-translation": "uw2|7",
   "andriadhi/srw-l-translation": "super robot wars l|20",
@@ -27586,6 +27634,7 @@
   "gingerwolfongit/dobutsu-no-mori-english-translation-patch": "dobutsu no mori|21",
   "gingka8233/aquarium.-nintendo-switch-english-patch": "aquarium|130",
   "gingka8233/happiness-sakura-celebration-english-patch-nintendo-switch": "happiness sakura celebration|130",
+  "gingka8233/metal-fight-beyblade-nds-english-patch": "metal fight beyblade|20",
   "gitlab.com/neurochitin/miko_kaleido_patch": "gensou rougoku no kaleidoscope|130",
   "goodshepherd23/despiria-dreamrecomp": "de spiria dream recomp|23",
   "gorillakenobi/digimon-tamers-saturn-en": "digimon tamers|32",
@@ -27600,6 +27649,7 @@
   "herske-dot/time_travelers_psp_vita_en": "time travelers psp vita|38",
   "hexerkat/langrisser3-english": "langrisser iii|32",
   "hexporter/advanced-daisenryaku": "advanced daisenryaku|29",
+  "hideonocean/i-am-alive-localization-kit": "i am alive localization kit|9",
   "hypermegacrash/mmtextgadget": "saru get you million monkeys|8",
   "ievy3/psp-reverse-analysis-kit": "psp reverse analysis kit|38",
   "ilex-labs/3ds-japanese-english": "3ds japanese|37",
@@ -27655,8 +27705,10 @@
   "katiisu/arthur-to-astaroth-no-nazo-makaimura-english": "arthur and astaroths mysterious ghosts n goblins incredible toons|7",
   "kazuki333u/ffta-us-jp-localization": "ffta us jp localization|24",
   "kenyates88/wild-card-english": "squaresofts wonderswan exclusive card based rpg|57",
+  "kenzie-1377/dqxi-3ds-english-patch": "dqxi|37",
   "kermys/gdleen-snes-english": "gdleen|19",
   "kernelltozi/metal-max-2-reloaded-text-localization": "metal max 2 reloaded text localization|20",
+  "kernelltozi/metal-max-3-text-localization": "metal max 3 text localization|20",
   "kernelltozi/metal-max-4-text-localization": "metal max 4 text localization|37",
   "kidpeterpan/chiaki-ngx": "chiaki ngx|48",
   "kingjinxy/metal-gear-solid-3-hd-undub-ps3": "metal gear solid 3 snake eater hd edition|9",
@@ -27910,12 +27962,12 @@
   "link:https://archive.org/details/maken_x_undub_patch": "maken x|23",
   "link:https://archive.org/details/maximo_undub_patch": "maximo ghosts to glory|8",
   "link:https://archive.org/details/medarot-ds-kabuto-ver.-english-patch": "medarot ds kabuto ver|37",
+  "link:https://archive.org/details/mega-man-x-4_202611": "mega man x4|7",
   "link:https://archive.org/details/mega_man_mhx_undub_patch": "mega man maverick hunter x|38",
   "link:https://archive.org/details/mega_man_pu_undub_patch": "mega man powered up|38",
   "link:https://archive.org/details/mega_man_x7_ps2_undub_patch": "mega man x7|8",
   "link:https://archive.org/details/mega_man_x_cm_ps2_undub_patch": "mega man x command mission|8",
   "link:https://archive.org/details/megami-tensei-2-materials": "digital devil story megami tensei ii|18",
-  "link:https://archive.org/details/meremanoid-english": "meremanoid|7",
   "link:https://archive.org/details/metal-max-2-eng-1.0": "metal max 2|19",
   "link:https://archive.org/details/mgf-english-patch-v-1.00": "mgf|46",
   "link:https://archive.org/details/miho-nakayamas-tokimeki-high-school-manual": "nakayama miho no tokimeki high school|51",
@@ -27933,7 +27985,6 @@
   "link:https://archive.org/details/onimusha_2_undub_patch": "onimusha 2 samurais destiny|8",
   "link:https://archive.org/details/onimusha_3_undub_patch": "onimusha 3 demon siege|8",
   "link:https://archive.org/details/onimusha_bw_undub_patch": "onimusha blade warriors|8",
-  "link:https://archive.org/details/operation-phoenix-english-1.0": "operation phoenix|7",
   "link:https://archive.org/details/pandoras_tower_undub_patch": "pandoras tower|5",
   "link:https://archive.org/details/phantasy_star_portable_undub_patch": "phantasy star portable|38",
   "link:https://archive.org/details/phantasy_star_universe_ps2_undub_patch": "phantasy star universe|8",
@@ -27963,7 +28014,7 @@
   "link:https://archive.org/details/shadow_tower_undub_patch": "shadow tower|7",
   "link:https://archive.org/details/shining-tears-undub": "shining tears|8",
   "link:https://archive.org/details/shining-tears-undub-1.1": "shining tears restoration|8",
-  "link:https://archive.org/details/shining-tears-undub-1.3_202611": "shining tears restoration|8",
+  "link:https://archive.org/details/shining-tears-undub-1.2": "shining tears restoration|8",
   "link:https://archive.org/details/shining_force_exa_undub_patch": "shining force exa|8",
   "link:https://archive.org/details/shining_force_neo_undub_patch": "shining force neo|8",
   "link:https://archive.org/details/shinobido_2_roz_undub_patch": "shinobido 2 revenge of zen|46",
@@ -28010,8 +28061,8 @@
   "link:https://archive.org/details/virtua_quest_ps2_undub_patch": "virtua quest|8",
   "link:https://archive.org/details/vpcot-p-usa-story-undub-english-battles": "vp cotp story|20",
   "link:https://archive.org/details/vpcot-p-usa-undub": "vp cotp voice restoration|20",
-  "link:https://archive.org/details/vpcot-p-usa-undub-v-1.1": "vp cotp voice restoration|20",
-  "link:https://archive.org/details/vpcot-p-usa-undub-v-1.2": "vp cotp voice restoration|20",
+  "link:https://archive.org/details/vpcot-p-usa-undub-v-1.3": "vp cotp voice restoration|20",
+  "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4": "vp cotp voice restoration|20",
   "link:https://archive.org/details/warriors_orochi_2_ps2_undub_patch": "warriors orochi 2|8",
   "link:https://archive.org/details/warriors_orochi_ps2_undub_patch": "warriors orochi|8",
   "link:https://archive.org/details/way_of_the_samurai_2_undub_patch": "way of the samurai 2|8",
@@ -28199,6 +28250,7 @@
   "link:https://romhackplaza.org/translations/pocket-muumuu-english-translation-playstation": "pocket muumuu|7",
   "link:https://romhackplaza.org/translations/popolocrois-monogatari-ii-english-translation-playstation": "popolocrois monogatari ii|7",
   "link:https://romhackplaza.org/translations/prisoner-english-translation-playstation": "prisoner|7",
+  "link:https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis": "sega|29",
   "link:https://romhackplaza.org/translations/quackshot-starring-donald-duck-force-english-text-english-translation-sega-genesis": "sega|29",
   "link:https://romhackplaza.org/translations/robbit-mon-dieu-english-translation-playstation": "playstation|7",
   "link:https://romhackplaza.org/translations/shadowrun-english-translation-sega-cd": "sega cd|78",
@@ -28213,6 +28265,7 @@
   "link:https://romhackplaza.org/translations/super-fire-pro-wrestling-special-story-mode-translation-english-translation-snes": "super fire pro wrestling special|19",
   "link:https://romhackplaza.org/translations/super-uno-english-translation-snes": "super uno|19",
   "link:https://romhackplaza.org/translations/the-adventure-of-little-ralph-english-translation-english-translation-playstation": "chippoke ralph no daibouken the adventure of little ralph|7",
+  "link:https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn": "sega|32",
   "link:https://romhackplaza.org/translations/tiny-bullets-english-translation-playstation": "tiny bullets|7",
   "link:https://romhackplaza.org/translations/welcome-house-2-keaton-and-his-uncle-english-translation-playstation": "welcome house 2 keaton and his uncle|7",
   "link:https://romhackplaza.org/translations/wizardry-7-english-japanese-translation-playstation": "wizardry vii guardia no houju|7",
@@ -29723,6 +29776,7 @@
   "suddenlythis/bloodgearpce-english": "blood gear|86",
   "suddenlythis/doki-doki-poyatchio-psx-english": "doki doki poyatchio|7",
   "suddenlythis/end-sector-psx-english": "end sector|7",
+  "suddenlythis/famicom-bunko-hajimari-no-mori-snes-english": "famicom bunko hajimari no mori|19",
   "suddenlythis/houshin-engi-aizouban-psx-english": "houshin engi aizouban|7",
   "suddenlythis/lightfantasy-ii-snes-english": "light fantasy ii|19",
   "suddenlythis/linda3pce-english": "linda3pce|86",
