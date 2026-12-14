@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-14T01:07:49Z",
+ "generated": "2026-12-14T19:41:31Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -193,6 +193,7 @@
    "readme": {
     "patch": {
      "ex": {
+      "gfx": true,
       "subs": true
      }
     },
@@ -200,10 +201,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-10T04:28:27Z",
+    "date": "2026-12-14T03:33:31Z",
     "pre": false,
-    "tag": "v0.1.0-beta.4",
-    "url": "https://github.com/aggc01/phantasy-star-nova-recomp/releases/tag/v0.1.0-beta.4"
+    "tag": "v0.2.0",
+    "url": "https://github.com/aggc01/phantasy-star-nova-recomp/releases/tag/v0.2.0"
    },
    "repo": {
     "archived": false,
@@ -211,9 +212,9 @@
     "desc": "Fork of Project Nativ (TheLostPantheon/nativ) focused on Phantasy Star Nova: the Japanese PS Vita game recompiled as a native Windows program, with English, 60 FPS and HD. Bring your own game.",
     "full": "aggc01/phantasy-star-nova-recomp",
     "lang": "C",
-    "pushed": "2026-12-10T05:03:41Z",
-    "size": 24824,
-    "stars": 40
+    "pushed": "2026-12-14T03:34:38Z",
+    "size": 24808,
+    "stars": 41
    },
    "shots": []
   },
@@ -2781,8 +2782,8 @@
     "desc": "Patches of translated videogames",
     "full": "consolesplayingconsoles/game-translations",
     "lang": null,
-    "pushed": "2026-11-15T12:29:29Z",
-    "size": 10614,
+    "pushed": "2026-12-14T18:14:31Z",
+    "size": 12316,
     "stars": 2
    },
    "shots": []
@@ -3647,6 +3648,34 @@
     "https://raw.githubusercontent.com/damon-daemon/taiko-risshiden-5-english/HEAD/docs/screenshots/05_dialogue.png",
     "https://raw.githubusercontent.com/damon-daemon/taiko-risshiden-5-english/HEAD/docs/screenshots/06_council.png"
    ]
+  },
+  "daneekaexe/photokano-psp-fansub-edition": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {},
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-13T10:17:22Z",
+    "pre": true,
+    "tag": "v0.1.0-beta.1",
+    "url": "https://github.com/daneekaexe/photokano-psp-fan-translation/releases/tag/v0.1.0-beta.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-13T10:07:56Z",
+    "desc": "English fan translation of the original PhotoKano for PSP, with an old-school anime fansub style",
+    "full": "daneekaexe/photokano-psp-fan-translation",
+    "lang": null,
+    "pushed": "2026-12-14T19:38:30Z",
+    "size": 8,
+    "stars": 0
+   },
+   "shots": []
   },
   "darkechibi/gunners-heaven-english": {
    "noRelease": true,
@@ -4652,8 +4681,8 @@
     "desc": "English fan translation of El Dorado Gate (Dreamcast). Windows installer for all seven volumes.",
     "full": "DorothyMotherComputer/ElDoradoGate-English",
     "lang": null,
-    "pushed": "2026-12-09T17:12:31Z",
-    "size": 39604,
+    "pushed": "2026-12-14T17:01:10Z",
+    "size": 39573,
     "stars": 0
    },
    "shots": []
@@ -4714,6 +4743,33 @@
     "https://raw.githubusercontent.com/Dream-Cypher/STRAHLocalization/HEAD/docs/screenshots/tips-highlight.png"
    ]
   },
+  "dtungsten/sega-saturn-godzilla-archipelago-shock-english-translation": {
+   "assetOs": {},
+   "readme": {
+    "none": true,
+    "patch": {
+     "ex": {}
+    }
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-14T01:27:53Z",
+    "pre": true,
+    "tag": "v0.8.0",
+    "url": "https://github.com/dtungsten/Sega-Saturn-Godzilla-Archipelago-Shock-English-Translation/releases/tag/v0.8.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-13T23:39:48Z",
+    "desc": "",
+    "full": "dtungsten/Sega-Saturn-Godzilla-Archipelago-Shock-English-Translation",
+    "lang": null,
+    "pushed": "2026-12-14T01:27:53Z",
+    "size": 74,
+    "stars": 0
+   },
+   "shots": []
+  },
   "dukeblooders/sambadeamigo2000english": {
    "assetOs": {},
    "readme": {
@@ -4767,8 +4823,8 @@
     "desc": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
     "full": "dyzz/srw64-recomp",
     "lang": "C++",
-    "pushed": "2026-12-11T13:41:36Z",
-    "size": 232557,
+    "pushed": "2026-12-14T15:29:05Z",
+    "size": 233102,
     "stars": 58
    },
    "shots": [
@@ -5797,8 +5853,8 @@
     "desc": "",
     "full": "gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted",
     "lang": null,
-    "pushed": "2026-12-11T01:21:58Z",
-    "size": 10,
+    "pushed": "2026-12-14T14:59:29Z",
+    "size": 14,
     "stars": 1
    },
    "shots": []
@@ -5816,19 +5872,19 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-28T02:08:47Z",
+    "date": "2026-12-14T17:45:21Z",
     "pre": false,
-    "tag": "0.9.2F",
-    "url": "https://github.com/gabalva98-hub/Super-Robot-Wars-K-NDS-English-Translation---AI-Assisted/releases/tag/0.9.2F"
+    "tag": "0.9.3",
+    "url": "https://github.com/gabalva98-hub/Super-Robot-Wars-K-NDS-English-Spanish-Translation---AI-Assisted/releases/tag/0.9.3"
    },
    "repo": {
     "archived": false,
     "created": "2026-11-20T15:48:55Z",
     "desc": "",
-    "full": "gabalva98-hub/Super-Robot-Wars-K-NDS-English-Translation---AI-Assisted",
+    "full": "gabalva98-hub/Super-Robot-Wars-K-NDS-English-Spanish-Translation---AI-Assisted",
     "lang": null,
-    "pushed": "2026-12-11T01:21:56Z",
-    "size": 31,
+    "pushed": "2026-12-14T17:45:21Z",
+    "size": 56,
     "stars": 0
    },
    "shots": []
@@ -5934,8 +5990,8 @@
     "desc": "Disassembly of Itadaki Street DS, and also an English patch for whoever wants it.",
     "full": "GamingFanboy365/itadakistreetds-disasm",
     "lang": "Assembly",
-    "pushed": "2026-12-09T01:29:18Z",
-    "size": 7627,
+    "pushed": "2026-12-14T17:02:01Z",
+    "size": 7631,
     "stars": 0
    },
    "shots": []
@@ -6345,7 +6401,7 @@
     "lang": "Jai",
     "pushed": "2026-12-05T14:40:15Z",
     "size": 12557,
-    "stars": 10
+    "stars": 11
    },
    "shots": [
     "https://github.com/user-attachments/assets/149fcef0-dcd5-4e17-841a-39a48dde3a7f"
@@ -8296,42 +8352,6 @@
     "https://raw.githubusercontent.com/KenYates88/Wild-Card-English/HEAD/screenshots/battle.png",
     "https://raw.githubusercontent.com/KenYates88/Wild-Card-English/HEAD/screenshots/inspect.png",
     "https://raw.githubusercontent.com/KenYates88/Wild-Card-English/HEAD/screenshots/shop.png"
-   ]
-  },
-  "kenzie-1377/dqxi-3ds-english-patch": {
-   "assetOs": {
-    "Windows": true
-   },
-   "readme": {
-    "patch": {
-     "ex": {
-      "subs": true
-     }
-    },
-    "v": 1
-   },
-   "readmeLure": [],
-   "release": {
-    "date": "2026-12-10T13:06:04Z",
-    "pre": false,
-    "tag": "1.0.1",
-    "url": "https://github.com/Kenzie-1377/dqxi-3ds-english-patch/releases/tag/1.0.1"
-   },
-   "repo": {
-    "archived": false,
-    "created": "2026-09-17T01:03:12Z",
-    "desc": "Work in progress",
-    "full": "Kenzie-1377/dqxi-3ds-english-patch",
-    "lang": "Python",
-    "pushed": "2026-12-10T13:06:04Z",
-    "size": 55104,
-    "stars": 43
-   },
-   "shots": [
-    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/conversation-3d.png",
-    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/equipment-menu.png",
-    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/snaerfelt-2d.png",
-    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/battle-2d.png"
    ]
   },
   "kermys/gdleen-snes-english": {
@@ -12621,9 +12641,9 @@
     "desc": "English translation of Atelier Elkrone: Dear for Otomate (PSP), built from your own disc",
     "full": "moonanon/elkrone-no-atelier-en",
     "lang": "Python",
-    "pushed": "2026-12-10T14:01:54Z",
+    "pushed": "2026-12-14T19:30:43Z",
     "size": 2426,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/moonanon/elkrone-no-atelier-en/HEAD/docs/screenshots/title.png",
@@ -13209,7 +13229,7 @@
     "lang": "Python",
     "pushed": "2026-12-13T04:25:38Z",
     "size": 1398,
-    "stars": 10
+    "stars": 11
    },
    "shots": [
     "https://raw.githubusercontent.com/Netrunner12/Popful-Mail-SFC-English-Translation/HEAD/docs/images/title.png",
@@ -13219,6 +13239,29 @@
     "https://raw.githubusercontent.com/Netrunner12/Popful-Mail-SFC-English-Translation/HEAD/docs/images/town003.png",
     "https://raw.githubusercontent.com/Netrunner12/Popful-Mail-SFC-English-Translation/HEAD/docs/images/town004.png"
    ]
+  },
+  "newbieced0411/basara2heroes-windows-english-patch": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-13T14:17:17Z",
+    "desc": "Unofficial, source-only English text patch for the Japanese Wii release of Sengoku Basara 2 Heroes on Windows. Requires your own disc dump.",
+    "full": "newbieced0411/basara2heroes-windows-english-patch",
+    "lang": "PowerShell",
+    "pushed": "2026-12-13T14:31:35Z",
+    "size": 21,
+    "stars": 0
+   },
+   "shots": []
   },
   "nikita600/welcomehouseenglishpatch": {
    "assetOs": {},
@@ -13873,6 +13916,30 @@
    },
    "shots": []
   },
+  "pokemongodb/gameboy-advance-claims": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-13T19:27:57Z",
+    "desc": "Who is translating which Japanese-only Game Boy Advance game",
+    "full": "PokemonGoDB/gameboy-advance-claims",
+    "lang": "Python",
+    "pushed": "2026-12-13T22:06:32Z",
+    "size": 54,
+    "stars": 0
+   },
+   "shots": []
+  },
   "pokemongodb/gameboy-claims": {
    "noRelease": true,
    "readme": {
@@ -13891,8 +13958,32 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-13T23:53:10Z",
-    "size": 274,
+    "pushed": "2026-12-14T19:31:56Z",
+    "size": 396,
+    "stars": 1
+   },
+   "shots": []
+  },
+  "pokemongodb/neogeo-pocket-claims": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-13T18:56:04Z",
+    "desc": "Who is translating which Neo Geo Pocket / Neo Geo Pocket Color game",
+    "full": "PokemonGoDB/neogeo-pocket-claims",
+    "lang": "Python",
+    "pushed": "2026-12-13T18:56:08Z",
+    "size": 13,
     "stars": 0
    },
    "shots": []
@@ -13914,7 +14005,7 @@
     "desc": "Who is translating which WonderSwan game right now: check before you start, claim when you start",
     "full": "PokemonGoDB/wonderswan-claims",
     "lang": "Python",
-    "pushed": "2026-12-12T20:52:48Z",
+    "pushed": "2026-12-14T19:33:21Z",
     "size": 180,
     "stars": 0
    },
@@ -14098,7 +14189,7 @@
     "lang": "Python",
     "pushed": "2026-12-12T07:23:35Z",
     "size": 4921,
-    "stars": 101
+    "stars": 102
    },
    "shots": [
     "https://raw.githubusercontent.com/pumpkinhasapatch/dokodemo-psp-english/HEAD/textures/GUI/TITLE/TITLE.png",
@@ -15493,6 +15584,44 @@
     "https://raw.githubusercontent.com/SAM2WOW/fukufuku-no-shima-english-patch/HEAD/docs/screenshots/fukufuku-no-shima-english-island-intro.png"
    ]
   },
+  "santolege/thousandarmsandroid": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Complete",
+     "ex": {
+      "dual": true,
+      "gfx": true
+     },
+     "pct": 100,
+     "undub": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-13T13:23:06Z",
+    "pre": false,
+    "tag": "v1.1.0",
+    "url": "https://github.com/Santolege/ThousandArmsAndroid/releases/tag/v1.1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-13T13:22:25Z",
+    "desc": "Native Android (arm64-v8a) static recompilation port of Thousand Arms (PS1, 1998) with OpenGL ES 3.0 PGXP, Touch & Gamepad controls, Dual Audio (EN/JP), 116 Trophies, 100s Rewind, and 11-language localization.",
+    "full": "Santolege/ThousandArmsAndroid",
+    "lang": "Java",
+    "pushed": "2026-12-13T13:22:49Z",
+    "size": 8744,
+    "stars": 3
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Santolege/ThousandArmsAndroid/HEAD/docs/images/launcher.png",
+    "https://raw.githubusercontent.com/Santolege/ThousandArmsAndroid/HEAD/docs/images/title_screen.png",
+    "https://raw.githubusercontent.com/Santolege/ThousandArmsAndroid/HEAD/docs/images/gameplay_3d.png",
+    "https://raw.githubusercontent.com/Santolege/ThousandArmsAndroid/HEAD/docs/images/cutscene_sprite.png"
+   ]
+  },
   "satelliteoflove/dimguil-english": {
    "noRelease": true,
    "readme": {
@@ -16642,6 +16771,41 @@
     "stars": 0
    },
    "shots": []
+  },
+  "shadwolf-labs/gunbuster-ps2-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-13T16:23:52Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/shadwolf-labs/gunbuster-ps2-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-13T05:15:44Z",
+    "desc": "English fan translation of Top o Nerae! GunBuster (PS2, SLPS-25447): xdelta patch",
+    "full": "shadwolf-labs/gunbuster-ps2-en",
+    "lang": "Python",
+    "pushed": "2026-12-13T16:23:52Z",
+    "size": 5491,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/shadwolf-labs/gunbuster-ps2-en/HEAD/screenshots/title.png",
+    "https://raw.githubusercontent.com/shadwolf-labs/gunbuster-ps2-en/HEAD/screenshots/menu.png",
+    "https://raw.githubusercontent.com/shadwolf-labs/gunbuster-ps2-en/HEAD/screenshots/school_gate.png",
+    "https://raw.githubusercontent.com/shadwolf-labs/gunbuster-ps2-en/HEAD/screenshots/dialogue.png",
+    "https://raw.githubusercontent.com/shadwolf-labs/gunbuster-ps2-en/HEAD/screenshots/battle.png"
+   ]
   },
   "shadwolf-labs/harlockpachinko-ps2-en": {
    "assetOs": {},
@@ -17883,7 +18047,7 @@
     "lang": null,
     "pushed": "2026-12-01T19:29:20Z",
     "size": 1171,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/sentimental-graffiti-psx-english/HEAD/screenshots/02-title-menu.png",
@@ -18096,6 +18260,35 @@
     "https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/previews/4_b.jpg",
     "https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/previews/5.jpg"
    ]
+  },
+  "sunniedesi/future-diary-13th-diary-owner-en-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-13T13:07:06Z",
+    "pre": false,
+    "tag": "Patch",
+    "url": "https://github.com/Sunniedesi/Future-Diary-13th-Diary-Owner-EN-Patch/releases/tag/Patch"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-13T12:54:59Z",
+    "desc": "English patch for the PSP Game Future Diary: the 13th Diary Owner RE:WRITE.",
+    "full": "Sunniedesi/Future-Diary-13th-Diary-Owner-EN-Patch",
+    "lang": null,
+    "pushed": "2026-12-13T13:07:06Z",
+    "size": 8,
+    "stars": 1
+   },
+   "shots": []
   },
   "surematu88/macross-ps2-en": {
    "assetOs": {},
@@ -18316,8 +18509,8 @@
     "desc": "AI-assisted English translation patch for Super Heroine Chronicle (PS3 & PS Vita).",
     "full": "Theoldnile/niles-super-heroine-chronicle-en-patch",
     "lang": null,
-    "pushed": "2026-12-11T08:35:44Z",
-    "size": 23,
+    "pushed": "2026-12-14T12:04:54Z",
+    "size": 25,
     "stars": 5
    },
    "shots": []
@@ -18631,8 +18824,8 @@
     "desc": "English fan translation patch for Hajime no Ippo: Victorious Spirits (PSP)",
     "full": "Vortex-Lu/ippo-victorious-spirits-english-",
     "lang": "HTML",
-    "pushed": "2026-11-04T21:23:20Z",
-    "size": 26,
+    "pushed": "2026-12-14T17:29:16Z",
+    "size": 27,
     "stars": 0
    },
    "shots": []
@@ -18863,6 +19056,76 @@
     "https://raw.githubusercontent.com/wakabayashy/Captain-Tsubasa-GameCube-English/HEAD/screenshots/08_Captain_Tsubasa.png"
    ]
   },
+  "wakabayashy/captain-tsubasa-j-gb-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {},
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-13T13:41:36Z",
+    "pre": true,
+    "tag": "v1.0-rc1",
+    "url": "https://github.com/wakabayashy/Captain-Tsubasa-J-GB-English/releases/tag/v1.0-rc1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-13T13:41:13Z",
+    "desc": "Captain Tsubasa J: Challenge for the National Title - Game Boy (GB) English fan translation",
+    "full": "wakabayashy/Captain-Tsubasa-J-GB-English",
+    "lang": null,
+    "pushed": "2026-12-13T13:41:38Z",
+    "size": 24,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/wakabayashy/Captain-Tsubasa-J-GB-English/HEAD/screenshots/01_Title.png",
+    "https://raw.githubusercontent.com/wakabayashy/Captain-Tsubasa-J-GB-English/HEAD/screenshots/02_Story_Dialogue.png",
+    "https://raw.githubusercontent.com/wakabayashy/Captain-Tsubasa-J-GB-English/HEAD/screenshots/03_Coach_Advice.png",
+    "https://raw.githubusercontent.com/wakabayashy/Captain-Tsubasa-J-GB-English/HEAD/screenshots/04_PK_Team_Setup.png",
+    "https://raw.githubusercontent.com/wakabayashy/Captain-Tsubasa-J-GB-English/HEAD/screenshots/05_Match_HUD.png",
+    "https://raw.githubusercontent.com/wakabayashy/Captain-Tsubasa-J-GB-English/HEAD/screenshots/06_Shot_Action.png"
+   ]
+  },
+  "wakabayashy/captain-tsubasa-j-snes-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {},
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-13T13:41:10Z",
+    "pre": true,
+    "tag": "v1.0-rc1",
+    "url": "https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English/releases/tag/v1.0-rc1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-13T13:40:47Z",
+    "desc": "Captain Tsubasa J - Super Nintendo (SNES) English fan translation",
+    "full": "wakabayashy/Captain-Tsubasa-J-SNES-English",
+    "lang": null,
+    "pushed": "2026-12-13T13:41:11Z",
+    "size": 77,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/wakabayashy/Captain-Tsubasa-J-SNES-English/HEAD/screenshots/01_Title.png",
+    "https://raw.githubusercontent.com/wakabayashy/Captain-Tsubasa-J-SNES-English/HEAD/screenshots/02_Story_Dialogue.png",
+    "https://raw.githubusercontent.com/wakabayashy/Captain-Tsubasa-J-SNES-English/HEAD/screenshots/03_Team_Roster.png",
+    "https://raw.githubusercontent.com/wakabayashy/Captain-Tsubasa-J-SNES-English/HEAD/screenshots/04_Formation.png",
+    "https://raw.githubusercontent.com/wakabayashy/Captain-Tsubasa-J-SNES-English/HEAD/screenshots/05_Match_HUD.png",
+    "https://raw.githubusercontent.com/wakabayashy/Captain-Tsubasa-J-SNES-English/HEAD/screenshots/06_Fire_Shot.png"
+   ]
+  },
   "wakabayashy/cross-edge-dash-xbox360-english": {
    "noRelease": true,
    "readme": {
@@ -19019,7 +19282,7 @@
     "lang": null,
     "pushed": "2026-12-11T13:48:51Z",
     "size": 1211,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/HEAD/screenshots/03_Saint_Seiya_Omega.png"
