@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-13T09:10:20Z",
+ "generated": "2026-12-14T01:07:49Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -465,7 +465,7 @@
     "full": "Akoi89/ie123-3ds-english-patch",
     "lang": "C",
     "pushed": "2026-12-13T08:31:36Z",
-    "size": 162,
+    "size": 163,
     "stars": 4
    },
    "shots": []
@@ -2457,8 +2457,8 @@
     "desc": "English translation patch for Eltale Monsters (the Japanese Quest 64)",
     "full": "CanadaX21/Eltale-English",
     "lang": null,
-    "pushed": "2026-11-05T22:26:47Z",
-    "size": 55,
+    "pushed": "2026-12-13T22:59:00Z",
+    "size": 147,
     "stars": 3
    },
    "shots": []
@@ -4959,6 +4959,29 @@
     "https://raw.githubusercontent.com/ericmaddox/monster-gate-en/HEAD/docs/images/06_gameplay_dungeon.png"
    ]
   },
+  "evenif-birok/stardewfarmroster": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {
+      "restore": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-12T21:26:14Z",
+    "desc": "Keeps a separate mod setup for each farm. Switch profiles in the program or with F8 in game. Includes mod sets, update checks, Perfection progress and translation patches. Windows only.",
+    "full": "evenif-BIROK/StardewFarmRoster",
+    "lang": "C#",
+    "pushed": "2026-12-12T21:26:21Z",
+    "size": 2706,
+    "stars": 0
+   },
+   "shots": []
+  },
   "excalz/ps2-retranslation": {
    "assetOs": {},
    "readme": {
@@ -5045,7 +5068,7 @@
     "lang": "Python",
     "pushed": "2026-12-11T00:43:58Z",
     "size": 135162,
-    "stars": 52
+    "stars": 54
    },
    "shots": [
     "https://img.youtube.com/vi/JagQnseBXvo/maxresdefault.jpg"
@@ -6152,7 +6175,7 @@
    "shots": []
   },
   "gingka8233/metal-fight-beyblade-nds-english-patch": {
-   "noRelease": true,
+   "assetOs": {},
    "readme": {
     "patch": {
      "ex": {}
@@ -6160,13 +6183,19 @@
     "v": 1
    },
    "readmeLure": [],
+   "release": {
+    "date": "2026-12-13T13:53:18Z",
+    "pre": false,
+    "tag": "1.0",
+    "url": "https://github.com/gingka8233/Metal-Fight-Beyblade-NDS-English-Patch/releases/tag/1.0"
+   },
    "repo": {
     "archived": false,
     "created": "2026-12-11T20:10:42Z",
     "desc": "English patch for Metal Fight Beyblade on Nintendo DS.",
     "full": "gingka8233/Metal-Fight-Beyblade-NDS-English-Patch",
     "lang": null,
-    "pushed": "2026-12-11T20:23:06Z",
+    "pushed": "2026-12-13T13:53:18Z",
     "size": 7,
     "stars": 0
    },
@@ -6219,7 +6248,7 @@
     "lang": "C++",
     "pushed": "2026-12-11T19:41:59Z",
     "size": 163,
-    "stars": 7
+    "stars": 8
    },
    "shots": []
   },
@@ -6468,12 +6497,12 @@
     "lang": "C++",
     "pushed": "2026-12-08T21:47:19Z",
     "size": 14966,
-    "stars": 5
+    "stars": 6
    },
    "shots": []
   },
   "herske-dot/machi-psp-english-patch": {
-   "noRelease": true,
+   "assetOs": {},
    "readme": {
     "patch": {
      "ex": {},
@@ -6482,15 +6511,21 @@
     "v": 1
    },
    "readmeLure": [],
+   "release": {
+    "date": "2026-12-13T23:17:11Z",
+    "pre": false,
+    "tag": "0.9.2",
+    "url": "https://github.com/herske-dot/machi-psp-english-patch/releases/tag/0.9.2"
+   },
    "repo": {
     "archived": false,
     "created": "2026-11-28T10:01:53Z",
     "desc": "Unofficial English translation patch for Machi (街) – PSP Special Edition.",
     "full": "herske-dot/machi-psp-english-patch",
     "lang": null,
-    "pushed": "2026-11-28T10:08:31Z",
+    "pushed": "2026-12-13T23:17:10Z",
     "size": 7,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -6719,7 +6754,7 @@
     "lang": "C",
     "pushed": "2026-12-11T20:44:33Z",
     "size": 136139,
-    "stars": 57
+    "stars": 58
    },
    "shots": [
     "https://raw.githubusercontent.com/ILFforever/YW4Recomp/HEAD/docs/screenshots/05-title-screen-en.jpg",
@@ -6828,10 +6863,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-24T09:51:31Z",
+    "date": "2026-12-13T23:57:27Z",
     "pre": false,
-    "tag": "v0.1.2",
-    "url": "https://github.com/irxd/battride-vita-en/releases/tag/v0.1.2"
+    "tag": "v0.1.3",
+    "url": "https://github.com/irxd/battride-vita-en/releases/tag/v0.1.3"
    },
    "repo": {
     "archived": false,
@@ -6839,8 +6874,8 @@
     "desc": "Kamen Rider: Battride War Sousei PS Vita English Patch",
     "full": "irxd/battride-vita-en",
     "lang": "Python",
-    "pushed": "2026-12-06T01:26:29Z",
-    "size": 248100,
+    "pushed": "2026-12-13T23:57:27Z",
+    "size": 343785,
     "stars": 1
    },
    "shots": [
@@ -8263,6 +8298,42 @@
     "https://raw.githubusercontent.com/KenYates88/Wild-Card-English/HEAD/screenshots/shop.png"
    ]
   },
+  "kenzie-1377/dqxi-3ds-english-patch": {
+   "assetOs": {
+    "Windows": true
+   },
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-10T13:06:04Z",
+    "pre": false,
+    "tag": "1.0.1",
+    "url": "https://github.com/Kenzie-1377/dqxi-3ds-english-patch/releases/tag/1.0.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-09-17T01:03:12Z",
+    "desc": "Work in progress",
+    "full": "Kenzie-1377/dqxi-3ds-english-patch",
+    "lang": "Python",
+    "pushed": "2026-12-10T13:06:04Z",
+    "size": 55104,
+    "stars": 43
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/conversation-3d.png",
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/equipment-menu.png",
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/snaerfelt-2d.png",
+    "https://raw.githubusercontent.com/Kenzie-1377/dqxi-3ds-english-patch/HEAD/docs/images/battle-2d.png"
+   ]
+  },
   "kermys/gdleen-snes-english": {
    "assetOs": {},
    "readme": {
@@ -8838,8 +8909,8 @@
     "desc": "An attempt to create an English patch for Tales of Fandom Vol. 1 on the Playstation.",
     "full": "lifebottle/Tales-of-Fandom-Vol.1",
     "lang": "Python",
-    "pushed": "2026-11-27T04:09:20Z",
-    "size": 4145,
+    "pushed": "2026-12-14T00:04:22Z",
+    "size": 4150,
     "stars": 2
    },
    "shots": []
@@ -8996,7 +9067,7 @@
     "lang": "Assembly",
     "pushed": "2026-10-13T20:12:27Z",
     "size": 15729,
-    "stars": 105
+    "stars": 106
    },
    "shots": [
     "https://github.com/user-attachments/assets/ab140158-20b1-45fc-8f32-b877cb3aafec",
@@ -12911,8 +12982,8 @@
     "desc": "An attempt at an English Translation of Tokyo Mew Mew – Tojo Shin Mew Mew! – Minna Issho ni Gohoshi Suru Nyan using Claude",
     "full": "Muorosaaa/tokyo-mew-mew-ps1-en",
     "lang": "Python",
-    "pushed": "2026-11-30T16:53:53Z",
-    "size": 8617,
+    "pushed": "2026-12-13T17:45:45Z",
+    "size": 8620,
     "stars": 0
    },
    "shots": []
@@ -12981,15 +13052,17 @@
     },
     "v": 1
    },
-   "readmeLure": [],
+   "readmeLure": [
+    "filehost"
+   ],
    "repo": {
     "archived": false,
     "created": "2026-11-22T14:39:15Z",
     "desc": "Super Robot Wars BX English Patch ",
     "full": "NekoGun45/-3DS-Super-Robot-Wars-BX-Full-English-Translation-Patch-Release-Experimental--",
     "lang": null,
-    "pushed": "2026-12-03T19:52:13Z",
-    "size": 13958,
+    "pushed": "2026-12-13T19:55:43Z",
+    "size": 19048,
     "stars": 0
    },
    "shots": []
@@ -13009,8 +13082,8 @@
     "desc": "Full-English-Translation-Patch-Release-Experimental-",
     "full": "NekoGun45/-3DS-Super-Robot-Wars-UX---Full-English-Translation-Patch-Release-Experimental-",
     "lang": null,
-    "pushed": "2026-12-12T23:10:15Z",
-    "size": 12138,
+    "pushed": "2026-12-13T16:43:28Z",
+    "size": 14209,
     "stars": 1
    },
    "shots": []
@@ -13800,6 +13873,30 @@
    },
    "shots": []
   },
+  "pokemongodb/gameboy-claims": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-13T04:00:01Z",
+    "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
+    "full": "PokemonGoDB/gameboy-claims",
+    "lang": "Python",
+    "pushed": "2026-12-13T23:53:10Z",
+    "size": 274,
+    "stars": 0
+   },
+   "shots": []
+  },
   "pokemongodb/wonderswan-claims": {
    "noRelease": true,
    "readme": {
@@ -13966,7 +14063,7 @@
     "lang": "Python",
     "pushed": "2026-12-04T00:11:14Z",
     "size": 1588,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/Pugemon/ps2-multigame-launcher/HEAD/docs/images/pcsx2-menu-a.png",
@@ -14176,7 +14273,7 @@
     "lang": "C++",
     "pushed": "2026-12-13T07:15:32Z",
     "size": 33558,
-    "stars": 8
+    "stars": 9
    },
    "shots": [
     "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-banquet-tree.jpg",
@@ -14925,25 +15022,7 @@
    ]
   },
   "rex241990/tokimeki-memorial-4-psp-english-patch": {
-   "noRelease": true,
-   "readme": {
-    "patch": {
-     "ex": {}
-    },
-    "v": 1
-   },
-   "readmeLure": [],
-   "repo": {
-    "archived": false,
-    "created": "2026-12-12T11:24:42Z",
-    "desc": "English Patch ",
-    "full": "rex241990/Tokimeki-Memorial-4-PSP-English-patch",
-    "lang": "PowerShell",
-    "pushed": "2026-12-12T20:46:48Z",
-    "size": 1195,
-    "stars": 0
-   },
-   "shots": []
+   "notFound": true
   },
   "rhadvance/rhythmheavenadvance": {
    "assetOs": {},
@@ -16224,7 +16303,7 @@
     "lang": "C++",
     "pushed": "2026-12-02T10:44:35Z",
     "size": 7069,
-    "stars": 6
+    "stars": 7
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/tengai-makyou-2-pce-cd/HEAD/docs/dialogue.gif",
@@ -16676,10 +16755,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-12T13:24:38Z",
+    "date": "2026-12-13T17:44:51Z",
     "pre": false,
-    "tag": "v1.2",
-    "url": "https://github.com/shadwolf-labs/yamato2-ps2-en/releases/tag/v1.2"
+    "tag": "v1.3",
+    "url": "https://github.com/shadwolf-labs/yamato2-ps2-en/releases/tag/v1.3"
    },
    "repo": {
     "archived": false,
@@ -16687,8 +16766,8 @@
     "desc": "English fan translation of Uchuu Senkan Yamato: Ankoku Seidan Teikoku no Gyakushuu (PS2) - Counterattack of the Dark Nebula Empire - xdelta patch",
     "full": "shadwolf-labs/yamato2-ps2-en",
     "lang": "Python",
-    "pushed": "2026-12-12T13:24:37Z",
-    "size": 3478,
+    "pushed": "2026-12-13T17:44:50Z",
+    "size": 3518,
     "stars": 1
    },
    "shots": [
@@ -16746,10 +16825,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-13T01:50:45Z",
+    "date": "2026-12-13T17:13:10Z",
     "pre": false,
-    "tag": "v1.3",
-    "url": "https://github.com/shadwolf-labs/yamato3-ps2-en/releases/tag/v1.3"
+    "tag": "v1.4",
+    "url": "https://github.com/shadwolf-labs/yamato3-ps2-en/releases/tag/v1.4"
    },
    "repo": {
     "archived": false,
@@ -16757,8 +16836,8 @@
     "desc": "English fan translation of Uchuu Senkan Yamato: Nijuu Ginga no Houkai (PS2) - Collapse of the Double Galaxies - xdelta patch",
     "full": "shadwolf-labs/yamato3-ps2-en",
     "lang": "Python",
-    "pushed": "2026-12-13T01:51:00Z",
-    "size": 5035,
+    "pushed": "2026-12-13T17:28:23Z",
+    "size": 5118,
     "stars": 1
    },
    "shots": [
@@ -18007,7 +18086,7 @@
     "lang": "HTML",
     "pushed": "2026-12-10T03:37:52Z",
     "size": 36363,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/previews/1.jpg",
@@ -18041,17 +18120,17 @@
     "desc": "English translation patch for Chou Jikuu Yousai Macross (PS2, SLPM-654.05)",
     "full": "Surematu88/macross-ps2-en",
     "lang": "Python",
-    "pushed": "2026-12-12T18:51:23Z",
-    "size": 31538,
+    "pushed": "2026-12-13T19:52:41Z",
+    "size": 33193,
     "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/Surematu88/macross-ps2-en/HEAD/screenshots/title_screen.png",
-    "https://raw.githubusercontent.com/Surematu88/macross-ps2-en/HEAD/screenshots/briefing_earth.png",
-    "https://raw.githubusercontent.com/Surematu88/macross-ps2-en/HEAD/screenshots/briefing_emergency.png",
-    "https://raw.githubusercontent.com/Surematu88/macross-ps2-en/HEAD/screenshots/briefing_valkyrie.png",
-    "https://raw.githubusercontent.com/Surematu88/macross-ps2-en/HEAD/screenshots/radio_subtitles.png",
-    "https://raw.githubusercontent.com/Surematu88/macross-ps2-en/HEAD/art/loading_screens/LOAD_10.png"
+    "https://raw.githubusercontent.com/Surematu88/macross-ps2-en/HEAD/screenshots/coop/en_1_menu.png",
+    "https://raw.githubusercontent.com/Surematu88/macross-ps2-en/HEAD/screenshots/coop/en_2_select_fighter.png",
+    "https://raw.githubusercontent.com/Surematu88/macross-ps2-en/HEAD/screenshots/coop/en_3_takeoff.png",
+    "https://raw.githubusercontent.com/Surematu88/macross-ps2-en/HEAD/screenshots/coop/en_4_combat.png",
+    "https://raw.githubusercontent.com/Surematu88/macross-ps2-en/HEAD/screenshots/briefing_earth.png"
    ]
   },
   "symphonialauren/tales-of-rebirth": {
@@ -18525,7 +18604,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T02:23:55Z",
     "size": 5107,
-    "stars": 306
+    "stars": 307
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
@@ -18651,8 +18730,8 @@
     "desc": "Unofficial English fan translation of 巨影都市 / City Shrouded in Shadow (PS4, JP CUSA03562 v1.03). Full script, menus, HUD and 168 redrawn images. Patch kit only, no game files. Runs on PS4 and jailbroken PS5.",
     "full": "waifoof/City-Shrouded-in-Shadow-English-Translation-",
     "lang": "Python",
-    "pushed": "2026-10-22T21:48:49Z",
-    "size": 13940,
+    "pushed": "2026-12-13T19:25:48Z",
+    "size": 13944,
     "stars": 10
    },
    "shots": [
@@ -18688,8 +18767,8 @@
     "desc": "English translation patch for Élan Plus (PS1, SLPS-02759). Machine-translated, then edited and play-tested. Covers the full story, menus, mail, redrawn graphics, and movie captions. Applies with xdelta.",
     "full": "waifoof/Elan-Plus-English-Patch",
     "lang": "Python",
-    "pushed": "2026-10-21T02:42:05Z",
-    "size": 5853,
+    "pushed": "2026-12-13T19:25:51Z",
+    "size": 5885,
     "stars": 2
    },
    "shots": [
@@ -18721,8 +18800,8 @@
     "desc": "English MTL fan translation patch for Koukidou Gensou: Gunparade March (PS1, Japan, SCPS-10136). Full script, menus and battles translated. v1.0 final.",
     "full": "waifoof/Koukidou-Gensou-Gunparade-March-MTL-English-Patch",
     "lang": null,
-    "pushed": "2026-11-22T01:27:40Z",
-    "size": 16421,
+    "pushed": "2026-12-13T19:25:54Z",
+    "size": 14667,
     "stars": 1
    },
    "shots": [
@@ -19037,26 +19116,39 @@
    "shots": []
   },
   "wakabayashy/sakura-wars-gb2-gbc-english": {
-   "noRelease": true,
+   "assetOs": {},
    "readme": {
     "patch": {
-     "cov": "Complete",
-     "ex": {}
+     "ex": {},
+     "mtl": true
     },
     "v": 1
    },
    "readmeLure": [],
+   "release": {
+    "date": "2026-12-13T13:41:57Z",
+    "pre": true,
+    "tag": "v1.0-rc1",
+    "url": "https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English/releases/tag/v1.0-rc1"
+   },
    "repo": {
     "archived": false,
     "created": "2026-12-09T01:46:10Z",
     "desc": "English translation and editing project for Sakura Wars GB2 on Game Boy Color.",
     "full": "wakabayashy/Sakura-Wars-GB2-GBC-English",
     "lang": null,
-    "pushed": "2026-12-11T00:27:50Z",
-    "size": 27,
+    "pushed": "2026-12-13T13:51:39Z",
+    "size": 67,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/wakabayashy/Sakura-Wars-GB2-GBC-English/HEAD/screenshots/rc1/01_Title_Screen.png",
+    "https://raw.githubusercontent.com/wakabayashy/Sakura-Wars-GB2-GBC-English/HEAD/screenshots/rc1/04_Ogami_Dialogue.png",
+    "https://raw.githubusercontent.com/wakabayashy/Sakura-Wars-GB2-GBC-English/HEAD/screenshots/rc1/06_LIPS_Sakura.png",
+    "https://raw.githubusercontent.com/wakabayashy/Sakura-Wars-GB2-GBC-English/HEAD/screenshots/rc1/08_Mission_Select.png",
+    "https://raw.githubusercontent.com/wakabayashy/Sakura-Wars-GB2-GBC-English/HEAD/screenshots/rc1/09_Customize_Koubu.png",
+    "https://raw.githubusercontent.com/wakabayashy/Sakura-Wars-GB2-GBC-English/HEAD/screenshots/rc1/14_Special_Attack.png"
+   ]
   },
   "wakabayashy/sakura-wars-in-hot-blood-ps2-english": {
    "noRelease": true,
