@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-14T19:41:31Z",
+ "generated": "2026-12-15T15:29:15Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -161,6 +161,63 @@
     "https://raw.githubusercontent.com/second-save/tengai-makyou-2-english/HEAD/docs/screenshot.png"
    ]
   },
+  "adamissa1995/bikkuriman-2000-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-14T01:29:13Z",
+    "pre": true,
+    "tag": "v0.9-beta",
+    "url": "https://github.com/AdamIssa1995/bikkuriman-2000-english/releases/tag/v0.9-beta"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-14T01:28:27Z",
+    "desc": "English fan translation patch for Bikkuriman 2000 Charging Card GB (GBC)",
+    "full": "AdamIssa1995/bikkuriman-2000-english",
+    "lang": null,
+    "pushed": "2026-12-14T01:29:13Z",
+    "size": 0,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "adamissa1995/duel-masters-nettou-battle-arena-gcn-english-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Complete",
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-14T10:54:19Z",
+    "pre": false,
+    "tag": "v0.9",
+    "url": "https://github.com/AdamIssa1995/Duel-Masters-Nettou-Battle-Arena-GCN-English-Patch/releases/tag/v0.9"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-14T10:39:49Z",
+    "desc": "A full english patch of the Japan exclusive Gamecube title: Duel Masters Nettou Battle Arena. Everything here should be translated from Menus, cards, battles, dialogue.",
+    "full": "AdamIssa1995/Duel-Masters-Nettou-Battle-Arena-GCN-English-Patch",
+    "lang": "Python",
+    "pushed": "2026-12-14T10:54:19Z",
+    "size": 11894,
+    "stars": 1
+   },
+   "shots": []
+  },
   "aferr/culdcept-english": {
    "assetOs": {},
    "readme": {
@@ -214,7 +271,7 @@
     "lang": "C",
     "pushed": "2026-12-14T03:34:38Z",
     "size": 24808,
-    "stars": 41
+    "stars": 43
    },
    "shots": []
   },
@@ -3672,7 +3729,7 @@
     "full": "daneekaexe/photokano-psp-fan-translation",
     "lang": null,
     "pushed": "2026-12-14T19:38:30Z",
-    "size": 8,
+    "size": 10,
     "stars": 0
    },
    "shots": []
@@ -4070,7 +4127,7 @@
     "lang": "Perl",
     "pushed": "2026-09-23T13:40:30Z",
     "size": 1800,
-    "stars": 57
+    "stars": 56
    },
    "shots": [
     "https://i.imgur.com/MDOLCgw.png",
@@ -4681,7 +4738,7 @@
     "desc": "English fan translation of El Dorado Gate (Dreamcast). Windows installer for all seven volumes.",
     "full": "DorothyMotherComputer/ElDoradoGate-English",
     "lang": null,
-    "pushed": "2026-12-14T17:01:10Z",
+    "pushed": "2026-12-15T15:05:06Z",
     "size": 39573,
     "stars": 0
    },
@@ -4823,8 +4880,8 @@
     "desc": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
     "full": "dyzz/srw64-recomp",
     "lang": "C++",
-    "pushed": "2026-12-14T15:29:05Z",
-    "size": 233102,
+    "pushed": "2026-12-15T11:39:57Z",
+    "size": 233757,
     "stars": 58
    },
    "shots": [
@@ -4939,10 +4996,10 @@
     "filehost"
    ],
    "release": {
-    "date": "2026-11-28T22:52:06Z",
+    "date": "2026-12-15T09:51:38Z",
     "pre": false,
-    "tag": "v1.2.0",
-    "url": "https://github.com/Emertels/PSBBN-Translator/releases/tag/v1.2.0"
+    "tag": "v1.3.0",
+    "url": "https://github.com/Emertels/PSBBN-Translator/releases/tag/v1.3.0"
    },
    "repo": {
     "archived": false,
@@ -4950,8 +5007,8 @@
     "desc": "Suíte corporativa de tradução e localização automatizada para o PSBBN Definitive Project (PlayStation 2) em 40 idiomas.",
     "full": "Emertels/PSBBN-Translator",
     "lang": "PowerShell",
-    "pushed": "2026-12-11T23:40:43Z",
-    "size": 7866,
+    "pushed": "2026-12-15T10:02:22Z",
+    "size": 8210,
     "stars": 1
    },
    "shots": [
@@ -5128,6 +5185,44 @@
    },
    "shots": [
     "https://img.youtube.com/vi/JagQnseBXvo/maxresdefault.jpg"
+   ]
+  },
+  "exxistancedc/astra-superstars-english-translation": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Complete",
+     "ex": {
+      "gfx": true,
+      "restore": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-07T00:07:19Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/ExxistanceDC/Astra-Superstars-English-Translation/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-07-19T15:20:26Z",
+    "desc": "An English translation patch for the Japanese exclusive Sega Saturn fighting game, Astra Superstars",
+    "full": "ExxistanceDC/Astra-Superstars-English-Translation",
+    "lang": null,
+    "pushed": "2026-12-14T13:28:18Z",
+    "size": 114,
+    "stars": 0
+   },
+   "shots": [
+    "https://github.com/user-attachments/assets/a9b90e04-88f5-4aea-8b7d-22233bbed9fe",
+    "https://github.com/user-attachments/assets/264b8373-07ea-443f-b96e-50940e9ae651",
+    "https://github.com/user-attachments/assets/1d7b32d9-c80d-4b94-bc78-8f9f3ece2e65",
+    "https://github.com/user-attachments/assets/2ab17fe0-1d9f-4c31-aedd-f5e80cca1e8d",
+    "https://github.com/user-attachments/assets/c09c36dd-bc4f-42ea-bd08-df76f5ae6e9c",
+    "https://github.com/user-attachments/assets/11b8c1f2-5e0a-44cc-b73c-cf0f13a4ca13"
    ]
   },
   "exxistancedc/blue-stinger-directors-cut": {
@@ -5855,7 +5950,7 @@
     "lang": null,
     "pushed": "2026-12-14T14:59:29Z",
     "size": 14,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -5885,7 +5980,7 @@
     "lang": null,
     "pushed": "2026-12-14T17:45:21Z",
     "size": 56,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -6781,7 +6876,7 @@
     "lang": "Python",
     "pushed": "2026-11-23T22:54:48Z",
     "size": 218,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -6956,10 +7051,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-27T01:32:13Z",
+    "date": "2026-12-15T01:30:41Z",
     "pre": false,
-    "tag": "v0.1.0",
-    "url": "https://github.com/irxd/gundam-breaker-vita-en/releases/tag/v0.1.0"
+    "tag": "v0.1.1",
+    "url": "https://github.com/irxd/gundam-breaker-vita-en/releases/tag/v0.1.1"
    },
    "repo": {
     "archived": false,
@@ -6967,8 +7062,8 @@
     "desc": "Gundam Breaker PS Vita English Patch",
     "full": "irxd/gundam-breaker-vita-en",
     "lang": "Python",
-    "pushed": "2026-12-06T01:27:10Z",
-    "size": 282059,
+    "pushed": "2026-12-15T11:42:54Z",
+    "size": 282218,
     "stars": 1
    },
    "shots": [
@@ -7006,7 +7101,7 @@
     "lang": "Python",
     "pushed": "2026-12-06T01:28:02Z",
     "size": 5840,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/irxd/macross-vita-en/HEAD/docs/screenshots/01-top-menu.png",
@@ -8502,7 +8597,7 @@
     "desc": "Chiaki-ng fork for PS4/PS5 Remote Play with multiple OCR engines and Thai/English translation for game dialogue.",
     "full": "kidpeterpan/chiaki-ngx",
     "lang": "C++",
-    "pushed": "2026-12-01T06:43:21Z",
+    "pushed": "2026-12-15T00:50:27Z",
     "size": 66387,
     "stars": 0
    },
@@ -12641,8 +12736,8 @@
     "desc": "English translation of Atelier Elkrone: Dear for Otomate (PSP), built from your own disc",
     "full": "moonanon/elkrone-no-atelier-en",
     "lang": "Python",
-    "pushed": "2026-12-14T19:30:43Z",
-    "size": 2426,
+    "pushed": "2026-12-14T22:02:28Z",
+    "size": 2718,
     "stars": 1
    },
    "shots": [
@@ -12672,8 +12767,8 @@
     "desc": "English fan translation of Princess Maker 4 Portable (PSP), source only",
     "full": "moonanon/princess-maker-4-en",
     "lang": "Python",
-    "pushed": "2026-12-10T14:02:02Z",
-    "size": 1956,
+    "pushed": "2026-12-14T22:02:25Z",
+    "size": 1959,
     "stars": 0
    },
    "shots": [
@@ -12991,7 +13086,8 @@
    "readme": {
     "patch": {
      "cov": "Partial",
-     "ex": {}
+     "ex": {},
+     "mtl": true
     },
     "v": 1
    },
@@ -13002,8 +13098,8 @@
     "desc": "An attempt at an English Translation of Tokyo Mew Mew – Tojo Shin Mew Mew! – Minna Issho ni Gohoshi Suru Nyan using Claude",
     "full": "Muorosaaa/tokyo-mew-mew-ps1-en",
     "lang": "Python",
-    "pushed": "2026-12-13T17:45:45Z",
-    "size": 8620,
+    "pushed": "2026-12-14T20:24:32Z",
+    "size": 8699,
     "stars": 0
    },
    "shots": []
@@ -13157,8 +13253,8 @@
     "desc": "NES: an English translation of the Japanese Double Dragon III, and Redeemed, a small fix for its difficulty. Patches only.",
     "full": "neonparallax/double-dragon-iii-redeemed",
     "lang": "Python",
-    "pushed": "2026-12-13T07:27:05Z",
-    "size": 45,
+    "pushed": "2026-12-15T03:42:56Z",
+    "size": 48,
     "stars": 0
    },
    "shots": [
@@ -13194,7 +13290,7 @@
     "lang": null,
     "pushed": "2026-11-16T19:53:02Z",
     "size": 1384,
-    "stars": 2
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/neriv18711/QQ-FivePromises-English/HEAD/images/1-title-ja.jpg",
@@ -13958,9 +14054,9 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-14T19:31:56Z",
-    "size": 396,
-    "stars": 1
+    "pushed": "2026-12-15T14:47:29Z",
+    "size": 669,
+    "stars": 2
    },
    "shots": []
   },
@@ -14005,8 +14101,8 @@
     "desc": "Who is translating which WonderSwan game right now: check before you start, claim when you start",
     "full": "PokemonGoDB/wonderswan-claims",
     "lang": "Python",
-    "pushed": "2026-12-14T19:33:21Z",
-    "size": 180,
+    "pushed": "2026-12-15T13:14:52Z",
+    "size": 231,
     "stars": 0
    },
    "shots": []
@@ -14187,8 +14283,8 @@
     "desc": "A work-in-progress English translation patch for the Japanese virtual pet/storytelling game, Doko Demo Issyo on the PlayStation Portable.",
     "full": "pumpkinhasapatch/dokodemo-psp-english",
     "lang": "Python",
-    "pushed": "2026-12-12T07:23:35Z",
-    "size": 4921,
+    "pushed": "2026-12-15T01:18:02Z",
+    "size": 4945,
     "stars": 102
    },
    "shots": [
@@ -14223,7 +14319,7 @@
     "lang": "Python",
     "pushed": "2026-12-05T14:13:08Z",
     "size": 73101,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -14534,8 +14630,8 @@
     "desc": "Translation addendum v1.0 for theli's Culdcept DS Open Translation: translates the remaining Japanese (story, battle UI, manual, ending subtitles, menus).",
     "full": "RetchERez/Culdcept-DS-English-Addendum",
     "lang": "Python",
-    "pushed": "2026-12-09T00:47:54Z",
-    "size": 4778,
+    "pushed": "2026-12-15T13:44:02Z",
+    "size": 10324,
     "stars": 0
    },
    "shots": [
@@ -15505,7 +15601,9 @@
    "noRelease": true,
    "readme": {
     "patch": {
+     "cov": "Complete",
      "ex": {
+      "gameplay": true,
       "gfx": true
      }
     },
@@ -15514,12 +15612,12 @@
    "readmeLure": [],
    "repo": {
     "archived": false,
-    "created": "2026-12-08T06:03:18Z",
-    "desc": "An unofficial fan translation of the Japanese Game Boy Advance game (Hudson Soft / Broccoli, 2002), \"Tyson version\", with English dub names and a set of quality-of-life additions.",
+    "created": "2026-12-14T23:20:27Z",
+    "desc": "Improvement hack of beyblade 2002 gba game",
     "full": "Sabal-Shrestha/beyblade-2002-gba-enhanced",
     "lang": null,
-    "pushed": "2026-12-08T06:04:30Z",
-    "size": 543,
+    "pushed": "2026-12-15T05:46:51Z",
+    "size": 3943,
     "stars": 0
    },
    "shots": []
@@ -17545,6 +17643,44 @@
     "https://raw.githubusercontent.com/suddenlythis/bloodgearpce-english/HEAD/screenshots/07-may.png"
    ]
   },
+  "suddenlythis/culdcept-expansion-plus-psx-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gameplay": true,
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-14T14:22:00Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/suddenlythis/culdcept-expansion-plus-psx-english/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-14T13:11:42Z",
+    "desc": "Culdcept Expansion Plus (PS1) English translation",
+    "full": "suddenlythis/culdcept-expansion-plus-psx-english",
+    "lang": null,
+    "pushed": "2026-12-14T15:48:05Z",
+    "size": 9784,
+    "stars": 2
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/suddenlythis/culdcept-expansion-plus-psx-english/HEAD/screenshots/01-title.png",
+    "https://raw.githubusercontent.com/suddenlythis/culdcept-expansion-plus-psx-english/HEAD/screenshots/02-opening.png",
+    "https://raw.githubusercontent.com/suddenlythis/culdcept-expansion-plus-psx-english/HEAD/screenshots/02b-name-entry.png",
+    "https://raw.githubusercontent.com/suddenlythis/culdcept-expansion-plus-psx-english/HEAD/screenshots/03-prologue.png",
+    "https://raw.githubusercontent.com/suddenlythis/culdcept-expansion-plus-psx-english/HEAD/screenshots/04-chapter-card.png",
+    "https://raw.githubusercontent.com/suddenlythis/culdcept-expansion-plus-psx-english/HEAD/screenshots/05-goligan.png"
+   ]
+  },
   "suddenlythis/doki-doki-poyatchio-psx-english": {
    "assetOs": {},
    "readme": {
@@ -17716,7 +17852,7 @@
     "lang": null,
     "pushed": "2026-12-13T06:24:00Z",
     "size": 8045,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/kings-field-additional-i-psp-english/HEAD/screenshots/01_title.png",
@@ -17752,7 +17888,7 @@
     "lang": null,
     "pushed": "2026-12-13T06:24:46Z",
     "size": 7239,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/kings-field-additional-ii-psp-english/HEAD/screenshots/01_title.png",
@@ -18117,7 +18253,7 @@
     "lang": null,
     "pushed": "2026-12-11T13:13:34Z",
     "size": 5404,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/tokyo-majin-gakuen-gehouchou-keppuuroku-ps2-english/HEAD/screenshots/01_title.png",
@@ -18455,7 +18591,7 @@
     "lang": null,
     "pushed": "2026-11-17T11:00:02Z",
     "size": 6261,
-    "stars": 16
+    "stars": 18
    },
    "shots": [
     "https://raw.githubusercontent.com/ThallhattanCafe/Shiritsu-Justice-Gakuen-Nekketsu-Seishun-Nikki-2/HEAD/game.png",
@@ -19012,6 +19148,7 @@
     "patch": {
      "cov": "Partial",
      "ex": {
+      "port": true,
       "retrans": true
      }
     },
@@ -19024,8 +19161,8 @@
     "desc": "Official PC English localization port from Blade Arcus Battle Arena to Rebellion on Nintendo Switch, with translation of additional content.",
     "full": "wakabayashy/Blade-Arcus-Rebellion-Switch-English",
     "lang": null,
-    "pushed": "2026-12-09T20:32:47Z",
-    "size": 601,
+    "pushed": "2026-12-14T23:20:41Z",
+    "size": 4059,
     "stars": 0
    },
    "shots": [
@@ -19033,7 +19170,7 @@
    ]
   },
   "wakabayashy/captain-tsubasa-gamecube-english": {
-   "noRelease": true,
+   "assetOs": {},
    "readme": {
     "patch": {
      "cov": "Partial",
@@ -19042,14 +19179,20 @@
     "v": 1
    },
    "readmeLure": [],
+   "release": {
+    "date": "2026-12-14T22:57:47Z",
+    "pre": true,
+    "tag": "v1.0-rc1",
+    "url": "https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English/releases/tag/v1.0-rc1"
+   },
    "repo": {
     "archived": false,
     "created": "2026-12-09T20:17:13Z",
     "desc": "English localization of Captain Tsubasa: Challenge of the Golden Generation for Nintendo GameCube.",
     "full": "wakabayashy/Captain-Tsubasa-GameCube-English",
     "lang": null,
-    "pushed": "2026-12-09T20:33:02Z",
-    "size": 548,
+    "pushed": "2026-12-14T23:20:35Z",
+    "size": 859,
     "stars": 0
    },
    "shots": [
@@ -19653,7 +19796,7 @@
     "lang": "Python",
     "pushed": "2026-12-08T20:05:47Z",
     "size": 1892,
-    "stars": 4
+    "stars": 5
    },
    "shots": []
   },
@@ -19674,7 +19817,7 @@
     "lang": "Python",
     "pushed": "2026-12-02T21:33:57Z",
     "size": 4282,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
