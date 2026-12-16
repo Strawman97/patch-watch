@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-15T15:29:15Z",
+ "generated": "2026-12-16T08:43:03Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -269,9 +269,9 @@
     "desc": "Fork of Project Nativ (TheLostPantheon/nativ) focused on Phantasy Star Nova: the Japanese PS Vita game recompiled as a native Windows program, with English, 60 FPS and HD. Bring your own game.",
     "full": "aggc01/phantasy-star-nova-recomp",
     "lang": "C",
-    "pushed": "2026-12-14T03:34:38Z",
+    "pushed": "2026-12-16T07:58:30Z",
     "size": 24808,
-    "stars": 43
+    "stars": 44
    },
    "shots": []
   },
@@ -808,7 +808,7 @@
     "lang": null,
     "pushed": "2026-12-12T07:42:29Z",
     "size": 21033,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -897,10 +897,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-09T08:30:36Z",
+    "date": "2026-12-16T08:18:34Z",
     "pre": false,
-    "tag": "v0.1",
-    "url": "https://github.com/andruxaster/double-cast-ps1-eng/releases/tag/v0.1"
+    "tag": "v0.2",
+    "url": "https://github.com/andruxaster/double-cast-ps1-eng/releases/tag/v0.2"
    },
    "repo": {
     "archived": false,
@@ -908,7 +908,7 @@
     "desc": "YaruDora Series Vol.1: Double Cast PS1 english translation",
     "full": "andruxaster/double-cast-ps1-eng",
     "lang": "Python",
-    "pushed": "2026-11-09T08:30:36Z",
+    "pushed": "2026-12-16T08:21:52Z",
     "size": 34,
     "stars": 0
    },
@@ -2839,8 +2839,8 @@
     "desc": "Patches of translated videogames",
     "full": "consolesplayingconsoles/game-translations",
     "lang": null,
-    "pushed": "2026-12-14T18:14:31Z",
-    "size": 12316,
+    "pushed": "2026-12-16T01:35:10Z",
+    "size": 12318,
     "stars": 2
    },
    "shots": []
@@ -3582,7 +3582,7 @@
     "lang": "Python",
     "pushed": "2026-12-12T16:11:00Z",
     "size": 1884,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/damon-daemon/suikoden-tendou-108-stars-english/HEAD/docs/screenshots/01_scenario.png",
@@ -4738,8 +4738,8 @@
     "desc": "English fan translation of El Dorado Gate (Dreamcast). Windows installer for all seven volumes.",
     "full": "DorothyMotherComputer/ElDoradoGate-English",
     "lang": null,
-    "pushed": "2026-12-15T15:05:06Z",
-    "size": 39573,
+    "pushed": "2026-12-15T19:56:02Z",
+    "size": 39574,
     "stars": 0
    },
    "shots": []
@@ -4882,7 +4882,7 @@
     "lang": "C++",
     "pushed": "2026-12-15T11:39:57Z",
     "size": 233757,
-    "stars": 58
+    "stars": 59
    },
    "shots": [
     "https://raw.githubusercontent.com/dyzz/srw64-recomp/HEAD/web/public/brand/readme-video-en.webp",
@@ -5009,7 +5009,7 @@
     "lang": "PowerShell",
     "pushed": "2026-12-15T10:02:22Z",
     "size": 8210,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/Emertels/PSBBN-Translator/HEAD/assets/preview.png"
@@ -6352,6 +6352,27 @@
    },
    "shots": []
   },
+  "gingka8233/tetsuwan-atom-snes-english-patch": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-15T00:58:01Z",
+    "desc": "English patch for Tetsuwan Atom/Astro Boy on SNES.",
+    "full": "gingka8233/Tetsuwan-Atom-SNES-English-Patch",
+    "lang": null,
+    "pushed": "2026-12-15T00:58:04Z",
+    "size": 0,
+    "stars": 0
+   },
+   "shots": []
+  },
   "gitlab.com/neurochitin/miko_kaleido_patch": {
    "readme": {
     "patch": {
@@ -6496,7 +6517,7 @@
     "lang": "Jai",
     "pushed": "2026-12-05T14:40:15Z",
     "size": 12557,
-    "stars": 11
+    "stars": 12
    },
    "shots": [
     "https://github.com/user-attachments/assets/149fcef0-dcd5-4e17-841a-39a48dde3a7f"
@@ -6536,23 +6557,29 @@
    "shots": []
   },
   "grouchoglasses42/card-hero-gbc": {
-   "noRelease": true,
+   "assetOs": {},
    "readme": {
-    "none": true,
     "patch": {
      "ex": {}
-    }
+    },
+    "v": 1
    },
    "readmeLure": [],
+   "release": {
+    "date": "2026-12-15T23:50:00Z",
+    "pre": false,
+    "tag": "v0.9.1",
+    "url": "https://github.com/GrouchoGlasses42/card-hero-gbc/releases/tag/v0.9.1"
+   },
    "repo": {
     "archived": false,
     "created": "2026-10-25T23:30:48Z",
     "desc": "Fan translation of Trade & Battle: Card Hero for Game Boy Color",
     "full": "GrouchoGlasses42/card-hero-gbc",
     "lang": null,
-    "pushed": "2026-10-25T23:30:49Z",
-    "size": 0,
-    "stars": 2
+    "pushed": "2026-12-15T23:49:59Z",
+    "size": 2,
+    "stars": 4
    },
    "shots": []
   },
@@ -7112,6 +7139,42 @@
     "https://raw.githubusercontent.com/irxd/macross-vita-en/HEAD/docs/screenshots/08-battle.png"
    ]
   },
+  "irxd/sanada-maru-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-15T10:51:07Z",
+    "pre": false,
+    "tag": "v0.3.21",
+    "url": "https://github.com/irxd/sanada-maru-en/releases/tag/v0.3.21"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-28T04:25:58Z",
+    "desc": "Samurai Warriors: Spirit of Sanada (Sengoku Musou: Sanada Maru) PS Vita English Patch",
+    "full": "irxd/sanada-maru-en",
+    "lang": "Python",
+    "pushed": "2026-12-15T23:28:35Z",
+    "size": 80701,
+    "stars": 0
+   },
+   "shots": [
+    "https://img.youtube.com/vi/UZB650ZOvXs/maxresdefault.jpg",
+    "https://raw.githubusercontent.com/irxd/sanada-maru-en/HEAD/docs/screenshots/07-town-dialogue.png",
+    "https://raw.githubusercontent.com/irxd/sanada-maru-en/HEAD/docs/screenshots/09-battle.png",
+    "https://raw.githubusercontent.com/irxd/sanada-maru-en/HEAD/docs/screenshots/01-title.png",
+    "https://raw.githubusercontent.com/irxd/sanada-maru-en/HEAD/docs/screenshots/02-cutscene-subtitles.png",
+    "https://raw.githubusercontent.com/irxd/sanada-maru-en/HEAD/docs/screenshots/03-chapter-intro.png"
+   ]
+  },
   "irxd/shin-gundam-musou-en": {
    "assetOs": {},
    "readme": {
@@ -7345,6 +7408,36 @@
     "https://github.com/user-attachments/assets/048412fa-9a2f-4543-ac43-1f1c69d8732b",
     "https://github.com/user-attachments/assets/0bc7414a-bb0b-42cd-9eb3-0a46593e55af"
    ]
+  },
+  "jadekitten/antiphona-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-15T18:04:18Z",
+    "pre": false,
+    "tag": "v1.3",
+    "url": "https://github.com/jadekitten/antiphona-en/releases/tag/v1.3"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-15T00:46:09Z",
+    "desc": "English fan translation patch for Antiphona no Seikahime ~Tenshi no Gakufu Op.A~ (PSP)",
+    "full": "jadekitten/antiphona-en",
+    "lang": "Python",
+    "pushed": "2026-12-16T01:50:33Z",
+    "size": 798,
+    "stars": 0
+   },
+   "shots": []
   },
   "jadetheda/talltwinstowerenglish": {
    "assetOs": {},
@@ -7633,6 +7726,41 @@
     "https://raw.githubusercontent.com/jose-tissei/densha-de-go-yamanote-english/HEAD/media/screenshot_drivers_path.png",
     "https://raw.githubusercontent.com/jose-tissei/densha-de-go-yamanote-english/HEAD/media/screenshot_train_card.png",
     "https://raw.githubusercontent.com/jose-tissei/densha-de-go-yamanote-english/HEAD/media/screenshot_mission_goals.png"
+   ]
+  },
+  "juanchogamer98/kouenji-joshi-soccer-2-koi-wa-nebagiba-kouenji---english-translation": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {},
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-15T12:10:25Z",
+    "pre": false,
+    "tag": "fan-translation",
+    "url": "https://github.com/JuanchoGamer98/Kouenji-Joshi-Soccer-2-Koi-wa-Nebagiba-Kouenji---English-Translation/releases/tag/fan-translation"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-15T12:02:59Z",
+    "desc": "Kouenji Joshi Soccer 2 - English Translation v1.0 RC1",
+    "full": "JuanchoGamer98/Kouenji-Joshi-Soccer-2-Koi-wa-Nebagiba-Kouenji---English-Translation",
+    "lang": null,
+    "pushed": "2026-12-15T14:28:22Z",
+    "size": 12494,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/JuanchoGamer98/Kouenji-Joshi-Soccer-2-Koi-wa-Nebagiba-Kouenji---English-Translation/HEAD/01-title-screen-hd.png",
+    "https://raw.githubusercontent.com/JuanchoGamer98/Kouenji-Joshi-Soccer-2-Koi-wa-Nebagiba-Kouenji---English-Translation/HEAD/02-story-dialogue-hd.png",
+    "https://raw.githubusercontent.com/JuanchoGamer98/Kouenji-Joshi-Soccer-2-Koi-wa-Nebagiba-Kouenji---English-Translation/HEAD/03-system-menu-hd.png",
+    "https://raw.githubusercontent.com/JuanchoGamer98/Kouenji-Joshi-Soccer-2-Koi-wa-Nebagiba-Kouenji---English-Translation/HEAD/04-karate-dialogue-hd.png",
+    "https://raw.githubusercontent.com/JuanchoGamer98/Kouenji-Joshi-Soccer-2-Koi-wa-Nebagiba-Kouenji---English-Translation/HEAD/main-menu-buttons.png",
+    "https://raw.githubusercontent.com/JuanchoGamer98/Kouenji-Joshi-Soccer-2-Koi-wa-Nebagiba-Kouenji---English-Translation/HEAD/save-load-popups.png"
    ]
   },
   "julianow/tales-of-symphonia-ngc-undub": {
@@ -9317,7 +9445,7 @@
     "lang": "Python",
     "pushed": "2026-12-12T19:44:23Z",
     "size": 473,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
@@ -10118,7 +10246,7 @@
     "lang": "Python",
     "pushed": "2026-11-25T00:54:07Z",
     "size": 3427,
-    "stars": 4
+    "stars": 5
    },
    "shots": []
   },
@@ -11042,7 +11170,7 @@
     "lang": "Python",
     "pushed": "2026-11-17T11:03:31Z",
     "size": 14744,
-    "stars": 6
+    "stars": 7
    },
    "shots": []
   },
@@ -12503,7 +12631,7 @@
     "lang": "Python",
     "pushed": "2026-11-25T03:54:30Z",
     "size": 11638,
-    "stars": 3
+    "stars": 4
    },
    "shots": []
   },
@@ -12591,6 +12719,27 @@
     "pushed": "2026-11-19T16:17:16Z",
     "size": 896,
     "stars": 5
+   },
+   "shots": []
+  },
+  "mjj-gg/croket-english-translation": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-15T14:42:43Z",
+    "desc": "I have played a Childhood game on GBA called Croket but it was on Japanese so I was just guessing dialogue options. I used Claude Opus 5.5 to translate the game in English.",
+    "full": "mjj-gg/croket-english-translation",
+    "lang": "Python",
+    "pushed": "2026-12-15T14:43:53Z",
+    "size": 184,
+    "stars": 0
    },
    "shots": []
   },
@@ -14054,8 +14203,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-15T14:47:29Z",
-    "size": 669,
+    "pushed": "2026-12-16T02:13:23Z",
+    "size": 835,
     "stars": 2
    },
    "shots": []
@@ -14078,8 +14227,8 @@
     "desc": "Who is translating which Neo Geo Pocket / Neo Geo Pocket Color game",
     "full": "PokemonGoDB/neogeo-pocket-claims",
     "lang": "Python",
-    "pushed": "2026-12-13T18:56:08Z",
-    "size": 13,
+    "pushed": "2026-12-15T22:19:36Z",
+    "size": 14,
     "stars": 0
    },
    "shots": []
@@ -14101,7 +14250,7 @@
     "desc": "Who is translating which WonderSwan game right now: check before you start, claim when you start",
     "full": "PokemonGoDB/wonderswan-claims",
     "lang": "Python",
-    "pushed": "2026-12-15T13:14:52Z",
+    "pushed": "2026-12-15T21:06:23Z",
     "size": 231,
     "stars": 0
    },
@@ -14447,10 +14596,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-13T07:15:32Z",
+    "date": "2026-12-15T23:12:47Z",
     "pre": false,
-    "tag": "v0.10.24",
-    "url": "https://github.com/rams95blue/rawdanger-recomp/releases/tag/v0.10.24"
+    "tag": "v0.10.27",
+    "url": "https://github.com/rams95blue/rawdanger-recomp/releases/tag/v0.10.27"
    },
    "repo": {
     "archived": false,
@@ -14458,9 +14607,9 @@
     "desc": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements.",
     "full": "rams95blue/rawdanger-recomp",
     "lang": "C++",
-    "pushed": "2026-12-13T07:15:32Z",
-    "size": 33558,
-    "stars": 9
+    "pushed": "2026-12-16T01:20:44Z",
+    "size": 41302,
+    "stars": 11
    },
    "shots": [
     "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-banquet-tree.jpg",
@@ -14630,9 +14779,9 @@
     "desc": "Translation addendum v1.0 for theli's Culdcept DS Open Translation: translates the remaining Japanese (story, battle UI, manual, ending subtitles, menus).",
     "full": "RetchERez/Culdcept-DS-English-Addendum",
     "lang": "Python",
-    "pushed": "2026-12-15T13:44:02Z",
-    "size": 10324,
-    "stars": 0
+    "pushed": "2026-12-15T17:13:29Z",
+    "size": 15989,
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/RetchERez/Culdcept-DS-English-Addendum/HEAD/release/gameplay.gif"
@@ -15330,6 +15479,34 @@
     "https://raw.githubusercontent.com/rlcodi/bokunatsu-portable-en/HEAD/docs/screenshots/opening-04.png"
    ]
   },
+  "rmccune83/all-japan-pro-wres-feat-virtua-saturn-translation-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Complete",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-15T02:00:12Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/rmccune83/All-Japan-Pro-Wres-Feat-Virtua-Saturn-Translation-Patch/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-15T01:38:39Z",
+    "desc": "English patch for the Sega Saturn game All Japan Pro Wrestling Featuring Virtua",
+    "full": "rmccune83/All-Japan-Pro-Wres-Feat-Virtua-Saturn-Translation-Patch",
+    "lang": null,
+    "pushed": "2026-12-15T02:00:11Z",
+    "size": 3,
+    "stars": 0
+   },
+   "shots": []
+  },
   "rmccune83/assault-suit-leynos-2-saturn-translation-patch": {
    "assetOs": {},
    "readme": {
@@ -15682,6 +15859,38 @@
     "https://raw.githubusercontent.com/SAM2WOW/fukufuku-no-shima-english-patch/HEAD/docs/screenshots/fukufuku-no-shima-english-island-intro.png"
    ]
   },
+  "samdan9/dokodemo-psp-english-old": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {
+      "gfx": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-10T03:16:59Z",
+    "desc": "A work-in-progress English translation patch for the Japanese virtual pet/storytelling game, Doko Demo Issyo on the PlayStation Portable.",
+    "full": "Samdan9/dokodemo-psp-english-old",
+    "lang": "Python",
+    "pushed": "2026-12-11T22:19:14Z",
+    "size": 4784,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Samdan9/dokodemo-psp-english-old/HEAD/textures/GUI/TITLE/TITLE.png",
+    "https://github.com/user-attachments/assets/fbbbe89f-6f7c-42e3-9df7-bc4bd4d1acdf",
+    "https://github.com/user-attachments/assets/75d22216-744a-4f1c-b305-76a6cebd77cb",
+    "https://static.wikia.nocookie.net/dokodemo/images/d/d5/5052001-01.jpg",
+    "https://github.com/user-attachments/assets/8ea73365-10c3-4528-9087-1934d9d9d95a",
+    "https://www.romhacking.net/utilities/screenshots/598screenshot1.png"
+   ]
+  },
   "santolege/thousandarmsandroid": {
    "assetOs": {},
    "readme": {
@@ -15936,6 +16145,41 @@
    },
    "shots": []
   },
+  "second-save/custom-robo-v2-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-15T13:14:38Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/second-save/custom-robo-v2-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-15T13:07:56Z",
+    "desc": "English fan translation of Custom Robo V2 (N64)",
+    "full": "second-save/custom-robo-v2-en",
+    "lang": "Python",
+    "pushed": "2026-12-15T13:14:37Z",
+    "size": 3892,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/second-save/custom-robo-v2-en/HEAD/docs/screenshots/custom-robo-v2-en.gif",
+    "https://raw.githubusercontent.com/second-save/custom-robo-v2-en/HEAD/docs/screenshots/1_title.png",
+    "https://raw.githubusercontent.com/second-save/custom-robo-v2-en/HEAD/docs/screenshots/2_story.png",
+    "https://raw.githubusercontent.com/second-save/custom-robo-v2-en/HEAD/docs/screenshots/3_battle.png",
+    "https://raw.githubusercontent.com/second-save/custom-robo-v2-en/HEAD/docs/screenshots/4_customize.png"
+   ]
+  },
   "second-save/deden-no-kabuki-den-english": {
    "assetOs": {},
    "readme": {
@@ -16066,7 +16310,7 @@
     "lang": "Python",
     "pushed": "2026-12-10T08:42:13Z",
     "size": 3826,
-    "stars": 3
+    "stars": 4
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/kaisoku-tenshi-en/HEAD/docs/media/intro.gif",
@@ -16673,6 +16917,43 @@
     "https://raw.githubusercontent.com/second-save/tengai-makyou-ziria-psp/HEAD/docs/media/prompt-autosave.png"
    ]
   },
+  "second-save/twinbee-rpg-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-15T00:37:23Z",
+    "pre": false,
+    "tag": "v1.1",
+    "url": "https://github.com/second-save/twinbee-rpg-en/releases/tag/v1.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-15T00:28:12Z",
+    "desc": "English fan translation of TwinBee RPG (PS1, SLPM-86077): story, menus, battles, name entry, staff roll. No game data included.",
+    "full": "second-save/twinbee-rpg-en",
+    "lang": "Python",
+    "pushed": "2026-12-15T03:41:09Z",
+    "size": 9792,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/second-save/twinbee-rpg-en/HEAD/docs/media/twinbee-rpg-en.gif",
+    "https://raw.githubusercontent.com/second-save/twinbee-rpg-en/HEAD/docs/media/01_title_options.png",
+    "https://raw.githubusercontent.com/second-save/twinbee-rpg-en/HEAD/docs/media/03_melora.png",
+    "https://raw.githubusercontent.com/second-save/twinbee-rpg-en/HEAD/docs/media/04_madoka.png",
+    "https://raw.githubusercontent.com/second-save/twinbee-rpg-en/HEAD/docs/media/05_pastel.png",
+    "https://raw.githubusercontent.com/second-save/twinbee-rpg-en/HEAD/docs/media/06_warumon_bomb.png"
+   ]
+  },
   "segatakenshiro/hokuto-ps1-eng": {
    "assetOs": {},
    "readme": {
@@ -16882,10 +17163,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-13T16:23:52Z",
+    "date": "2026-12-16T04:22:11Z",
     "pre": false,
-    "tag": "v1.0",
-    "url": "https://github.com/shadwolf-labs/gunbuster-ps2-en/releases/tag/v1.0"
+    "tag": "v1.1",
+    "url": "https://github.com/shadwolf-labs/gunbuster-ps2-en/releases/tag/v1.1"
    },
    "repo": {
     "archived": false,
@@ -16893,8 +17174,8 @@
     "desc": "English fan translation of Top o Nerae! GunBuster (PS2, SLPS-25447): xdelta patch",
     "full": "shadwolf-labs/gunbuster-ps2-en",
     "lang": "Python",
-    "pushed": "2026-12-13T16:23:52Z",
-    "size": 5491,
+    "pushed": "2026-12-16T04:22:19Z",
+    "size": 5497,
     "stars": 0
    },
    "shots": [
@@ -17816,7 +18097,7 @@
     "lang": null,
     "pushed": "2026-11-25T19:54:14Z",
     "size": 2803,
-    "stars": 3
+    "stars": 4
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/houshin-engi-aizouban-psx-english/HEAD/screenshots/03-opening-kou-hiko.png",
@@ -18386,7 +18667,7 @@
     "lang": "HTML",
     "pushed": "2026-12-10T03:37:52Z",
     "size": 36363,
-    "stars": 3
+    "stars": 4
    },
    "shots": [
     "https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/previews/1.jpg",
@@ -18562,8 +18843,8 @@
     "desc": "The Definitive Translation For .hack//frägment!",
     "full": "nyukuvt/.hack-fragment-Definitive-Translation",
     "lang": null,
-    "pushed": "2026-12-01T15:21:59Z",
-    "size": 5156,
+    "pushed": "2026-12-15T18:45:28Z",
+    "size": 5158,
     "stars": 24
    },
    "shots": []
@@ -18634,10 +18915,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-11T08:35:44Z",
+    "date": "2026-12-15T18:28:59Z",
     "pre": false,
-    "tag": "1.2.6",
-    "url": "https://github.com/Theoldnile/niles-super-heroine-chronicle-en-patch/releases/tag/1.2.6"
+    "tag": "1.2.7",
+    "url": "https://github.com/Theoldnile/niles-super-heroine-chronicle-en-patch/releases/tag/1.2.7"
    },
    "repo": {
     "archived": false,
@@ -18645,7 +18926,7 @@
     "desc": "AI-assisted English translation patch for Super Heroine Chronicle (PS3 & PS Vita).",
     "full": "Theoldnile/niles-super-heroine-chronicle-en-patch",
     "lang": null,
-    "pushed": "2026-12-14T12:04:54Z",
+    "pushed": "2026-12-15T18:28:59Z",
     "size": 25,
     "stars": 5
    },
@@ -18933,7 +19214,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T02:23:55Z",
     "size": 5107,
-    "stars": 307
+    "stars": 308
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
@@ -19013,10 +19294,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-12T17:15:59Z",
+    "date": "2026-12-16T05:38:35Z",
     "pre": false,
-    "tag": "v1.2.2",
-    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.2.2"
+    "tag": "v1.2.3",
+    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.2.3"
    },
    "repo": {
     "archived": false,
@@ -19024,8 +19305,8 @@
     "desc": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original",
     "full": "vVKamiVv/Open-Catbox-Project",
     "lang": "Rust",
-    "pushed": "2026-12-12T17:15:59Z",
-    "size": 20466,
+    "pushed": "2026-12-16T05:38:35Z",
+    "size": 20578,
     "stars": 4
    },
    "shots": [
@@ -19061,7 +19342,7 @@
     "lang": "Python",
     "pushed": "2026-12-13T19:25:48Z",
     "size": 13944,
-    "stars": 10
+    "stars": 11
    },
    "shots": [
     "https://img.youtube.com/vi/lB-wLC9MY5E/hqdefault.jpg",
@@ -19161,8 +19442,8 @@
     "desc": "Official PC English localization port from Blade Arcus Battle Arena to Rebellion on Nintendo Switch, with translation of additional content.",
     "full": "wakabayashy/Blade-Arcus-Rebellion-Switch-English",
     "lang": null,
-    "pushed": "2026-12-14T23:20:41Z",
-    "size": 4059,
+    "pushed": "2026-12-15T16:52:45Z",
+    "size": 4061,
     "stars": 0
    },
    "shots": [
@@ -19191,8 +19472,8 @@
     "desc": "English localization of Captain Tsubasa: Challenge of the Golden Generation for Nintendo GameCube.",
     "full": "wakabayashy/Captain-Tsubasa-GameCube-English",
     "lang": null,
-    "pushed": "2026-12-14T23:20:35Z",
-    "size": 859,
+    "pushed": "2026-12-15T16:52:52Z",
+    "size": 861,
     "stars": 0
    },
    "shots": [
@@ -19221,8 +19502,8 @@
     "desc": "Captain Tsubasa J: Challenge for the National Title - Game Boy (GB) English fan translation",
     "full": "wakabayashy/Captain-Tsubasa-J-GB-English",
     "lang": null,
-    "pushed": "2026-12-13T13:41:38Z",
-    "size": 24,
+    "pushed": "2026-12-15T16:53:00Z",
+    "size": 25,
     "stars": 0
    },
    "shots": [
@@ -19256,8 +19537,8 @@
     "desc": "Captain Tsubasa J - Super Nintendo (SNES) English fan translation",
     "full": "wakabayashy/Captain-Tsubasa-J-SNES-English",
     "lang": null,
-    "pushed": "2026-12-13T13:41:11Z",
-    "size": 77,
+    "pushed": "2026-12-15T16:52:50Z",
+    "size": 79,
     "stars": 0
    },
    "shots": [
@@ -19287,8 +19568,8 @@
     "desc": "Xbox 360 English translation project for Cross Edge Dash, based on the official PS3 localization with additional content translation.",
     "full": "wakabayashy/Cross-Edge-Dash-Xbox360-English",
     "lang": null,
-    "pushed": "2026-11-27T20:25:36Z",
-    "size": 5,
+    "pushed": "2026-12-15T16:51:48Z",
+    "size": 7,
     "stars": 0
    },
    "shots": []
@@ -19309,8 +19590,8 @@
     "desc": "English localization project for Hokuto no Ken (Fist of the North Star) on PlayStation 2.",
     "full": "wakabayashy/Hokuto-No-Ken-PS2-English",
     "lang": null,
-    "pushed": "2026-12-09T20:32:55Z",
-    "size": 1422,
+    "pushed": "2026-12-15T16:52:48Z",
+    "size": 1423,
     "stars": 0
    },
    "shots": [
@@ -19334,8 +19615,8 @@
     "desc": "English translation and editing project for Hundred Swords on Sega Dreamcast.",
     "full": "wakabayashy/Hundred-Swords-Dreamcast-English",
     "lang": null,
-    "pushed": "2026-12-04T23:19:49Z",
-    "size": 3,
+    "pushed": "2026-12-15T16:52:06Z",
+    "size": 4,
     "stars": 0
    },
    "shots": []
@@ -19358,8 +19639,8 @@
     "desc": "Port of the official English localization to Inazuma Eleven 1-2-3 on Nintendo 3DS.",
     "full": "wakabayashy/Inazuma-Eleven-1-2-3-3DS-English",
     "lang": null,
-    "pushed": "2026-12-09T20:32:38Z",
-    "size": 323,
+    "pushed": "2026-12-15T16:52:35Z",
+    "size": 325,
     "stars": 0
    },
    "shots": [
@@ -19393,8 +19674,8 @@
     "desc": " English translation project for Langrisser Millennium on Sega Dreamcast",
     "full": "wakabayashy/Langrisser-Millennium-English",
     "lang": null,
-    "pushed": "2026-11-27T20:25:43Z",
-    "size": 14,
+    "pushed": "2026-12-15T16:51:26Z",
+    "size": 17,
     "stars": 2
    },
    "shots": []
@@ -19423,8 +19704,8 @@
     "desc": "English translation and editing project for Saint Seiya Omega: Ultimate Cosmo on PSP.",
     "full": "wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English",
     "lang": null,
-    "pushed": "2026-12-11T13:48:51Z",
-    "size": 1211,
+    "pushed": "2026-12-15T16:52:28Z",
+    "size": 1214,
     "stars": 1
    },
    "shots": [
@@ -19449,8 +19730,8 @@
     "desc": "Sakura Wars 1 English Translation for Sega Dreamcast",
     "full": "wakabayashy/Sakura-Wars-1-Dreamcast-English-Translation",
     "lang": null,
-    "pushed": "2026-11-27T20:27:39Z",
-    "size": 8,
+    "pushed": "2026-12-15T16:51:21Z",
+    "size": 10,
     "stars": 0
    },
    "shots": []
@@ -19470,8 +19751,8 @@
     "desc": "English translation and editing project for Sakura Wars 2 on Sega Dreamcast.",
     "full": "wakabayashy/Sakura-Wars-2-Dreamcast-English",
     "lang": null,
-    "pushed": "2026-12-05T21:40:36Z",
-    "size": 5,
+    "pushed": "2026-12-15T16:51:18Z",
+    "size": 6,
     "stars": 0
    },
    "shots": []
@@ -19494,8 +19775,8 @@
     "desc": "English fan translation of Sakura Wars 3: Is Paris Burning? for Sega Dreamcast.",
     "full": "wakabayashy/Sakura-Wars-3-Dreamcast-English",
     "lang": null,
-    "pushed": "2026-12-11T16:40:08Z",
-    "size": 8,
+    "pushed": "2026-12-15T16:52:09Z",
+    "size": 10,
     "stars": 0
    },
    "shots": []
@@ -19515,8 +19796,8 @@
     "desc": "English translation project for Sakura Wars 4 on Sega Dreamcast.",
     "full": "wakabayashy/Sakura-Wars-4-Dreamcast-English",
     "lang": null,
-    "pushed": "2026-11-27T20:25:34Z",
-    "size": 4,
+    "pushed": "2026-12-15T16:51:28Z",
+    "size": 5,
     "stars": 0
    },
    "shots": []
@@ -19543,8 +19824,8 @@
     "desc": "English translation and editing project for Sakura Wars GB2 on Game Boy Color.",
     "full": "wakabayashy/Sakura-Wars-GB2-GBC-English",
     "lang": null,
-    "pushed": "2026-12-13T13:51:39Z",
-    "size": 67,
+    "pushed": "2026-12-15T16:52:43Z",
+    "size": 69,
     "stars": 0
    },
    "shots": [
@@ -19571,8 +19852,8 @@
     "desc": "English translation project for Sakura Wars: In Hot Blood on PS2. Menu translation in progress; Dreamcast dialogue port planned.",
     "full": "wakabayashy/Sakura-Wars-In-Hot-Blood-PS2-English",
     "lang": null,
-    "pushed": "2026-12-11T19:03:30Z",
-    "size": 3,
+    "pushed": "2026-12-15T16:52:13Z",
+    "size": 5,
     "stars": 0
    },
    "shots": []
@@ -19594,8 +19875,8 @@
     "desc": "English translation of Sakura Wars V Episode 0 on PS2. Translation complete, private Beta testing.",
     "full": "wakabayashy/Sakura-Wars-V-Episode-0-PS2-English",
     "lang": null,
-    "pushed": "2026-12-04T23:19:46Z",
-    "size": 4,
+    "pushed": "2026-12-15T16:52:11Z",
+    "size": 6,
     "stars": 0
    },
    "shots": []
@@ -19615,8 +19896,8 @@
     "desc": "English translation and editing project for Sengoku BASARA 4 Sumeragi on PlayStation 3.",
     "full": "wakabayashy/Sengoku-BASARA-4-Sumeragi-English",
     "lang": null,
-    "pushed": "2026-11-27T20:25:38Z",
-    "size": 3,
+    "pushed": "2026-12-15T16:51:55Z",
+    "size": 3682,
     "stars": 1
    },
    "shots": []
@@ -19637,8 +19918,8 @@
     "desc": "English translation and editing project for Sengoku BASARA: Battle Heroes on PSP.",
     "full": "wakabayashy/Sengoku-BASARA-Battle-Heroes-PSP-English",
     "lang": null,
-    "pushed": "2026-12-09T20:32:15Z",
-    "size": 681,
+    "pushed": "2026-12-15T16:52:30Z",
+    "size": 682,
     "stars": 0
    },
    "shots": [
@@ -19661,8 +19942,8 @@
     "desc": "English translation and editing project for Sengoku BASARA: Chronicle Heroes on PSP.",
     "full": "wakabayashy/Sengoku-BASARA-Chronicle-Heroes-PSP-English",
     "lang": null,
-    "pushed": "2026-12-09T20:32:31Z",
-    "size": 917,
+    "pushed": "2026-12-15T16:52:33Z",
+    "size": 918,
     "stars": 0
    },
    "shots": [
@@ -19684,8 +19965,8 @@
     "desc": "English translation and editing project for Sengoku BASARA HD Collection on PlayStation 3.",
     "full": "wakabayashy/Sengoku-BASARA-HD-Collection-English",
     "lang": null,
-    "pushed": "2026-11-27T20:25:40Z",
-    "size": 3,
+    "pushed": "2026-12-15T16:51:57Z",
+    "size": 5,
     "stars": 1
    },
    "shots": []
@@ -19713,35 +19994,14 @@
     "desc": "English translation patch for Sengoku BASARA X on PlayStation 2. Patch ready for immediate release.",
     "full": "wakabayashy/Sengoku-BASARA-X-PS2-English",
     "lang": null,
-    "pushed": "2026-12-09T15:11:17Z",
-    "size": 6,
+    "pushed": "2026-12-15T16:52:16Z",
+    "size": 8,
     "stars": 1
    },
    "shots": []
   },
   "wakabayashy/soukaigi-ps1-english": {
-   "noRelease": true,
-   "readme": {
-    "patch": {
-     "cov": "Partial",
-     "ex": {}
-    },
-    "v": 1
-   },
-   "readmeLure": [],
-   "repo": {
-    "archived": false,
-    "created": "2026-12-09T01:45:44Z",
-    "desc": "English translation and editing project for Soukaigi on PlayStation 1.",
-    "full": "wakabayashy/Soukaigi-PS1-English",
-    "lang": null,
-    "pushed": "2026-12-09T20:32:07Z",
-    "size": 723,
-    "stars": 0
-   },
-   "shots": [
-    "https://raw.githubusercontent.com/wakabayashy/Soukaigi-PS1-English/HEAD/screenshots/01_Soukaigi.png"
-   ]
+   "notFound": true
   },
   "wandering-heiho/vantage_master_portable_psp": {
    "assetOs": {},
@@ -19794,8 +20054,8 @@
     "desc": "WIP: English translation patch for And-Kensaku (Wii)",
     "full": "Wii-Patches/And-Kensaku-Patch",
     "lang": "Python",
-    "pushed": "2026-12-08T20:05:47Z",
-    "size": 1892,
+    "pushed": "2026-12-15T18:42:04Z",
+    "size": 1901,
     "stars": 5
    },
    "shots": []
