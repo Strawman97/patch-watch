@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-16T08:43:03Z",
+ "generated": "2026-12-16T19:31:07Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -218,6 +218,34 @@
    },
    "shots": []
   },
+  "adrianojbc/zero4-champ-rr-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {},
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-15T19:00:55Z",
+    "pre": false,
+    "tag": "v1.0.1",
+    "url": "https://github.com/adrianojbc/zero4-champ-rr-english/releases/tag/v1.0.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-15T18:54:19Z",
+    "desc": "English fan translation and gameplay remix of Zero4 Champ RR for SNES.",
+    "full": "adrianojbc/zero4-champ-rr-english",
+    "lang": null,
+    "pushed": "2026-12-15T19:00:54Z",
+    "size": 2,
+    "stars": 1
+   },
+   "shots": []
+  },
   "aferr/culdcept-english": {
    "assetOs": {},
    "readme": {
@@ -270,8 +298,8 @@
     "full": "aggc01/phantasy-star-nova-recomp",
     "lang": "C",
     "pushed": "2026-12-16T07:58:30Z",
-    "size": 24808,
-    "stars": 44
+    "size": 24830,
+    "stars": 45
    },
    "shots": []
   },
@@ -888,31 +916,7 @@
    "shots": []
   },
   "andruxaster/double-cast-ps1-eng": {
-   "assetOs": {},
-   "readme": {
-    "patch": {
-     "ex": {}
-    },
-    "v": 1
-   },
-   "readmeLure": [],
-   "release": {
-    "date": "2026-12-16T08:18:34Z",
-    "pre": false,
-    "tag": "v0.2",
-    "url": "https://github.com/andruxaster/double-cast-ps1-eng/releases/tag/v0.2"
-   },
-   "repo": {
-    "archived": false,
-    "created": "2026-11-09T08:20:28Z",
-    "desc": "YaruDora Series Vol.1: Double Cast PS1 english translation",
-    "full": "andruxaster/double-cast-ps1-eng",
-    "lang": "Python",
-    "pushed": "2026-12-16T08:21:52Z",
-    "size": 34,
-    "stars": 0
-   },
-   "shots": []
+   "notFound": true
   },
   "andryniku/rorona-3ds-english-patch": {
    "assetOs": {},
@@ -2583,8 +2587,8 @@
     "desc": "Native New 3DS port/recompilation of Serial Experiments Lain (PS1) with PICA200 rendering, CD-XA/MDEC playback, SD saves, and English v0.3.7 subtitle support.",
     "full": "CheeserLPC/lain-3ds",
     "lang": "C",
-    "pushed": "2026-11-30T22:07:30Z",
-    "size": 541,
+    "pushed": "2026-12-16T11:43:19Z",
+    "size": 542,
     "stars": 0
    },
    "shots": []
@@ -3407,6 +3411,44 @@
     "https://raw.githubusercontent.com/damon-daemon/sangokushi-6-puk-english/HEAD/docs/screenshots/06_dialogue.png"
    ]
   },
+  "damon-daemon/sangokushi-9-puk-ps2-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-15T15:51:19Z",
+    "pre": true,
+    "tag": "v0.9.0",
+    "url": "https://github.com/damon-daemon/sangokushi-9-puk-ps2-english/releases/tag/v0.9.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-15T15:50:55Z",
+    "desc": "English fan translation patch for Sangokushi IX with Power-Up Kit (PS2)",
+    "full": "damon-daemon/sangokushi-9-puk-ps2-english",
+    "lang": "Python",
+    "pushed": "2026-12-15T15:51:18Z",
+    "size": 2471,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/damon-daemon/sangokushi-9-puk-ps2-english/HEAD/docs/screenshots/01_title.png",
+    "https://raw.githubusercontent.com/damon-daemon/sangokushi-9-puk-ps2-english/HEAD/docs/screenshots/02_main_menu.png",
+    "https://raw.githubusercontent.com/damon-daemon/sangokushi-9-puk-ps2-english/HEAD/docs/screenshots/03_scenario_select.png",
+    "https://raw.githubusercontent.com/damon-daemon/sangokushi-9-puk-ps2-english/HEAD/docs/screenshots/04_scenario_description.png",
+    "https://raw.githubusercontent.com/damon-daemon/sangokushi-9-puk-ps2-english/HEAD/docs/screenshots/05_advisor.png",
+    "https://raw.githubusercontent.com/damon-daemon/sangokushi-9-puk-ps2-english/HEAD/docs/screenshots/06_city_commands.png"
+   ]
+  },
   "damon-daemon/sangokushi-ds-3-english": {
    "assetOs": {},
    "readme": {
@@ -3804,7 +3846,7 @@
     "lang": "C",
     "pushed": "2026-05-03T04:25:02Z",
     "size": 624741,
-    "stars": 105
+    "stars": 106
    },
    "shots": []
   },
@@ -4740,7 +4782,7 @@
     "lang": null,
     "pushed": "2026-12-15T19:56:02Z",
     "size": 39574,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -5214,7 +5256,7 @@
     "lang": null,
     "pushed": "2026-12-14T13:28:18Z",
     "size": 114,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://github.com/user-attachments/assets/a9b90e04-88f5-4aea-8b7d-22233bbed9fe",
@@ -5948,8 +5990,8 @@
     "desc": "",
     "full": "gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted",
     "lang": null,
-    "pushed": "2026-12-14T14:59:29Z",
-    "size": 14,
+    "pushed": "2026-12-16T17:04:24Z",
+    "size": 19,
     "stars": 2
    },
    "shots": []
@@ -5978,11 +6020,15 @@
     "desc": "",
     "full": "gabalva98-hub/Super-Robot-Wars-K-NDS-English-Spanish-Translation---AI-Assisted",
     "lang": null,
-    "pushed": "2026-12-14T17:45:21Z",
-    "size": 56,
+    "pushed": "2026-12-16T19:01:46Z",
+    "size": 75,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/gabalva98-hub/Super-Robot-Wars-K-NDS-English-Spanish-Translation---AI-Assisted/HEAD/screenshots/title.png",
+    "https://raw.githubusercontent.com/gabalva98-hub/Super-Robot-Wars-K-NDS-English-Spanish-Translation---AI-Assisted/HEAD/screenshots/story-en.png",
+    "https://raw.githubusercontent.com/gabalva98-hub/Super-Robot-Wars-K-NDS-English-Spanish-Translation---AI-Assisted/HEAD/screenshots/story-es.png"
+   ]
   },
   "gagnonpl/spriggan-en": {
    "assetOs": {},
@@ -6407,10 +6453,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-11T19:42:45Z",
+    "date": "2026-12-16T19:08:13Z",
     "pre": false,
-    "tag": "v0.1.7",
-    "url": "https://github.com/goodshepherd23/deSPIRIA-DreamRecomp/releases/tag/v0.1.7"
+    "tag": "v0.1.8",
+    "url": "https://github.com/goodshepherd23/deSPIRIA-DreamRecomp/releases/tag/v0.1.8"
    },
    "repo": {
     "archived": false,
@@ -6418,7 +6464,7 @@
     "desc": "Play deSPIRIA (Dreamcast, English fan translation) natively on Windows with dream-recomp. Build-from-source kit: bring your own patched disc.",
     "full": "goodshepherd23/deSPIRIA-DreamRecomp",
     "lang": "C++",
-    "pushed": "2026-12-11T19:41:59Z",
+    "pushed": "2026-12-16T19:27:55Z",
     "size": 163,
     "stars": 8
    },
@@ -6517,7 +6563,7 @@
     "lang": "Jai",
     "pushed": "2026-12-05T14:40:15Z",
     "size": 12557,
-    "stars": 12
+    "stars": 14
    },
    "shots": [
     "https://github.com/user-attachments/assets/149fcef0-dcd5-4e17-841a-39a48dde3a7f"
@@ -6579,7 +6625,7 @@
     "lang": null,
     "pushed": "2026-12-15T23:49:59Z",
     "size": 2,
-    "stars": 4
+    "stars": 6
    },
    "shots": []
   },
@@ -6609,6 +6655,40 @@
     "stars": 4
    },
    "shots": []
+  },
+  "gta191977649/skygfx-vcs": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-16T14:43:48Z",
+    "pre": false,
+    "tag": "v0.6",
+    "url": "https://github.com/gta191977649/SkyGfx-VCS/releases/tag/v0.6"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-16T00:54:00Z",
+    "desc": "Unofficial x64 Direct3D 9 patch for GTA Vice City Stories 20th Anniversary Edition with PS2-style post effects and localized graphics options.",
+    "full": "gta191977649/SkyGfx-VCS",
+    "lang": "C++",
+    "pushed": "2026-12-16T14:43:48Z",
+    "size": 15237,
+    "stars": 2
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/2100-off.png",
+    "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/2100-on.png",
+    "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/0600-coast-id4-off.png",
+    "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/0600-coast-id4-on.png",
+    "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/2215-off.png",
+    "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/2215-on.png"
+   ]
   },
   "guiaugusti/bomberman-land-3-english": {
    "assetOs": {
@@ -6703,7 +6783,7 @@
     "lang": null,
     "pushed": "2026-12-13T23:17:10Z",
     "size": 7,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -7312,7 +7392,7 @@
     "lang": "C",
     "pushed": "2026-12-09T19:29:26Z",
     "size": 36668,
-    "stars": 97
+    "stars": 98
    },
    "shots": []
   },
@@ -7399,7 +7479,7 @@
     "lang": null,
     "pushed": "2026-12-10T08:56:16Z",
     "size": 40,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://github.com/user-attachments/assets/83645096-e5f6-4251-a259-e02bd46c330a",
@@ -8913,6 +8993,42 @@
     "stars": 2
    },
    "shots": []
+  },
+  "kukfirst/toushin-toshi-3ds-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "restore": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-15T20:28:23Z",
+    "pre": true,
+    "tag": "v1.0.0-rc.7",
+    "url": "https://github.com/kukfirst/toushin-toshi-3ds-en/releases/tag/v1.0.0-rc.7"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-15T20:27:48Z",
+    "desc": "Unofficial English translation patch for Toushin Toshi: Girls Gift RPG (Nintendo 3DS). Supports xdelta and LayeredFS.",
+    "full": "kukfirst/toushin-toshi-3ds-en",
+    "lang": "Python",
+    "pushed": "2026-12-15T20:33:56Z",
+    "size": 3293,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/kukfirst/toushin-toshi-3ds-en/HEAD/screenshots/title.png",
+    "https://raw.githubusercontent.com/kukfirst/toushin-toshi-3ds-en/HEAD/screenshots/qualifiers.png",
+    "https://raw.githubusercontent.com/kukfirst/toushin-toshi-3ds-en/HEAD/screenshots/battle.png",
+    "https://raw.githubusercontent.com/kukfirst/toushin-toshi-3ds-en/HEAD/screenshots/dungeon.png",
+    "https://raw.githubusercontent.com/kukfirst/toushin-toshi-3ds-en/HEAD/screenshots/gifts.png",
+    "https://raw.githubusercontent.com/kukfirst/toushin-toshi-3ds-en/HEAD/screenshots/tutorial.png"
+   ]
   },
   "legendarydoors/house-of-tarot-english": {
    "assetOs": {},
@@ -12804,6 +12920,31 @@
     "https://raw.githubusercontent.com/mlastes1987/ridegear-guybrave-psx/HEAD/screenshots/lil-manster-training.png"
    ]
   },
+  "mlastes1987/startling-odyssey-eng": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-15T23:12:26Z",
+    "desc": "English translation for Startling Odyssey for PC Engine CD",
+    "full": "mlastes1987/startling-odyssey-eng",
+    "lang": "Python",
+    "pushed": "2026-12-16T17:49:10Z",
+    "size": 78,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/mlastes1987/startling-odyssey-eng/HEAD/screenshots/lil-manster-greeting.png",
+    "https://raw.githubusercontent.com/mlastes1987/startling-odyssey-eng/HEAD/screenshots/lil-manster-sophia.png",
+    "https://raw.githubusercontent.com/mlastes1987/startling-odyssey-eng/HEAD/screenshots/lil-manster-earthquakes.png"
+   ]
+  },
   "moiseseliaquim/bakuten_shoot_beyblade_gekitou_saikyou_blader_english": {
    "assetOs": {},
    "readme": {
@@ -12885,7 +13026,7 @@
     "desc": "English translation of Atelier Elkrone: Dear for Otomate (PSP), built from your own disc",
     "full": "moonanon/elkrone-no-atelier-en",
     "lang": "Python",
-    "pushed": "2026-12-14T22:02:28Z",
+    "pushed": "2026-12-16T17:47:26Z",
     "size": 2718,
     "stars": 1
    },
@@ -12896,6 +13037,37 @@
     "https://raw.githubusercontent.com/moonanon/elkrone-no-atelier-en/HEAD/docs/screenshots/opening-stephan.png",
     "https://raw.githubusercontent.com/moonanon/elkrone-no-atelier-en/HEAD/docs/screenshots/popote.png",
     "https://raw.githubusercontent.com/moonanon/elkrone-no-atelier-en/HEAD/docs/screenshots/town.png"
+   ]
+  },
+  "moonanon/majokko-mari-chan-no-kisekae-monogatari-en": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {
+      "gameplay": true,
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-15T17:38:47Z",
+    "desc": "English fan translation of Majokko Mari-chan no Kisekae Monogatari (Game Boy Color), source only",
+    "full": "moonanon/majokko-mari-chan-no-kisekae-monogatari-en",
+    "lang": "Python",
+    "pushed": "2026-12-16T17:51:44Z",
+    "size": 330,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/moonanon/majokko-mari-chan-no-kisekae-monogatari-en/HEAD/docs/screenshots/intro.png",
+    "https://raw.githubusercontent.com/moonanon/majokko-mari-chan-no-kisekae-monogatari-en/HEAD/docs/screenshots/stylish.png",
+    "https://raw.githubusercontent.com/moonanon/majokko-mari-chan-no-kisekae-monogatari-en/HEAD/docs/screenshots/notebook.png",
+    "https://raw.githubusercontent.com/moonanon/majokko-mari-chan-no-kisekae-monogatari-en/HEAD/docs/screenshots/training.png",
+    "https://raw.githubusercontent.com/moonanon/majokko-mari-chan-no-kisekae-monogatari-en/HEAD/docs/screenshots/item-list.png",
+    "https://raw.githubusercontent.com/moonanon/majokko-mari-chan-no-kisekae-monogatari-en/HEAD/docs/screenshots/make-outfit.png"
    ]
   },
   "moonanon/princess-maker-4-en": {
@@ -12916,8 +13088,8 @@
     "desc": "English fan translation of Princess Maker 4 Portable (PSP), source only",
     "full": "moonanon/princess-maker-4-en",
     "lang": "Python",
-    "pushed": "2026-12-14T22:02:25Z",
-    "size": 1959,
+    "pushed": "2026-12-16T17:47:31Z",
+    "size": 1960,
     "stars": 0
    },
    "shots": [
@@ -12949,8 +13121,8 @@
     "desc": "English translation patch for Princess Maker: Legend of Another World (Super Famicom, 1995), with optional bug-fix and Quest-rework patches.",
     "full": "moonanon/princess-maker-another-world-en",
     "lang": "Python",
-    "pushed": "2026-12-10T14:02:04Z",
-    "size": 519,
+    "pushed": "2026-12-16T17:47:34Z",
+    "size": 520,
     "stars": 1
    },
    "shots": [
@@ -12979,8 +13151,8 @@
     "desc": "English fan translation of Princess Maker: Go! Go! Princess (PS1)",
     "full": "moonanon/princess-maker-go-go-princess-en",
     "lang": "Python",
-    "pushed": "2026-12-10T14:02:07Z",
-    "size": 760,
+    "pushed": "2026-12-16T17:47:37Z",
+    "size": 761,
     "stars": 0
    },
    "shots": []
@@ -13003,7 +13175,7 @@
     "desc": "English translation patch for Princess Maker: Pocket Daisakusen (PlayStation, 1998)",
     "full": "moonanon/princess-maker-pocket-daisakusen-en",
     "lang": "Python",
-    "pushed": "2026-12-10T14:02:09Z",
+    "pushed": "2026-12-16T17:47:40Z",
     "size": 989,
     "stars": 0
    },
@@ -13033,7 +13205,7 @@
     "desc": "English translation patch for Princess Maker: Yumemiru Yousei (Princess Maker 3, PlayStation)",
     "full": "moonanon/princess-maker-3-en",
     "lang": "Python",
-    "pushed": "2026-12-10T14:01:59Z",
+    "pushed": "2026-12-16T17:47:29Z",
     "size": 734,
     "stars": 0
    },
@@ -13227,6 +13399,39 @@
     "pushed": "2026-12-12T19:48:36Z",
     "size": 2,
     "stars": 1
+   },
+   "shots": []
+  },
+  "multihmx-12/toheart-psp-english": {
+   "assetOs": {
+    "Windows": true
+   },
+   "readme": {
+    "patch": {
+     "cov": "Complete",
+     "ex": {
+      "restore": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-16T01:09:09Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/MultiHMX-12/toheart-psp-english/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-16T01:02:42Z",
+    "desc": "English translation of ToHeart's 2009 All-Ages release on PSP.",
+    "full": "MultiHMX-12/toheart-psp-english",
+    "lang": null,
+    "pushed": "2026-12-16T01:09:09Z",
+    "size": 2,
+    "stars": 0
    },
    "shots": []
   },
@@ -14607,8 +14812,8 @@
     "desc": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements.",
     "full": "rams95blue/rawdanger-recomp",
     "lang": "C++",
-    "pushed": "2026-12-16T01:20:44Z",
-    "size": 41302,
+    "pushed": "2026-12-16T18:11:33Z",
+    "size": 43042,
     "stars": 11
    },
    "shots": [
@@ -16943,7 +17148,7 @@
     "lang": "Python",
     "pushed": "2026-12-15T03:41:09Z",
     "size": 9792,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/twinbee-rpg-en/HEAD/docs/media/twinbee-rpg-en.gif",
@@ -17806,6 +18011,35 @@
     "https://raw.githubusercontent.com/StepPhone/zoids-battle-colosseum-english/HEAD/assets/credits-boot.png"
    ]
   },
+  "stepphone/zoids-dash-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-10-18T14:03:55Z",
+    "pre": true,
+    "tag": "v0.3-beta",
+    "url": "https://github.com/StepPhone/zoids-dash-english/releases/tag/v0.3-beta"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-10-18T13:51:15Z",
+    "desc": "English fan-translation BPS patch for Zoids Dash (Japanese Nintendo DS release). By StepPhone / StepHackerZ. Beta release.",
+    "full": "StepPhone/zoids-dash-english",
+    "lang": null,
+    "pushed": "2026-10-18T14:05:36Z",
+    "size": 318,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/StepPhone/zoids-dash-english/HEAD/assets/credits-boot.png"
+   ]
+  },
   "stickteo/jetters": {
    "noRelease": true,
    "readme": {
@@ -18242,7 +18476,7 @@
     "lang": null,
     "pushed": "2026-11-24T19:27:12Z",
     "size": 228,
-    "stars": 8
+    "stars": 9
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/linda3pce-english/HEAD/screenshots/01-title.png",
@@ -19307,7 +19541,7 @@
     "lang": "Rust",
     "pushed": "2026-12-16T05:38:35Z",
     "size": 20578,
-    "stars": 4
+    "stars": 5
    },
    "shots": [
     "https://raw.githubusercontent.com/vVKamiVv/Open-Catbox-Project/HEAD/site/name.png",
@@ -20194,6 +20428,33 @@
     "https://raw.githubusercontent.com/yingyangtongxue/detective-conan-kakokara-nds-en-patch/HEAD/docs/screenshots/3.png",
     "https://raw.githubusercontent.com/yingyangtongxue/detective-conan-kakokara-nds-en-patch/HEAD/docs/screenshots/preview2.gif"
    ]
+  },
+  "yome-cmd/harvestmoonforgirl-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-16T00:47:34Z",
+    "pre": false,
+    "tag": "v1.1",
+    "url": "https://github.com/Yome-cmd/HarvestMoonForGirl-English/releases/tag/v1.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-10-10T00:23:46Z",
+    "desc": "English translation patch for Bokujou Monogatari: Harvest Moon for Girl (PS1, SLPS-03087)",
+    "full": "Yome-cmd/HarvestMoonForGirl-English",
+    "lang": null,
+    "pushed": "2026-12-16T00:47:33Z",
+    "size": 4496,
+    "stars": 2
+   },
+   "shots": []
   },
   "zhadtech/snes-translation-kit": {
    "noRelease": true,
