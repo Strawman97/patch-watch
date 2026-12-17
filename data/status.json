@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-16T19:31:07Z",
+ "generated": "2026-12-17T01:49:32Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -5990,11 +5990,15 @@
     "desc": "",
     "full": "gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted",
     "lang": null,
-    "pushed": "2026-12-16T17:04:24Z",
-    "size": 19,
+    "pushed": "2026-12-16T19:48:34Z",
+    "size": 141,
     "stars": 2
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted/HEAD/screenshots/l-menu.png",
+    "https://raw.githubusercontent.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted/HEAD/screenshots/l-intro.png",
+    "https://raw.githubusercontent.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted/HEAD/screenshots/l-story.png"
+   ]
   },
   "gabalva98-hub/super-robot-wars-k-nds-english-translation---ai-assisted": {
    "assetOs": {},
@@ -6021,7 +6025,7 @@
     "full": "gabalva98-hub/Super-Robot-Wars-K-NDS-English-Spanish-Translation---AI-Assisted",
     "lang": null,
     "pushed": "2026-12-16T19:01:46Z",
-    "size": 75,
+    "size": 253,
     "stars": 1
    },
    "shots": [
@@ -6464,11 +6468,13 @@
     "desc": "Play deSPIRIA (Dreamcast, English fan translation) natively on Windows with dream-recomp. Build-from-source kit: bring your own patched disc.",
     "full": "goodshepherd23/deSPIRIA-DreamRecomp",
     "lang": "C++",
-    "pushed": "2026-12-16T19:27:55Z",
-    "size": 163,
+    "pushed": "2026-12-16T19:48:25Z",
+    "size": 198,
     "stars": 8
    },
-   "shots": []
+   "shots": [
+    "https://i.ytimg.com/vi/de-8Vz5Ng0A/hqdefault.jpg"
+   ]
   },
   "gorillakenobi/digimon-tamers-saturn-en": {
    "assetOs": {},
@@ -6612,10 +6618,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-15T23:50:00Z",
+    "date": "2026-12-16T21:55:01Z",
     "pre": false,
-    "tag": "v0.9.1",
-    "url": "https://github.com/GrouchoGlasses42/card-hero-gbc/releases/tag/v0.9.1"
+    "tag": "v0.9.2",
+    "url": "https://github.com/GrouchoGlasses42/card-hero-gbc/releases/tag/v0.9.2"
    },
    "repo": {
     "archived": false,
@@ -6623,8 +6629,8 @@
     "desc": "Fan translation of Trade & Battle: Card Hero for Game Boy Color",
     "full": "GrouchoGlasses42/card-hero-gbc",
     "lang": null,
-    "pushed": "2026-12-15T23:49:59Z",
-    "size": 2,
+    "pushed": "2026-12-16T21:55:01Z",
+    "size": 3,
     "stars": 6
    },
    "shots": []
@@ -13039,6 +13045,37 @@
     "https://raw.githubusercontent.com/moonanon/elkrone-no-atelier-en/HEAD/docs/screenshots/town.png"
    ]
   },
+  "moonanon/kisekae-series-2-oshare-nikki-en": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {
+      "gameplay": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-16T17:42:04Z",
+    "desc": "English fan translation of Kisekae Series 2: Oshare Nikki (Game Boy Color), source only",
+    "full": "moonanon/kisekae-series-2-oshare-nikki-en",
+    "lang": "Python",
+    "pushed": "2026-12-16T17:47:15Z",
+    "size": 353,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/moonanon/kisekae-series-2-oshare-nikki-en/HEAD/docs/screenshots/title.png",
+    "https://raw.githubusercontent.com/moonanon/kisekae-series-2-oshare-nikki-en/HEAD/docs/screenshots/name-entry.png",
+    "https://raw.githubusercontent.com/moonanon/kisekae-series-2-oshare-nikki-en/HEAD/docs/screenshots/bedroom.png",
+    "https://raw.githubusercontent.com/moonanon/kisekae-series-2-oshare-nikki-en/HEAD/docs/screenshots/breakfast.png",
+    "https://raw.githubusercontent.com/moonanon/kisekae-series-2-oshare-nikki-en/HEAD/docs/screenshots/outfit.png",
+    "https://raw.githubusercontent.com/moonanon/kisekae-series-2-oshare-nikki-en/HEAD/docs/screenshots/menu.png"
+   ]
+  },
   "moonanon/majokko-mari-chan-no-kisekae-monogatari-en": {
    "noRelease": true,
    "readme": {
@@ -14408,8 +14445,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-16T02:13:23Z",
-    "size": 835,
+    "pushed": "2026-12-16T21:42:13Z",
+    "size": 869,
     "stars": 2
    },
    "shots": []
@@ -14673,7 +14710,7 @@
     "lang": "Python",
     "pushed": "2026-12-05T14:13:08Z",
     "size": 73101,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
@@ -14812,8 +14849,8 @@
     "desc": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements.",
     "full": "rams95blue/rawdanger-recomp",
     "lang": "C++",
-    "pushed": "2026-12-16T18:11:33Z",
-    "size": 43042,
+    "pushed": "2026-12-17T00:01:40Z",
+    "size": 27763,
     "stars": 11
    },
    "shots": [
@@ -15527,6 +15564,36 @@
     "pushed": "2026-11-07T22:23:17Z",
     "size": 45,
     "stars": 8
+   },
+   "shots": []
+  },
+  "retromon-chan/tokimeki-memorial-3-ps2-translation": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-16T09:35:01Z",
+    "pre": false,
+    "tag": "v1.0.47",
+    "url": "https://github.com/Retromon-chan/tokimeki-memorial-3-ps2-translation/releases/tag/v1.0.47"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-16T09:21:10Z",
+    "desc": "Translator++ parser add-on for Tokimeki Memorial 3 (PS2, SLPM_650.80)",
+    "full": "Retromon-chan/tokimeki-memorial-3-ps2-translation",
+    "lang": "JavaScript",
+    "pushed": "2026-12-16T13:20:00Z",
+    "size": 7460,
+    "stars": 0
    },
    "shots": []
   },
@@ -19160,8 +19227,8 @@
     "desc": "AI-assisted English translation patch for Super Heroine Chronicle (PS3 & PS Vita).",
     "full": "Theoldnile/niles-super-heroine-chronicle-en-patch",
     "lang": null,
-    "pushed": "2026-12-15T18:28:59Z",
-    "size": 25,
+    "pushed": "2026-12-16T20:05:54Z",
+    "size": 27,
     "stars": 5
    },
    "shots": []
@@ -19448,7 +19515,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T02:23:55Z",
     "size": 5107,
-    "stars": 308
+    "stars": 309
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
@@ -19541,7 +19608,7 @@
     "lang": "Rust",
     "pushed": "2026-12-16T05:38:35Z",
     "size": 20578,
-    "stars": 5
+    "stars": 6
    },
    "shots": [
     "https://raw.githubusercontent.com/vVKamiVv/Open-Catbox-Project/HEAD/site/name.png",
@@ -19809,23 +19876,31 @@
    "shots": []
   },
   "wakabayashy/hokuto-no-ken-ps2-english": {
-   "noRelease": true,
+   "assetOs": {},
    "readme": {
     "patch": {
      "cov": "Partial",
-     "ex": {}
+     "ex": {
+      "subs": true
+     }
     },
     "v": 1
    },
    "readmeLure": [],
+   "release": {
+    "date": "2026-12-16T21:16:11Z",
+    "pre": true,
+    "tag": "v1.0-rc1",
+    "url": "https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English/releases/tag/v1.0-rc1"
+   },
    "repo": {
     "archived": false,
     "created": "2026-12-09T15:23:47Z",
     "desc": "English localization project for Hokuto no Ken (Fist of the North Star) on PlayStation 2.",
     "full": "wakabayashy/Hokuto-No-Ken-PS2-English",
     "lang": null,
-    "pushed": "2026-12-15T16:52:48Z",
-    "size": 1423,
+    "pushed": "2026-12-16T21:28:15Z",
+    "size": 2021,
     "stars": 0
    },
    "shots": [
