@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-17T01:49:32Z",
+ "generated": "2026-12-17T10:08:14Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -532,27 +532,29 @@
    "assetOs": {},
    "readme": {
     "patch": {
-     "ex": {},
+     "ex": {
+      "subs": true
+     },
      "mtl": true
     },
     "v": 1
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-13T03:41:46Z",
+    "date": "2026-12-17T01:59:42Z",
     "pre": false,
-    "tag": "tester-build-4",
-    "url": "https://github.com/Akoi89/ie123-3ds-english-patch/releases/tag/tester-build-4"
+    "tag": "version-5",
+    "url": "https://github.com/Akoi89/ie123-3ds-english-patch/releases/tag/version-5"
    },
    "repo": {
     "archived": false,
     "created": "2026-12-07T05:49:46Z",
     "desc": "English patch for Inazuma Eleven 1, 2, 3!! on 3DS (all three games, English or Japanese voices)",
     "full": "Akoi89/ie123-3ds-english-patch",
-    "lang": "C",
-    "pushed": "2026-12-13T08:31:36Z",
-    "size": 163,
-    "stars": 4
+    "lang": "Python",
+    "pushed": "2026-12-17T06:41:35Z",
+    "size": 329,
+    "stars": 5
    },
    "shots": []
   },
@@ -612,8 +614,8 @@
     "desc": "Sega's official English text and voices carried onto the Japanese 3DS Puyo Puyo Tetris, DLC included",
     "full": "Akoi89/puyopuyotetris-3ds-english-patch",
     "lang": "Python",
-    "pushed": "2026-11-22T07:12:04Z",
-    "size": 451,
+    "pushed": "2026-12-17T03:06:11Z",
+    "size": 452,
     "stars": 3
    },
    "shots": []
@@ -2226,7 +2228,7 @@
     "lang": "Python",
     "pushed": "2026-12-04T03:42:26Z",
     "size": 199,
-    "stars": 3
+    "stars": 4
    },
    "shots": []
   },
@@ -4924,7 +4926,7 @@
     "lang": "C++",
     "pushed": "2026-12-15T11:39:57Z",
     "size": 233757,
-    "stars": 59
+    "stars": 60
    },
    "shots": [
     "https://raw.githubusercontent.com/dyzz/srw64-recomp/HEAD/web/public/brand/readme-video-en.webp",
@@ -6476,6 +6478,36 @@
     "https://i.ytimg.com/vi/de-8Vz5Ng0A/hqdefault.jpg"
    ]
   },
+  "goodshepherd23/virus-saturnrecomp": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Complete",
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-16T22:17:16Z",
+    "pre": false,
+    "tag": "v0.1.5",
+    "url": "https://github.com/goodshepherd23/Virus-SaturnRecomp/releases/tag/v0.1.5"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-28T06:04:43Z",
+    "desc": "Play Hudson's Virus (Sega Saturn, 1997) in English on SaturnRecomp, all three discs. Kit: builds the runtime and makes the English discs from your own discs.",
+    "full": "goodshepherd23/Virus-SaturnRecomp",
+    "lang": "Python",
+    "pushed": "2026-12-16T22:17:25Z",
+    "size": 930,
+    "stars": 2
+   },
+   "shots": []
+  },
   "gorillakenobi/digimon-tamers-saturn-en": {
    "assetOs": {},
    "readme": {
@@ -6631,7 +6663,7 @@
     "lang": null,
     "pushed": "2026-12-16T21:55:01Z",
     "size": 3,
-    "stars": 6
+    "stars": 7
    },
    "shots": []
   },
@@ -8845,6 +8877,35 @@
    },
    "shots": []
   },
+  "kirameki-high/tokimeki-memorial-drama-vol1-en-saturn": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-17T00:02:56Z",
+    "pre": false,
+    "tag": "v0.8-beta8",
+    "url": "https://github.com/kirameki-high/tokimeki-memorial-drama-vol1-en-saturn/releases/tag/v0.8-beta8"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-14T15:45:21Z",
+    "desc": "English fan translation patch for Tokimeki Memorial Drama Series Vol. 1: Nijiiro no Seishun (Sega Saturn)",
+    "full": "kirameki-high/tokimeki-memorial-drama-vol1-en-saturn",
+    "lang": "Python",
+    "pushed": "2026-12-17T00:02:55Z",
+    "size": 2775,
+    "stars": 1
+   },
+   "shots": []
+  },
   "kodakwizard/hikaru-no-go-3-english": {
    "assetOs": {},
    "readme": {
@@ -9219,7 +9280,7 @@
     "lang": "Python",
     "pushed": "2026-10-14T18:53:52Z",
     "size": 10123,
-    "stars": 41
+    "stars": 42
    },
    "shots": [
     "https://raw.githubusercontent.com/pnvnd/Tales-of-Destiny-2/main/tod2_slps_base.png",
@@ -9276,7 +9337,7 @@
     "lang": "Python",
     "pushed": "2026-12-14T00:04:22Z",
     "size": 4150,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
@@ -14445,8 +14506,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-16T21:42:13Z",
-    "size": 869,
+    "pushed": "2026-12-17T08:15:29Z",
+    "size": 127,
     "stars": 2
    },
    "shots": []
@@ -14849,8 +14910,8 @@
     "desc": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements.",
     "full": "rams95blue/rawdanger-recomp",
     "lang": "C++",
-    "pushed": "2026-12-17T00:01:40Z",
-    "size": 27763,
+    "pushed": "2026-12-17T02:34:12Z",
+    "size": 27849,
     "stars": 11
    },
    "shots": [
@@ -15178,6 +15239,35 @@
    "shots": [
     "https://raw.githubusercontent.com/retro-trans/Angelique-Special-2/HEAD/docs/social-preview.png"
    ]
+  },
+  "retro-trans/assault-suits-valken-2": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-17T03:53:04Z",
+    "pre": false,
+    "tag": "v0.8.0",
+    "url": "https://github.com/retro-trans/Assault-Suits-Valken-2/releases/tag/v0.8.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-17T01:41:53Z",
+    "desc": "English fan translation project and toolchain for Assault Suits Valken 2 (PS1, SLPS-00854)",
+    "full": "retro-trans/Assault-Suits-Valken-2",
+    "lang": "Python",
+    "pushed": "2026-12-17T02:53:12Z",
+    "size": 1894,
+    "stars": 0
+   },
+   "shots": []
   },
   "retro-trans/black-matrix-ad": {
    "assetOs": {},
@@ -16442,7 +16532,7 @@
     "lang": "Python",
     "pushed": "2026-12-15T13:14:37Z",
     "size": 3892,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/custom-robo-v2-en/HEAD/docs/screenshots/custom-robo-v2-en.gif",
@@ -17446,8 +17536,8 @@
     "desc": "English fan translation of Top o Nerae! GunBuster (PS2, SLPS-25447): xdelta patch",
     "full": "shadwolf-labs/gunbuster-ps2-en",
     "lang": "Python",
-    "pushed": "2026-12-16T04:22:19Z",
-    "size": 5497,
+    "pushed": "2026-12-17T05:06:48Z",
+    "size": 5506,
     "stars": 0
    },
    "shots": [
@@ -17847,7 +17937,7 @@
     "lang": null,
     "pushed": "2026-12-04T05:56:02Z",
     "size": 93,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/Snake356/HnI2-VR-Translation/HEAD/images/patcher_en.png",
@@ -18966,8 +19056,8 @@
     "desc": "Unofficial English translation patch for the two-disc Japanese PlayStation release of Cross Tantei Monogatari.",
     "full": "SullenSpud/cross-tantei-monogatari-english",
     "lang": "HTML",
-    "pushed": "2026-12-10T03:37:52Z",
-    "size": 36363,
+    "pushed": "2026-12-17T03:39:10Z",
+    "size": 36367,
     "stars": 4
    },
    "shots": [
