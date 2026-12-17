@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-17T10:08:14Z",
+ "generated": "2026-12-17T17:57:58Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -555,6 +555,34 @@
     "pushed": "2026-12-17T06:41:35Z",
     "size": 329,
     "stars": 5
+   },
+   "shots": []
+  },
+  "akoi89/mhxx-english-fixup": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {},
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-17T05:54:16Z",
+    "pre": false,
+    "tag": "fix-up-1",
+    "url": "https://github.com/Akoi89/mhxx-english-fixup/releases/tag/fix-up-1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-17T05:53:53Z",
+    "desc": "Corrected build of klark231's English patch for Monster Hunter Double Cross (3DS), as xdelta patches for the official update",
+    "full": "Akoi89/mhxx-english-fixup",
+    "lang": "HTML",
+    "pushed": "2026-12-17T06:18:48Z",
+    "size": 24070,
+    "stars": 0
    },
    "shots": []
   },
@@ -3438,8 +3466,8 @@
     "desc": "English fan translation patch for Sangokushi IX with Power-Up Kit (PS2)",
     "full": "damon-daemon/sangokushi-9-puk-ps2-english",
     "lang": "Python",
-    "pushed": "2026-12-15T15:51:18Z",
-    "size": 2471,
+    "pushed": "2026-12-17T15:27:22Z",
+    "size": 2475,
     "stars": 1
    },
    "shots": [
@@ -6472,7 +6500,7 @@
     "lang": "C++",
     "pushed": "2026-12-16T19:48:25Z",
     "size": 198,
-    "stars": 8
+    "stars": 9
    },
    "shots": [
     "https://i.ytimg.com/vi/de-8Vz5Ng0A/hqdefault.jpg"
@@ -6704,10 +6732,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-16T14:43:48Z",
+    "date": "2026-12-17T17:46:11Z",
     "pre": false,
-    "tag": "v0.6",
-    "url": "https://github.com/gta191977649/SkyGfx-VCS/releases/tag/v0.6"
+    "tag": "v0.9.1",
+    "url": "https://github.com/gta191977649/SkyGfx-VCS/releases/tag/v0.9.1"
    },
    "repo": {
     "archived": false,
@@ -6715,8 +6743,8 @@
     "desc": "Unofficial x64 Direct3D 9 patch for GTA Vice City Stories 20th Anniversary Edition with PS2-style post effects and localized graphics options.",
     "full": "gta191977649/SkyGfx-VCS",
     "lang": "C++",
-    "pushed": "2026-12-16T14:43:48Z",
-    "size": 15237,
+    "pushed": "2026-12-17T17:46:06Z",
+    "size": 25436,
     "stars": 2
    },
    "shots": [
@@ -6793,7 +6821,7 @@
     "lang": "C++",
     "pushed": "2026-12-08T21:47:19Z",
     "size": 14966,
-    "stars": 6
+    "stars": 7
    },
    "shots": []
   },
@@ -7553,6 +7581,36 @@
     "lang": "Python",
     "pushed": "2026-12-16T01:50:33Z",
     "size": 798,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "jadekitten/kuro-no-juusan-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-17T02:44:07Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/jadekitten/kuro-no-juusan-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-17T02:43:58Z",
+    "desc": "English fan translation patch for Kuro no Juusan / Black Thirteen (PS1)",
+    "full": "jadekitten/kuro-no-juusan-en",
+    "lang": "Python",
+    "pushed": "2026-12-17T02:44:06Z",
+    "size": 379,
     "stars": 0
    },
    "shots": []
@@ -9743,6 +9801,56 @@
     "pushed": "2026-10-16T20:54:35Z",
     "size": 1589,
     "stars": 34
+   },
+   "shots": []
+  },
+  "mariovirgili/gameboy-ai_translation": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {},
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-17T15:38:39Z",
+    "pre": false,
+    "tag": "MiracleZone2GBC_0.9",
+    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-17T07:09:30Z",
+    "desc": "Game Boy and Game Boy Color translations made by Claude - Opus 5.5",
+    "full": "mariovirgili/Gameboy-AI_Translation",
+    "lang": null,
+    "pushed": "2026-12-17T16:08:51Z",
+    "size": 9,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mariovirgili/gameboy_bps_repo": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {},
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-17T07:09:10Z",
+    "desc": "Mirror of Game Boy / Game Boy Color translation patches (.bps / .ips), updated daily",
+    "full": "mariovirgili/Gameboy_bps_repo",
+    "lang": "Python",
+    "pushed": "2026-12-17T16:08:34Z",
+    "size": 4744,
+    "stars": 0
    },
    "shots": []
   },
@@ -12988,29 +13096,7 @@
    ]
   },
   "mlastes1987/startling-odyssey-eng": {
-   "noRelease": true,
-   "readme": {
-    "patch": {
-     "ex": {}
-    },
-    "v": 1
-   },
-   "readmeLure": [],
-   "repo": {
-    "archived": false,
-    "created": "2026-12-15T23:12:26Z",
-    "desc": "English translation for Startling Odyssey for PC Engine CD",
-    "full": "mlastes1987/startling-odyssey-eng",
-    "lang": "Python",
-    "pushed": "2026-12-16T17:49:10Z",
-    "size": 78,
-    "stars": 0
-   },
-   "shots": [
-    "https://raw.githubusercontent.com/mlastes1987/startling-odyssey-eng/HEAD/screenshots/lil-manster-greeting.png",
-    "https://raw.githubusercontent.com/mlastes1987/startling-odyssey-eng/HEAD/screenshots/lil-manster-sophia.png",
-    "https://raw.githubusercontent.com/mlastes1987/startling-odyssey-eng/HEAD/screenshots/lil-manster-earthquakes.png"
-   ]
+   "notFound": true
   },
   "moiseseliaquim/bakuten_shoot_beyblade_gekitou_saikyou_blader_english": {
    "assetOs": {},
@@ -13380,6 +13466,9 @@
    },
    "shots": []
   },
+  "mtlgames/bakumatsu-roman-gekka-no-kenshi-en": {
+   "notFound": true
+  },
   "mtlgames/growlanser-en": {
    "assetOs": {},
    "readme": {
@@ -13434,6 +13523,324 @@
     "lang": "Python",
     "pushed": "2026-11-25T06:51:24Z",
     "size": 2126,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/hayate-no-gotoku-boku-ga-romeo-de-romeo-ga-boku-de-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-16T22:13:52Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/hayate-no-gotoku-boku-ga-romeo-de-romeo-ga-boku-de-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-13T09:29:15Z",
+    "desc": "English fan translation of hayate-no-gotoku-boku-ga-romeo-de-romeo-ga-boku-de-en (NDS)",
+    "full": "mtlgames/hayate-no-gotoku-boku-ga-romeo-de-romeo-ga-boku-de-en",
+    "lang": "Python",
+    "pushed": "2026-12-16T22:14:17Z",
+    "size": 2267,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/hayate-no-gotoku-nightmare-paradise-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-17T03:08:26Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/hayate-no-gotoku-nightmare-paradise-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-12T19:57:13Z",
+    "desc": "English fan translation of hayate-no-gotoku-nightmare-paradise-en (PSP)",
+    "full": "mtlgames/hayate-no-gotoku-nightmare-paradise-en",
+    "lang": "Python",
+    "pushed": "2026-12-17T03:08:50Z",
+    "size": 5197,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/hayate-no-gotoku-ojousama-produce-daisakusen-boku-iro-ni-somare-gakkou-hen-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-16T22:24:21Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/hayate-no-gotoku-ojousama-produce-daisakusen-boku-iro-ni-somare-gakkou-hen-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-13T09:29:32Z",
+    "desc": "English fan translation of hayate-no-gotoku-ojousama-produce-daisakusen-boku-iro-ni-somare-gakkou-hen-en (NDS)",
+    "full": "mtlgames/hayate-no-gotoku-ojousama-produce-daisakusen-boku-iro-ni-somare-gakkou-hen-en",
+    "lang": "Python",
+    "pushed": "2026-12-16T22:24:21Z",
+    "size": 12592,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/hayate-no-gotoku-ojousama-produce-daisakusen-boku-iro-ni-somare-oyashiki-hen-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-17T02:05:49Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/hayate-no-gotoku-ojousama-produce-daisakusen-boku-iro-ni-somare-oyashiki-hen-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-13T09:35:35Z",
+    "desc": "English fan translation of hayate-no-gotoku-ojousama-produce-daisakusen-boku-iro-ni-somare-oyashiki-hen-en (NDS)",
+    "full": "mtlgames/hayate-no-gotoku-ojousama-produce-daisakusen-boku-iro-ni-somare-oyashiki-hen-en",
+    "lang": "Python",
+    "pushed": "2026-12-17T02:05:49Z",
+    "size": 7953,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/himiko-den-renge-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-16T08:34:12Z",
+    "pre": false,
+    "tag": "v1.2",
+    "url": "https://github.com/mtlgames/himiko-den-renge-en/releases/tag/v1.2"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-08T09:40:16Z",
+    "desc": "English fan translation of himiko-den-renge-en (PSX)",
+    "full": "mtlgames/himiko-den-renge-en",
+    "lang": "Python",
+    "pushed": "2026-12-16T08:34:12Z",
+    "size": 12110,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/seitokai-no-ichizon-ds-suru-seitokai-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-16T05:19:56Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/seitokai-no-ichizon-ds-suru-seitokai-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-09T07:22:29Z",
+    "desc": "English fan translation of seitokai-no-ichizon-ds-suru-seitokai-en (NDS)",
+    "full": "mtlgames/seitokai-no-ichizon-ds-suru-seitokai-en",
+    "lang": "Python",
+    "pushed": "2026-12-16T05:19:41Z",
+    "size": 3544,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/seitokai-no-ichizon-lv-2-portable-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-16T05:22:34Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/seitokai-no-ichizon-lv-2-portable-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-11T14:08:46Z",
+    "desc": "English fan translation of seitokai-no-ichizon-lv-2-portable-en (PSP)",
+    "full": "mtlgames/seitokai-no-ichizon-lv-2-portable-en",
+    "lang": "Python",
+    "pushed": "2026-12-17T06:59:57Z",
+    "size": 5675,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/tokyo-majin-gakuen-gehouchou-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-17T04:43:11Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/tokyo-majin-gakuen-gehouchou-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-05T00:00:57Z",
+    "desc": "English fan translation of tokyo-majin-gakuen-gehouchou-en (PSX)",
+    "full": "mtlgames/tokyo-majin-gakuen-gehouchou-en",
+    "lang": "Python",
+    "pushed": "2026-12-17T04:43:30Z",
+    "size": 37880,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/tokyo-majin-gakuen-kenpuuchou": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-17T04:48:29Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/tokyo-majin-gakuen-kenpuuchou/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-27T03:18:01Z",
+    "desc": "English fan translation of Tokyo Majin Gakuen: Kenpuuchou (NDS)",
+    "full": "mtlgames/tokyo-majin-gakuen-kenpuuchou",
+    "lang": "Python",
+    "pushed": "2026-12-17T06:09:52Z",
+    "size": 9832,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/tokyo-majin-gakuen-kenpuuchou-psx": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-17T04:12:28Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/tokyo-majin-gakuen-kenpuuchou-psx/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-10-25T06:46:16Z",
+    "desc": "English fan translation of Tokyo Majin Gakuen - Kenpuuchou (PSX)",
+    "full": "mtlgames/tokyo-majin-gakuen-kenpuuchou-psx",
+    "lang": "Python",
+    "pushed": "2026-12-17T04:13:39Z",
+    "size": 87677,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/tokyo-majin-gakuen-oboro-kitan-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-17T04:31:47Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/tokyo-majin-gakuen-oboro-kitan-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-21T16:04:10Z",
+    "desc": "English fan translation of tokyo-majin-gakuen-oboro-kitan-en (PSX)",
+    "full": "mtlgames/tokyo-majin-gakuen-oboro-kitan-en",
+    "lang": "Python",
+    "pushed": "2026-12-17T04:31:47Z",
+    "size": 5228,
     "stars": 0
    },
    "shots": []
@@ -13629,8 +14036,8 @@
     "desc": "Super Robot Wars BX English Patch ",
     "full": "NekoGun45/-3DS-Super-Robot-Wars-BX-Full-English-Translation-Patch-Release-Experimental--",
     "lang": null,
-    "pushed": "2026-12-13T19:55:43Z",
-    "size": 19048,
+    "pushed": "2026-12-17T13:47:06Z",
+    "size": 21593,
     "stars": 0
    },
    "shots": []
@@ -13777,7 +14184,7 @@
     "lang": "Python",
     "pushed": "2026-12-13T04:25:38Z",
     "size": 1398,
-    "stars": 11
+    "stars": 12
    },
    "shots": [
     "https://raw.githubusercontent.com/Netrunner12/Popful-Mail-SFC-English-Translation/HEAD/docs/images/title.png",
@@ -14128,7 +14535,7 @@
     "lang": "Ruby",
     "pushed": "2024-06-27T09:36:28Z",
     "size": 833504,
-    "stars": 112
+    "stars": 111
    },
    "shots": []
   },
@@ -14506,8 +14913,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-17T08:15:29Z",
-    "size": 127,
+    "pushed": "2026-12-17T16:03:27Z",
+    "size": 209,
     "stars": 2
    },
    "shots": []
@@ -14910,8 +15317,8 @@
     "desc": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements.",
     "full": "rams95blue/rawdanger-recomp",
     "lang": "C++",
-    "pushed": "2026-12-17T02:34:12Z",
-    "size": 27849,
+    "pushed": "2026-12-17T15:43:35Z",
+    "size": 29537,
     "stars": 11
    },
    "shots": [
@@ -15413,6 +15820,33 @@
     "lang": "Python",
     "pushed": "2026-12-03T19:14:28Z",
     "size": 861,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "retro-trans/gunparade-orchestra-white-chapter": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-17T04:51:53Z",
+    "pre": false,
+    "tag": "v0.8.0",
+    "url": "https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/tag/v0.8.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-17T04:27:43Z",
+    "desc": "English fan translation of Gunparade Orchestra White Chapter for PlayStation 2 (SCPS-15104)",
+    "full": "retro-trans/Gunparade-Orchestra-White-Chapter",
+    "lang": "Python",
+    "pushed": "2026-12-17T04:53:32Z",
+    "size": 2357,
     "stars": 0
    },
    "shots": []
@@ -16672,7 +17106,7 @@
     "lang": "Python",
     "pushed": "2026-12-10T08:42:13Z",
     "size": 3826,
-    "stars": 4
+    "stars": 5
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/kaisoku-tenshi-en/HEAD/docs/media/intro.gif",
@@ -18342,7 +18776,7 @@
     "lang": null,
     "pushed": "2026-12-14T15:48:05Z",
     "size": 9784,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/culdcept-expansion-plus-psx-english/HEAD/screenshots/01-title.png",
@@ -18415,7 +18849,7 @@
     "lang": null,
     "pushed": "2026-12-09T13:44:49Z",
     "size": 4738,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/end-sector-psx-english/HEAD/screenshots/02-name-entry.png",
@@ -18449,7 +18883,7 @@
     "lang": null,
     "pushed": "2026-12-11T15:30:24Z",
     "size": 206,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/famicom-bunko-hajimari-no-mori-snes-english/HEAD/screenshots/02-name-entry.png",
@@ -18560,7 +18994,7 @@
     "lang": null,
     "pushed": "2026-12-13T06:24:46Z",
     "size": 7239,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/kings-field-additional-ii-psp-english/HEAD/screenshots/01_title.png",
@@ -18596,7 +19030,7 @@
     "lang": null,
     "pushed": "2026-12-11T01:38:17Z",
     "size": 122,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/lightfantasy-ii-snes-english/HEAD/screenshots/01-title.png",
@@ -18744,7 +19178,7 @@
     "lang": null,
     "pushed": "2026-11-26T08:42:43Z",
     "size": 5864,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/mitsumete-knight-r-daibouken-hen-psx-english/HEAD/screenshots/02-name-entry.png",
@@ -18782,7 +19216,7 @@
     "lang": null,
     "pushed": "2026-11-30T13:07:27Z",
     "size": 13540,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/purumui-purumui-psx-english/HEAD/screenshots/02-title-menu.png",
@@ -18891,7 +19325,7 @@
     "lang": null,
     "pushed": "2026-12-04T23:33:14Z",
     "size": 8403,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/sentimental-journey-psx-english/HEAD/screenshots/02-players.png",
@@ -18959,7 +19393,7 @@
     "lang": null,
     "pushed": "2026-12-09T00:07:28Z",
     "size": 5785,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/tokyo-majin-gakuen-kenpuchou-and-oboro-kitan-psx-english/HEAD/screenshots/01_title.png",
@@ -18996,7 +19430,7 @@
     "lang": null,
     "pushed": "2026-11-30T01:02:14Z",
     "size": 11351,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/white-diamond-psx-english/HEAD/screenshots/02-title-menu.png",
@@ -20085,7 +20519,8 @@
     "patch": {
      "cov": "Partial",
      "ex": {
-      "restore": true
+      "restore": true,
+      "subs": true
      }
     },
     "v": 1
@@ -20103,8 +20538,8 @@
     "desc": "English translation and editing project for Saint Seiya Omega: Ultimate Cosmo on PSP.",
     "full": "wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English",
     "lang": null,
-    "pushed": "2026-12-15T16:52:28Z",
-    "size": 1214,
+    "pushed": "2026-12-17T15:44:45Z",
+    "size": 1216,
     "stars": 1
    },
    "shots": [
