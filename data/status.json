@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-17T17:57:58Z",
+ "generated": "2026-12-17T22:15:50Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -299,7 +299,7 @@
     "lang": "C",
     "pushed": "2026-12-16T07:58:30Z",
     "size": 24830,
-    "stars": 45
+    "stars": 46
    },
    "shots": []
   },
@@ -552,8 +552,8 @@
     "desc": "English patch for Inazuma Eleven 1, 2, 3!! on 3DS (all three games, English or Japanese voices)",
     "full": "Akoi89/ie123-3ds-english-patch",
     "lang": "Python",
-    "pushed": "2026-12-17T06:41:35Z",
-    "size": 329,
+    "pushed": "2026-12-17T18:13:51Z",
+    "size": 340,
     "stars": 5
    },
    "shots": []
@@ -2873,8 +2873,8 @@
     "desc": "Patches of translated videogames",
     "full": "consolesplayingconsoles/game-translations",
     "lang": null,
-    "pushed": "2026-12-16T01:35:10Z",
-    "size": 12318,
+    "pushed": "2026-12-17T20:28:57Z",
+    "size": 6385,
     "stars": 2
    },
    "shots": []
@@ -4835,7 +4835,7 @@
     "lang": "Python",
     "pushed": "2026-11-04T06:20:18Z",
     "size": 3344,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
@@ -5068,10 +5068,10 @@
     "filehost"
    ],
    "release": {
-    "date": "2026-12-15T09:51:38Z",
+    "date": "2026-12-17T20:45:37Z",
     "pre": false,
-    "tag": "v1.3.0",
-    "url": "https://github.com/Emertels/PSBBN-Translator/releases/tag/v1.3.0"
+    "tag": "v1.4.0",
+    "url": "https://github.com/Emertels/PSBBN-Translator/releases/tag/v1.4.0"
    },
    "repo": {
     "archived": false,
@@ -5079,8 +5079,8 @@
     "desc": "Suíte corporativa de tradução e localização automatizada para o PSBBN Definitive Project (PlayStation 2) em 40 idiomas.",
     "full": "Emertels/PSBBN-Translator",
     "lang": "PowerShell",
-    "pushed": "2026-12-15T10:02:22Z",
-    "size": 8210,
+    "pushed": "2026-12-17T20:45:36Z",
+    "size": 9071,
     "stars": 2
    },
    "shots": [
@@ -5253,7 +5253,7 @@
     "lang": "Python",
     "pushed": "2026-12-11T00:43:58Z",
     "size": 135162,
-    "stars": 54
+    "stars": 53
    },
    "shots": [
     "https://img.youtube.com/vi/JagQnseBXvo/maxresdefault.jpg"
@@ -6002,33 +6002,31 @@
    "assetOs": {},
    "readme": {
     "patch": {
-     "ex": {},
+     "ex": {
+      "restore": true
+     },
      "mtl": true
     },
     "v": 1
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-20T15:45:18Z",
+    "date": "2026-12-17T20:41:51Z",
     "pre": false,
-    "tag": "srw-l",
-    "url": "https://github.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted/releases/tag/srw-l"
+    "tag": "v0.9.1",
+    "url": "https://github.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-spanish-Translation-AI-Assisted/releases/tag/v0.9.1"
    },
    "repo": {
     "archived": false,
     "created": "2026-11-20T15:41:27Z",
     "desc": "",
-    "full": "gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted",
+    "full": "gabalva98-hub/-Super-Robot-Wars-L-Nds-English-spanish-Translation-AI-Assisted",
     "lang": null,
-    "pushed": "2026-12-16T19:48:34Z",
-    "size": 141,
+    "pushed": "2026-12-17T21:12:14Z",
+    "size": 189,
     "stars": 2
    },
-   "shots": [
-    "https://raw.githubusercontent.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted/HEAD/screenshots/l-menu.png",
-    "https://raw.githubusercontent.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted/HEAD/screenshots/l-intro.png",
-    "https://raw.githubusercontent.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted/HEAD/screenshots/l-story.png"
-   ]
+   "shots": []
   },
   "gabalva98-hub/super-robot-wars-k-nds-english-translation---ai-assisted": {
    "assetOs": {},
@@ -6519,10 +6517,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-16T22:17:16Z",
+    "date": "2026-12-17T20:19:15Z",
     "pre": false,
-    "tag": "v0.1.5",
-    "url": "https://github.com/goodshepherd23/Virus-SaturnRecomp/releases/tag/v0.1.5"
+    "tag": "v0.1.6",
+    "url": "https://github.com/goodshepherd23/Virus-SaturnRecomp/releases/tag/v0.1.6"
    },
    "repo": {
     "archived": false,
@@ -6530,8 +6528,8 @@
     "desc": "Play Hudson's Virus (Sega Saturn, 1997) in English on SaturnRecomp, all three discs. Kit: builds the runtime and makes the English discs from your own discs.",
     "full": "goodshepherd23/Virus-SaturnRecomp",
     "lang": "Python",
-    "pushed": "2026-12-16T22:17:25Z",
-    "size": 930,
+    "pushed": "2026-12-17T20:19:14Z",
+    "size": 941,
     "stars": 2
    },
    "shots": []
@@ -6691,7 +6689,7 @@
     "lang": null,
     "pushed": "2026-12-16T21:55:01Z",
     "size": 3,
-    "stars": 7
+    "stars": 8
    },
    "shots": []
   },
@@ -6744,8 +6742,8 @@
     "full": "gta191977649/SkyGfx-VCS",
     "lang": "C++",
     "pushed": "2026-12-17T17:46:06Z",
-    "size": 25436,
-    "stars": 2
+    "size": 25439,
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/2100-off.png",
@@ -8701,10 +8699,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-24T11:11:51Z",
+    "date": "2026-12-17T18:52:41Z",
     "pre": false,
-    "tag": "public-beta-10",
-    "url": "https://github.com/kazuki333u/ffta-us-jp-localization/releases/tag/public-beta-10"
+    "tag": "public-beta-11",
+    "url": "https://github.com/kazuki333u/ffta-us-jp-localization/releases/tag/public-beta-11"
    },
    "repo": {
     "archived": false,
@@ -8712,8 +8710,8 @@
     "desc": "FFTA（ファイナルファンタジータクティクスアドバンス）北米版・英語版を日本語化する非公式ファンツール。US版の追加ミッションや修正はそのまま、日本語はあなた自身の日本版ROMから手元で作ります（ROM・パッチは配布しません）",
     "full": "kazuki333u/ffta-us-jp-localization",
     "lang": "Python",
-    "pushed": "2026-11-25T03:40:44Z",
-    "size": 923,
+    "pushed": "2026-12-17T18:52:25Z",
+    "size": 1225,
     "stars": 2
    },
    "shots": []
@@ -9815,10 +9813,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-17T15:38:39Z",
+    "date": "2026-12-17T20:26:02Z",
     "pre": false,
-    "tag": "MiracleZone2GBC_0.9",
-    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9"
+    "tag": "DungeonLandGB_0.9",
+    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9"
    },
    "repo": {
     "archived": false,
@@ -9826,7 +9824,7 @@
     "desc": "Game Boy and Game Boy Color translations made by Claude - Opus 5.5",
     "full": "mariovirgili/Gameboy-AI_Translation",
     "lang": null,
-    "pushed": "2026-12-17T16:08:51Z",
+    "pushed": "2026-12-17T20:32:57Z",
     "size": 9,
     "stars": 0
    },
@@ -9848,8 +9846,8 @@
     "desc": "Mirror of Game Boy / Game Boy Color translation patches (.bps / .ips), updated daily",
     "full": "mariovirgili/Gameboy_bps_repo",
     "lang": "Python",
-    "pushed": "2026-12-17T16:08:34Z",
-    "size": 4744,
+    "pushed": "2026-12-17T20:27:23Z",
+    "size": 4986,
     "stars": 0
    },
    "shots": []
@@ -13903,7 +13901,7 @@
     "lang": null,
     "pushed": "2026-12-12T19:48:36Z",
     "size": 2,
-    "stars": 1
+    "stars": 3
    },
    "shots": []
   },
@@ -13936,7 +13934,7 @@
     "lang": null,
     "pushed": "2026-12-16T01:09:09Z",
     "size": 2,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -14913,8 +14911,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-17T16:03:27Z",
-    "size": 209,
+    "pushed": "2026-12-17T20:26:42Z",
+    "size": 249,
     "stars": 2
    },
    "shots": []
@@ -15298,6 +15296,7 @@
     "patch": {
      "ex": {
       "gfx": true,
+      "restore": true,
       "subs": true
      },
      "undub": true
@@ -15317,8 +15316,8 @@
     "desc": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements.",
     "full": "rams95blue/rawdanger-recomp",
     "lang": "C++",
-    "pushed": "2026-12-17T15:43:35Z",
-    "size": 29537,
+    "pushed": "2026-12-17T21:56:30Z",
+    "size": 30938,
     "stars": 11
    },
    "shots": [
@@ -20527,10 +20526,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-11T13:48:13Z",
+    "date": "2026-12-17T19:20:40Z",
     "pre": true,
-    "tag": "v1.00-rc",
-    "url": "https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.00-rc"
+    "tag": "v1.00-rc2",
+    "url": "https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.00-rc2"
    },
    "repo": {
     "archived": false,
@@ -20538,7 +20537,7 @@
     "desc": "English translation and editing project for Saint Seiya Omega: Ultimate Cosmo on PSP.",
     "full": "wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English",
     "lang": null,
-    "pushed": "2026-12-17T15:44:45Z",
+    "pushed": "2026-12-17T19:20:39Z",
     "size": 1216,
     "stars": 1
    },
@@ -20888,7 +20887,7 @@
     "desc": "WIP: English translation patch for And-Kensaku (Wii)",
     "full": "Wii-Patches/And-Kensaku-Patch",
     "lang": "Python",
-    "pushed": "2026-12-15T18:42:04Z",
+    "pushed": "2026-12-17T21:19:05Z",
     "size": 1901,
     "stars": 5
    },
@@ -20909,7 +20908,7 @@
     "desc": "English translation patch for Minna no Joushiki Ryoku TV (Wii)",
     "full": "Wii-Patches/Joushiki-Patch",
     "lang": "Python",
-    "pushed": "2026-12-02T21:33:57Z",
+    "pushed": "2026-12-17T21:59:34Z",
     "size": 4282,
     "stars": 3
    },
@@ -20938,7 +20937,7 @@
     "desc": "English translation patch for Chindōchū!! Pōru no Daibōken (珍道中!!ポールの大冒険) (WiiWare)",
     "full": "Wii-Patches/Pauls-Great-Adventure-Patch",
     "lang": "Python",
-    "pushed": "2026-12-05T05:01:56Z",
+    "pushed": "2026-12-17T21:59:18Z",
     "size": 37,
     "stars": 4
    },
@@ -20968,7 +20967,7 @@
     "desc": "English translation patch for Sorcery Blade (WiiWare)",
     "full": "Wii-Patches/Sorcery-Blade-Patch",
     "lang": "Python",
-    "pushed": "2026-12-05T05:01:55Z",
+    "pushed": "2026-12-17T21:59:26Z",
     "size": 71,
     "stars": 2
    },
