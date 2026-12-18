@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-17T22:15:50Z",
+ "generated": "2026-12-18T05:38:29Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -552,8 +552,8 @@
     "desc": "English patch for Inazuma Eleven 1, 2, 3!! on 3DS (all three games, English or Japanese voices)",
     "full": "Akoi89/ie123-3ds-english-patch",
     "lang": "Python",
-    "pushed": "2026-12-17T18:13:51Z",
-    "size": 340,
+    "pushed": "2026-12-18T02:04:58Z",
+    "size": 358,
     "stars": 5
    },
    "shots": []
@@ -674,7 +674,7 @@
     "lang": "Python",
     "pushed": "2026-10-12T06:20:38Z",
     "size": 129,
-    "stars": 11
+    "stars": 12
    },
    "shots": []
   },
@@ -958,19 +958,19 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-29T14:39:59Z",
+    "date": "2026-12-18T01:27:48Z",
     "pre": false,
-    "tag": "v1.0.1",
-    "url": "https://github.com/andryniku/rorona-3ds-english-patch/releases/tag/v1.0.1"
+    "tag": "v1.0.2",
+    "url": "https://github.com/andryniku/rorona-3ds-english-patch/releases/tag/v1.0.2"
    },
    "repo": {
     "archived": false,
     "created": "2026-11-27T08:18:16Z",
     "desc": "Atelier Rorona: The Alchemist of Arland 3DS English Patch",
     "full": "andryniku/rorona-3ds-english-patch",
-    "lang": null,
-    "pushed": "2026-11-29T16:04:35Z",
-    "size": 746,
+    "lang": "Python",
+    "pushed": "2026-12-18T01:27:47Z",
+    "size": 1811,
     "stars": 2
    },
    "shots": []
@@ -4952,8 +4952,8 @@
     "desc": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
     "full": "dyzz/srw64-recomp",
     "lang": "C++",
-    "pushed": "2026-12-15T11:39:57Z",
-    "size": 233757,
+    "pushed": "2026-12-18T05:26:38Z",
+    "size": 234249,
     "stars": 60
    },
    "shots": [
@@ -5193,7 +5193,7 @@
     "lang": "Assembly",
     "pushed": "2026-12-08T00:25:07Z",
     "size": 5601,
-    "stars": 9
+    "stars": 10
    },
    "shots": []
   },
@@ -6676,10 +6676,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-16T21:55:01Z",
+    "date": "2026-12-18T00:42:23Z",
     "pre": false,
-    "tag": "v0.9.2",
-    "url": "https://github.com/GrouchoGlasses42/card-hero-gbc/releases/tag/v0.9.2"
+    "tag": "v0.9.3",
+    "url": "https://github.com/GrouchoGlasses42/card-hero-gbc/releases/tag/v0.9.3"
    },
    "repo": {
     "archived": false,
@@ -6687,9 +6687,9 @@
     "desc": "Fan translation of Trade & Battle: Card Hero for Game Boy Color",
     "full": "GrouchoGlasses42/card-hero-gbc",
     "lang": null,
-    "pushed": "2026-12-16T21:55:01Z",
+    "pushed": "2026-12-18T00:42:23Z",
     "size": 3,
-    "stars": 8
+    "stars": 9
    },
    "shots": []
   },
@@ -6817,8 +6817,8 @@
     "desc": "Resident Evil Outbreak File 1 & File 2 (Biohazard Outbreak) native PC port for Windows, macOS (Apple Silicon and Intel) and Linux. Recompiled from PS2, not emulated, English, online play.",
     "full": "HAB3X/OpenOutbreak",
     "lang": "C++",
-    "pushed": "2026-12-08T21:47:19Z",
-    "size": 14966,
+    "pushed": "2026-12-17T23:30:32Z",
+    "size": 14968,
     "stars": 7
    },
    "shots": []
@@ -6834,10 +6834,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-13T23:17:11Z",
+    "date": "2026-12-17T22:19:23Z",
     "pre": false,
-    "tag": "0.9.2",
-    "url": "https://github.com/herske-dot/machi-psp-english-patch/releases/tag/0.9.2"
+    "tag": "1.0",
+    "url": "https://github.com/herske-dot/machi-psp-english-patch/releases/tag/1.0"
    },
    "repo": {
     "archived": false,
@@ -6845,7 +6845,7 @@
     "desc": "Unofficial English translation patch for Machi (街) – PSP Special Edition.",
     "full": "herske-dot/machi-psp-english-patch",
     "lang": null,
-    "pushed": "2026-12-13T23:17:10Z",
+    "pushed": "2026-12-17T22:19:23Z",
     "size": 7,
     "stars": 2
    },
@@ -9813,10 +9813,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-17T20:26:02Z",
+    "date": "2026-12-18T01:42:35Z",
     "pre": false,
-    "tag": "DungeonLandGB_0.9",
-    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9"
+    "tag": "GoemonMononokeGBC_0.9",
+    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9"
    },
    "repo": {
     "archived": false,
@@ -9824,8 +9824,8 @@
     "desc": "Game Boy and Game Boy Color translations made by Claude - Opus 5.5",
     "full": "mariovirgili/Gameboy-AI_Translation",
     "lang": null,
-    "pushed": "2026-12-17T20:32:57Z",
-    "size": 9,
+    "pushed": "2026-12-18T01:45:03Z",
+    "size": 10,
     "stars": 0
    },
    "shots": []
@@ -9846,8 +9846,8 @@
     "desc": "Mirror of Game Boy / Game Boy Color translation patches (.bps / .ips), updated daily",
     "full": "mariovirgili/Gameboy_bps_repo",
     "lang": "Python",
-    "pushed": "2026-12-17T20:27:23Z",
-    "size": 4986,
+    "pushed": "2026-12-18T01:43:22Z",
+    "size": 5251,
     "stars": 0
    },
    "shots": []
@@ -10362,11 +10362,16 @@
     "desc": "English fan translation of Bastard!! Utsuronaru Kamigami no Utsuwa (PSX)",
     "full": "mtlgames/bastard-utsuronaru-kamigami-no-utsuwa-en",
     "lang": "Python",
-    "pushed": "2026-11-25T00:48:32Z",
+    "pushed": "2026-12-18T04:43:22Z",
     "size": 10323,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/bastard-utsuronaru-kamigami-no-utsuwa-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/bastard-utsuronaru-kamigami-no-utsuwa-en/HEAD/docs/screenshots/02-battle-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/bastard-utsuronaru-kamigami-no-utsuwa-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/bastard-utsuronaru-kamigami-no-utsuwa-en/HEAD/docs/screenshots/04-location-title.png"
+   ]
   },
   "minhnhattonthat/battle-tycoon-flash-hiders-sfx-en": {
    "assetOs": {},
@@ -10391,11 +10396,16 @@
     "desc": "English fan translation of Battle Tycoon: Flash Hiders SFX (SNES)",
     "full": "mtlgames/battle-tycoon-flash-hiders-sfx-en",
     "lang": "Python",
-    "pushed": "2026-11-25T00:48:47Z",
+    "pushed": "2026-12-18T04:43:47Z",
     "size": 362,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/battle-tycoon-flash-hiders-sfx-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/battle-tycoon-flash-hiders-sfx-en/HEAD/docs/screenshots/02-status.png",
+    "https://raw.githubusercontent.com/mtlgames/battle-tycoon-flash-hiders-sfx-en/HEAD/docs/screenshots/03-shop.png",
+    "https://raw.githubusercontent.com/mtlgames/battle-tycoon-flash-hiders-sfx-en/HEAD/docs/screenshots/04-city-map.png"
+   ]
   },
   "minhnhattonthat/battle-zeque-den-en": {
    "assetOs": {},
@@ -10418,11 +10428,16 @@
     "desc": "English fan translation of Battle Zeque Den (SNES)",
     "full": "mtlgames/battle-zeque-den-en",
     "lang": "Python",
-    "pushed": "2026-11-25T00:48:56Z",
+    "pushed": "2026-12-18T04:44:13Z",
     "size": 244,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/battle-zeque-den-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/battle-zeque-den-en/HEAD/docs/screenshots/02-character-select.png",
+    "https://raw.githubusercontent.com/mtlgames/battle-zeque-den-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/battle-zeque-den-en/HEAD/docs/screenshots/04-chapter-title.png"
+   ]
   },
   "minhnhattonthat/bealphareth-en": {
    "assetOs": {},
@@ -10476,11 +10491,16 @@
     "desc": "English fan translation of Black/Matrix + (PSX)",
     "full": "mtlgames/black-matrix-en",
     "lang": "Python",
-    "pushed": "2026-11-25T00:52:46Z",
+    "pushed": "2026-12-18T04:49:25Z",
     "size": 3132,
     "stars": 3
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/black-matrix-en/HEAD/docs/screenshots/01-story.png",
+    "https://raw.githubusercontent.com/mtlgames/black-matrix-en/HEAD/docs/screenshots/02-status.png",
+    "https://raw.githubusercontent.com/mtlgames/black-matrix-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/black-matrix-en/HEAD/docs/screenshots/04-chapter-title.png"
+   ]
   },
   "minhnhattonthat/blade-arts-tasogare-no-miyako-r-lyeh-en": {
    "assetOs": {},
@@ -10506,11 +10526,16 @@
     "desc": "English fan translation of Blade Arts: Tasogare no Miyako R'lyeh (PSX)",
     "full": "mtlgames/blade-arts-tasogare-no-miyako-r-lyeh-en",
     "lang": "Python",
-    "pushed": "2026-12-02T22:30:37Z",
+    "pushed": "2026-12-18T04:50:37Z",
     "size": 1952,
     "stars": 2
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/blade-arts-tasogare-no-miyako-r-lyeh-en/HEAD/docs/screenshots/01-intro.png",
+    "https://raw.githubusercontent.com/mtlgames/blade-arts-tasogare-no-miyako-r-lyeh-en/HEAD/docs/screenshots/02-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/blade-arts-tasogare-no-miyako-r-lyeh-en/HEAD/docs/screenshots/03-exploration.png",
+    "https://raw.githubusercontent.com/mtlgames/blade-arts-tasogare-no-miyako-r-lyeh-en/HEAD/docs/screenshots/04-dialogue.png"
+   ]
   },
   "minhnhattonthat/blaze-union-story-to-reach-the-future-en": {
    "assetOs": {},
@@ -10533,11 +10558,16 @@
     "desc": "English fan translation of Blaze Union: Story to Reach the Future (PSP)",
     "full": "mtlgames/blaze-union-story-to-reach-the-future-en",
     "lang": "Python",
-    "pushed": "2026-11-25T00:54:07Z",
+    "pushed": "2026-12-18T04:52:17Z",
     "size": 3427,
     "stars": 5
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/blaze-union-story-to-reach-the-future-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/blaze-union-story-to-reach-the-future-en/HEAD/docs/screenshots/02-status.png",
+    "https://raw.githubusercontent.com/mtlgames/blaze-union-story-to-reach-the-future-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/blaze-union-story-to-reach-the-future-en/HEAD/docs/screenshots/04-field-map.png"
+   ]
   },
   "minhnhattonthat/bouken-ou-beet-busters-road-en": {
    "assetOs": {},
@@ -10562,11 +10592,16 @@
     "desc": "English fan translation of Bouken-Ou Beet: Busters Road (GBA)",
     "full": "mtlgames/bouken-ou-beet-busters-road-en",
     "lang": "Python",
-    "pushed": "2026-12-05T10:03:18Z",
+    "pushed": "2026-12-18T04:54:29Z",
     "size": 4819,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/bouken-ou-beet-busters-road-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/bouken-ou-beet-busters-road-en/HEAD/docs/screenshots/02-monster-book.png",
+    "https://raw.githubusercontent.com/mtlgames/bouken-ou-beet-busters-road-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/bouken-ou-beet-busters-road-en/HEAD/docs/screenshots/04-title.png"
+   ]
   },
   "minhnhattonthat/bouken-ou-beet-vandel-vs-busters-en": {
    "assetOs": {},
@@ -10589,11 +10624,16 @@
     "desc": "English fan translation of Bouken-ou Beet: Vandel vs. Busters (NDS)",
     "full": "mtlgames/bouken-ou-beet-vandel-vs-busters-en",
     "lang": "Python",
-    "pushed": "2026-11-26T05:34:59Z",
+    "pushed": "2026-12-18T05:17:58Z",
     "size": 2598,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/bouken-ou-beet-vandel-vs-busters-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/bouken-ou-beet-vandel-vs-busters-en/HEAD/docs/screenshots/02-status.png",
+    "https://raw.githubusercontent.com/mtlgames/bouken-ou-beet-vandel-vs-busters-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/bouken-ou-beet-vandel-vs-busters-en/HEAD/docs/screenshots/04-shop.png"
+   ]
   },
   "minhnhattonthat/boundary-gate-daughter-of-kingdom-en": {
    "assetOs": {},
@@ -10732,11 +10772,16 @@
     "desc": "English fan translation of Dancing Sword: Senkou (GBA)",
     "full": "mtlgames/dancing-sword-senkou",
     "lang": "Python",
-    "pushed": "2026-11-25T00:56:02Z",
+    "pushed": "2026-12-18T04:41:25Z",
     "size": 133,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/dancing-sword-senkou/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/dancing-sword-senkou/HEAD/docs/screenshots/02-title.png",
+    "https://raw.githubusercontent.com/mtlgames/dancing-sword-senkou/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/dancing-sword-senkou/HEAD/docs/screenshots/04-options.png"
+   ]
   },
   "minhnhattonthat/deltora-quest": {
    "assetOs": {},
@@ -10786,11 +10831,16 @@
     "desc": "English fan translation of Dharma Doujou (Dharma Dojo, SNES, Metro 1994)",
     "full": "mtlgames/dharma-doujou-en",
     "lang": "Python",
-    "pushed": "2026-11-25T00:56:27Z",
+    "pushed": "2026-12-18T04:43:43Z",
     "size": 676,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/dharma-doujou-en/HEAD/docs/screenshots/01-story.png",
+    "https://raw.githubusercontent.com/mtlgames/dharma-doujou-en/HEAD/docs/screenshots/02-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/dharma-doujou-en/HEAD/docs/screenshots/03-gameplay.png",
+    "https://raw.githubusercontent.com/mtlgames/dharma-doujou-en/HEAD/docs/screenshots/04-versus.png"
+   ]
   },
   "minhnhattonthat/dolucky-no-a-league-soccer": {
    "assetOs": {},
@@ -10816,11 +10866,16 @@
     "desc": "English fan translation of Dolucky no A.League Soccer (SNES)",
     "full": "mtlgames/dolucky-no-a-league-soccer",
     "lang": "Python",
-    "pushed": "2026-11-25T00:56:37Z",
+    "pushed": "2026-12-18T04:44:35Z",
     "size": 99,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/dolucky-no-a-league-soccer/HEAD/docs/screenshots/01-story.png",
+    "https://raw.githubusercontent.com/mtlgames/dolucky-no-a-league-soccer/HEAD/docs/screenshots/02-team-profile.png",
+    "https://raw.githubusercontent.com/mtlgames/dolucky-no-a-league-soccer/HEAD/docs/screenshots/03-match.png",
+    "https://raw.githubusercontent.com/mtlgames/dolucky-no-a-league-soccer/HEAD/docs/screenshots/04-title.png"
+   ]
   },
   "minhnhattonthat/dragon-knight-4-en": {
    "assetOs": {},
@@ -10843,11 +10898,16 @@
     "desc": "English fan translation of Dragon Knight 4 (SNES, Banpresto 1996)",
     "full": "mtlgames/dragon-knight-4-en",
     "lang": "Python",
-    "pushed": "2026-11-25T00:56:50Z",
+    "pushed": "2026-12-18T04:45:25Z",
     "size": 1385,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/dragon-knight-4-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/dragon-knight-4-en/HEAD/docs/screenshots/02-save-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/dragon-knight-4-en/HEAD/docs/screenshots/03-battle-map.png",
+    "https://raw.githubusercontent.com/mtlgames/dragon-knight-4-en/HEAD/docs/screenshots/04-title.png"
+   ]
   },
   "minhnhattonthat/dual-orb-seirei-tama-densetsu-en": {
    "assetOs": {},
@@ -10872,11 +10932,16 @@
     "desc": "English fan translation of Dual Orb: Seirei Tama Densetsu (SNES)",
     "full": "mtlgames/dual-orb-seirei-tama-densetsu-en",
     "lang": "Python",
-    "pushed": "2026-11-25T00:57:06Z",
+    "pushed": "2026-12-18T04:52:54Z",
     "size": 1202,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/dual-orb-seirei-tama-densetsu-en/HEAD/docs/screenshots/01-story.png",
+    "https://raw.githubusercontent.com/mtlgames/dual-orb-seirei-tama-densetsu-en/HEAD/docs/screenshots/02-status.png",
+    "https://raw.githubusercontent.com/mtlgames/dual-orb-seirei-tama-densetsu-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/dual-orb-seirei-tama-densetsu-en/HEAD/docs/screenshots/04-shop.png"
+   ]
   },
   "minhnhattonthat/emblem-of-gundam-en": {
    "assetOs": {},
@@ -10926,11 +10991,16 @@
     "desc": "English fan translation patch for Erementar Gerad: Tozasareshi Uta (GBA)",
     "full": "mtlgames/erementar-gerad",
     "lang": "Python",
-    "pushed": "2026-11-25T01:04:04Z",
+    "pushed": "2026-12-18T04:54:08Z",
     "size": 712,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/erementar-gerad/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/erementar-gerad/HEAD/docs/screenshots/02-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/erementar-gerad/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/erementar-gerad/HEAD/docs/screenshots/04-world-map.png"
+   ]
   },
   "minhnhattonthat/evangelion-sound-impact-en": {
    "assetOs": {},
@@ -11011,11 +11081,16 @@
     "desc": "English fan translation of Farland Story 2 (SNES)",
     "full": "mtlgames/farland-story-2-en",
     "lang": "Python",
-    "pushed": "2026-11-25T01:05:06Z",
+    "pushed": "2026-12-18T04:56:27Z",
     "size": 495,
     "stars": 3
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/farland-story-2-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/farland-story-2-en/HEAD/docs/screenshots/02-shop.png",
+    "https://raw.githubusercontent.com/mtlgames/farland-story-2-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/farland-story-2-en/HEAD/docs/screenshots/04-title.png"
+   ]
   },
   "minhnhattonthat/favorite-dear-en": {
    "assetOs": {},
@@ -11122,11 +11197,16 @@
     "desc": "English fan translation of Gachasute! Dino Device 2 - Dragon / Phoenix (GBA)",
     "full": "mtlgames/gachasute-dino-device-2-en",
     "lang": "Python",
-    "pushed": "2026-11-25T01:05:22Z",
+    "pushed": "2026-12-18T04:57:58Z",
     "size": 437,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/gachasute-dino-device-2-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/gachasute-dino-device-2-en/HEAD/docs/screenshots/02-gachasute-machine.png",
+    "https://raw.githubusercontent.com/mtlgames/gachasute-dino-device-2-en/HEAD/docs/screenshots/03-battle-victory.png",
+    "https://raw.githubusercontent.com/mtlgames/gachasute-dino-device-2-en/HEAD/docs/screenshots/04-warp-menu.png"
+   ]
   },
   "minhnhattonthat/gachasute-dyna-device-blue-en": {
    "assetOs": {},
@@ -11207,11 +11287,16 @@
     "desc": "English fan translation of Ganbare Daiku no Gensan (SNES)",
     "full": "mtlgames/ganbare-daiku-no-gen-san-en",
     "lang": "Python",
-    "pushed": "2026-11-25T01:05:42Z",
+    "pushed": "2026-12-18T04:59:10Z",
     "size": 246,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/ganbare-daiku-no-gen-san-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/ganbare-daiku-no-gen-san-en/HEAD/docs/screenshots/02-title.png",
+    "https://raw.githubusercontent.com/mtlgames/ganbare-daiku-no-gen-san-en/HEAD/docs/screenshots/03-gameplay.png",
+    "https://raw.githubusercontent.com/mtlgames/ganbare-daiku-no-gen-san-en/HEAD/docs/screenshots/04-world-map.png"
+   ]
   },
   "minhnhattonthat/gegege-no-kitarou-fukkatsu-tenma-daiou-en": {
    "assetOs": {},
@@ -11234,11 +11319,16 @@
     "desc": "English fan translation of GeGeGe no Kitarou: Fukkatsu! Tenma Daiou (SNES)",
     "full": "mtlgames/gegege-no-kitarou-fukkatsu-tenma-daiou-en",
     "lang": "Python",
-    "pushed": "2026-11-25T01:06:08Z",
+    "pushed": "2026-12-18T05:00:26Z",
     "size": 210,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/gegege-no-kitarou-fukkatsu-tenma-daiou-en/HEAD/docs/screenshots/01-title.png",
+    "https://raw.githubusercontent.com/mtlgames/gegege-no-kitarou-fukkatsu-tenma-daiou-en/HEAD/docs/screenshots/02-partner-select.png",
+    "https://raw.githubusercontent.com/mtlgames/gegege-no-kitarou-fukkatsu-tenma-daiou-en/HEAD/docs/screenshots/03-gameplay.png",
+    "https://raw.githubusercontent.com/mtlgames/gegege-no-kitarou-fukkatsu-tenma-daiou-en/HEAD/docs/screenshots/04-options.png"
+   ]
   },
   "minhnhattonthat/genseishin-justirisers-souchaku-chikyuu-no-senshitachi-en": {
    "assetOs": {},
@@ -11318,11 +11408,16 @@
     "desc": "English fan translation of GetBackers Dakkanya: Jigoku no Scaramouche (GBA)",
     "full": "mtlgames/getbackers-dakkanya-jigoku-no-scaramouche-en",
     "lang": "Python",
-    "pushed": "2026-11-25T01:06:48Z",
+    "pushed": "2026-12-18T05:02:36Z",
     "size": 772,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/getbackers-dakkanya-jigoku-no-scaramouche-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/getbackers-dakkanya-jigoku-no-scaramouche-en/HEAD/docs/screenshots/02-news.png",
+    "https://raw.githubusercontent.com/mtlgames/getbackers-dakkanya-jigoku-no-scaramouche-en/HEAD/docs/screenshots/03-items-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/getbackers-dakkanya-jigoku-no-scaramouche-en/HEAD/docs/screenshots/04-title.png"
+   ]
   },
   "minhnhattonthat/getbackers-dakkanya-metropolis-dakkan-sakusen-en": {
    "assetOs": {},
@@ -11374,11 +11469,16 @@
     "desc": "English fan translation of Ghost Trap (GBA)",
     "full": "mtlgames/ghost-trap-en",
     "lang": "Python",
-    "pushed": "2026-11-15T23:49:35Z",
+    "pushed": "2026-12-18T05:31:05Z",
     "size": 1492,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/ghost-trap-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/ghost-trap-en/HEAD/docs/screenshots/02-item-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/ghost-trap-en/HEAD/docs/screenshots/03-exploration.png",
+    "https://raw.githubusercontent.com/mtlgames/ghost-trap-en/HEAD/docs/screenshots/04-title-menu.png"
+   ]
   },
   "minhnhattonthat/ginga-eiyuu-densetsu-en": {
    "assetOs": {},
@@ -11401,11 +11501,16 @@
     "desc": "English fan translation of Ginga Eiyuu Densetsu (SNES)",
     "full": "mtlgames/ginga-eiyuu-densetsu-en",
     "lang": "Python",
-    "pushed": "2026-11-25T01:07:52Z",
+    "pushed": "2026-12-18T04:45:15Z",
     "size": 676,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/ginga-eiyuu-densetsu-en/HEAD/docs/screenshots/01-story.png",
+    "https://raw.githubusercontent.com/mtlgames/ginga-eiyuu-densetsu-en/HEAD/docs/screenshots/02-title-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/ginga-eiyuu-densetsu-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/ginga-eiyuu-densetsu-en/HEAD/docs/screenshots/04-strategy-map.png"
+   ]
   },
   "minhnhattonthat/ginga-sengoku-gunyuuden-rai-en": {
    "assetOs": {},
@@ -11486,11 +11591,16 @@
     "desc": "English fan translation of Goku Makaimura Kai (PSP)",
     "full": "mtlgames/goku-makai-mura-kai-en",
     "lang": "Python",
-    "pushed": "2026-11-25T01:09:14Z",
+    "pushed": "2026-12-18T04:47:37Z",
     "size": 464,
     "stars": 2
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/goku-makai-mura-kai-en/HEAD/docs/screenshots/01-story.png",
+    "https://raw.githubusercontent.com/mtlgames/goku-makai-mura-kai-en/HEAD/docs/screenshots/02-stage-select.png",
+    "https://raw.githubusercontent.com/mtlgames/goku-makai-mura-kai-en/HEAD/docs/screenshots/03-gameplay.png",
+    "https://raw.githubusercontent.com/mtlgames/goku-makai-mura-kai-en/HEAD/docs/screenshots/04-title.png"
+   ]
   },
   "minhnhattonthat/granbo": {
    "assetOs": {},
@@ -11513,11 +11623,16 @@
     "desc": "English fan translation of Granbo (GBA)",
     "full": "mtlgames/granbo",
     "lang": "Python",
-    "pushed": "2026-11-25T01:09:26Z",
+    "pushed": "2026-12-18T04:48:14Z",
     "size": 1025,
     "stars": 2
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/granbo/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/granbo/HEAD/docs/screenshots/02-status.png",
+    "https://raw.githubusercontent.com/mtlgames/granbo/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/granbo/HEAD/docs/screenshots/04-world-map.png"
+   ]
   },
   "minhnhattonthat/great-battle-gaiden-2-english": {
    "assetOs": {},
@@ -11628,11 +11743,16 @@
     "desc": "English fan translation of gungho-brigade-en (PSX)",
     "full": "mtlgames/gungho-brigade-en",
     "lang": "Python",
-    "pushed": "2026-12-06T05:20:24Z",
+    "pushed": "2026-12-18T04:52:13Z",
     "size": 1351,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/gungho-brigade-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/gungho-brigade-en/HEAD/docs/screenshots/02-title-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/gungho-brigade-en/HEAD/docs/screenshots/03-mission.png",
+    "https://raw.githubusercontent.com/mtlgames/gungho-brigade-en/HEAD/docs/screenshots/04-battlefield.png"
+   ]
   },
   "minhnhattonthat/hachiemon-en": {
    "assetOs": {},
@@ -11655,11 +11775,16 @@
     "desc": "English fan translation of hachiemon-en (GBA)",
     "full": "mtlgames/hachiemon-en",
     "lang": "Python",
-    "pushed": "2026-11-25T01:32:38Z",
+    "pushed": "2026-12-18T04:55:15Z",
     "size": 602,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/hachiemon-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/hachiemon-en/HEAD/docs/screenshots/02-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/hachiemon-en/HEAD/docs/screenshots/03-gameplay.png",
+    "https://raw.githubusercontent.com/mtlgames/hachiemon-en/HEAD/docs/screenshots/04-save-file.png"
+   ]
   },
   "minhnhattonthat/hanjuku-hero-ah-sekai-yo-hanjuku-nare": {
    "assetOs": {},
@@ -11684,11 +11809,16 @@
     "desc": "English fan translation of Hanjuku Hero: Ah, Sekai yo Hanjuku Nare...!! (SNES, 1992, Square)",
     "full": "mtlgames/hanjuku-hero-ah-sekai-yo-hanjuku-nare",
     "lang": "Python",
-    "pushed": "2026-11-25T01:32:45Z",
+    "pushed": "2026-12-18T04:56:10Z",
     "size": 362,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/hanjuku-hero-ah-sekai-yo-hanjuku-nare/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/hanjuku-hero-ah-sekai-yo-hanjuku-nare/HEAD/docs/screenshots/02-title-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/hanjuku-hero-ah-sekai-yo-hanjuku-nare/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/hanjuku-hero-ah-sekai-yo-hanjuku-nare/HEAD/docs/screenshots/04-world-map.png"
+   ]
   },
   "minhnhattonthat/heian-fuuunden-en": {
    "assetOs": {},
@@ -11743,11 +11873,16 @@
     "desc": "English fan translation of Hyakujuu Sentai GaoRanger (PS1)",
     "full": "mtlgames/hyakujuu-sentai-gaoranger-en",
     "lang": "Python",
-    "pushed": "2026-11-25T01:37:23Z",
+    "pushed": "2026-12-18T04:50:05Z",
     "size": 1178,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/hyakujuu-sentai-gaoranger-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/hyakujuu-sentai-gaoranger-en/HEAD/docs/screenshots/02-title-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/hyakujuu-sentai-gaoranger-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/hyakujuu-sentai-gaoranger-en/HEAD/docs/screenshots/04-gaoking-battle.png"
+   ]
   },
   "minhnhattonthat/kabuki-rocks": {
    "assetOs": {},
@@ -11770,11 +11905,16 @@
     "desc": "English translation patch for Kabuki Rocks (SNES)",
     "full": "mtlgames/kabuki-rocks",
     "lang": "Python",
-    "pushed": "2026-11-25T01:37:42Z",
+    "pushed": "2026-12-18T04:49:53Z",
     "size": 452,
     "stars": 3
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/kabuki-rocks/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/kabuki-rocks/HEAD/docs/screenshots/02-travel-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/kabuki-rocks/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/kabuki-rocks/HEAD/docs/screenshots/04-title.png"
+   ]
   },
   "minhnhattonthat/kidou-senshi-gundam-seed-destiny": {
    "assetOs": {},
@@ -11799,11 +11939,16 @@
     "desc": "English fan translation of Mobile Suit Gundam SEED Destiny (GBA)",
     "full": "mtlgames/kidou-senshi-gundam-seed-destiny",
     "lang": "Python",
-    "pushed": "2026-12-08T10:44:31Z",
-    "size": 702,
+    "pushed": "2026-12-18T04:50:43Z",
+    "size": 735,
     "stars": 4
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/kidou-senshi-gundam-seed-destiny/HEAD/docs/screenshots/01-main-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/kidou-senshi-gundam-seed-destiny/HEAD/docs/screenshots/02-new-game.png",
+    "https://raw.githubusercontent.com/mtlgames/kidou-senshi-gundam-seed-destiny/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/kidou-senshi-gundam-seed-destiny/HEAD/docs/screenshots/04-vs-select.png"
+   ]
   },
   "minhnhattonthat/kuro-no-ken-blade-of-the-darkness-en": {
    "assetOs": {},
@@ -11828,11 +11973,16 @@
     "desc": "English fan translation of Kuro no Ken: Blade of the Darkness (PSX)",
     "full": "mtlgames/kuro-no-ken-blade-of-the-darkness-en",
     "lang": "Python",
-    "pushed": "2026-12-07T22:56:55Z",
+    "pushed": "2026-12-18T04:56:14Z",
     "size": 2695,
     "stars": 4
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/kuro-no-ken-blade-of-the-darkness-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/kuro-no-ken-blade-of-the-darkness-en/HEAD/docs/screenshots/02-status-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/kuro-no-ken-blade-of-the-darkness-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/kuro-no-ken-blade-of-the-darkness-en/HEAD/docs/screenshots/04-cutscene.png"
+   ]
   },
   "minhnhattonthat/last-battle-the-en": {
    "assetOs": {},
@@ -11911,11 +12061,16 @@
     "desc": "English fan translation of Legendz: Yomigaeru Shiren no Shima (GBA)",
     "full": "mtlgames/legendz-yomigaeru-shiren-no-shima-en",
     "lang": "Python",
-    "pushed": "2026-11-27T02:55:28Z",
+    "pushed": "2026-12-18T05:04:13Z",
     "size": 2209,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/legendz-yomigaeru-shiren-no-shima-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/legendz-yomigaeru-shiren-no-shima-en/HEAD/docs/screenshots/02-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/legendz-yomigaeru-shiren-no-shima-en/HEAD/docs/screenshots/03-small-shrine.png",
+    "https://raw.githubusercontent.com/mtlgames/legendz-yomigaeru-shiren-no-shima-en/HEAD/docs/screenshots/04-hexadra.png"
+   ]
   },
   "minhnhattonthat/maer-heaven-knockin-on-heaven-s-door-en": {
    "assetOs": {},
@@ -11967,11 +12122,16 @@
     "desc": "English fan translation of Mermaid Melody Pichi Pichi Pitch (GBA)",
     "full": "mtlgames/mermaid-melody-pichi-pichi-pitch-en",
     "lang": "Python",
-    "pushed": "2026-11-25T01:40:35Z",
+    "pushed": "2026-12-18T05:28:29Z",
     "size": 786,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/mermaid-melody-pichi-pichi-pitch-en/HEAD/docs/screenshots/01-main-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/mermaid-melody-pichi-pichi-pitch-en/HEAD/docs/screenshots/02-song-select.png",
+    "https://raw.githubusercontent.com/mtlgames/mermaid-melody-pichi-pichi-pitch-en/HEAD/docs/screenshots/03-rhythm-game.png",
+    "https://raw.githubusercontent.com/mtlgames/mermaid-melody-pichi-pichi-pitch-en/HEAD/docs/screenshots/04-title.png"
+   ]
   },
   "minhnhattonthat/mermaid-melody-pichi-pichi-pitch-pichi-pichi-party-en": {
    "assetOs": {},
@@ -11994,11 +12154,16 @@
     "desc": "English fan translation of Mermaid Melody Pichi Pichi Pitch: Pichi Pichi Party (GBA)",
     "full": "mtlgames/mermaid-melody-pichi-pichi-pitch-pichi-pichi-party-en",
     "lang": "Python",
-    "pushed": "2026-11-25T01:41:44Z",
+    "pushed": "2026-12-18T05:14:44Z",
     "size": 4047,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/mermaid-melody-pichi-pichi-pitch-pichi-pichi-party-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/mermaid-melody-pichi-pichi-pitch-pichi-pichi-party-en/HEAD/docs/screenshots/02-mode-select.png",
+    "https://raw.githubusercontent.com/mtlgames/mermaid-melody-pichi-pichi-pitch-pichi-pichi-party-en/HEAD/docs/screenshots/03-board-game.png",
+    "https://raw.githubusercontent.com/mtlgames/mermaid-melody-pichi-pichi-pitch-pichi-pichi-party-en/HEAD/docs/screenshots/04-dress-up.png"
+   ]
   },
   "minhnhattonthat/mermaid-melody-pichi-pichi-pitch-pichi-pichitto-live-start-en": {
    "assetOs": {},
@@ -12023,11 +12188,16 @@
     "desc": "English fan translation of Mermaid Melody Pichi Pichi Pitch: Pichi Pichitto Live Start! (GBA)",
     "full": "mtlgames/mermaid-melody-pichi-pichi-pitch-pichi-pichitto-live-start-en",
     "lang": "Python",
-    "pushed": "2026-11-25T01:48:59Z",
+    "pushed": "2026-12-18T05:22:24Z",
     "size": 2195,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/mermaid-melody-pichi-pichi-pitch-pichi-pichitto-live-start-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/mermaid-melody-pichi-pichi-pitch-pichi-pichitto-live-start-en/HEAD/docs/screenshots/02-options.png",
+    "https://raw.githubusercontent.com/mtlgames/mermaid-melody-pichi-pichi-pitch-pichi-pichitto-live-start-en/HEAD/docs/screenshots/03-rhythm-game.png",
+    "https://raw.githubusercontent.com/mtlgames/mermaid-melody-pichi-pichi-pitch-pichi-pichitto-live-start-en/HEAD/docs/screenshots/04-song-select.png"
+   ]
   },
   "minhnhattonthat/momotarou-densetsu-en": {
    "assetOs": {},
@@ -12050,11 +12220,16 @@
     "desc": "English fan translation of momotarou-densetsu-en (PSX)",
     "full": "mtlgames/momotarou-densetsu-en",
     "lang": "Python",
-    "pushed": "2026-11-26T01:29:56Z",
+    "pushed": "2026-12-18T04:44:54Z",
     "size": 1943,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/momotarou-densetsu-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/momotarou-densetsu-en/HEAD/docs/screenshots/02-status.png",
+    "https://raw.githubusercontent.com/mtlgames/momotarou-densetsu-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/momotarou-densetsu-en/HEAD/docs/screenshots/04-shop.png"
+   ]
   },
   "minhnhattonthat/momotarou-matsuri-ishikawa-rokuemon-no-maki-en": {
    "assetOs": {},
@@ -12077,11 +12252,16 @@
     "desc": "English fan translation of Momotarou Matsuri: Ishikawa Rokuemon no Maki (PSX)",
     "full": "mtlgames/momotarou-matsuri-ishikawa-rokuemon-no-maki-en",
     "lang": "Python",
-    "pushed": "2026-11-25T01:53:17Z",
+    "pushed": "2026-12-18T04:51:49Z",
     "size": 11785,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/momotarou-matsuri-ishikawa-rokuemon-no-maki-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/momotarou-matsuri-ishikawa-rokuemon-no-maki-en/HEAD/docs/screenshots/02-card-album.png",
+    "https://raw.githubusercontent.com/mtlgames/momotarou-matsuri-ishikawa-rokuemon-no-maki-en/HEAD/docs/screenshots/03-minigame.png",
+    "https://raw.githubusercontent.com/mtlgames/momotarou-matsuri-ishikawa-rokuemon-no-maki-en/HEAD/docs/screenshots/04-title.png"
+   ]
   },
   "minhnhattonthat/monster-guardians-en": {
    "assetOs": {},
@@ -12131,11 +12311,16 @@
     "desc": "English fan translation of Nage Libre: Rasen no Soukoku (PlayStation)",
     "full": "mtlgames/nage-libre-rasen-no-soukoku-en",
     "lang": "Python",
-    "pushed": "2026-11-07T06:53:40Z",
+    "pushed": "2026-12-18T04:52:41Z",
     "size": 1118,
     "stars": 4
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/nage-libre-rasen-no-soukoku-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/nage-libre-rasen-no-soukoku-en/HEAD/docs/screenshots/02-dress-up.png",
+    "https://raw.githubusercontent.com/mtlgames/nage-libre-rasen-no-soukoku-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/nage-libre-rasen-no-soukoku-en/HEAD/docs/screenshots/04-world-map.png"
+   ]
   },
   "minhnhattonthat/onmyou-taisenki-zeroshiki-en": {
    "assetOs": {},
@@ -12244,11 +12429,16 @@
     "desc": "English fan translation of Rokudenashi Blues: Taiketsu! Tokyo Shitennou (SNES, Bandai 1994)",
     "full": "mtlgames/rokudenashi-blues-en",
     "lang": "Python",
-    "pushed": "2026-11-25T01:54:16Z",
+    "pushed": "2026-12-18T04:54:59Z",
     "size": 355,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/rokudenashi-blues-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/rokudenashi-blues-en/HEAD/docs/screenshots/02-title-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/rokudenashi-blues-en/HEAD/docs/screenshots/03-fight.png",
+    "https://raw.githubusercontent.com/mtlgames/rokudenashi-blues-en/HEAD/docs/screenshots/04-player-select.png"
+   ]
   },
   "minhnhattonthat/ruin-arm-en": {
    "assetOs": {},
@@ -12271,11 +12461,16 @@
     "desc": "English fan translation of Ruin Arm (SNES)",
     "full": "mtlgames/ruin-arm-en",
     "lang": "Python",
-    "pushed": "2026-11-26T06:05:20Z",
+    "pushed": "2026-12-18T04:55:57Z",
     "size": 1014,
     "stars": 4
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/ruin-arm-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/ruin-arm-en/HEAD/docs/screenshots/02-status.png",
+    "https://raw.githubusercontent.com/mtlgames/ruin-arm-en/HEAD/docs/screenshots/03-shop.png",
+    "https://raw.githubusercontent.com/mtlgames/ruin-arm-en/HEAD/docs/screenshots/04-world-map.png"
+   ]
   },
   "minhnhattonthat/sakura-note-ima-ni-tsunagaru-mirai-en": {
    "assetOs": {},
@@ -12298,11 +12493,16 @@
     "desc": "English fan translation of Sakura Note: Ima ni Tsunagaru Mirai (NDS)",
     "full": "mtlgames/sakura-note-ima-ni-tsunagaru-mirai-en",
     "lang": "Python",
-    "pushed": "2026-11-19T20:15:28Z",
+    "pushed": "2026-12-18T05:19:15Z",
     "size": 1010,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/sakura-note-ima-ni-tsunagaru-mirai-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/sakura-note-ima-ni-tsunagaru-mirai-en/HEAD/docs/screenshots/02-status.png",
+    "https://raw.githubusercontent.com/mtlgames/sakura-note-ima-ni-tsunagaru-mirai-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/sakura-note-ima-ni-tsunagaru-mirai-en/HEAD/docs/screenshots/04-episode-select.png"
+   ]
   },
   "minhnhattonthat/seijuu-maden-beasts-blades-en": {
    "assetOs": {},
@@ -12327,11 +12527,16 @@
     "desc": "English fan translation of Seijuu Maden: Beasts & Blades (SNES)",
     "full": "mtlgames/seijuu-maden-beasts-blades-en",
     "lang": "Python",
-    "pushed": "2026-11-25T01:55:38Z",
+    "pushed": "2026-12-18T04:57:30Z",
     "size": 1397,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/seijuu-maden-beasts-blades-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/seijuu-maden-beasts-blades-en/HEAD/docs/screenshots/02-status.png",
+    "https://raw.githubusercontent.com/mtlgames/seijuu-maden-beasts-blades-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/seijuu-maden-beasts-blades-en/HEAD/docs/screenshots/04-world-map.png"
+   ]
   },
   "minhnhattonthat/seireiki-rayblade-en": {
    "assetOs": {},
@@ -12442,11 +12647,16 @@
     "desc": "English fan translation of Shin Megami Tensei: Devil Children - Puzzle de Call! (GBA)",
     "full": "mtlgames/shin-megami-tensei-devil-children-puzzle-de-call-en",
     "lang": "Python",
-    "pushed": "2026-11-25T02:00:14Z",
+    "pushed": "2026-12-18T04:42:50Z",
     "size": 617,
     "stars": 3
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/shin-megami-tensei-devil-children-puzzle-de-call-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/shin-megami-tensei-devil-children-puzzle-de-call-en/HEAD/docs/screenshots/02-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/shin-megami-tensei-devil-children-puzzle-de-call-en/HEAD/docs/screenshots/03-puzzle.png",
+    "https://raw.githubusercontent.com/mtlgames/shin-megami-tensei-devil-children-puzzle-de-call-en/HEAD/docs/screenshots/04-title.png"
+   ]
   },
   "minhnhattonthat/shingata-medarot-kuwagata-version-en": {
    "assetOs": {},
@@ -12498,11 +12708,16 @@
     "desc": "English fan translation of Shin Megami Tensei: Devil Children 2 Honoo no Sho / DemiKids Book of Fire (GBA)",
     "full": "mtlgames/smt-devil-children-2-honoo-no-sho",
     "lang": "Python",
-    "pushed": "2026-11-25T02:01:49Z",
+    "pushed": "2026-12-18T04:49:00Z",
     "size": 1358,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/smt-devil-children-2-honoo-no-sho/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/smt-devil-children-2-honoo-no-sho/HEAD/docs/screenshots/02-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/smt-devil-children-2-honoo-no-sho/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/smt-devil-children-2-honoo-no-sho/HEAD/docs/screenshots/04-title.png"
+   ]
   },
   "minhnhattonthat/smt-devil-children-kuro-no-sho-aka-no-sho-en": {
    "assetOs": {},
@@ -12525,11 +12740,16 @@
     "desc": "English fan translation of Shin Megami Tensei: Devil Children Black Book / Red Book (PS1)",
     "full": "mtlgames/smt-devil-children-kuro-no-sho-aka-no-sho-en",
     "lang": "Python",
-    "pushed": "2026-11-25T02:02:00Z",
+    "pushed": "2026-12-18T04:49:46Z",
     "size": 793,
     "stars": 3
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/smt-devil-children-kuro-no-sho-aka-no-sho-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/smt-devil-children-kuro-no-sho-aka-no-sho-en/HEAD/docs/screenshots/02-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/smt-devil-children-kuro-no-sho-aka-no-sho-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/smt-devil-children-kuro-no-sho-aka-no-sho-en/HEAD/docs/screenshots/04-choice.png"
+   ]
   },
   "minhnhattonthat/solid-runner-en": {
    "assetOs": {},
@@ -12552,11 +12772,16 @@
     "desc": "English fan translation of Solid Runner (SNES)",
     "full": "mtlgames/solid-runner-en",
     "lang": "Python",
-    "pushed": "2026-11-25T02:03:05Z",
+    "pushed": "2026-12-18T04:52:18Z",
     "size": 1319,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/solid-runner-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/solid-runner-en/HEAD/docs/screenshots/02-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/solid-runner-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/solid-runner-en/HEAD/docs/screenshots/04-data-analysis.png"
+   ]
   },
   "minhnhattonthat/sora-no-otoshimono-dokidoki-summer-vacation-en": {
    "assetOs": {},
@@ -12579,11 +12804,16 @@
     "desc": "English fan translation of sora-no-otoshimono-dokidoki-summer-vacation-en (PSP)",
     "full": "mtlgames/sora-no-otoshimono-dokidoki-summer-vacation-en",
     "lang": "Python",
-    "pushed": "2026-11-25T02:19:40Z",
+    "pushed": "2026-12-18T05:12:01Z",
     "size": 8457,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/sora-no-otoshimono-dokidoki-summer-vacation-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/sora-no-otoshimono-dokidoki-summer-vacation-en/HEAD/docs/screenshots/02-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/sora-no-otoshimono-dokidoki-summer-vacation-en/HEAD/docs/screenshots/03-gameplay.png",
+    "https://raw.githubusercontent.com/mtlgames/sora-no-otoshimono-dokidoki-summer-vacation-en/HEAD/docs/screenshots/04-cards.png"
+   ]
   },
   "minhnhattonthat/sugoro-quest-dicenics-en": {
    "assetOs": {},
@@ -12636,11 +12866,16 @@
     "desc": "English and Vietnamese fan translation of Super Gomoku Narabe Renju (SFC)",
     "full": "mtlgames/super-gomoku-narabe-translation",
     "lang": "Python",
-    "pushed": "2026-10-30T00:06:27Z",
+    "pushed": "2026-12-18T05:26:57Z",
     "size": 274,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/super-gomoku-narabe-translation/HEAD/docs/screenshots/01-mode-select.png",
+    "https://raw.githubusercontent.com/mtlgames/super-gomoku-narabe-translation/HEAD/docs/screenshots/02-settings.png",
+    "https://raw.githubusercontent.com/mtlgames/super-gomoku-narabe-translation/HEAD/docs/screenshots/03-game.png",
+    "https://raw.githubusercontent.com/mtlgames/super-gomoku-narabe-translation/HEAD/docs/screenshots/04-award.png"
+   ]
   },
   "minhnhattonthat/tadaima-yuusha-boshuuchuu-okawari-en": {
    "assetOs": {},
@@ -12663,11 +12898,16 @@
     "desc": "English fan translation of Tadaima Yuusha Boshuuchuu Okawari (SNES)",
     "full": "mtlgames/tadaima-yuusha-boshuuchuu-okawari-en",
     "lang": "Python",
-    "pushed": "2026-11-25T02:21:07Z",
+    "pushed": "2026-12-18T04:57:09Z",
     "size": 3715,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/tadaima-yuusha-boshuuchuu-okawari-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/tadaima-yuusha-boshuuchuu-okawari-en/HEAD/docs/screenshots/02-status.png",
+    "https://raw.githubusercontent.com/mtlgames/tadaima-yuusha-boshuuchuu-okawari-en/HEAD/docs/screenshots/03-board.png",
+    "https://raw.githubusercontent.com/mtlgames/tadaima-yuusha-boshuuchuu-okawari-en/HEAD/docs/screenshots/04-shop.png"
+   ]
   },
   "minhnhattonthat/tenkuu-no-escaflowne-en": {
    "assetOs": {},
@@ -12721,11 +12961,16 @@
     "desc": "English fan translation of Time Bokan Series: Bokan desu yo (PSX)",
     "full": "mtlgames/time-bokan-series-bokan-desu-yo-en",
     "lang": "Python",
-    "pushed": "2026-11-25T02:23:03Z",
+    "pushed": "2026-12-18T05:15:18Z",
     "size": 890,
     "stars": 2
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/time-bokan-series-bokan-desu-yo-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/time-bokan-series-bokan-desu-yo-en/HEAD/docs/screenshots/02-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/time-bokan-series-bokan-desu-yo-en/HEAD/docs/screenshots/03-gameplay.png",
+    "https://raw.githubusercontent.com/mtlgames/time-bokan-series-bokan-desu-yo-en/HEAD/docs/screenshots/04-stage-title.png"
+   ]
   },
   "minhnhattonthat/time-bokan-series-bokan-gogogo-en": {
    "assetOs": {},
@@ -12750,11 +12995,16 @@
     "desc": "English fan translation of Time Bokan Series: Bokan GoGoGo (PSX)",
     "full": "mtlgames/time-bokan-series-bokan-gogogo-en",
     "lang": "Python",
-    "pushed": "2026-11-25T02:24:41Z",
+    "pushed": "2026-12-18T04:44:54Z",
     "size": 1170,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/time-bokan-series-bokan-gogogo-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/time-bokan-series-bokan-gogogo-en/HEAD/docs/screenshots/02-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/time-bokan-series-bokan-gogogo-en/HEAD/docs/screenshots/03-race.png",
+    "https://raw.githubusercontent.com/mtlgames/time-bokan-series-bokan-gogogo-en/HEAD/docs/screenshots/04-machine-select.png"
+   ]
   },
   "minhnhattonthat/time-bokan-series-bokan-to-ippatsu-doronbow-en": {
    "assetOs": {},
@@ -12806,11 +13056,16 @@
     "desc": "English fan translation of Tokyo Majin Gakuen: Fuju Houroku (GBA)",
     "full": "mtlgames/tokyo-majin-gakuen-fuju-houroku-en",
     "lang": "Python",
-    "pushed": "2026-12-01T04:15:24Z",
+    "pushed": "2026-12-18T05:13:39Z",
     "size": 1988,
     "stars": 2
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-fuju-houroku-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-fuju-houroku-en/HEAD/docs/screenshots/02-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-fuju-houroku-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-fuju-houroku-en/HEAD/docs/screenshots/04-shop.png"
+   ]
   },
   "minhnhattonthat/toyrobo-force-en": {
    "assetOs": {},
@@ -13061,7 +13316,7 @@
     "lang": null,
     "pushed": "2026-12-05T06:52:30Z",
     "size": 622,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
@@ -13749,11 +14004,16 @@
     "desc": "English fan translation of tokyo-majin-gakuen-gehouchou-en (PSX)",
     "full": "mtlgames/tokyo-majin-gakuen-gehouchou-en",
     "lang": "Python",
-    "pushed": "2026-12-17T04:43:30Z",
+    "pushed": "2026-12-18T04:52:21Z",
     "size": 37880,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-gehouchou-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-gehouchou-en/HEAD/docs/screenshots/02-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-gehouchou-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-gehouchou-en/HEAD/docs/screenshots/04-town-map.png"
+   ]
   },
   "mtlgames/tokyo-majin-gakuen-kenpuuchou": {
    "assetOs": {},
@@ -13779,11 +14039,16 @@
     "desc": "English fan translation of Tokyo Majin Gakuen: Kenpuuchou (NDS)",
     "full": "mtlgames/tokyo-majin-gakuen-kenpuuchou",
     "lang": "Python",
-    "pushed": "2026-12-17T06:09:52Z",
-    "size": 9832,
+    "pushed": "2026-12-18T04:50:25Z",
+    "size": 10040,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-kenpuuchou/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-kenpuuchou/HEAD/docs/screenshots/02-schedule.png",
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-kenpuuchou/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-kenpuuchou/HEAD/docs/screenshots/04-encyclopedia.png"
+   ]
   },
   "mtlgames/tokyo-majin-gakuen-kenpuuchou-psx": {
    "assetOs": {},
@@ -13808,11 +14073,16 @@
     "desc": "English fan translation of Tokyo Majin Gakuen - Kenpuuchou (PSX)",
     "full": "mtlgames/tokyo-majin-gakuen-kenpuuchou-psx",
     "lang": "Python",
-    "pushed": "2026-12-17T04:13:39Z",
+    "pushed": "2026-12-18T04:53:35Z",
     "size": 87677,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-kenpuuchou-psx/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-kenpuuchou-psx/HEAD/docs/screenshots/02-schedule.png",
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-kenpuuchou-psx/HEAD/docs/screenshots/03-choice.png",
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-kenpuuchou-psx/HEAD/docs/screenshots/04-item.png"
+   ]
   },
   "mtlgames/tokyo-majin-gakuen-oboro-kitan-en": {
    "assetOs": {},
@@ -13837,11 +14107,16 @@
     "desc": "English fan translation of tokyo-majin-gakuen-oboro-kitan-en (PSX)",
     "full": "mtlgames/tokyo-majin-gakuen-oboro-kitan-en",
     "lang": "Python",
-    "pushed": "2026-12-17T04:31:47Z",
+    "pushed": "2026-12-18T04:52:49Z",
     "size": 5228,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-oboro-kitan-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-oboro-kitan-en/HEAD/docs/screenshots/02-status.png",
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-oboro-kitan-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-oboro-kitan-en/HEAD/docs/screenshots/04-school-map.png"
+   ]
   },
   "mtlgames/tokyo-mono-hara-shi-karasu-no-mori-gakuen-kitan-en": {
    "assetOs": {},
@@ -13866,11 +14141,16 @@
     "desc": "English fan translation of Tokyo Mono Hara Shi: Karasu no Mori Gakuen Kitan (PSP)",
     "full": "mtlgames/tokyo-mono-hara-shi-karasu-no-mori-gakuen-kitan-en",
     "lang": "Python",
-    "pushed": "2026-12-13T02:34:49Z",
+    "pushed": "2026-12-18T04:57:09Z",
     "size": 7283,
     "stars": 2
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/tokyo-mono-hara-shi-karasu-no-mori-gakuen-kitan-en/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/tokyo-mono-hara-shi-karasu-no-mori-gakuen-kitan-en/HEAD/docs/screenshots/02-city-map.png",
+    "https://raw.githubusercontent.com/mtlgames/tokyo-mono-hara-shi-karasu-no-mori-gakuen-kitan-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/tokyo-mono-hara-shi-karasu-no-mori-gakuen-kitan-en/HEAD/docs/screenshots/04-report-card.png"
+   ]
   },
   "multihmx-12/toheart-ps2-english": {
    "assetOs": {
@@ -14911,8 +15191,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-17T20:26:42Z",
-    "size": 249,
+    "pushed": "2026-12-18T01:43:19Z",
+    "size": 322,
     "stars": 2
    },
    "shots": []
@@ -15305,28 +15585,28 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-15T23:12:47Z",
+    "date": "2026-12-18T02:14:47Z",
     "pre": false,
-    "tag": "v0.10.27",
-    "url": "https://github.com/rams95blue/rawdanger-recomp/releases/tag/v0.10.27"
+    "tag": "v0.10.29",
+    "url": "https://github.com/rams95blue/rawdanger-recomp/releases/tag/v0.10.29"
    },
    "repo": {
     "archived": false,
     "created": "2026-11-21T15:42:16Z",
-    "desc": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements.",
+    "desc": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements and more.",
     "full": "rams95blue/rawdanger-recomp",
     "lang": "C++",
-    "pushed": "2026-12-17T21:56:30Z",
-    "size": 30938,
-    "stars": 11
+    "pushed": "2026-12-18T02:18:42Z",
+    "size": 39693,
+    "stars": 12
    },
    "shots": [
-    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-banquet-tree.jpg",
-    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-banquet-hall.jpg",
-    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-mayor.jpg",
-    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-guests.jpg",
-    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-lobby.jpg",
-    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-relief-center.jpg"
+    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-convention-center.jpg",
+    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-downtown-street.jpg",
+    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-norcal-factory.jpg",
+    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-station-plaza.jpg",
+    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-convenience-store.jpg",
+    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/modern.png"
    ]
   },
   "randomprojectsfactory/albert-odyssey-saturn-subtitles": {
@@ -15833,10 +16113,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-17T04:51:53Z",
+    "date": "2026-12-18T01:06:36Z",
     "pre": false,
-    "tag": "v0.8.0",
-    "url": "https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/tag/v0.8.0"
+    "tag": "v0.8.1",
+    "url": "https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/tag/v0.8.1"
    },
    "repo": {
     "archived": false,
@@ -15844,8 +16124,8 @@
     "desc": "English fan translation of Gunparade Orchestra White Chapter for PlayStation 2 (SCPS-15104)",
     "full": "retro-trans/Gunparade-Orchestra-White-Chapter",
     "lang": "Python",
-    "pushed": "2026-12-17T04:53:32Z",
-    "size": 2357,
+    "pushed": "2026-12-18T01:07:36Z",
+    "size": 2432,
     "stars": 0
    },
    "shots": []
@@ -16263,8 +16543,8 @@
     "desc": "English fan translation patch for Boku no Natsuyasumi Portable (PSP, UCJS10038). xdelta patch only, no game data. AI-assisted, written to keep the tone and setting of the original.",
     "full": "rlcodi/bokunatsu-portable-en",
     "lang": "Python",
-    "pushed": "2026-11-21T02:12:28Z",
-    "size": 5885,
+    "pushed": "2026-12-18T03:05:23Z",
+    "size": 6080,
     "stars": 3
    },
    "shots": [
@@ -17881,7 +18161,7 @@
     "lang": null,
     "pushed": "2026-12-10T18:04:24Z",
     "size": 1363,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -17971,7 +18251,7 @@
     "lang": "Python",
     "pushed": "2026-12-17T05:06:48Z",
     "size": 5506,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/shadwolf-labs/gunbuster-ps2-en/HEAD/screenshots/title.png",
@@ -20424,7 +20704,7 @@
     "lang": null,
     "pushed": "2026-12-16T21:28:15Z",
     "size": 2021,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/wakabayashy/Hokuto-No-Ken-PS2-English/HEAD/screenshots/07_Hokuto_no_Ken.png"
@@ -20887,8 +21167,8 @@
     "desc": "WIP: English translation patch for And-Kensaku (Wii)",
     "full": "Wii-Patches/And-Kensaku-Patch",
     "lang": "Python",
-    "pushed": "2026-12-17T21:19:05Z",
-    "size": 1901,
+    "pushed": "2026-12-17T22:49:06Z",
+    "size": 1956,
     "stars": 5
    },
    "shots": []
@@ -20909,7 +21189,7 @@
     "full": "Wii-Patches/Joushiki-Patch",
     "lang": "Python",
     "pushed": "2026-12-17T21:59:34Z",
-    "size": 4282,
+    "size": 4290,
     "stars": 3
    },
    "shots": []
@@ -20938,7 +21218,7 @@
     "full": "Wii-Patches/Pauls-Great-Adventure-Patch",
     "lang": "Python",
     "pushed": "2026-12-17T21:59:18Z",
-    "size": 37,
+    "size": 61,
     "stars": 4
    },
    "shots": []
@@ -20968,7 +21248,7 @@
     "full": "Wii-Patches/Sorcery-Blade-Patch",
     "lang": "Python",
     "pushed": "2026-12-17T21:59:26Z",
-    "size": 71,
+    "size": 80,
     "stars": 2
    },
    "shots": []
