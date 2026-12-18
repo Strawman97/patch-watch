@@ -1558,6 +1558,15 @@
    "shots": [],
    "tv": 3
   },
+  "baldr force exe|8": {
+   "checked": "2026-12-18T13:01:43Z",
+   "cover": "co4gmk",
+   "id": 44622,
+   "match": 1.0,
+   "name": "Baldr Force Exe",
+   "shots": [],
+   "tv": 3
+  },
   "ball bullet gun|19": {
    "anyPlat": true,
    "checked": "2026-10-21T07:14:34Z",
@@ -20905,7 +20914,7 @@
    "tv": 3
   },
   "sengoku kakumei gaiden|24": {
-   "checked": "2026-11-18T11:56:22Z",
+   "checked": "2026-12-18T13:01:43Z",
    "id": 49786,
    "match": 1.0,
    "name": "Sengoku Kakumei Gaiden",
@@ -22045,6 +22054,19 @@
     "sc8d4w",
     "sc8d4v",
     "sc8d4x"
+   ],
+   "tv": 3
+  },
+  "solo crisis|32": {
+   "checked": "2026-12-18T13:01:43Z",
+   "cover": "co5rrn",
+   "id": 62975,
+   "match": 1.0,
+   "name": "Solo Crisis",
+   "shots": [
+    "scjtvc",
+    "scjtva",
+    "scjtvb"
    ],
    "tv": 3
   },
@@ -26459,7 +26481,7 @@
    "tv": 3
   },
   "visual novel yakouchuu|19": {
-   "checked": "2026-11-18T11:56:22Z",
+   "checked": "2026-12-18T13:01:43Z",
    "shots": [],
    "tv": 3
   },
@@ -27159,6 +27181,22 @@
    ],
    "tv": 3
   },
+  "xenosaga i ii|20": {
+   "checked": "2026-12-18T13:01:43Z",
+   "cover": "co2ppa",
+   "id": 26805,
+   "match": 0.867,
+   "name": "Xenosaga I & II",
+   "shots": [
+    "sc907a",
+    "sc907d",
+    "sc9078",
+    "sc907b",
+    "sc9076",
+    "sc9077"
+   ],
+   "tv": 3
+  },
   "xmen vs sf|32": {
    "checked": "2026-12-03T02:41:50Z",
    "shots": [],
@@ -27659,7 +27697,7 @@
    "tv": 3
   },
   "yw4recomp|130": {
-   "checked": "2026-11-18T11:56:22Z",
+   "checked": "2026-12-18T13:01:43Z",
    "shots": [],
    "tv": 3
   },
@@ -27957,7 +27995,7 @@
    "tv": 3
   }
  },
- "generated": "2026-12-18T05:38:29Z",
+ "generated": "2026-12-18T13:01:43Z",
  "map": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": "gundam breaker 2|9",
   "aarmastah/agtp-csplus": "agtp csplus|29",
@@ -28071,6 +28109,7 @@
   "corytburns/chocobo-stallion-translation": "chocobo stallion|7",
   "cosmicscribe64/tokimemo-ps1-decomp": "matching ps1 decompilation and|7",
   "crisito87/operation-phoenix": "operation phoenix|7",
+  "cursedtolonos/xenosaga-ds-english": "xenosaga i ii|20",
   "damon-daemon/daikoukai-jidai-4-ds-english": "daikoukai jidai 4 ds|20",
   "damon-daemon/genghis-khan-4-english": "genghis khan 4|7",
   "damon-daemon/ishin-no-arashi-bakumatsu-shishiden-english": "ishin no arashi bakumatsu shishiden|7",
@@ -28125,6 +28164,7 @@
   "dol-translations/lupin-iii": "lupin iii umi ni kieta hihou|21",
   "dol-translations/taxi-3": "taxi 3|21",
   "dorothymothercomputer/eldoradogate-english": "el dorado gate|23",
+  "douggle/baldr-force-exe-ps2-english": "baldr force exe|8",
   "dragoonant/srw-og-moon-dwellers-translation": "super robot wars og the moon dwellers|9",
   "dream-cypher/strahlocalization": "strahlocalization|130",
   "dtungsten/sega-saturn-godzilla-archipelago-shock-english-translation": "sega saturn godzilla archipelago shock|32",
@@ -28525,6 +28565,7 @@
   "link:https://archive.org/details/mega_man_x7_ps2_undub_patch": "mega man x7|8",
   "link:https://archive.org/details/mega_man_x_cm_ps2_undub_patch": "mega man x command mission|8",
   "link:https://archive.org/details/megami-tensei-2-materials": "digital devil story megami tensei ii|18",
+  "link:https://archive.org/details/meremanoid-english": "meremanoid|7",
   "link:https://archive.org/details/metal-max-2-eng-1.0": "metal max 2|19",
   "link:https://archive.org/details/mgf-english-patch-v-1.00": "mgf|46",
   "link:https://archive.org/details/miho-nakayamas-tokimeki-high-school-manual": "nakayama miho no tokimeki high school|51",
@@ -28542,10 +28583,12 @@
   "link:https://archive.org/details/onimusha_2_undub_patch": "onimusha 2 samurais destiny|8",
   "link:https://archive.org/details/onimusha_3_undub_patch": "onimusha 3 demon siege|8",
   "link:https://archive.org/details/onimusha_bw_undub_patch": "onimusha blade warriors|8",
+  "link:https://archive.org/details/operation-phoenix-english-1.0": "operation phoenix|7",
   "link:https://archive.org/details/pandoras_tower_undub_patch": "pandoras tower|5",
   "link:https://archive.org/details/phantasy_star_portable_undub_patch": "phantasy star portable|38",
   "link:https://archive.org/details/phantasy_star_universe_ps2_undub_patch": "phantasy star universe|8",
   "link:https://archive.org/details/phantasy_star_zero_undub_patch": "phantasy star 0|20",
+  "link:https://archive.org/details/pro-yakyuu-super-league-cd-pal-english": "pro yakyuu super league cd|78",
   "link:https://archive.org/details/professor_layton_ds_undub_patches#professor-layton-and-the-curious-village": "professor layton and the curious village|20",
   "link:https://archive.org/details/professor_layton_ds_undub_patches#professor-layton-and-the-diabolical-box": "professor layton and the diabolical box|20",
   "link:https://archive.org/details/professor_layton_ds_undub_patches#professor-layton-and-the-last-specter": "professor layton and the last specter|20",
@@ -28572,7 +28615,7 @@
   "link:https://archive.org/details/shadow_tower_undub_patch": "shadow tower|7",
   "link:https://archive.org/details/shining-tears-undub": "shining tears|8",
   "link:https://archive.org/details/shining-tears-undub-1.1": "shining tears restoration|8",
-  "link:https://archive.org/details/shining-tears-undub-1.2": "shining tears restoration|8",
+  "link:https://archive.org/details/shining-tears-undub-1.3_202611": "shining tears restoration|8",
   "link:https://archive.org/details/shining_force_exa_undub_patch": "shining force exa|8",
   "link:https://archive.org/details/shining_force_neo_undub_patch": "shining force neo|8",
   "link:https://archive.org/details/shinobido_2_roz_undub_patch": "shinobido 2 revenge of zen|46",
@@ -28619,8 +28662,8 @@
   "link:https://archive.org/details/virtua_quest_ps2_undub_patch": "virtua quest|8",
   "link:https://archive.org/details/vpcot-p-usa-story-undub-english-battles": "vp cotp story|20",
   "link:https://archive.org/details/vpcot-p-usa-undub": "vp cotp voice restoration|20",
-  "link:https://archive.org/details/vpcot-p-usa-undub-v-1.3": "vp cotp voice restoration|20",
-  "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4": "vp cotp voice restoration|20",
+  "link:https://archive.org/details/vpcot-p-usa-undub-v-1.1": "vp cotp voice restoration|20",
+  "link:https://archive.org/details/vpcot-p-usa-undub-v-1.2": "vp cotp voice restoration|20",
   "link:https://archive.org/details/warriors_orochi_2_ps2_undub_patch": "warriors orochi 2|8",
   "link:https://archive.org/details/warriors_orochi_ps2_undub_patch": "warriors orochi|8",
   "link:https://archive.org/details/way_of_the_samurai_2_undub_patch": "way of the samurai 2|8",
@@ -28808,7 +28851,6 @@
   "link:https://romhackplaza.org/translations/pocket-muumuu-english-translation-playstation": "pocket muumuu|7",
   "link:https://romhackplaza.org/translations/popolocrois-monogatari-ii-english-translation-playstation": "popolocrois monogatari ii|7",
   "link:https://romhackplaza.org/translations/prisoner-english-translation-playstation": "prisoner|7",
-  "link:https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis": "sega|29",
   "link:https://romhackplaza.org/translations/quackshot-starring-donald-duck-force-english-text-english-translation-sega-genesis": "sega|29",
   "link:https://romhackplaza.org/translations/robbit-mon-dieu-english-translation-playstation": "playstation|7",
   "link:https://romhackplaza.org/translations/shadowrun-english-translation-sega-cd": "sega cd|78",
@@ -28823,7 +28865,6 @@
   "link:https://romhackplaza.org/translations/super-fire-pro-wrestling-special-story-mode-translation-english-translation-snes": "super fire pro wrestling special|19",
   "link:https://romhackplaza.org/translations/super-uno-english-translation-snes": "super uno|19",
   "link:https://romhackplaza.org/translations/the-adventure-of-little-ralph-english-translation-english-translation-playstation": "chippoke ralph no daibouken the adventure of little ralph|7",
-  "link:https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn": "sega|32",
   "link:https://romhackplaza.org/translations/tiny-bullets-english-translation-playstation": "tiny bullets|7",
   "link:https://romhackplaza.org/translations/welcome-house-2-keaton-and-his-uncle-english-translation-playstation": "welcome house 2 keaton and his uncle|7",
   "link:https://romhackplaza.org/translations/wizardry-7-english-japanese-translation-playstation": "wizardry vii guardia no houju|7",
@@ -30261,6 +30302,7 @@
   "rams95blue/rawdanger-recomp": "rawdanger recomp|8",
   "randomprojectsfactory/albert-odyssey-saturn-subtitles": "albert odyssey saturn subtitles|32",
   "randomprojectsfactory/cosmic-fantasy-pce-english": "cosmic fantasy bouken shounen yuu|150",
+  "randomprojectsfactory/solo-crisis-saturn-english": "solo crisis|32",
   "randomprojectsfactory/xak-i-ii-pce-english": "xak i ii|150",
   "redeted/megami-ibunroku-persona-ps1-translation": "megami ibunroku persona|7",
   "retcherez/culdcept-ds-english-addendum": "culdcept ds addendum|20",
