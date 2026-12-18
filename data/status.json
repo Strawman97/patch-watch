@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-18T13:01:43Z",
+ "generated": "2026-12-18T19:51:34Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -674,7 +674,7 @@
     "lang": "Python",
     "pushed": "2026-10-12T06:20:38Z",
     "size": 129,
-    "stars": 12
+    "stars": 13
    },
    "shots": []
   },
@@ -1954,7 +1954,7 @@
     "lang": null,
     "pushed": "2026-10-15T12:12:39Z",
     "size": 921,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -2955,6 +2955,33 @@
     "https://raw.githubusercontent.com/Crisito87/operation-phoenix/HEAD/images/parts-shop.png",
     "https://raw.githubusercontent.com/Crisito87/operation-phoenix/HEAD/images/paint-art.png"
    ]
+  },
+  "cursedtolonos/xenosaga-ds-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-18T13:36:50Z",
+    "pre": true,
+    "tag": "v0.9.2",
+    "url": "https://github.com/CursedTolonos/xenosaga-ds-english/releases/tag/v0.9.2"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-18T09:06:58Z",
+    "desc": "Fan-made English translation patch for Xenosaga I+II (Nintendo DS). Patch only, no ROM.",
+    "full": "CursedTolonos/xenosaga-ds-english",
+    "lang": "Python",
+    "pushed": "2026-12-18T13:36:49Z",
+    "size": 1731,
+    "stars": 0
+   },
+   "shots": []
   },
   "damon-daemon/daikoukai-jidai-4-ds-english": {
    "assetOs": {},
@@ -4816,6 +4843,30 @@
    },
    "shots": []
   },
+  "douggle/baldr-force-exe-ps2-english": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "port": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-18T09:20:43Z",
+    "desc": "Tools and reproduction guide for the Baldr Force EXE (PS2) English port",
+    "full": "douggle/baldr-force-exe-ps2-english",
+    "lang": "Python",
+    "pushed": "2026-12-18T13:57:06Z",
+    "size": 41,
+    "stars": 0
+   },
+   "shots": []
+  },
   "dragoonant/srw-og-moon-dwellers-translation": {
    "noRelease": true,
    "readme": {
@@ -4941,10 +4992,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-06T08:41:30Z",
+    "date": "2026-12-18T14:42:32Z",
     "pre": false,
-    "tag": "mod-battle-voices-originals-ai-1.1.0",
-    "url": "https://github.com/dyzz/srw64-recomp/releases/tag/mod-battle-voices-originals-ai-1.1.0"
+    "tag": "v0.5.5",
+    "url": "https://github.com/dyzz/srw64-recomp/releases/tag/v0.5.5"
    },
    "repo": {
     "archived": false,
@@ -4952,9 +5003,9 @@
     "desc": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
     "full": "dyzz/srw64-recomp",
     "lang": "C++",
-    "pushed": "2026-12-18T11:06:38Z",
-    "size": 235677,
-    "stars": 60
+    "pushed": "2026-12-18T15:25:44Z",
+    "size": 238133,
+    "stars": 61
    },
    "shots": [
     "https://raw.githubusercontent.com/dyzz/srw64-recomp/HEAD/web/public/brand/readme-video-en.webp",
@@ -6743,7 +6794,7 @@
     "lang": "C++",
     "pushed": "2026-12-17T17:46:06Z",
     "size": 25439,
-    "stars": 4
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/2100-off.png",
@@ -7479,7 +7530,7 @@
     "lang": "C",
     "pushed": "2026-12-09T19:29:26Z",
     "size": 36668,
-    "stars": 98
+    "stars": 99
    },
    "shots": []
   },
@@ -9866,10 +9917,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-10-16T20:54:35Z",
+    "date": "2026-12-18T18:54:56Z",
     "pre": false,
-    "tag": "v1.1",
-    "url": "https://github.com/m-mayday/game-translations/releases/tag/v1.1"
+    "tag": "v1.0-hc",
+    "url": "https://github.com/m-mayday/game-translations/releases/tag/v1.0-hc"
    },
    "repo": {
     "archived": false,
@@ -9877,7 +9928,7 @@
     "desc": "",
     "full": "m-mayday/game-translations",
     "lang": null,
-    "pushed": "2026-10-16T20:54:35Z",
+    "pushed": "2026-12-18T18:54:56Z",
     "size": 1589,
     "stars": 34
    },
@@ -9894,10 +9945,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-18T09:48:37Z",
+    "date": "2026-12-18T18:17:45Z",
     "pre": false,
-    "tag": "GameBoyWarsTurboGB_0.9",
-    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameBoyWarsTurboGB_0.9"
+    "tag": "PerfectChoroQGBC_0.9",
+    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9"
    },
    "repo": {
     "archived": false,
@@ -9905,8 +9956,8 @@
     "desc": "Game Boy and Game Boy Color translations made by Claude - Opus 5.5",
     "full": "mariovirgili/Gameboy-AI_Translation",
     "lang": null,
-    "pushed": "2026-12-18T11:30:37Z",
-    "size": 12,
+    "pushed": "2026-12-18T19:13:26Z",
+    "size": 14,
     "stars": 0
    },
    "shots": []
@@ -9927,8 +9978,8 @@
     "desc": "Mirror of Game Boy / Game Boy Color translation patches (.bps / .ips), updated daily",
     "full": "mariovirgili/Gameboy_bps_repo",
     "lang": "Python",
-    "pushed": "2026-12-18T11:29:22Z",
-    "size": 5807,
+    "pushed": "2026-12-18T19:12:20Z",
+    "size": 7007,
     "stars": 0
    },
    "shots": []
@@ -11708,7 +11759,7 @@
     "desc": "English fan translation of Gloria Union (PSP)",
     "full": "mtlgames/gloria-union-en",
     "lang": "Python",
-    "pushed": "2026-12-18T10:13:41Z",
+    "pushed": "2026-12-18T19:40:24Z",
     "size": 15409,
     "stars": 7
    },
@@ -11878,7 +11929,7 @@
     "lang": "Python",
     "pushed": "2026-12-18T09:38:46Z",
     "size": 6633,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/mtlgames/growlanser-psp-en/HEAD/docs/screenshots/01-dialogue.png",
@@ -12075,7 +12126,7 @@
     "lang": "Python",
     "pushed": "2026-12-18T04:49:53Z",
     "size": 487,
-    "stars": 3
+    "stars": 4
    },
    "shots": [
     "https://raw.githubusercontent.com/mtlgames/kabuki-rocks/HEAD/docs/screenshots/01-dialogue.png",
@@ -14289,7 +14340,7 @@
     "lang": "Python",
     "pushed": "2026-12-18T04:50:25Z",
     "size": 10040,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/mtlgames/tokyo-majin-gakuen-kenpuuchou/HEAD/docs/screenshots/01-dialogue.png",
@@ -15439,8 +15490,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-18T11:42:37Z",
-    "size": 337,
+    "pushed": "2026-12-18T19:11:17Z",
+    "size": 592,
     "stars": 2
    },
    "shots": []
@@ -15925,6 +15976,42 @@
     "https://raw.githubusercontent.com/randomprojectsfactory/cosmic-fantasy-pce-english/HEAD/dialogue.png"
    ]
   },
+  "randomprojectsfactory/solo-crisis-saturn-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-18T09:54:40Z",
+    "pre": false,
+    "tag": "v1.0-rc1",
+    "url": "https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/tag/v1.0-rc1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-18T09:48:40Z",
+    "desc": "English fan translation of Solo Crisis (ソロ・クライシス) for the Sega Saturn. Includes an xdelta patch, a beginner’s guide and a Japanese–English script reference.",
+    "full": "randomprojectsfactory/solo-crisis-saturn-english",
+    "lang": "Python",
+    "pushed": "2026-12-18T09:54:40Z",
+    "size": 340,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/randomprojectsfactory/solo-crisis-saturn-english/HEAD/screenshots/opening-forest.png",
+    "https://raw.githubusercontent.com/randomprojectsfactory/solo-crisis-saturn-english/HEAD/screenshots/opening-battle.png",
+    "https://raw.githubusercontent.com/randomprojectsfactory/solo-crisis-saturn-english/HEAD/screenshots/samson.png",
+    "https://raw.githubusercontent.com/randomprojectsfactory/solo-crisis-saturn-english/HEAD/screenshots/listen.png",
+    "https://raw.githubusercontent.com/randomprojectsfactory/solo-crisis-saturn-english/HEAD/screenshots/word-book.png",
+    "https://raw.githubusercontent.com/randomprojectsfactory/solo-crisis-saturn-english/HEAD/screenshots/save.png"
+   ]
+  },
   "randomprojectsfactory/xak-i-ii-pce-english": {
    "assetOs": {},
    "readme": {
@@ -16361,10 +16448,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-18T01:06:36Z",
+    "date": "2026-12-18T15:28:19Z",
     "pre": false,
-    "tag": "v0.8.1",
-    "url": "https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/tag/v0.8.1"
+    "tag": "v0.8.2",
+    "url": "https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/tag/v0.8.2"
    },
    "repo": {
     "archived": false,
@@ -16372,8 +16459,8 @@
     "desc": "English fan translation of Gunparade Orchestra White Chapter for PlayStation 2 (SCPS-15104)",
     "full": "retro-trans/Gunparade-Orchestra-White-Chapter",
     "lang": "Python",
-    "pushed": "2026-12-18T01:07:36Z",
-    "size": 2432,
+    "pushed": "2026-12-18T15:28:19Z",
+    "size": 2516,
     "stars": 0
    },
    "shots": []
@@ -16705,8 +16792,8 @@
     "desc": "Rhythm Heaven Advance: A project set to localize and translate the GBA game \"Rhythm Tengoku\" to English",
     "full": "RHAdvance/RhythmHeavenAdvance",
     "lang": "C",
-    "pushed": "2026-12-03T17:57:42Z",
-    "size": 102032,
+    "pushed": "2026-12-18T14:58:16Z",
+    "size": 102063,
     "stars": 167
    },
    "shots": [
@@ -17029,7 +17116,7 @@
     "lang": null,
     "pushed": "2026-11-01T20:06:17Z",
     "size": 1537,
-    "stars": 4
+    "stars": 5
    },
    "shots": [
     "https://raw.githubusercontent.com/rowdorfin/RowdyTranslation/HEAD/images/title-screen.jpg",
@@ -17846,7 +17933,7 @@
     "lang": null,
     "pushed": "2026-12-12T08:27:36Z",
     "size": 7439,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/smt-if-english/HEAD/docs/opening.gif",
@@ -18409,7 +18496,7 @@
     "lang": null,
     "pushed": "2026-12-10T18:04:24Z",
     "size": 1363,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
@@ -19485,7 +19572,7 @@
     "lang": null,
     "pushed": "2026-12-13T06:24:00Z",
     "size": 8045,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/kings-field-additional-i-psp-english/HEAD/screenshots/01_title.png",
@@ -20646,10 +20733,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-16T05:38:35Z",
+    "date": "2026-12-18T19:40:12Z",
     "pre": false,
-    "tag": "v1.2.3",
-    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.2.3"
+    "tag": "v1.2.4",
+    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.2.4"
    },
    "repo": {
     "archived": false,
@@ -20657,7 +20744,7 @@
     "desc": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original",
     "full": "vVKamiVv/Open-Catbox-Project",
     "lang": "Rust",
-    "pushed": "2026-12-16T05:38:35Z",
+    "pushed": "2026-12-18T19:40:12Z",
     "size": 20578,
     "stars": 6
    },
@@ -20813,10 +20900,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-14T22:57:47Z",
-    "pre": true,
-    "tag": "v1.0-rc1",
-    "url": "https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English/releases/tag/v1.0-rc1"
+    "date": "2026-12-18T16:56:34Z",
+    "pre": false,
+    "tag": "v1.0-rc1.1",
+    "url": "https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English/releases/tag/v1.0-rc1.1"
    },
    "repo": {
     "archived": false,
@@ -20824,8 +20911,8 @@
     "desc": "English localization of Captain Tsubasa: Challenge of the Golden Generation for Nintendo GameCube.",
     "full": "wakabayashy/Captain-Tsubasa-GameCube-English",
     "lang": null,
-    "pushed": "2026-12-15T16:52:52Z",
-    "size": 861,
+    "pushed": "2026-12-18T16:57:47Z",
+    "size": 862,
     "stars": 0
    },
    "shots": [
