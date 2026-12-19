@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-18T19:51:34Z",
+ "generated": "2026-12-19T00:42:10Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -299,7 +299,7 @@
     "lang": "C",
     "pushed": "2026-12-16T07:58:30Z",
     "size": 24830,
-    "stars": 46
+    "stars": 47
    },
    "shots": []
   },
@@ -2945,7 +2945,7 @@
     "lang": "Python",
     "pushed": "2026-12-07T04:26:03Z",
     "size": 1335,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/Crisito87/operation-phoenix/HEAD/images/race-art-truck.png",
@@ -4006,7 +4006,7 @@
     "lang": "Perl",
     "pushed": "2026-11-09T15:30:40Z",
     "size": 43933,
-    "stars": 7
+    "stars": 8
    },
    "shots": [
     "https://raw.githubusercontent.com/DerekPascarella/UniversalDreamcastPatcher/main/screenshots/screenshot.png",
@@ -5130,8 +5130,8 @@
     "desc": "Suíte corporativa de tradução e localização automatizada para o PSBBN Definitive Project (PlayStation 2) em 40 idiomas.",
     "full": "Emertels/PSBBN-Translator",
     "lang": "PowerShell",
-    "pushed": "2026-12-17T20:45:36Z",
-    "size": 9071,
+    "pushed": "2026-12-18T22:07:59Z",
+    "size": 9083,
     "stars": 2
    },
    "shots": [
@@ -6381,7 +6381,7 @@
     "lang": "Python",
     "pushed": "2026-12-03T23:48:28Z",
     "size": 62,
-    "stars": 4
+    "stars": 5
    },
    "shots": []
   },
@@ -6740,7 +6740,7 @@
     "lang": null,
     "pushed": "2026-12-18T00:42:23Z",
     "size": 3,
-    "stars": 9
+    "stars": 10
    },
    "shots": []
   },
@@ -9956,8 +9956,8 @@
     "desc": "Game Boy and Game Boy Color translations made by Claude - Opus 5.5",
     "full": "mariovirgili/Gameboy-AI_Translation",
     "lang": null,
-    "pushed": "2026-12-18T19:13:26Z",
-    "size": 14,
+    "pushed": "2026-12-19T00:03:40Z",
+    "size": 15,
     "stars": 0
    },
    "shots": []
@@ -9978,8 +9978,8 @@
     "desc": "Mirror of Game Boy / Game Boy Color translation patches (.bps / .ips), updated daily",
     "full": "mariovirgili/Gameboy_bps_repo",
     "lang": "Python",
-    "pushed": "2026-12-18T19:12:20Z",
-    "size": 7007,
+    "pushed": "2026-12-19T00:16:51Z",
+    "size": 7637,
     "stars": 0
    },
    "shots": []
@@ -11760,7 +11760,7 @@
     "full": "mtlgames/gloria-union-en",
     "lang": "Python",
     "pushed": "2026-12-18T19:40:24Z",
-    "size": 15409,
+    "size": 15411,
     "stars": 7
    },
    "shots": [
@@ -13140,7 +13140,7 @@
     "desc": "English fan translation of Tadaima Yuusha Boshuuchuu Okawari (SNES)",
     "full": "mtlgames/tadaima-yuusha-boshuuchuu-okawari-en",
     "lang": "Python",
-    "pushed": "2026-12-18T04:57:09Z",
+    "pushed": "2026-12-18T21:30:25Z",
     "size": 3772,
     "stars": 0
    },
@@ -13391,11 +13391,16 @@
     "desc": "English fan translation of Velldeselba Senki - Tsubasa no Kunshou (PSX)",
     "full": "mtlgames/velldeselba-senki",
     "lang": "Python",
-    "pushed": "2026-11-25T02:26:30Z",
-    "size": 2035,
+    "pushed": "2026-12-18T21:13:14Z",
+    "size": 2138,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/velldeselba-senki/HEAD/docs/screenshots/01-dialogue.png",
+    "https://raw.githubusercontent.com/mtlgames/velldeselba-senki/HEAD/docs/screenshots/02-status.png",
+    "https://raw.githubusercontent.com/mtlgames/velldeselba-senki/HEAD/docs/screenshots/03-sortie.png",
+    "https://raw.githubusercontent.com/mtlgames/velldeselba-senki/HEAD/docs/screenshots/04-airship.png"
+   ]
   },
   "minhnhattonthat/yggdra-unison-seiken-buyuuden-en": {
    "assetOs": {},
@@ -13420,11 +13425,16 @@
     "desc": "English fan translation of Yggdra Unison: Seiken Buyuuden (NDS)",
     "full": "mtlgames/yggdra-unison-seiken-buyuuden-en",
     "lang": "Python",
-    "pushed": "2026-11-25T03:54:30Z",
-    "size": 11638,
+    "pushed": "2026-12-18T21:34:17Z",
+    "size": 11948,
     "stars": 4
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/yggdra-unison-seiken-buyuuden-en/HEAD/docs/screenshots/01-prologue.png",
+    "https://raw.githubusercontent.com/mtlgames/yggdra-unison-seiken-buyuuden-en/HEAD/docs/screenshots/02-card-select.png",
+    "https://raw.githubusercontent.com/mtlgames/yggdra-unison-seiken-buyuuden-en/HEAD/docs/screenshots/03-battle.png",
+    "https://raw.githubusercontent.com/mtlgames/yggdra-unison-seiken-buyuuden-en/HEAD/docs/screenshots/04-targets.png"
+   ]
   },
   "minhnhattonthat/yu-yu-hakusho-2-english": {
    "assetOs": {},
@@ -13660,6 +13670,35 @@
     "https://raw.githubusercontent.com/moldy094/initial-d-street-stage-english/HEAD/screenshots/mode_menu.png",
     "https://raw.githubusercontent.com/moldy094/initial-d-street-stage-english/HEAD/screenshots/card_text.png"
    ]
+  },
+  "moneymike/initial-d-ios": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-18T17:51:34Z",
+    "pre": false,
+    "tag": "v1.0-english",
+    "url": "https://github.com/MoneyMike/initial-d-ios/releases/tag/v1.0-english"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-18T17:50:59Z",
+    "desc": "Initial D Special Stage (PS2) on iPhone, in English: an iOS build of ps2-native-recomp plus an English translation built from your own disc (no game data in the repo).",
+    "full": "MoneyMike/initial-d-ios",
+    "lang": "C++",
+    "pushed": "2026-12-18T17:51:33Z",
+    "size": 3392,
+    "stars": 0
+   },
+   "shots": []
   },
   "moonanon/elkrone-no-atelier-en": {
    "noRelease": true,
@@ -15490,8 +15529,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-18T19:11:17Z",
-    "size": 592,
+    "pushed": "2026-12-19T00:03:49Z",
+    "size": 668,
     "stars": 2
    },
    "shots": []
@@ -16046,6 +16085,27 @@
     "https://raw.githubusercontent.com/randomprojectsfactory/xak-i-ii-pce-english/HEAD/dialogue-bobby.png",
     "https://raw.githubusercontent.com/randomprojectsfactory/xak-i-ii-pce-english/HEAD/dialogue-doug.png"
    ]
+  },
+  "rash-bandiscoot/medarot-girls-mission---kabuto-ver.-english-translation-project": {
+   "noRelease": true,
+   "readme": {
+    "none": true,
+    "patch": {
+     "ex": {}
+    }
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-18T16:08:23Z",
+    "desc": "A fan translation for Medarot GM for the 3DS",
+    "full": "Rash-Bandiscoot/Medarot-Girls-Mission---Kabuto-Ver.-English-Translation-Project",
+    "lang": null,
+    "pushed": "2026-12-18T16:08:25Z",
+    "size": 0,
+    "stars": 0
+   },
+   "shots": []
   },
   "redeted/megami-ibunroku-persona-ps1-translation": {
    "assetOs": {},
@@ -20745,7 +20805,7 @@
     "full": "vVKamiVv/Open-Catbox-Project",
     "lang": "Rust",
     "pushed": "2026-12-18T19:40:12Z",
-    "size": 20578,
+    "size": 20812,
     "stars": 6
    },
    "shots": [
