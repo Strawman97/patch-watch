@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-19T09:26:43Z",
+ "generated": "2026-12-19T17:12:31Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -5104,25 +5104,41 @@
    "shots": []
   },
   "elehex/dragon-quest-young-yangus": {
-   "noRelease": true,
+   "assetOs": {},
    "readme": {
     "patch": {
-     "ex": {}
+     "ex": {
+      "gfx": true
+     },
+     "mtl": true
     },
     "v": 1
    },
    "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T11:27:40Z",
+    "pre": false,
+    "tag": "0.9.1b",
+    "url": "https://github.com/elehex/Dragon-Quest-Young-Yangus/releases/tag/0.9.1b"
+   },
    "repo": {
     "archived": false,
     "created": "2026-12-19T09:18:44Z",
     "desc": "English translation patch for the PS2 game ドラゴンクエスト 少年ヤンガスと不思議のダンジョン (Dragon Quest: Shōnen Yangus to Fushigi no Dungeon)",
     "full": "elehex/Dragon-Quest-Young-Yangus",
     "lang": null,
-    "pushed": "2026-12-19T09:21:11Z",
-    "size": 0,
+    "pushed": "2026-12-19T11:11:52Z",
+    "size": 17881,
     "stars": 0
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/elehex/Dragon-Quest-Young-Yangus/HEAD/images/gallery-000.png",
+    "https://raw.githubusercontent.com/elehex/Dragon-Quest-Young-Yangus/HEAD/images/gallery-001.png",
+    "https://raw.githubusercontent.com/elehex/Dragon-Quest-Young-Yangus/HEAD/images/gallery-002.png",
+    "https://raw.githubusercontent.com/elehex/Dragon-Quest-Young-Yangus/HEAD/images/gallery-003.png",
+    "https://raw.githubusercontent.com/elehex/Dragon-Quest-Young-Yangus/HEAD/images/gallery-004.png",
+    "https://raw.githubusercontent.com/elehex/Dragon-Quest-Young-Yangus/HEAD/images/gallery-005.png"
+   ]
   },
   "emertels/psbbn-translator": {
    "assetOs": {},
@@ -6566,7 +6582,7 @@
     "full": "goodshepherd23/deSPIRIA-DreamRecomp",
     "lang": "C++",
     "pushed": "2026-12-19T08:48:26Z",
-    "size": 198,
+    "size": 232,
     "stars": 10
    },
    "shots": [
@@ -6861,6 +6877,46 @@
     "https://raw.githubusercontent.com/GuiAugusti/bomberman-land-3-english/HEAD/images/screenshots/black_bomber.webp",
     "https://raw.githubusercontent.com/GuiAugusti/bomberman-land-3-english/HEAD/images/screenshots/quiz.webp",
     "https://raw.githubusercontent.com/GuiAugusti/bomberman-land-3-english/HEAD/images/screenshots/stage_show.webp"
+   ]
+  },
+  "gxfito/clannad-ps3-english-patch": {
+   "assetOs": {
+    "Windows": true
+   },
+   "readme": {
+    "patch": {
+     "ex": {
+      "port": true,
+      "restore": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T09:08:55Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/Gxfito/clannad-ps3-english-patch/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T07:59:00Z",
+    "desc": "An port of the official English translation for CLANNAD on Playstation 3",
+    "full": "Gxfito/clannad-ps3-english-patch",
+    "lang": "C#",
+    "pushed": "2026-12-19T09:23:15Z",
+    "size": 12410,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Gxfito/clannad-ps3-english-patch/HEAD/docs/preview.png",
+    "https://raw.githubusercontent.com/Gxfito/clannad-ps3-english-patch/HEAD/docs/screenshots/01.png",
+    "https://raw.githubusercontent.com/Gxfito/clannad-ps3-english-patch/HEAD/docs/screenshots/02.png",
+    "https://raw.githubusercontent.com/Gxfito/clannad-ps3-english-patch/HEAD/docs/screenshots/03.png",
+    "https://raw.githubusercontent.com/Gxfito/clannad-ps3-english-patch/HEAD/docs/screenshots/04.png",
+    "https://raw.githubusercontent.com/Gxfito/clannad-ps3-english-patch/HEAD/docs/screenshots/05.png"
    ]
   },
   "hab3x/openoutbreak": {
@@ -7189,7 +7245,7 @@
     "lang": null,
     "pushed": "2026-12-19T00:40:34Z",
     "size": 25,
-    "stars": 1
+    "stars": 3
    },
    "shots": []
   },
@@ -8634,7 +8690,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T06:12:34Z",
     "size": 228223,
-    "stars": 74
+    "stars": 75
    },
    "shots": []
   },
@@ -9305,6 +9361,33 @@
     "https://raw.githubusercontent.com/kukfirst/toushin-toshi-3ds-en/HEAD/screenshots/tutorial.png"
    ]
   },
+  "lasombra49/zero4-champ-rrz-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T04:27:38Z",
+    "pre": false,
+    "tag": "1.0",
+    "url": "https://github.com/lasombra49/zero4-champ-rrz-english/releases/tag/1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-04T23:37:08Z",
+    "desc": "English fan translation of Zero 4 Champ RR-Z (SFC, 1995)",
+    "full": "lasombra49/zero4-champ-rrz-english",
+    "lang": "Python",
+    "pushed": "2026-12-19T04:47:12Z",
+    "size": 2073,
+    "stars": 0
+   },
+   "shots": []
+  },
   "legendarydoors/house-of-tarot-english": {
    "assetOs": {},
    "readme": {
@@ -9599,7 +9682,7 @@
     "lang": "Python",
     "pushed": "2025-04-22T15:53:47Z",
     "size": 71902,
-    "stars": 96
+    "stars": 97
    },
    "shots": [
     "https://raw.githubusercontent.com/lifebottle/Tales-of-Innocence-R/HEAD/tools/assets/toir.png",
@@ -9636,7 +9719,7 @@
     "lang": null,
     "pushed": "2026-04-26T21:31:20Z",
     "size": 58,
-    "stars": 19
+    "stars": 20
    },
    "shots": [
     "https://user-images.githubusercontent.com/6155506/196266159-02124af6-98fa-457f-8c82-2575ba78bf1e.png",
@@ -9701,7 +9784,7 @@
     "lang": "Assembly",
     "pushed": "2026-10-13T20:12:27Z",
     "size": 15729,
-    "stars": 106
+    "stars": 107
    },
    "shots": [
     "https://github.com/user-attachments/assets/ab140158-20b1-45fc-8f32-b877cb3aafec",
@@ -9950,7 +10033,7 @@
     "lang": null,
     "pushed": "2026-12-18T18:54:56Z",
     "size": 1589,
-    "stars": 34
+    "stars": 35
    },
    "shots": []
   },
@@ -9965,10 +10048,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-18T18:17:45Z",
+    "date": "2026-12-19T15:04:55Z",
     "pre": false,
-    "tag": "PerfectChoroQGBC_0.9",
-    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9"
+    "tag": "ToHeartGBA_0.9",
+    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ToHeartGBA_0.9"
    },
    "repo": {
     "archived": false,
@@ -9976,7 +10059,7 @@
     "desc": "Game Boy and Game Boy Color translations made by Claude - Opus 5.5",
     "full": "mariovirgili/Gameboy-AI_Translation",
     "lang": null,
-    "pushed": "2026-12-19T00:03:40Z",
+    "pushed": "2026-12-19T15:04:55Z",
     "size": 15,
     "stars": 0
    },
@@ -9998,8 +10081,8 @@
     "desc": "Mirror of Game Boy / Game Boy Color translation patches (.bps / .ips), updated daily",
     "full": "mariovirgili/Gameboy_bps_repo",
     "lang": "Python",
-    "pushed": "2026-12-19T00:16:51Z",
-    "size": 7691,
+    "pushed": "2026-12-19T14:10:59Z",
+    "size": 7696,
     "stars": 0
    },
    "shots": []
@@ -14026,7 +14109,34 @@
    "shots": []
   },
   "mtlgames/bakumatsu-roman-gekka-no-kenshi-en": {
-   "notFound": true
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-17T03:48:48Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/bakumatsu-roman-gekka-no-kenshi-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-16T11:22:18Z",
+    "desc": "English fan translation of Bakumatsu Roman - Gekka no Kenshi (PSX)",
+    "full": "mtlgames/bakumatsu-roman-gekka-no-kenshi-en",
+    "lang": "Python",
+    "pushed": "2026-12-19T12:17:30Z",
+    "size": 5951,
+    "stars": 1
+   },
+   "shots": []
   },
   "mtlgames/dragon-knight-4-psx-en": {
    "assetOs": {},
@@ -14038,10 +14148,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-14T22:08:08Z",
+    "date": "2026-12-19T11:23:44Z",
     "pre": false,
-    "tag": "v1.0",
-    "url": "https://github.com/mtlgames/dragon-knight-4-psx-en/releases/tag/v1.0"
+    "tag": "v1.1",
+    "url": "https://github.com/mtlgames/dragon-knight-4-psx-en/releases/tag/v1.1"
    },
    "repo": {
     "archived": false,
@@ -14049,8 +14159,8 @@
     "desc": "English fan translation of Dragon Knight 4 (PSX)",
     "full": "mtlgames/dragon-knight-4-psx-en",
     "lang": "Python",
-    "pushed": "2026-12-18T04:53:26Z",
-    "size": 11311,
+    "pushed": "2026-12-19T11:36:53Z",
+    "size": 11762,
     "stars": 1
    },
    "shots": [
@@ -17106,6 +17216,49 @@
     "https://github.com/user-attachments/assets/ed6f70bb-5e39-4223-932f-79c0082c0212"
    ]
   },
+  "romh-acking/for-frogs-the-bell-tolls-gb-en": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T02:10:10Z",
+    "desc": "A complete English translation of Kaeru no Tame ni Kane wa Naru for the Game Boy",
+    "full": "romh-acking/for-frogs-the-bell-tolls-gb-en",
+    "lang": "Assembly",
+    "pushed": "2026-12-19T02:40:17Z",
+    "size": 2477,
+    "stars": 2
+   },
+   "shots": []
+  },
+  "romh-acking/for-frogs-the-bell-tolls-gb-en-manual": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T02:35:12Z",
+    "desc": "For Frogs the Bell Tolls (Game Boy): Manual English translation ",
+    "full": "romh-acking/for-frogs-the-bell-tolls-gb-en-manual",
+    "lang": null,
+    "pushed": "2026-12-19T02:52:04Z",
+    "size": 124371,
+    "stars": 0
+   },
+   "shots": []
+  },
   "romh-acking/metal-slader-glory-fc-en-manual": {
    "noRelease": true,
    "readme": {
@@ -17772,6 +17925,44 @@
     "https://raw.githubusercontent.com/second-save/gulliver-boy-saturn-en/HEAD/docs/screens/save.png",
     "https://raw.githubusercontent.com/second-save/gulliver-boy-saturn-en/HEAD/docs/screens/dialogue.png",
     "https://raw.githubusercontent.com/second-save/gulliver-boy-saturn-en/HEAD/docs/screens/choice.png"
+   ]
+  },
+  "second-save/initial-d-ps1-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T09:03:46Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/second-save/initial-d-ps1-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T09:00:58Z",
+    "desc": "English fan translation of Initial D (PS1, SLPS-01793): story, movie subtitles, staff roll, menus and graphics text. No game data included.",
+    "full": "second-save/initial-d-ps1-en",
+    "lang": "Python",
+    "pushed": "2026-12-19T09:03:45Z",
+    "size": 1705,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/second-save/initial-d-ps1-en/HEAD/docs/media/initial-d-en.gif",
+    "https://raw.githubusercontent.com/second-save/initial-d-ps1-en/HEAD/docs/media/01_story.png",
+    "https://raw.githubusercontent.com/second-save/initial-d-ps1-en/HEAD/docs/media/02_card.png",
+    "https://raw.githubusercontent.com/second-save/initial-d-ps1-en/HEAD/docs/media/03_movie.png",
+    "https://raw.githubusercontent.com/second-save/initial-d-ps1-en/HEAD/docs/media/04_practice.png",
+    "https://raw.githubusercontent.com/second-save/initial-d-ps1-en/HEAD/docs/media/05_course.png"
    ]
   },
   "second-save/kaisoku-tenshi-en": {
@@ -20582,6 +20773,29 @@
    },
    "shots": []
   },
+  "unabandonware/excitingbassenglish": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {
+      "restore": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T05:27:10Z",
+    "desc": "An English translation patch for Exciting Bass (GBA), pulling from the international releases of these games",
+    "full": "Unabandonware/ExcitingBassEnglish",
+    "lang": null,
+    "pushed": "2026-12-19T05:31:30Z",
+    "size": 11,
+    "stars": 0
+   },
+   "shots": []
+  },
   "vinheim3/sakurawars1-disasm": {
    "assetOs": {
     "Windows": true
@@ -20732,7 +20946,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T02:23:55Z",
     "size": 5107,
-    "stars": 310
+    "stars": 311
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
