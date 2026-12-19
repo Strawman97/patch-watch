@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-19T00:42:10Z",
+ "generated": "2026-12-19T09:26:43Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -299,7 +299,7 @@
     "lang": "C",
     "pushed": "2026-12-16T07:58:30Z",
     "size": 24830,
-    "stars": 47
+    "stars": 49
    },
    "shots": []
   },
@@ -614,7 +614,7 @@
     "lang": "Python",
     "pushed": "2026-12-10T20:15:56Z",
     "size": 2331,
-    "stars": 4
+    "stars": 5
    },
    "shots": []
   },
@@ -839,7 +839,7 @@
     "lang": "HTML",
     "pushed": "2026-10-10T19:15:59Z",
     "size": 7791,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -2413,7 +2413,7 @@
     "lang": "C",
     "pushed": "2026-10-24T14:53:11Z",
     "size": 921,
-    "stars": 16
+    "stars": 15
    },
    "shots": []
   },
@@ -4861,8 +4861,8 @@
     "desc": "Tools and reproduction guide for the Baldr Force EXE (PS2) English port",
     "full": "douggle/baldr-force-exe-ps2-english",
     "lang": "Python",
-    "pushed": "2026-12-18T13:57:06Z",
-    "size": 41,
+    "pushed": "2026-12-19T05:30:18Z",
+    "size": 81,
     "stars": 0
    },
    "shots": []
@@ -5104,7 +5104,25 @@
    "shots": []
   },
   "elehex/dragon-quest-young-yangus": {
-   "notFound": true
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T09:18:44Z",
+    "desc": "English translation patch for the PS2 game ドラゴンクエスト 少年ヤンガスと不思議のダンジョン (Dragon Quest: Shōnen Yangus to Fushigi no Dungeon)",
+    "full": "elehex/Dragon-Quest-Young-Yangus",
+    "lang": null,
+    "pushed": "2026-12-19T09:21:11Z",
+    "size": 0,
+    "stars": 0
+   },
+   "shots": []
   },
   "emertels/psbbn-translator": {
    "assetOs": {},
@@ -5304,7 +5322,7 @@
     "lang": "Python",
     "pushed": "2026-12-11T00:43:58Z",
     "size": 135162,
-    "stars": 53
+    "stars": 54
    },
    "shots": [
     "https://img.youtube.com/vi/JagQnseBXvo/maxresdefault.jpg"
@@ -6536,10 +6554,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-16T19:08:13Z",
+    "date": "2026-12-19T08:48:27Z",
     "pre": false,
-    "tag": "v0.1.8",
-    "url": "https://github.com/goodshepherd23/deSPIRIA-DreamRecomp/releases/tag/v0.1.8"
+    "tag": "v0.1.9",
+    "url": "https://github.com/goodshepherd23/deSPIRIA-DreamRecomp/releases/tag/v0.1.9"
    },
    "repo": {
     "archived": false,
@@ -6547,9 +6565,9 @@
     "desc": "Play deSPIRIA (Dreamcast, English fan translation) natively on Windows with dream-recomp. Build-from-source kit: bring your own patched disc.",
     "full": "goodshepherd23/deSPIRIA-DreamRecomp",
     "lang": "C++",
-    "pushed": "2026-12-16T19:48:25Z",
+    "pushed": "2026-12-19T08:48:26Z",
     "size": 198,
-    "stars": 9
+    "stars": 10
    },
    "shots": [
     "https://i.ytimg.com/vi/de-8Vz5Ng0A/hqdefault.jpg"
@@ -6740,7 +6758,7 @@
     "lang": null,
     "pushed": "2026-12-18T00:42:23Z",
     "size": 3,
-    "stars": 10
+    "stars": 9
    },
    "shots": []
   },
@@ -6781,10 +6799,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-17T17:46:11Z",
+    "date": "2026-12-19T05:46:41Z",
     "pre": false,
-    "tag": "v0.9.1",
-    "url": "https://github.com/gta191977649/SkyGfx-VCS/releases/tag/v0.9.1"
+    "tag": "v0.10.0",
+    "url": "https://github.com/gta191977649/SkyGfx-VCS/releases/tag/v0.10.0"
    },
    "repo": {
     "archived": false,
@@ -6792,17 +6810,17 @@
     "desc": "Unofficial x64 Direct3D 9 patch for GTA Vice City Stories 20th Anniversary Edition with PS2-style post effects and localized graphics options.",
     "full": "gta191977649/SkyGfx-VCS",
     "lang": "C++",
-    "pushed": "2026-12-17T17:46:06Z",
-    "size": 25439,
+    "pushed": "2026-12-19T05:46:11Z",
+    "size": 37300,
     "stars": 3
    },
    "shots": [
+    "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/ps2-comparison.png",
+    "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/0706-airport-stock.png",
+    "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/0706-airport-skygfx.png",
     "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/2100-off.png",
     "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/2100-on.png",
-    "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/0600-coast-id4-off.png",
-    "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/0600-coast-id4-on.png",
-    "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/2215-off.png",
-    "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/2215-on.png"
+    "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/0600-coast-id4-off.png"
    ]
   },
   "guiaugusti/bomberman-land-3-english": {
@@ -7048,32 +7066,7 @@
    ]
   },
   "ievy3/psp-reverse-analysis-kit": {
-   "assetOs": {},
-   "readme": {
-    "patch": {
-     "ex": {},
-     "mtl": true
-    },
-    "v": 1
-   },
-   "readmeLure": [],
-   "release": {
-    "date": "2026-11-24T06:18:02Z",
-    "pre": false,
-    "tag": "v1.0.0",
-    "url": "https://github.com/ievy3/psp-reverse-analysis-kit/releases/tag/v1.0.0"
-   },
-   "repo": {
-    "archived": false,
-    "created": "2026-11-24T06:14:55Z",
-    "desc": "AI-agent kit for reverse-analysing Japanese PSP games before fan translation (Claude Code / Codex CLI) — PSP 한글화 전 역분석 키트",
-    "full": "ievy3/psp-reverse-analysis-kit",
-    "lang": "Python",
-    "pushed": "2026-11-24T06:18:02Z",
-    "size": 261,
-    "stars": 0
-   },
-   "shots": []
+   "notFound": true
   },
   "ilex-labs/3ds-japanese-english": {
    "assetOs": {},
@@ -7172,6 +7165,33 @@
     "https://raw.githubusercontent.com/imphostil/kamen-rider-agito-ps1-ai-english-translation/HEAD/gif/04_kra_move_list.gif",
     "https://raw.githubusercontent.com/imphostil/kamen-rider-agito-ps1-ai-english-translation/HEAD/gif/05_kra_gallery_screen.gif"
    ]
+  },
+  "imphostil/ps2-sa2500-hnk-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-18T23:43:02Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/imphostil/ps2-sa2500-hnk-english/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-18T23:37:17Z",
+    "desc": "AI English translation of \"Sega Ages 2500: Hokuto No Ken\" for PlayStation 2",
+    "full": "imphostil/ps2-sa2500-hnk-english",
+    "lang": null,
+    "pushed": "2026-12-19T00:40:34Z",
+    "size": 25,
+    "stars": 1
+   },
+   "shots": []
   },
   "imphuochuynh/luma-jpn-english": {
    "noRelease": true,
@@ -7530,7 +7550,7 @@
     "lang": "C",
     "pushed": "2026-12-09T19:29:26Z",
     "size": 36668,
-    "stars": 99
+    "stars": 100
    },
    "shots": []
   },
@@ -9891,13 +9911,13 @@
     "date": "2026-11-22T03:10:17Z",
     "pre": false,
     "tag": "dq4translation",
-    "url": "https://github.com/luxauraofficial777/dq4zenithianforge/releases/tag/dq4translation"
+    "url": "https://github.com/escc9/dq4zenithianforge/releases/tag/dq4translation"
    },
    "repo": {
     "archived": false,
     "created": "2026-11-21T20:10:41Z",
     "desc": "International version of DQ4 Frankenstein PSX English Translation V1.0A https://drive.google.com/file/d/178_BEVG18u81j09mvvBAYXaqXUFGeHlH/",
-    "full": "luxauraofficial777/dq4zenithianforge",
+    "full": "escc9/dq4zenithianforge",
     "lang": null,
     "pushed": "2026-11-22T03:10:17Z",
     "size": 5494,
@@ -9979,7 +9999,7 @@
     "full": "mariovirgili/Gameboy_bps_repo",
     "lang": "Python",
     "pushed": "2026-12-19T00:16:51Z",
-    "size": 7637,
+    "size": 7691,
     "stars": 0
    },
    "shots": []
@@ -13142,7 +13162,7 @@
     "lang": "Python",
     "pushed": "2026-12-18T21:30:25Z",
     "size": 3772,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/mtlgames/tadaima-yuusha-boshuuchuu-okawari-en/HEAD/docs/screenshots/01-dialogue.png",
@@ -13393,7 +13413,7 @@
     "lang": "Python",
     "pushed": "2026-12-18T21:13:14Z",
     "size": 2138,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/mtlgames/velldeselba-senki/HEAD/docs/screenshots/01-dialogue.png",
@@ -14604,7 +14624,7 @@
     "lang": "Batchfile",
     "pushed": "2026-10-30T14:47:52Z",
     "size": 2647,
-    "stars": 14
+    "stars": 13
    },
    "shots": []
   },
@@ -14673,8 +14693,8 @@
     "desc": "Full-English-Translation-Patch-Release-Experimental-",
     "full": "NekoGun45/-3DS-Super-Robot-Wars-UX---Full-English-Translation-Patch-Release-Experimental-",
     "lang": null,
-    "pushed": "2026-12-13T16:43:28Z",
-    "size": 14209,
+    "pushed": "2026-12-19T06:24:22Z",
+    "size": 16282,
     "stars": 1
    },
    "shots": []
@@ -14885,7 +14905,7 @@
     "lang": null,
     "pushed": "2026-11-16T05:05:42Z",
     "size": 33858,
-    "stars": 8
+    "stars": 7
    },
    "shots": []
   },
@@ -15207,7 +15227,7 @@
     "lang": "C++",
     "pushed": "2026-12-08T08:40:14Z",
     "size": 1020,
-    "stars": 6
+    "stars": 5
    },
    "shots": [
     "https://raw.githubusercontent.com/OZZ0AB/tsukihime-vita/HEAD/assets/livearea/bg.png"
@@ -15529,8 +15549,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-19T00:03:49Z",
-    "size": 668,
+    "pushed": "2026-12-19T06:57:07Z",
+    "size": 183,
     "stars": 2
    },
    "shots": []
@@ -16038,8 +16058,8 @@
     "desc": "English fan translation of Solo Crisis (ソロ・クライシス) for the Sega Saturn. Includes an xdelta patch, a beginner’s guide and a Japanese–English script reference.",
     "full": "randomprojectsfactory/solo-crisis-saturn-english",
     "lang": "Python",
-    "pushed": "2026-12-18T09:54:40Z",
-    "size": 340,
+    "pushed": "2026-12-19T07:09:52Z",
+    "size": 350,
     "stars": 1
    },
    "shots": [
@@ -16508,10 +16528,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-18T15:28:19Z",
+    "date": "2026-12-19T04:14:51Z",
     "pre": false,
-    "tag": "v0.8.2",
-    "url": "https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/tag/v0.8.2"
+    "tag": "v0.8.5",
+    "url": "https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/tag/v0.8.5"
    },
    "repo": {
     "archived": false,
@@ -16519,9 +16539,9 @@
     "desc": "English fan translation of Gunparade Orchestra White Chapter for PlayStation 2 (SCPS-15104)",
     "full": "retro-trans/Gunparade-Orchestra-White-Chapter",
     "lang": "Python",
-    "pushed": "2026-12-18T15:28:19Z",
-    "size": 2516,
-    "stars": 0
+    "pushed": "2026-12-19T04:14:50Z",
+    "size": 2544,
+    "stars": 1
    },
    "shots": []
   },
@@ -16642,7 +16662,7 @@
     "lang": "Python",
     "pushed": "2026-11-17T08:37:00Z",
     "size": 3162,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -16854,7 +16874,7 @@
     "lang": "C",
     "pushed": "2026-12-18T14:58:16Z",
     "size": 102063,
-    "stars": 167
+    "stars": 166
    },
    "shots": [
     "https://raw.githubusercontent.com/RHAdvance/RhythmHeavenAdvance/HEAD/media/rha.png?raw=true"
@@ -17250,7 +17270,6 @@
     "patch": {
      "cov": "Complete",
      "ex": {
-      "gameplay": true,
       "gfx": true
      }
     },
@@ -17263,8 +17282,8 @@
     "desc": "Improvement hack of beyblade 2002 gba game",
     "full": "Sabal-Shrestha/beyblade-2002-gba-enhanced",
     "lang": null,
-    "pushed": "2026-12-15T05:46:51Z",
-    "size": 3943,
+    "pushed": "2026-12-19T04:49:10Z",
+    "size": 4831,
     "stars": 0
    },
    "shots": []
@@ -18556,7 +18575,7 @@
     "lang": null,
     "pushed": "2026-12-10T18:04:24Z",
     "size": 1363,
-    "stars": 3
+    "stars": 4
    },
    "shots": []
   },
@@ -20713,7 +20732,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T02:23:55Z",
     "size": 5107,
-    "stars": 309
+    "stars": 310
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
@@ -20793,10 +20812,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-18T19:40:12Z",
+    "date": "2026-12-19T02:13:44Z",
     "pre": false,
-    "tag": "v1.2.4",
-    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.2.4"
+    "tag": "v1.2.5",
+    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.2.5"
    },
    "repo": {
     "archived": false,
@@ -20804,8 +20823,8 @@
     "desc": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original",
     "full": "vVKamiVv/Open-Catbox-Project",
     "lang": "Rust",
-    "pushed": "2026-12-18T19:40:12Z",
-    "size": 20812,
+    "pushed": "2026-12-19T02:13:43Z",
+    "size": 20894,
     "stars": 6
    },
    "shots": [
