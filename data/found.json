@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2026-12-19T17:12:31Z",
+ "generated": "2026-12-19T21:29:44Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9645,6 +9645,17 @@
    "src": "Romhack Plaza"
   },
   {
+   "fa": "2026-12-19T17:12:31Z",
+   "g": "SEGA",
+   "id": "link:https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis",
+   "l": "https://romhackplaza.org/translations/puzzle-action-tant-r-english-translation-sega-genesis",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Mega Drive",
+   "src": "Romhack Plaza"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Puyo Puyo BOX",
    "grp": "brandnewscooby",
@@ -18942,6 +18953,19 @@
    "src": "GitHub"
   },
   {
+   "d": "Fushigi no Dungeon: Fuurai no Shiren 3 Portable Addendum: bug fixes, Fast Mode and polish for the PSP English patch. Build tools and edits, no game data",
+   "fa": "2026-12-19T21:29:44Z",
+   "g": "Fushigi no Dungeon Fuurai no Shiren 3 Portable Addendum",
+   "id": "fenlir1/fushigi-no-dungeon-fuurai-no-shiren-3-portable-addendum",
+   "k": "fenlir1/fushigi-no-dungeon-fuurai-no-shiren-3-portable-addendum",
+   "l": "https://github.com/fenlir1/Fushigi-no-Dungeon-Fuurai-no-Shiren-3-Portable-Addendum",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Rockman ZX (Mega Man ZX) DS",
    "grp": "geo-kun",
@@ -20715,11 +20739,23 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Pro Yakyuu Super League CD - English Translation - Mega CD PAL Conversion",
-   "fa": "2026-12-19T09:26:43Z",
-   "g": "Pro Yakyuu Super League CD",
-   "id": "link:https://archive.org/details/pro-yakyuu-super-league-cd-pal-english",
-   "l": "https://archive.org/details/pro-yakyuu-super-league-cd-pal-english",
+   "d": "Shining Tears Restoration + Undub v1.2",
+   "fa": "2026-12-19T17:12:31Z",
+   "g": "Shining Tears Restoration +",
+   "id": "link:https://archive.org/details/shining-tears-undub-1.2",
+   "l": "https://archive.org/details/shining-tears-undub-1.2",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PS2",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Arcus I, II, III - English Translation - Mega CD PAL Conversion",
+   "fa": "2026-12-19T21:29:44Z",
+   "g": "Arcus I, II, III",
+   "id": "link:https://archive.org/details/arcus-i-ii-iii-pal-english",
+   "l": "https://archive.org/details/arcus-i-ii-iii-pal-english",
    "lb": [
     "Human translation"
    ],
@@ -20727,11 +20763,11 @@
    "src": "Internet Archive"
   },
   {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.2",
-   "fa": "2026-12-19T09:26:43Z",
+   "d": "VP CotP Voice Restoration + Undub Patch v1.4",
+   "fa": "2026-12-19T21:29:44Z",
    "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.2",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.2",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.4",
    "lb": [
     "Undub"
    ],
@@ -20739,51 +20775,15 @@
    "src": "Internet Archive"
   },
   {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.1",
-   "fa": "2026-12-19T09:26:43Z",
+   "d": "VP CotP Voice Restoration + Undub Patch v1.3",
+   "fa": "2026-12-19T21:29:44Z",
    "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.1",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.1",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.3",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.3",
    "lb": [
     "Undub"
    ],
    "p": "DS",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Meremanoid English Patch",
-   "fa": "2026-12-19T09:26:43Z",
-   "g": "Meremanoid",
-   "id": "link:https://archive.org/details/meremanoid-english",
-   "l": "https://archive.org/details/meremanoid-english",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "PS1",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Operation Phoenix: English 1.0 fan translation patch for Bakusou Dekotora Densetsu (PS1)",
-   "fa": "2026-12-19T17:12:31Z",
-   "g": "Operation Phoenix",
-   "id": "link:https://archive.org/details/operation-phoenix-english-1.0",
-   "l": "https://archive.org/details/operation-phoenix-english-1.0",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "PS1",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Shining Tears Restoration + Undub v1.3",
-   "fa": "2026-12-19T17:12:31Z",
-   "g": "Shining Tears Restoration +",
-   "id": "link:https://archive.org/details/shining-tears-undub-1.3_202611",
-   "l": "https://archive.org/details/shining-tears-undub-1.3_202611",
-   "lb": [
-    "Undub"
-   ],
-   "p": "PS2",
    "src": "Internet Archive"
   },
   {

@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-19T17:12:31Z",
+ "generated": "2026-12-19T21:29:44Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -1922,7 +1922,7 @@
     "lang": null,
     "pushed": "2026-08-15T14:48:31Z",
     "size": 5,
-    "stars": 43
+    "stars": 42
    },
    "shots": []
   },
@@ -7088,6 +7088,78 @@
    },
    "shots": []
   },
+  "hunterpatcher/hxh-wonder-adventure-psp-english-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-13T13:47:55Z",
+    "pre": false,
+    "tag": "v1.1",
+    "url": "https://github.com/HunterPatcher/HxH-Wonder-Adventure-PSP-English-Patch/releases/tag/v1.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-13T12:35:29Z",
+    "desc": "First complete English fan-translation patch (.xdelta) for Hunter x Hunter: Wonder Adventure (PSP / NPJH-50624)",
+    "full": "HunterPatcher/HxH-Wonder-Adventure-PSP-English-Patch",
+    "lang": null,
+    "pushed": "2026-12-19T16:30:33Z",
+    "size": 7514,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/HunterPatcher/HxH-Wonder-Adventure-PSP-English-Patch/HEAD/title.png",
+    "https://raw.githubusercontent.com/HunterPatcher/HxH-Wonder-Adventure-PSP-English-Patch/HEAD/main_menu.png",
+    "https://raw.githubusercontent.com/HunterPatcher/HxH-Wonder-Adventure-PSP-English-Patch/HEAD/character_select.png",
+    "https://raw.githubusercontent.com/HunterPatcher/HxH-Wonder-Adventure-PSP-English-Patch/HEAD/chapter1.png",
+    "https://raw.githubusercontent.com/HunterPatcher/HxH-Wonder-Adventure-PSP-English-Patch/HEAD/gameplay.png"
+   ]
+  },
+  "hunterpatcher/toriko-gourmet-survival-psp-english-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Complete",
+     "ex": {},
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T15:34:37Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/HunterPatcher/Toriko-Gourmet-Survival-PSP-English-Patch/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T15:27:10Z",
+    "desc": "First complete English fan-translation patch (.xdelta + PPSSPP HD UI texture pack) for Toriko: Gourmet Survival (PSP / NPJH-50470)",
+    "full": "HunterPatcher/Toriko-Gourmet-Survival-PSP-English-Patch",
+    "lang": null,
+    "pushed": "2026-12-19T16:34:53Z",
+    "size": 19343,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/HunterPatcher/Toriko-Gourmet-Survival-PSP-English-Patch/HEAD/title.png",
+    "https://raw.githubusercontent.com/HunterPatcher/Toriko-Gourmet-Survival-PSP-English-Patch/HEAD/dialogue.png",
+    "https://raw.githubusercontent.com/HunterPatcher/Toriko-Gourmet-Survival-PSP-English-Patch/HEAD/pause_guide.png",
+    "https://raw.githubusercontent.com/HunterPatcher/Toriko-Gourmet-Survival-PSP-English-Patch/HEAD/foodlist.png",
+    "https://raw.githubusercontent.com/HunterPatcher/Toriko-Gourmet-Survival-PSP-English-Patch/HEAD/guide_1.png",
+    "https://raw.githubusercontent.com/HunterPatcher/Toriko-Gourmet-Survival-PSP-English-Patch/HEAD/guide_2.png"
+   ]
+  },
   "hypermegacrash/mmtextgadget": {
    "assetOs": {},
    "readme": {
@@ -7122,7 +7194,32 @@
    ]
   },
   "ievy3/psp-reverse-analysis-kit": {
-   "notFound": true
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {},
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-11-24T06:18:02Z",
+    "pre": false,
+    "tag": "v1.0.0",
+    "url": "https://github.com/ievy3/psp-reverse-analysis-kit/releases/tag/v1.0.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-24T06:14:55Z",
+    "desc": "AI-agent kit for reverse-analysing Japanese PSP games before fan translation (Claude Code / Codex CLI) — PSP 한글화 전 역분석 키트",
+    "full": "ievy3/psp-reverse-analysis-kit",
+    "lang": "Python",
+    "pushed": "2026-11-24T06:18:02Z",
+    "size": 261,
+    "stars": 0
+   },
+   "shots": []
   },
   "ilex-labs/3ds-japanese-english": {
    "assetOs": {},
@@ -7824,6 +7921,29 @@
     "pushed": "2026-06-18T19:53:02Z",
     "size": 514,
     "stars": 6
+   },
+   "shots": []
+  },
+  "jaedenschafer/dead-sea-scrolls-english": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {
+      "restore": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-02T20:00:15Z",
+    "desc": "Free, open English texts of the Dead Sea Scrolls in JSON, CSV and Markdown: 20 texts including 1 Enoch, the Temple Scroll, Melchizedek Scroll, Genesis Apocryphon, Copper Scroll, MMT, Community Rule and War Scroll.",
+    "full": "jaedenschafer/dead-sea-scrolls-english",
+    "lang": "Python",
+    "pushed": "2026-12-19T17:30:23Z",
+    "size": 1190,
+    "stars": 0
    },
    "shots": []
   },
@@ -9478,8 +9598,8 @@
     "desc": "An attempt to create a patch for Narikiri Dungeon X (PSP).",
     "full": "lifebottle/Narikiri-Dungeon-X",
     "lang": "JavaScript",
-    "pushed": "2026-11-22T15:52:19Z",
-    "size": 22632,
+    "pushed": "2026-12-19T18:52:00Z",
+    "size": 22697,
     "stars": 61
    },
    "shots": [
@@ -17232,7 +17352,7 @@
     "desc": "A complete English translation of Kaeru no Tame ni Kane wa Naru for the Game Boy",
     "full": "romh-acking/for-frogs-the-bell-tolls-gb-en",
     "lang": "Assembly",
-    "pushed": "2026-12-19T02:40:17Z",
+    "pushed": "2026-12-19T18:13:15Z",
     "size": 2477,
     "stars": 2
    },
@@ -17255,7 +17375,7 @@
     "lang": null,
     "pushed": "2026-12-19T02:52:04Z",
     "size": 124371,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -19156,7 +19276,7 @@
     "lang": "Python",
     "pushed": "2026-12-08T21:54:55Z",
     "size": 6171,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/RetroKingArthur/machi-ing-maker-3-tousouchuu-english-patch/HEAD/screenshots/title.png",
@@ -19829,10 +19949,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-13T06:24:00Z",
+    "date": "2026-12-19T18:06:41Z",
     "pre": false,
-    "tag": "v1.0.3",
-    "url": "https://github.com/suddenlythis/kings-field-additional-i-psp-english/releases/tag/v1.0.3"
+    "tag": "v1.0.4",
+    "url": "https://github.com/suddenlythis/kings-field-additional-i-psp-english/releases/tag/v1.0.4"
    },
    "repo": {
     "archived": false,
@@ -19840,8 +19960,8 @@
     "desc": "King's Field: Additional I (PSP) English translation",
     "full": "suddenlythis/kings-field-additional-i-psp-english",
     "lang": null,
-    "pushed": "2026-12-13T06:24:00Z",
-    "size": 8045,
+    "pushed": "2026-12-19T18:47:41Z",
+    "size": 8178,
     "stars": 3
    },
    "shots": [
@@ -19865,10 +19985,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-13T06:24:46Z",
+    "date": "2026-12-19T18:07:27Z",
     "pre": false,
-    "tag": "v1.0.2",
-    "url": "https://github.com/suddenlythis/kings-field-additional-ii-psp-english/releases/tag/v1.0.2"
+    "tag": "v1.0.3",
+    "url": "https://github.com/suddenlythis/kings-field-additional-ii-psp-english/releases/tag/v1.0.3"
    },
    "repo": {
     "archived": false,
@@ -19876,8 +19996,8 @@
     "desc": "King's Field: Additional II (PSP) English translation",
     "full": "suddenlythis/kings-field-additional-ii-psp-english",
     "lang": null,
-    "pushed": "2026-12-13T06:24:46Z",
-    "size": 7239,
+    "pushed": "2026-12-19T18:47:55Z",
+    "size": 7410,
     "stars": 2
    },
    "shots": [
@@ -21037,8 +21157,8 @@
     "desc": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original",
     "full": "vVKamiVv/Open-Catbox-Project",
     "lang": "Rust",
-    "pushed": "2026-12-19T02:13:43Z",
-    "size": 20894,
+    "pushed": "2026-12-19T18:29:01Z",
+    "size": 20896,
     "stars": 6
    },
    "shots": [
