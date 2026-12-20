@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-20T12:38:41Z",
+ "generated": "2026-12-20T19:24:45Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -1219,6 +1219,33 @@
    "shots": [
     "http://i.imgur.com/P8ypaT4.png"
    ]
+  },
+  "baxoik/oretsuba-eng": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-20T11:16:34Z",
+    "pre": false,
+    "tag": "1.0.0",
+    "url": "https://github.com/baxoik/oretsuba-eng/releases/tag/1.0.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T22:17:02Z",
+    "desc": "english patch for the vita version of Oretachi ni tsubasa wa nai",
+    "full": "baxoik/oretsuba-eng",
+    "lang": null,
+    "pushed": "2026-12-20T11:16:34Z",
+    "size": 0,
+    "stars": 0
+   },
+   "shots": []
   },
   "bcrew1375/snes-translation-workstation": {
    "noRelease": true,
@@ -2512,7 +2539,7 @@
     "lang": null,
     "pushed": "2026-07-13T01:27:06Z",
     "size": 7189,
-    "stars": 9
+    "stars": 10
    },
    "shots": [
     "https://raw.githubusercontent.com/camd11/srw-og-gaiden-en/HEAD/screenshots/19_recap_crawl.png",
@@ -3034,10 +3061,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-15T18:28:32Z",
+    "date": "2026-12-20T17:48:06Z",
     "pre": true,
-    "tag": "v0.9.2",
-    "url": "https://github.com/damon-daemon/genghis-khan-4-english/releases/tag/v0.9.2"
+    "tag": "v0.9.3",
+    "url": "https://github.com/damon-daemon/genghis-khan-4-english/releases/tag/v0.9.3"
    },
    "repo": {
     "archived": false,
@@ -3045,9 +3072,9 @@
     "desc": "English fan translation patch for Aoki Ookami to Shiroki Mejika IV (Genghis Khan IV, PlayStation)",
     "full": "damon-daemon/genghis-khan-4-english",
     "lang": "Python",
-    "pushed": "2026-11-15T18:28:32Z",
-    "size": 1492,
-    "stars": 1
+    "pushed": "2026-12-20T18:33:06Z",
+    "size": 1502,
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/damon-daemon/genghis-khan-4-english/HEAD/docs/screenshots/01_title_menu.png",
@@ -4006,7 +4033,7 @@
     "lang": "Perl",
     "pushed": "2026-11-09T15:30:40Z",
     "size": 43933,
-    "stars": 8
+    "stars": 9
    },
    "shots": [
     "https://raw.githubusercontent.com/DerekPascarella/UniversalDreamcastPatcher/main/screenshots/screenshot.png",
@@ -4863,7 +4890,7 @@
     "lang": "Python",
     "pushed": "2026-12-19T05:30:18Z",
     "size": 81,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -5409,7 +5436,7 @@
     "lang": null,
     "pushed": "2026-11-23T18:24:58Z",
     "size": 151,
-    "stars": 4
+    "stars": 5
    },
    "shots": [
     "https://github.com/user-attachments/assets/e0cf036e-a6b0-4730-a283-48676759e79a",
@@ -5663,7 +5690,7 @@
     "lang": null,
     "pushed": "2026-09-12T18:23:25Z",
     "size": 727,
-    "stars": 153
+    "stars": 154
    },
    "shots": [
     "https://github.com/user-attachments/assets/9fd1ba5d-f831-4622-a516-c68865e4438b",
@@ -6043,7 +6070,7 @@
     "lang": null,
     "pushed": "2026-08-27T12:32:04Z",
     "size": 8,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
@@ -6860,7 +6887,7 @@
     "lang": "C++",
     "pushed": "2026-12-19T05:46:11Z",
     "size": 37300,
-    "stars": 3
+    "stars": 6
    },
    "shots": [
     "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/ps2-comparison.png",
@@ -7374,7 +7401,7 @@
     "lang": null,
     "pushed": "2026-12-19T00:40:34Z",
     "size": 25,
-    "stars": 3
+    "stars": 4
    },
    "shots": []
   },
@@ -7916,8 +7943,8 @@
     "desc": "Complete English localization and custom 68000 dual-CPU subtitle engine for Warau Salesman (Sega Mega-CD, 1993)",
     "full": "jadekitten/warau-salesman-en",
     "lang": "Python",
-    "pushed": "2026-12-18T04:14:32Z",
-    "size": 8645,
+    "pushed": "2026-12-20T17:55:13Z",
+    "size": 13550,
     "stars": 0
    },
    "shots": [
@@ -7960,6 +7987,7 @@
    "noRelease": true,
    "readme": {
     "patch": {
+     "cov": "Partial",
      "ex": {
       "restore": true
      }
@@ -7973,8 +8001,8 @@
     "desc": "Free, open English texts of the Dead Sea Scrolls in JSON, CSV and Markdown: 20 texts including 1 Enoch, the Temple Scroll, Melchizedek Scroll, Genesis Apocryphon, Copper Scroll, MMT, Community Rule and War Scroll.",
     "full": "jaedenschafer/dead-sea-scrolls-english",
     "lang": "Python",
-    "pushed": "2026-12-19T17:30:23Z",
-    "size": 1190,
+    "pushed": "2026-12-20T17:00:06Z",
+    "size": 1848,
     "stars": 0
    },
    "shots": []
@@ -8578,7 +8606,7 @@
     "lang": "Python",
     "pushed": "2026-11-08T03:34:12Z",
     "size": 6317,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -12016,7 +12044,7 @@
     "lang": "Python",
     "pushed": "2026-12-18T19:40:24Z",
     "size": 15411,
-    "stars": 7
+    "stars": 8
    },
    "shots": [
     "https://raw.githubusercontent.com/mtlgames/gloria-union-en/HEAD/docs/screenshots/01-dialogue.png",
@@ -14955,8 +14983,8 @@
     "desc": "Full-English-Translation-Patch-Release-Experimental-",
     "full": "NekoGun45/-3DS-Super-Robot-Wars-UX---Full-English-Translation-Patch-Release-Experimental-",
     "lang": null,
-    "pushed": "2026-12-19T06:24:22Z",
-    "size": 16282,
+    "pushed": "2026-12-20T17:19:16Z",
+    "size": 16286,
     "stars": 1
    },
    "shots": []
@@ -15811,8 +15839,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-20T07:21:38Z",
-    "size": 219,
+    "pushed": "2026-12-20T19:22:47Z",
+    "size": 228,
     "stars": 2
    },
    "shots": []
@@ -16041,7 +16069,7 @@
     "full": "pumpkinhasapatch/dokodemo-psp-english",
     "lang": "Python",
     "pushed": "2026-12-20T12:01:09Z",
-    "size": 4945,
+    "size": 6197,
     "stars": 102
    },
    "shots": [
@@ -16658,7 +16686,7 @@
     "lang": "Python",
     "pushed": "2026-11-04T15:22:30Z",
     "size": 4911,
-    "stars": 3
+    "stars": 4
    },
    "shots": []
   },
@@ -17558,7 +17586,7 @@
     "lang": null,
     "pushed": "2026-11-11T05:20:43Z",
     "size": 2851,
-    "stars": 3
+    "stars": 4
    },
    "shots": [
     "https://raw.githubusercontent.com/RulevoiBanan/kita-e-white-illumination-english-patch/HEAD/screenshots/screenshot-01.png",
@@ -17701,10 +17729,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-13T13:23:06Z",
+    "date": "2026-12-20T17:57:37Z",
     "pre": false,
-    "tag": "v1.1.0",
-    "url": "https://github.com/Santolege/ThousandArmsAndroid/releases/tag/v1.1.0"
+    "tag": "v1.2.0",
+    "url": "https://github.com/Santolege/ThousandArmsAndroid/releases/tag/v1.2.0"
    },
    "repo": {
     "archived": false,
@@ -17712,8 +17740,8 @@
     "desc": "Native Android (arm64-v8a) static recompilation port of Thousand Arms (PS1, 1998) with OpenGL ES 3.0 PGXP, Touch & Gamepad controls, Dual Audio (EN/JP), 116 Trophies, 100s Rewind, and 11-language localization.",
     "full": "Santolege/ThousandArmsAndroid",
     "lang": "Java",
-    "pushed": "2026-12-13T13:22:49Z",
-    "size": 8744,
+    "pushed": "2026-12-20T17:57:21Z",
+    "size": 8748,
     "stars": 3
    },
    "shots": [
@@ -18355,9 +18383,9 @@
     "desc": "English fan translation of Shiren the Wanderer Gaiden: Swordswoman Asuka Arrives! (Dreamcast, 2002). xdelta patches for the Japanese GDI.",
     "full": "second-save/shiren-gaiden-dc-en",
     "lang": "Python",
-    "pushed": "2026-12-20T01:23:57Z",
-    "size": 4812,
-    "stars": 1
+    "pushed": "2026-12-20T14:10:36Z",
+    "size": 4828,
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/shiren-gaiden-dc-en/HEAD/docs/media/asuka-en.gif",
@@ -18823,6 +18851,42 @@
     "https://raw.githubusercontent.com/second-save/twinbee-rpg-en/HEAD/docs/media/04_madoka.png",
     "https://raw.githubusercontent.com/second-save/twinbee-rpg-en/HEAD/docs/media/05_pastel.png",
     "https://raw.githubusercontent.com/second-save/twinbee-rpg-en/HEAD/docs/media/06_warumon_bomb.png"
+   ]
+  },
+  "second-save/zwei-ps2-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-20T11:29:17Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/second-save/zwei-ps2-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-20T11:28:46Z",
+    "desc": "English fan translation of Zwei!! (PS2, SLPM-65663): story, menus, books, graphics text, staff roll. No game data included.",
+    "full": "second-save/zwei-ps2-en",
+    "lang": "Python",
+    "pushed": "2026-12-20T11:29:17Z",
+    "size": 22229,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/second-save/zwei-ps2-en/HEAD/docs/media/zwei-en.gif",
+    "https://raw.githubusercontent.com/second-save/zwei-ps2-en/HEAD/docs/media/01_title.png",
+    "https://raw.githubusercontent.com/second-save/zwei-ps2-en/HEAD/docs/media/02_story.png",
+    "https://raw.githubusercontent.com/second-save/zwei-ps2-en/HEAD/docs/media/03_area.png",
+    "https://raw.githubusercontent.com/second-save/zwei-ps2-en/HEAD/docs/media/04_battle.png",
+    "https://raw.githubusercontent.com/second-save/zwei-ps2-en/HEAD/docs/media/05_bestiary.png"
    ]
   },
   "segatakenshiro/hokuto-ps1-eng": {
@@ -19312,8 +19376,8 @@
     "desc": "Public CI for SFC localization tools",
     "full": "sierbttoto/sfc-localization-harness-ci",
     "lang": "Python",
-    "pushed": "2026-12-20T12:36:25Z",
-    "size": 374,
+    "pushed": "2026-12-20T16:57:55Z",
+    "size": 598,
     "stars": 0
    },
    "shots": []
@@ -19981,7 +20045,7 @@
     "lang": null,
     "pushed": "2026-12-20T00:48:07Z",
     "size": 6985,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/endonesia-ps2-english/HEAD/screenshots/01_title.webp",
@@ -21223,7 +21287,7 @@
     "lang": "HTML",
     "pushed": "2026-12-14T17:29:16Z",
     "size": 27,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -21605,7 +21669,7 @@
     "lang": null,
     "pushed": "2026-12-15T16:52:06Z",
     "size": 4,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -21664,7 +21728,7 @@
     "lang": null,
     "pushed": "2026-12-15T16:51:26Z",
     "size": 17,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
@@ -21721,7 +21785,7 @@
     "lang": null,
     "pushed": "2026-12-15T16:51:21Z",
     "size": 10,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -21742,7 +21806,7 @@
     "lang": null,
     "pushed": "2026-12-15T16:51:18Z",
     "size": 6,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -21766,7 +21830,7 @@
     "lang": null,
     "pushed": "2026-12-15T16:52:09Z",
     "size": 10,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -21787,7 +21851,7 @@
     "lang": null,
     "pushed": "2026-12-15T16:51:28Z",
     "size": 5,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
