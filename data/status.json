@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-19T21:29:44Z",
+ "generated": "2026-12-20T05:19:55Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -155,7 +155,7 @@
     "lang": "Python",
     "pushed": "2026-12-09T09:57:38Z",
     "size": 287,
-    "stars": 4
+    "stars": 5
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/tengai-makyou-2-english/HEAD/docs/screenshot.png"
@@ -214,7 +214,7 @@
     "lang": "Python",
     "pushed": "2026-12-14T10:54:19Z",
     "size": 11894,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -522,8 +522,8 @@
     "desc": "Dragon Quest Monsters: Joker 3 Professional (3DS), the 2021 English fan translation rebuilt with its defects fixed. Two xdelta patches for the Japanese game.",
     "full": "Akoi89/DQMJ3P-english-fixed",
     "lang": "PowerShell",
-    "pushed": "2026-12-12T21:33:42Z",
-    "size": 530578,
+    "pushed": "2026-12-19T23:53:37Z",
+    "size": 530580,
     "stars": 24
    },
    "shots": []
@@ -1047,7 +1047,7 @@
     "lang": null,
     "pushed": "2026-10-23T06:59:36Z",
     "size": 19,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -4933,10 +4933,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-14T01:27:53Z",
+    "date": "2026-12-20T01:42:37Z",
     "pre": true,
-    "tag": "v0.8.0",
-    "url": "https://github.com/dtungsten/Sega-Saturn-Godzilla-Archipelago-Shock-English-Translation/releases/tag/v0.8.0"
+    "tag": "v.0.10.0",
+    "url": "https://github.com/dtungsten/Sega-Saturn-Godzilla-Archipelago-Shock-English-Translation/releases/tag/v.0.10.0"
    },
    "repo": {
     "archived": false,
@@ -4944,8 +4944,8 @@
     "desc": "",
     "full": "dtungsten/Sega-Saturn-Godzilla-Archipelago-Shock-English-Translation",
     "lang": null,
-    "pushed": "2026-12-14T01:27:53Z",
-    "size": 74,
+    "pushed": "2026-12-20T01:46:29Z",
+    "size": 166,
     "stars": 0
    },
    "shots": []
@@ -5003,8 +5003,8 @@
     "desc": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
     "full": "dyzz/srw64-recomp",
     "lang": "C++",
-    "pushed": "2026-12-18T15:25:44Z",
-    "size": 238133,
+    "pushed": "2026-12-20T01:01:15Z",
+    "size": 238085,
     "stars": 61
    },
    "shots": [
@@ -5814,6 +5814,38 @@
    },
    "shots": []
   },
+  "fenlir1/fushigi-no-dungeon-fuurai-no-shiren-3-portable-addendum": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "fixes": true,
+      "retrans": true,
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T17:59:37Z",
+    "pre": false,
+    "tag": "v1.1",
+    "url": "https://github.com/fenlir1/Fushigi-no-Dungeon-Fuurai-no-Shiren-3-Portable-Addendum/releases/tag/v1.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-16T00:13:19Z",
+    "desc": "Fushigi no Dungeon: Fuurai no Shiren 3 Portable Addendum: bug fixes, Fast Mode and polish for the PSP English patch. Build tools and edits, no game data",
+    "full": "fenlir1/Fushigi-no-Dungeon-Fuurai-no-Shiren-3-Portable-Addendum",
+    "lang": "Python",
+    "pushed": "2026-12-19T21:17:20Z",
+    "size": 137,
+    "stars": 0
+   },
+   "shots": []
+  },
   "fiksr/desire-remaster-vita-english-patch": {
    "assetOs": {},
    "readme": {
@@ -6511,7 +6543,7 @@
     "lang": null,
     "pushed": "2026-12-13T13:53:18Z",
     "size": 7,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -6906,8 +6938,8 @@
     "desc": "An port of the official English translation for CLANNAD on Playstation 3",
     "full": "Gxfito/clannad-ps3-english-patch",
     "lang": "C#",
-    "pushed": "2026-12-19T09:23:15Z",
-    "size": 12410,
+    "pushed": "2026-12-19T23:15:30Z",
+    "size": 12413,
     "stars": 1
    },
    "shots": [
@@ -7056,7 +7088,7 @@
     "lang": "Python",
     "pushed": "2026-11-30T20:51:34Z",
     "size": 1632,
-    "stars": 4
+    "stars": 6
    },
    "shots": [
     "https://raw.githubusercontent.com/hexporter/advanced-daisenryaku/HEAD/docs/images/zoomed-map.png",
@@ -7813,10 +7845,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-15T18:04:18Z",
+    "date": "2026-12-19T22:12:35Z",
     "pre": false,
-    "tag": "v1.3",
-    "url": "https://github.com/jadekitten/antiphona-en/releases/tag/v1.3"
+    "tag": "v1.4",
+    "url": "https://github.com/jadekitten/antiphona-en/releases/tag/v1.4"
    },
    "repo": {
     "archived": false,
@@ -7824,8 +7856,8 @@
     "desc": "English fan translation patch for Antiphona no Seikahime ~Tenshi no Gakufu Op.A~ (PSP)",
     "full": "jadekitten/antiphona-en",
     "lang": "Python",
-    "pushed": "2026-12-16T01:50:33Z",
-    "size": 798,
+    "pushed": "2026-12-19T22:12:34Z",
+    "size": 821,
     "stars": 0
    },
    "shots": []
@@ -17352,8 +17384,8 @@
     "desc": "A complete English translation of Kaeru no Tame ni Kane wa Naru for the Game Boy",
     "full": "romh-acking/for-frogs-the-bell-tolls-gb-en",
     "lang": "Assembly",
-    "pushed": "2026-12-19T18:13:15Z",
-    "size": 2477,
+    "pushed": "2026-12-19T23:27:05Z",
+    "size": 2478,
     "stars": 2
    },
    "shots": []
@@ -18074,7 +18106,7 @@
     "lang": "Python",
     "pushed": "2026-12-19T09:03:45Z",
     "size": 1705,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/initial-d-ps1-en/HEAD/docs/media/initial-d-en.gif",
@@ -18730,10 +18762,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-15T00:37:23Z",
+    "date": "2026-12-20T01:40:59Z",
     "pre": false,
-    "tag": "v1.1",
-    "url": "https://github.com/second-save/twinbee-rpg-en/releases/tag/v1.1"
+    "tag": "v1.2",
+    "url": "https://github.com/second-save/twinbee-rpg-en/releases/tag/v1.2"
    },
    "repo": {
     "archived": false,
@@ -18741,8 +18773,8 @@
     "desc": "English fan translation of TwinBee RPG (PS1, SLPM-86077): story, menus, battles, name entry, staff roll. No game data included.",
     "full": "second-save/twinbee-rpg-en",
     "lang": "Python",
-    "pushed": "2026-12-15T03:41:09Z",
-    "size": 9792,
+    "pushed": "2026-12-20T01:40:58Z",
+    "size": 9806,
     "stars": 3
    },
    "shots": [
@@ -19426,7 +19458,7 @@
     "lang": "Batchfile",
     "pushed": "2025-09-08T18:57:27Z",
     "size": 12481,
-    "stars": 182
+    "stars": 183
    },
    "shots": [
     "https://raw.githubusercontent.com/SONICMAN69/Bebop-PS2-English/HEAD/images/english/screenshot1.png",
@@ -19460,7 +19492,7 @@
     "lang": "Python",
     "pushed": "2026-10-12T10:03:22Z",
     "size": 1148,
-    "stars": 9
+    "stars": 10
    },
    "shots": []
   },
@@ -19490,7 +19522,7 @@
     "lang": "Python",
     "pushed": "2026-10-12T10:03:40Z",
     "size": 148,
-    "stars": 7
+    "stars": 8
    },
    "shots": []
   },
@@ -19780,7 +19812,7 @@
     "lang": null,
     "pushed": "2026-12-14T15:48:05Z",
     "size": 9784,
-    "stars": 3
+    "stars": 4
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/culdcept-expansion-plus-psx-english/HEAD/screenshots/01-title.png",
@@ -21326,7 +21358,7 @@
     "lang": null,
     "pushed": "2026-12-18T16:57:47Z",
     "size": 862,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/wakabayashy/Captain-Tsubasa-GameCube-English/HEAD/screenshots/08_Captain_Tsubasa.png"
@@ -21904,10 +21936,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-08T20:05:49Z",
+    "date": "2026-12-19T21:36:51Z",
     "pre": false,
-    "tag": "v1.0.9",
-    "url": "https://github.com/Wii-Patches/And-Kensaku-Patch/releases/tag/v1.0.9"
+    "tag": "v1.1.0",
+    "url": "https://github.com/Wii-Patches/And-Kensaku-Patch/releases/tag/v1.1.0"
    },
    "repo": {
     "archived": false,
@@ -21915,14 +21947,14 @@
     "desc": "WIP: English translation patch for And-Kensaku (Wii)",
     "full": "Wii-Patches/And-Kensaku-Patch",
     "lang": "Python",
-    "pushed": "2026-12-17T22:49:06Z",
+    "pushed": "2026-12-19T21:36:50Z",
     "size": 1956,
     "stars": 5
    },
    "shots": []
   },
   "wii-patches/joushiki-patch": {
-   "noRelease": true,
+   "assetOs": {},
    "readme": {
     "none": true,
     "patch": {
@@ -21930,13 +21962,19 @@
     }
    },
    "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T21:51:24Z",
+    "pre": false,
+    "tag": "v0.1.0",
+    "url": "https://github.com/Wii-Patches/Joushiki-Patch/releases/tag/v0.1.0"
+   },
    "repo": {
     "archived": false,
     "created": "2026-12-02T16:16:25Z",
     "desc": "English translation patch for Minna no Joushiki Ryoku TV (Wii)",
     "full": "Wii-Patches/Joushiki-Patch",
     "lang": "Python",
-    "pushed": "2026-12-17T21:59:34Z",
+    "pushed": "2026-12-19T21:51:23Z",
     "size": 4290,
     "stars": 3
    },
@@ -21954,10 +21992,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-04T17:29:07Z",
+    "date": "2026-12-19T21:37:02Z",
     "pre": false,
-    "tag": "v1.0.1",
-    "url": "https://github.com/Wii-Patches/Pauls-Great-Adventure-Patch/releases/tag/v1.0.1"
+    "tag": "v1.1.0",
+    "url": "https://github.com/Wii-Patches/Pauls-Great-Adventure-Patch/releases/tag/v1.1.0"
    },
    "repo": {
     "archived": false,
@@ -21965,7 +22003,7 @@
     "desc": "English translation patch for Chindōchū!! Pōru no Daibōken (珍道中!!ポールの大冒険) (WiiWare)",
     "full": "Wii-Patches/Pauls-Great-Adventure-Patch",
     "lang": "Python",
-    "pushed": "2026-12-17T21:59:18Z",
+    "pushed": "2026-12-19T21:37:02Z",
     "size": 61,
     "stars": 4
    },
@@ -21984,10 +22022,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-04T21:47:49Z",
+    "date": "2026-12-19T21:37:00Z",
     "pre": false,
-    "tag": "v0.1",
-    "url": "https://github.com/Wii-Patches/Sorcery-Blade-Patch/releases/tag/v0.1"
+    "tag": "v0.2",
+    "url": "https://github.com/Wii-Patches/Sorcery-Blade-Patch/releases/tag/v0.2"
    },
    "repo": {
     "archived": false,
@@ -21995,7 +22033,7 @@
     "desc": "English translation patch for Sorcery Blade (WiiWare)",
     "full": "Wii-Patches/Sorcery-Blade-Patch",
     "lang": "Python",
-    "pushed": "2026-12-17T21:59:26Z",
+    "pushed": "2026-12-19T21:36:59Z",
     "size": 80,
     "stars": 2
    },
