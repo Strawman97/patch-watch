@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-20T05:19:55Z",
+ "generated": "2026-12-20T12:38:41Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -2979,7 +2979,7 @@
     "lang": "Python",
     "pushed": "2026-12-18T13:36:49Z",
     "size": 1731,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -5003,8 +5003,8 @@
     "desc": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
     "full": "dyzz/srw64-recomp",
     "lang": "C++",
-    "pushed": "2026-12-20T01:01:15Z",
-    "size": 238085,
+    "pushed": "2026-12-20T10:09:51Z",
+    "size": 238444,
     "stars": 61
    },
    "shots": [
@@ -6744,7 +6744,7 @@
     "lang": "Jai",
     "pushed": "2026-12-05T14:40:15Z",
     "size": 12557,
-    "stars": 14
+    "stars": 15
    },
    "shots": [
     "https://github.com/user-attachments/assets/149fcef0-dcd5-4e17-841a-39a48dde3a7f"
@@ -10211,8 +10211,8 @@
     "desc": "Game Boy and Game Boy Color translations made by Claude - Opus 5.5",
     "full": "mariovirgili/Gameboy-AI_Translation",
     "lang": null,
-    "pushed": "2026-12-19T15:04:55Z",
-    "size": 15,
+    "pushed": "2026-12-20T11:14:28Z",
+    "size": 16,
     "stars": 0
    },
    "shots": []
@@ -10233,8 +10233,8 @@
     "desc": "Mirror of Game Boy / Game Boy Color translation patches (.bps / .ips), updated daily",
     "full": "mariovirgili/Gameboy_bps_repo",
     "lang": "Python",
-    "pushed": "2026-12-19T14:10:59Z",
-    "size": 7696,
+    "pushed": "2026-12-20T10:25:12Z",
+    "size": 7867,
     "stars": 0
    },
    "shots": []
@@ -15811,8 +15811,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-19T06:57:07Z",
-    "size": 183,
+    "pushed": "2026-12-20T07:21:38Z",
+    "size": 219,
     "stars": 2
    },
    "shots": []
@@ -16040,7 +16040,7 @@
     "desc": "A work-in-progress English translation patch for the Japanese virtual pet/storytelling game, Doko Demo Issyo on the PlayStation Portable.",
     "full": "pumpkinhasapatch/dokodemo-psp-english",
     "lang": "Python",
-    "pushed": "2026-12-15T01:18:02Z",
+    "pushed": "2026-12-20T12:01:09Z",
     "size": 4945,
     "stars": 102
    },
@@ -16158,7 +16158,7 @@
     "lang": "Python",
     "pushed": "2026-12-12T04:56:25Z",
     "size": 1323,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/RadMageIRL/dq1_2_snes_patch/HEAD/screenshots/leaf-softlock.png",
@@ -18032,7 +18032,7 @@
     "lang": "Python",
     "pushed": "2026-12-09T07:22:11Z",
     "size": 4980,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/gulliver-boy-pce-en/HEAD/docs/media/dialogue.gif",
@@ -18327,6 +18327,45 @@
     "https://raw.githubusercontent.com/second-save/segare-ijiri-en/HEAD/docs/media/mom.png",
     "https://raw.githubusercontent.com/second-save/segare-ijiri-en/HEAD/docs/media/house.png",
     "https://raw.githubusercontent.com/second-save/segare-ijiri-en/HEAD/docs/media/voice.png"
+   ]
+  },
+  "second-save/shiren-gaiden-dc-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Complete",
+     "ex": {
+      "gfx": true,
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-20T01:23:57Z",
+    "pre": true,
+    "tag": "v0.9",
+    "url": "https://github.com/second-save/shiren-gaiden-dc-en/releases/tag/v0.9"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-20T01:23:41Z",
+    "desc": "English fan translation of Shiren the Wanderer Gaiden: Swordswoman Asuka Arrives! (Dreamcast, 2002). xdelta patches for the Japanese GDI.",
+    "full": "second-save/shiren-gaiden-dc-en",
+    "lang": "Python",
+    "pushed": "2026-12-20T01:23:57Z",
+    "size": 4812,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/second-save/shiren-gaiden-dc-en/HEAD/docs/media/asuka-en.gif",
+    "https://raw.githubusercontent.com/second-save/shiren-gaiden-dc-en/HEAD/docs/media/01_title.png",
+    "https://raw.githubusercontent.com/second-save/shiren-gaiden-dc-en/HEAD/docs/media/02_prologue.png",
+    "https://raw.githubusercontent.com/second-save/shiren-gaiden-dc-en/HEAD/docs/media/03_school.png",
+    "https://raw.githubusercontent.com/second-save/shiren-gaiden-dc-en/HEAD/docs/media/04_village.png",
+    "https://raw.githubusercontent.com/second-save/shiren-gaiden-dc-en/HEAD/docs/media/05_menu.png"
    ]
   },
   "second-save/smt-if-english": {
@@ -19258,6 +19297,27 @@
     "https://raw.githubusercontent.com/shadwolf-labs/yamato3-psx1-en/HEAD/screenshots/gallery_caption.png"
    ]
   },
+  "sierbttoto/sfc-localization-harness-ci": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-20T01:35:40Z",
+    "desc": "Public CI for SFC localization tools",
+    "full": "sierbttoto/sfc-localization-harness-ci",
+    "lang": "Python",
+    "pushed": "2026-12-20T12:36:25Z",
+    "size": 374,
+    "stars": 0
+   },
+   "shots": []
+  },
   "silentheii/outbreak-translation": {
    "assetOs": {},
    "readme": {
@@ -19896,6 +19956,42 @@
     "https://raw.githubusercontent.com/suddenlythis/end-sector-psx-english/HEAD/screenshots/07-card-hand.png"
    ]
   },
+  "suddenlythis/endonesia-ps2-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T23:26:20Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/suddenlythis/endonesia-ps2-english/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-14T06:47:30Z",
+    "desc": "Endonesia (PS2) English translation",
+    "full": "suddenlythis/endonesia-ps2-english",
+    "lang": null,
+    "pushed": "2026-12-20T00:48:07Z",
+    "size": 6985,
+    "stars": 2
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/suddenlythis/endonesia-ps2-english/HEAD/screenshots/01_title.webp",
+    "https://raw.githubusercontent.com/suddenlythis/endonesia-ps2-english/HEAD/screenshots/02_swing.png",
+    "https://raw.githubusercontent.com/suddenlythis/endonesia-ps2-english/HEAD/screenshots/03_god_dialogue.png",
+    "https://raw.githubusercontent.com/suddenlythis/endonesia-ps2-english/HEAD/screenshots/04_saya.png",
+    "https://raw.githubusercontent.com/suddenlythis/endonesia-ps2-english/HEAD/screenshots/06_natives.png",
+    "https://raw.githubusercontent.com/suddenlythis/endonesia-ps2-english/HEAD/screenshots/07_hungry.png"
+   ]
+  },
   "suddenlythis/famicom-bunko-hajimari-no-mori-snes-english": {
    "assetOs": {},
    "readme": {
@@ -20103,7 +20199,7 @@
     "lang": null,
     "pushed": "2026-11-24T19:27:12Z",
     "size": 228,
-    "stars": 9
+    "stars": 10
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/linda3pce-english/HEAD/screenshots/01-title.png",
@@ -20501,7 +20597,7 @@
     "lang": "Python",
     "pushed": "2026-12-01T16:34:08Z",
     "size": 1729,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -21098,7 +21194,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T02:23:55Z",
     "size": 5107,
-    "stars": 311
+    "stars": 312
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
