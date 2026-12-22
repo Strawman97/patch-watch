@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-22T10:30:12Z",
+ "generated": "2026-12-22T19:28:10Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -582,7 +582,7 @@
     "lang": "HTML",
     "pushed": "2026-12-17T06:18:48Z",
     "size": 24070,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -847,16 +847,17 @@
    "assetOs": {},
    "readme": {
     "patch": {
-     "ex": {}
+     "ex": {},
+     "mtl": true
     },
     "v": 1
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-12T07:42:30Z",
+    "date": "2026-12-22T18:01:56Z",
     "pre": false,
-    "tag": "v0.12-alpha",
-    "url": "https://github.com/Amogoosed/PhotoKano-PSP-EN/releases/tag/v0.12-alpha"
+    "tag": "v0.13-alpha",
+    "url": "https://github.com/Amogoosed/PhotoKano-PSP-EN/releases/tag/v0.13-alpha"
    },
    "repo": {
     "archived": false,
@@ -864,8 +865,38 @@
     "desc": "Unofficial English fan translation patch for PhotoKano (PSP)",
     "full": "Amogoosed/PhotoKano-PSP-EN",
     "lang": null,
-    "pushed": "2026-12-12T07:42:29Z",
-    "size": 21033,
+    "pushed": "2026-12-22T18:01:56Z",
+    "size": 21036,
+    "stars": 1
+   },
+   "shots": []
+  },
+  "ancletoceo/gambaride-ds-mtl-translation": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T02:28:26Z",
+    "pre": true,
+    "tag": "v0.1.0-untested",
+    "url": "https://github.com/AncletoCEO/Gambaride-DS-MTL-Translation/releases/tag/v0.1.0-untested"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-14T20:08:43Z",
+    "desc": "a MTL translation of the NDS game Kamen Rider Battle: Ganbaride",
+    "full": "AncletoCEO/Gambaride-DS-MTL-Translation",
+    "lang": "Python",
+    "pushed": "2026-12-22T02:52:56Z",
+    "size": 6749,
     "stars": 1
    },
    "shots": []
@@ -1077,6 +1108,182 @@
     "stars": 0
    },
    "shots": []
+  },
+  "ashnard/animal-breeder-4-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T09:31:33Z",
+    "pre": true,
+    "tag": "v1.0-rc3",
+    "url": "https://github.com/Ashnard/animal-breeder-4-english/releases/tag/v1.0-rc3"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T03:33:43Z",
+    "desc": "English fan translation patch for Animal Breeder 4 (Game Boy Color)",
+    "full": "Ashnard/animal-breeder-4-english",
+    "lang": "Python",
+    "pushed": "2026-12-22T09:31:29Z",
+    "size": 268,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Ashnard/animal-breeder-4-english/HEAD/docs/images/title.png",
+    "https://raw.githubusercontent.com/Ashnard/animal-breeder-4-english/HEAD/docs/images/ranch.png",
+    "https://raw.githubusercontent.com/Ashnard/animal-breeder-4-english/HEAD/docs/images/shop.png",
+    "https://raw.githubusercontent.com/Ashnard/animal-breeder-4-english/HEAD/docs/images/town.png",
+    "https://raw.githubusercontent.com/Ashnard/animal-breeder-4-english/HEAD/docs/images/encyclopedia.png",
+    "https://raw.githubusercontent.com/Ashnard/animal-breeder-4-english/HEAD/docs/images/data-sheet.png"
+   ]
+  },
+  "ashnard/gaia-master-duel-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T07:47:57Z",
+    "pre": true,
+    "tag": "v1.0-rc2",
+    "url": "https://github.com/Ashnard/gaia-master-duel-en/releases/tag/v1.0-rc2"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T03:07:29Z",
+    "desc": "English fan translation patch for Gaia Master Duel: Card Attackers (Game Boy Color)",
+    "full": "Ashnard/gaia-master-duel-en",
+    "lang": "Python",
+    "pushed": "2026-12-22T07:47:57Z",
+    "size": 247,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Ashnard/gaia-master-duel-en/HEAD/screenshots/title.png",
+    "https://raw.githubusercontent.com/Ashnard/gaia-master-duel-en/HEAD/screenshots/menu.png",
+    "https://raw.githubusercontent.com/Ashnard/gaia-master-duel-en/HEAD/screenshots/profile.png",
+    "https://raw.githubusercontent.com/Ashnard/gaia-master-duel-en/HEAD/screenshots/story.png",
+    "https://raw.githubusercontent.com/Ashnard/gaia-master-duel-en/HEAD/screenshots/board.png",
+    "https://raw.githubusercontent.com/Ashnard/gaia-master-duel-en/HEAD/screenshots/guild.png"
+   ]
+  },
+  "ashnard/goemon-ds-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "restore": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T09:46:10Z",
+    "pre": true,
+    "tag": "rc5",
+    "url": "https://github.com/Ashnard/goemon-ds-english/releases/tag/rc5"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T03:07:51Z",
+    "desc": "English fan translation of Ganbare Goemon: Tokaidochu Oedo Tengurigaeshi no Maki (Nintendo DS)",
+    "full": "Ashnard/goemon-ds-english",
+    "lang": "Python",
+    "pushed": "2026-12-22T18:14:21Z",
+    "size": 5531,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Ashnard/goemon-ds-english/HEAD/docs/screenshots/title.png",
+    "https://raw.githubusercontent.com/Ashnard/goemon-ds-english/HEAD/docs/screenshots/rc1-storybook.png",
+    "https://raw.githubusercontent.com/Ashnard/goemon-ds-english/HEAD/docs/screenshots/chapter.png",
+    "https://raw.githubusercontent.com/Ashnard/goemon-ds-english/HEAD/docs/screenshots/rc3-goemon.png",
+    "https://raw.githubusercontent.com/Ashnard/goemon-ds-english/HEAD/docs/screenshots/rc3-trial.png",
+    "https://raw.githubusercontent.com/Ashnard/goemon-ds-english/HEAD/docs/screenshots/rc3-tunnel.png"
+   ]
+  },
+  "ashnard/goemon-dynamites-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T07:47:18Z",
+    "pre": true,
+    "tag": "v1.0-rc2",
+    "url": "https://github.com/Ashnard/goemon-dynamites-en/releases/tag/v1.0-rc2"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T03:18:50Z",
+    "desc": "English fan translation patch for Ganbare Goemon: Seikūshi Dynamites Arawaru!! (Game Boy Color)",
+    "full": "Ashnard/goemon-dynamites-en",
+    "lang": "Python",
+    "pushed": "2026-12-22T07:47:18Z",
+    "size": 154,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Ashnard/goemon-dynamites-en/HEAD/screenshots/title.png",
+    "https://raw.githubusercontent.com/Ashnard/goemon-dynamites-en/HEAD/screenshots/player.png",
+    "https://raw.githubusercontent.com/Ashnard/goemon-dynamites-en/HEAD/screenshots/map.png",
+    "https://raw.githubusercontent.com/Ashnard/goemon-dynamites-en/HEAD/screenshots/intro.png",
+    "https://raw.githubusercontent.com/Ashnard/goemon-dynamites-en/HEAD/screenshots/dynamites.png",
+    "https://raw.githubusercontent.com/Ashnard/goemon-dynamites-en/HEAD/screenshots/inn.png"
+   ]
+  },
+  "ashnard/narikiri-dungeon-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gameplay": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T08:46:02Z",
+    "pre": true,
+    "tag": "rc4",
+    "url": "https://github.com/Ashnard/narikiri-dungeon-english/releases/tag/rc4"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T03:25:58Z",
+    "desc": "English fan translation of Tales of Phantasia: Narikiri Dungeon (Game Boy Color)",
+    "full": "Ashnard/narikiri-dungeon-english",
+    "lang": "Python",
+    "pushed": "2026-12-22T09:15:35Z",
+    "size": 7566,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Ashnard/narikiri-dungeon-english/HEAD/docs/screenshots/rc4/01_title.png",
+    "https://raw.githubusercontent.com/Ashnard/narikiri-dungeon-english/HEAD/docs/screenshots/rc4/02_story.png",
+    "https://raw.githubusercontent.com/Ashnard/narikiri-dungeon-english/HEAD/docs/screenshots/rc4/03_village.png",
+    "https://raw.githubusercontent.com/Ashnard/narikiri-dungeon-english/HEAD/docs/screenshots/rc4/04_world_map.png",
+    "https://raw.githubusercontent.com/Ashnard/narikiri-dungeon-english/HEAD/docs/screenshots/rc4/05_battle.png",
+    "https://raw.githubusercontent.com/Ashnard/narikiri-dungeon-english/HEAD/docs/screenshots/rc4/06_status.png"
+   ]
   },
   "astraleamalthea/magicthegatheringdreamcasteng": {
    "assetOs": {},
@@ -3204,10 +3411,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-11T00:07:04Z",
+    "date": "2026-12-22T15:39:17Z",
     "pre": true,
-    "tag": "v0.9.1",
-    "url": "https://github.com/damon-daemon/ishin-no-arashi-english/releases/tag/v0.9.1"
+    "tag": "v0.9.2",
+    "url": "https://github.com/damon-daemon/ishin-no-arashi-english/releases/tag/v0.9.2"
    },
    "repo": {
     "archived": false,
@@ -3215,8 +3422,8 @@
     "desc": "English fan translation patch for Ishin no Arashi (Koei, PlayStation, 1995)",
     "full": "damon-daemon/ishin-no-arashi-english",
     "lang": "Python",
-    "pushed": "2026-12-11T00:07:03Z",
-    "size": 1557,
+    "pushed": "2026-12-22T15:39:17Z",
+    "size": 1559,
     "stars": 1
    },
    "shots": [
@@ -3316,10 +3523,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-28T06:21:53Z",
+    "date": "2026-12-22T11:18:11Z",
     "pre": true,
-    "tag": "v0.9.3",
-    "url": "https://github.com/damon-daemon/nobunaga-ranseiki-puk-english/releases/tag/v0.9.3"
+    "tag": "v0.9.4",
+    "url": "https://github.com/damon-daemon/nobunaga-ranseiki-puk-english/releases/tag/v0.9.4"
    },
    "repo": {
     "archived": false,
@@ -3327,8 +3534,8 @@
     "desc": "English fan translation (full machine translation) of Nobunaga no Yabou: Ranseiki with Power-Up Kit (PS2)",
     "full": "damon-daemon/nobunaga-ranseiki-puk-english",
     "lang": "Python",
-    "pushed": "2026-11-28T06:21:52Z",
-    "size": 1716,
+    "pushed": "2026-12-22T11:18:10Z",
+    "size": 1779,
     "stars": 1
    },
    "shots": [
@@ -3439,7 +3646,7 @@
     "lang": "Python",
     "pushed": "2026-11-09T00:26:54Z",
     "size": 1465,
-    "stars": 3
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/damon-daemon/oda-nobunaga-den-english/HEAD/docs/screenshots/01_dialogue.png",
@@ -4523,7 +4730,7 @@
     "lang": "Perl",
     "pushed": "2026-12-10T14:43:37Z",
     "size": 48674,
-    "stars": 27
+    "stars": 28
    },
    "shots": [
     "https://raw.githubusercontent.com/DerekPascarella/UniversalDreamcastPatcher/main/screenshots/screenshot.png",
@@ -5435,7 +5642,7 @@
     "lang": "Python",
     "pushed": "2026-12-21T21:03:06Z",
     "size": 141208,
-    "stars": 55
+    "stars": 56
    },
    "shots": [
     "https://img.youtube.com/vi/JagQnseBXvo/maxresdefault.jpg"
@@ -6177,7 +6384,7 @@
     "lang": null,
     "pushed": "2026-08-27T12:32:04Z",
     "size": 8,
-    "stars": 3
+    "stars": 2
    },
    "shots": []
   },
@@ -6414,8 +6621,8 @@
     "desc": "Disassembly of Itadaki Street DS, and also an English patch for whoever wants it.",
     "full": "GamingFanboy365/itadakistreetds-disasm",
     "lang": "Assembly",
-    "pushed": "2026-12-14T17:02:01Z",
-    "size": 7631,
+    "pushed": "2026-12-22T17:14:58Z",
+    "size": 7879,
     "stars": 0
    },
    "shots": []
@@ -10336,10 +10543,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-22T08:44:56Z",
+    "date": "2026-12-22T17:56:08Z",
     "pre": false,
-    "tag": "BDamanBakugaidenVGBC_0.9",
-    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9"
+    "tag": "BulletBattlersGBC_0.9",
+    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BulletBattlersGBC_0.9"
    },
    "repo": {
     "archived": false,
@@ -10347,8 +10554,8 @@
     "desc": "Game Boy and Game Boy Color translations made by Claude - Opus 5.5",
     "full": "mariovirgili/Gameboy-AI_Translation",
     "lang": null,
-    "pushed": "2026-12-22T08:46:25Z",
-    "size": 25,
+    "pushed": "2026-12-22T17:58:30Z",
+    "size": 28,
     "stars": 0
    },
    "shots": []
@@ -10369,8 +10576,8 @@
     "desc": "Mirror of Game Boy / Game Boy Color translation patches (.bps / .ips), updated daily",
     "full": "mariovirgili/Gameboy_bps_repo",
     "lang": "Python",
-    "pushed": "2026-12-22T08:45:56Z",
-    "size": 13517,
+    "pushed": "2026-12-22T17:57:45Z",
+    "size": 16743,
     "stars": 0
    },
    "shots": []
@@ -10461,7 +10668,7 @@
     "lang": null,
     "pushed": "2026-12-09T11:05:43Z",
     "size": 1896,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/Mataxia/princess-maker-ps2-english/HEAD/screenshots/main.png",
@@ -14201,8 +14408,8 @@
     "desc": "English fan translation of Princess Maker 4 Portable (PSP), source only",
     "full": "moonanon/princess-maker-4-en",
     "lang": "Python",
-    "pushed": "2026-12-21T19:46:07Z",
-    "size": 2017,
+    "pushed": "2026-12-22T19:15:29Z",
+    "size": 2029,
     "stars": 0
    },
    "shots": [
@@ -14234,8 +14441,8 @@
     "desc": "English translation patch for Princess Maker: Legend of Another World (Super Famicom, 1995), with optional bug-fix and Quest-rework patches.",
     "full": "moonanon/princess-maker-another-world-en",
     "lang": "Python",
-    "pushed": "2026-12-16T17:47:34Z",
-    "size": 520,
+    "pushed": "2026-12-22T19:12:23Z",
+    "size": 581,
     "stars": 1
    },
    "shots": [
@@ -14264,8 +14471,8 @@
     "desc": "English fan translation of Princess Maker: Go! Go! Princess (PS1)",
     "full": "moonanon/princess-maker-go-go-princess-en",
     "lang": "Python",
-    "pushed": "2026-12-21T19:53:10Z",
-    "size": 871,
+    "pushed": "2026-12-22T19:01:51Z",
+    "size": 876,
     "stars": 0
    },
    "shots": [
@@ -14295,8 +14502,8 @@
     "desc": "English translation patch for Princess Maker: Pocket Daisakusen (PlayStation, 1998)",
     "full": "moonanon/princess-maker-pocket-daisakusen-en",
     "lang": "Python",
-    "pushed": "2026-12-21T20:07:44Z",
-    "size": 995,
+    "pushed": "2026-12-22T14:52:27Z",
+    "size": 1001,
     "stars": 0
    },
    "shots": [
@@ -14325,8 +14532,8 @@
     "desc": "English translation patch for Princess Maker: Yumemiru Yousei (Princess Maker 3, PlayStation)",
     "full": "moonanon/princess-maker-3-en",
     "lang": "Python",
-    "pushed": "2026-12-21T19:46:09Z",
-    "size": 742,
+    "pushed": "2026-12-22T19:15:35Z",
+    "size": 758,
     "stars": 0
    },
    "shots": [
@@ -16236,8 +16443,8 @@
     "desc": "Who is translating which Japanese-only Game Boy Advance game",
     "full": "PokemonGoDB/gameboy-advance-claims",
     "lang": "Python",
-    "pushed": "2026-12-22T04:26:17Z",
-    "size": 107,
+    "pushed": "2026-12-22T16:55:02Z",
+    "size": 227,
     "stars": 0
    },
    "shots": []
@@ -16248,7 +16455,8 @@
     "patch": {
      "cov": "Partial",
      "ex": {
-      "gfx": true
+      "gfx": true,
+      "retrans": true
      }
     },
     "v": 1
@@ -16260,8 +16468,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-22T08:47:24Z",
-    "size": 626,
+    "pushed": "2026-12-22T19:27:40Z",
+    "size": 376,
     "stars": 2
    },
    "shots": []
@@ -17240,10 +17448,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-21T04:19:15Z",
+    "date": "2026-12-22T16:16:46Z",
     "pre": false,
-    "tag": "v0.5.0",
-    "url": "https://github.com/retro-trans/es/releases/tag/v0.5.0"
+    "tag": "v0.5.2",
+    "url": "https://github.com/retro-trans/es/releases/tag/v0.5.2"
    },
    "repo": {
     "archived": false,
@@ -17251,8 +17459,8 @@
     "desc": "English translation of es for Dreamcast, Japanese three-disc edition (T45501M).",
     "full": "retro-trans/es",
     "lang": "Python",
-    "pushed": "2026-12-21T04:22:28Z",
-    "size": 160,
+    "pushed": "2026-12-22T16:16:25Z",
+    "size": 206,
     "stars": 1
    },
    "shots": []
@@ -18690,6 +18898,43 @@
     "https://raw.githubusercontent.com/second-save/kaisoku-tenshi-en/HEAD/docs/media/office.png"
    ]
   },
+  "second-save/kitchen-panic-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T09:58:22Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/second-save/kitchen-panic-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T09:58:08Z",
+    "desc": "English fan translation of Kitchen Panic (PS1, SLPS-01395): redrawn logo, save data, memory card, pause and Game Over menus. No game data included.",
+    "full": "second-save/kitchen-panic-en",
+    "lang": "Python",
+    "pushed": "2026-12-22T09:58:21Z",
+    "size": 1677,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/second-save/kitchen-panic-en/HEAD/docs/media/kitchen-panic-en.gif",
+    "https://raw.githubusercontent.com/second-save/kitchen-panic-en/HEAD/docs/media/01_title.png",
+    "https://raw.githubusercontent.com/second-save/kitchen-panic-en/HEAD/docs/media/02_copy.png",
+    "https://raw.githubusercontent.com/second-save/kitchen-panic-en/HEAD/docs/media/03_copy_confirm.png",
+    "https://raw.githubusercontent.com/second-save/kitchen-panic-en/HEAD/docs/media/04_save_area.png",
+    "https://raw.githubusercontent.com/second-save/kitchen-panic-en/HEAD/docs/media/05_world.png"
+   ]
+  },
   "second-save/kuro-chan-en": {
    "assetOs": {},
    "readme": {
@@ -19325,6 +19570,43 @@
     "https://raw.githubusercontent.com/second-save/tengai-makyou-ziria-psp/HEAD/docs/media/prompt-autosave.png"
    ]
   },
+  "second-save/twin-goddesses-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T07:09:44Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/second-save/twin-goddesses-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T07:09:29Z",
+    "desc": "English fan translation of Twin Goddesses (PS1, SLPS-00018): shop, win quotes, painted text and ending subtitle, with the developers' typos corrected. No game data included.",
+    "full": "second-save/twin-goddesses-en",
+    "lang": "Python",
+    "pushed": "2026-12-22T07:09:44Z",
+    "size": 1733,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/second-save/twin-goddesses-en/HEAD/docs/media/twin-goddesses-en.gif",
+    "https://raw.githubusercontent.com/second-save/twin-goddesses-en/HEAD/docs/media/01_title.png",
+    "https://raw.githubusercontent.com/second-save/twin-goddesses-en/HEAD/docs/media/02_select.png",
+    "https://raw.githubusercontent.com/second-save/twin-goddesses-en/HEAD/docs/media/03_castle.png",
+    "https://raw.githubusercontent.com/second-save/twin-goddesses-en/HEAD/docs/media/04_lucky_bag.png",
+    "https://raw.githubusercontent.com/second-save/twin-goddesses-en/HEAD/docs/media/05_purchase.png"
+   ]
+  },
   "second-save/twinbee-rpg-en": {
    "assetOs": {},
    "readme": {
@@ -19920,8 +20202,8 @@
     "desc": "English patch for the Japanese PS Vita release of Ao no Kanata no Four Rhythm (PCSG00700), carried over from the Switch script",
     "full": "Shrxmy/aokana-vita-en",
     "lang": "Python",
-    "pushed": "2026-12-22T03:09:29Z",
-    "size": 2832,
+    "pushed": "2026-12-22T11:07:59Z",
+    "size": 2846,
     "stars": 0
    },
    "shots": [
@@ -19948,8 +20230,8 @@
     "desc": "Public CI for SFC localization tools",
     "full": "sierbttoto/sfc-localization-harness-ci",
     "lang": "Python",
-    "pushed": "2026-12-22T10:23:43Z",
-    "size": 3006,
+    "pushed": "2026-12-22T10:36:18Z",
+    "size": 3290,
     "stars": 0
    },
    "shots": []
@@ -20002,8 +20284,8 @@
     "desc": "English translation patch for the PSP game Machi-ing Maker 3 x Tousouchuu (街ingメーカー3×逃走中, ULJS00242): City Maker 3 × On the Run. One command turns your own ISO into an English one. Contains no game files.",
     "full": "RetroKingArthur/machi-ing-maker-3-tousouchuu-english-patch",
     "lang": "Python",
-    "pushed": "2026-12-08T21:54:55Z",
-    "size": 6171,
+    "pushed": "2026-12-22T15:47:20Z",
+    "size": 6177,
     "stars": 1
    },
    "shots": [
@@ -20742,10 +21024,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-21T13:56:43Z",
+    "date": "2026-12-22T11:10:26Z",
     "pre": false,
-    "tag": "v1.0",
-    "url": "https://github.com/suddenlythis/infinite-loop-kojou-ga-miseta-yume-psp-english/releases/tag/v1.0"
+    "tag": "v1.0.1",
+    "url": "https://github.com/suddenlythis/infinite-loop-kojou-ga-miseta-yume-psp-english/releases/tag/v1.0.1"
    },
    "repo": {
     "archived": false,
@@ -20753,8 +21035,8 @@
     "desc": "Infinite Loop ~Kojou ga Miseta Yume~",
     "full": "suddenlythis/infinite-loop-kojou-ga-miseta-yume-psp-english",
     "lang": null,
-    "pushed": "2026-12-21T16:16:34Z",
-    "size": 9082,
+    "pushed": "2026-12-22T11:10:26Z",
+    "size": 9084,
     "stars": 0
    },
    "shots": [
@@ -21638,7 +21920,7 @@
     "lang": "Python",
     "pushed": "2026-11-27T01:37:06Z",
     "size": 84,
-    "stars": 3
+    "stars": 4
    },
    "shots": []
   },
@@ -21832,7 +22114,7 @@
     "lang": "Python",
     "pushed": "2026-12-01T18:10:09Z",
     "size": 625,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/visions85/ppgz-ds-english/HEAD/screenshots/overview.png",
@@ -21895,7 +22177,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T02:23:55Z",
     "size": 5107,
-    "stars": 311
+    "stars": 312
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
@@ -21975,10 +22257,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T02:13:44Z",
+    "date": "2026-12-22T15:28:16Z",
     "pre": false,
-    "tag": "v1.2.5",
-    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.2.5"
+    "tag": "v1.2.6",
+    "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.2.6"
    },
    "repo": {
     "archived": false,
@@ -21986,8 +22268,8 @@
     "desc": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original",
     "full": "vVKamiVv/Open-Catbox-Project",
     "lang": "Rust",
-    "pushed": "2026-12-19T18:29:01Z",
-    "size": 20896,
+    "pushed": "2026-12-22T16:36:04Z",
+    "size": 21057,
     "stars": 6
    },
    "shots": [
@@ -22686,7 +22968,7 @@
     "lang": null,
     "pushed": "2026-12-15T16:52:16Z",
     "size": 8,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
