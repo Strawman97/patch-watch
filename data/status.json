@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-22T02:44:46Z",
+ "generated": "2026-12-22T10:30:12Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -1134,7 +1134,7 @@
     "lang": "Python",
     "pushed": "2026-12-07T14:11:45Z",
     "size": 8378,
-    "stars": 12
+    "stars": 13
    },
    "shots": []
   },
@@ -5844,6 +5844,43 @@
     "https://github.com/user-attachments/assets/1ebd2c95-0a24-4139-8288-239c2264d466"
    ]
   },
+  "eyeeye-1/dq-yangus-mystery-dungeon": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T02:36:34Z",
+    "pre": false,
+    "tag": "0.9.2b",
+    "url": "https://github.com/EyeEye-1/DQ-Yangus-Mystery-Dungeon/releases/tag/0.9.2b"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T01:56:07Z",
+    "desc": "English translation patch for the PS2 game ドラゴンクエスト 少年ヤンガスと不思議のダンジョン (Dragon Quest: Shōnen Yangus to Fushigi no Dungeon)",
+    "full": "EyeEye-1/DQ-Yangus-Mystery-Dungeon",
+    "lang": null,
+    "pushed": "2026-12-22T03:10:35Z",
+    "size": 15670,
+    "stars": 4
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/EyeEye-1/DQ-Yangus-Mystery-Dungeon/HEAD/images/gallery-000.png",
+    "https://raw.githubusercontent.com/EyeEye-1/DQ-Yangus-Mystery-Dungeon/HEAD/images/gallery-001.png",
+    "https://raw.githubusercontent.com/EyeEye-1/DQ-Yangus-Mystery-Dungeon/HEAD/images/gallery-002.png",
+    "https://raw.githubusercontent.com/EyeEye-1/DQ-Yangus-Mystery-Dungeon/HEAD/images/gallery-003.png",
+    "https://raw.githubusercontent.com/EyeEye-1/DQ-Yangus-Mystery-Dungeon/HEAD/images/gallery-004.png",
+    "https://raw.githubusercontent.com/EyeEye-1/DQ-Yangus-Mystery-Dungeon/HEAD/images/gallery-005.png"
+   ]
+  },
   "fabiof17/tengai-makyou---fuun-kabuki-den-english-patch-": {
    "noRelease": true,
    "readme": {
@@ -6957,7 +6994,7 @@
     "lang": "C++",
     "pushed": "2026-12-19T05:46:11Z",
     "size": 37300,
-    "stars": 8
+    "stars": 9
    },
    "shots": [
     "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/ps2-comparison.png",
@@ -7046,6 +7083,43 @@
     "https://raw.githubusercontent.com/Gxfito/clannad-ps3-english-patch/HEAD/docs/screenshots/03.png",
     "https://raw.githubusercontent.com/Gxfito/clannad-ps3-english-patch/HEAD/docs/screenshots/04.png",
     "https://raw.githubusercontent.com/Gxfito/clannad-ps3-english-patch/HEAD/docs/screenshots/05.png"
+   ]
+  },
+  "gxfito/haruhi-tsuisou-english-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "restore": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T00:38:10Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/Gxfito/haruhi-tsuisou-english-patch/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-21T09:01:36Z",
+    "desc": "An AI English translation for Suzumiya Haruhi no Tsuisou for Playstation 3",
+    "full": "Gxfito/haruhi-tsuisou-english-patch",
+    "lang": "C#",
+    "pushed": "2026-12-22T00:41:09Z",
+    "size": 1462,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Gxfito/haruhi-tsuisou-english-patch/HEAD/screenshots/01-title-screen.webp",
+    "https://raw.githubusercontent.com/Gxfito/haruhi-tsuisou-english-patch/HEAD/screenshots/02-select-profile.webp",
+    "https://raw.githubusercontent.com/Gxfito/haruhi-tsuisou-english-patch/HEAD/screenshots/03-main-menu.webp",
+    "https://raw.githubusercontent.com/Gxfito/haruhi-tsuisou-english-patch/HEAD/screenshots/04-asahinas-guide.webp",
+    "https://raw.githubusercontent.com/Gxfito/haruhi-tsuisou-english-patch/HEAD/screenshots/05-story-dialogue.webp",
+    "https://raw.githubusercontent.com/Gxfito/haruhi-tsuisou-english-patch/HEAD/screenshots/06-dialogue-choices.webp"
    ]
   },
   "hab3x/openoutbreak": {
@@ -10262,10 +10336,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-22T00:35:02Z",
+    "date": "2026-12-22T08:44:56Z",
     "pre": false,
-    "tag": "Medarot2PartsCollectionGBC_0.9",
-    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9"
+    "tag": "BDamanBakugaidenVGBC_0.9",
+    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9"
    },
    "repo": {
     "archived": false,
@@ -10273,8 +10347,8 @@
     "desc": "Game Boy and Game Boy Color translations made by Claude - Opus 5.5",
     "full": "mariovirgili/Gameboy-AI_Translation",
     "lang": null,
-    "pushed": "2026-12-22T00:38:54Z",
-    "size": 23,
+    "pushed": "2026-12-22T08:46:25Z",
+    "size": 25,
     "stars": 0
    },
    "shots": []
@@ -10295,8 +10369,8 @@
     "desc": "Mirror of Game Boy / Game Boy Color translation patches (.bps / .ips), updated daily",
     "full": "mariovirgili/Gameboy_bps_repo",
     "lang": "Python",
-    "pushed": "2026-12-22T00:37:49Z",
-    "size": 10631,
+    "pushed": "2026-12-22T08:45:56Z",
+    "size": 13517,
     "stars": 0
    },
    "shots": []
@@ -14385,6 +14459,174 @@
    },
    "shots": []
   },
+  "mtlgames/days-of-memories-2-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T00:07:15Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/days-of-memories-2-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-21T08:49:26Z",
+    "desc": "English fan translation of Days of Memories 2 (NDS)",
+    "full": "mtlgames/days-of-memories-2-en",
+    "lang": "Python",
+    "pushed": "2026-12-22T00:07:32Z",
+    "size": 11123,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/days-of-memories-3-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T00:09:16Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/days-of-memories-3-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-21T08:49:47Z",
+    "desc": "English fan translation of Days of Memories 3 (NDS)",
+    "full": "mtlgames/days-of-memories-3-en",
+    "lang": "Python",
+    "pushed": "2026-12-22T00:09:37Z",
+    "size": 10492,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/days-of-memories-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T00:07:13Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/days-of-memories-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-20T10:30:21Z",
+    "desc": "English fan translation of Days of Memories (NDS)",
+    "full": "mtlgames/days-of-memories-en",
+    "lang": "Python",
+    "pushed": "2026-12-22T00:07:24Z",
+    "size": 9456,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/doki-doki-majo-shinpan-duo-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T00:11:21Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/doki-doki-majo-shinpan-duo-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-20T08:04:32Z",
+    "desc": "English fan translation of Doki Doki Majo Shinpan! 2 Duo (NDS)",
+    "full": "mtlgames/doki-doki-majo-shinpan-duo-en",
+    "lang": "Python",
+    "pushed": "2026-12-22T00:11:44Z",
+    "size": 33770,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/doki-doki-majo-shinpan-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-21T23:52:53Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/doki-doki-majo-shinpan-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-20T08:04:31Z",
+    "desc": "English fan translation of Doki Doki Majo Shinpan! (NDS)",
+    "full": "mtlgames/doki-doki-majo-shinpan-en",
+    "lang": "Python",
+    "pushed": "2026-12-21T23:53:22Z",
+    "size": 8121,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/doki-majo-plus-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-21T23:53:05Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/doki-majo-plus-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-20T08:05:05Z",
+    "desc": "English fan translation of Doki Majo Plus (NDS)",
+    "full": "mtlgames/doki-majo-plus-en",
+    "lang": "Python",
+    "pushed": "2026-12-21T23:53:21Z",
+    "size": 11011,
+    "stars": 0
+   },
+   "shots": []
+  },
   "mtlgames/dragon-knight-4-psx-en": {
    "assetOs": {},
    "readme": {
@@ -14632,6 +14874,35 @@
     "https://raw.githubusercontent.com/mtlgames/himiko-den-renge-en/HEAD/docs/screenshots/3_castle_menu.png",
     "https://raw.githubusercontent.com/mtlgames/himiko-den-renge-en/HEAD/docs/screenshots/4_army_info.png"
    ]
+  },
+  "mtlgames/kimi-no-yusha-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T00:06:23Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/kimi-no-yusha-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-20T10:36:22Z",
+    "desc": "English fan translation of Kimi no Yusha (NDS)",
+    "full": "mtlgames/kimi-no-yusha-en",
+    "lang": "Python",
+    "pushed": "2026-12-22T00:06:41Z",
+    "size": 11209,
+    "stars": 0
+   },
+   "shots": []
   },
   "mtlgames/othello-world-en": {
    "assetOs": {},
@@ -15965,8 +16236,8 @@
     "desc": "Who is translating which Japanese-only Game Boy Advance game",
     "full": "PokemonGoDB/gameboy-advance-claims",
     "lang": "Python",
-    "pushed": "2026-12-21T23:34:34Z",
-    "size": 84,
+    "pushed": "2026-12-22T04:26:17Z",
+    "size": 107,
     "stars": 0
    },
    "shots": []
@@ -15989,8 +16260,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-22T01:05:03Z",
-    "size": 926,
+    "pushed": "2026-12-22T08:47:24Z",
+    "size": 626,
     "stars": 2
    },
    "shots": []
@@ -16546,6 +16817,36 @@
     "https://raw.githubusercontent.com/randomprojectsfactory/xak-i-ii-pce-english/HEAD/dialogue-doug.png"
    ]
   },
+  "rannicco-cyber/tennis-no-oujisama-saikyou-team-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "fixes": true,
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-21T22:30:25Z",
+    "pre": false,
+    "tag": "v0.1",
+    "url": "https://github.com/rannicco-cyber/tennis-no-oujisama-saikyou-team-en/releases/tag/v0.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-21T14:59:37Z",
+    "desc": "English translation and visual/60fps polish for Tennis no Oujisama - Saikyou Team o Kessei seyo! (PS2, SLPM_656.80)",
+    "full": "rannicco-cyber/tennis-no-oujisama-saikyou-team-en",
+    "lang": "Python",
+    "pushed": "2026-12-21T22:30:13Z",
+    "size": 1740,
+    "stars": 0
+   },
+   "shots": []
+  },
   "rash-bandiscoot/medarot-girls-mission---kabuto-ver.-english-translation-project": {
    "noRelease": true,
    "readme": {
@@ -16630,6 +16931,33 @@
    "shots": [
     "https://raw.githubusercontent.com/RetchERez/Culdcept-DS-English-Addendum/HEAD/release/gameplay.gif"
    ]
+  },
+  "retcherez/ninja-cop-saizou-english-translation": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T01:40:28Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/RetchERez/Ninja-Cop-Saizou-English-Translation/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T01:39:57Z",
+    "desc": "English translation patch for Ninja Cop Saizou on Famicom/NES",
+    "full": "RetchERez/Ninja-Cop-Saizou-English-Translation",
+    "lang": null,
+    "pushed": "2026-12-22T01:40:27Z",
+    "size": 10,
+    "stars": 0
+   },
+   "shots": []
   },
   "retcherez/shadowrun-megacd-segacd-english": {
    "noRelease": true,
@@ -16737,8 +17065,8 @@
     "desc": "English translation v1.0 for Verne World (Super Famicom / SNES). BPS patch for the original Japanese ROM. Machine translation using Claude, AI-directed by Retch.",
     "full": "RetchERez/Verne-World-English",
     "lang": null,
-    "pushed": "2026-11-18T01:13:30Z",
-    "size": 355,
+    "pushed": "2026-12-22T04:12:55Z",
+    "size": 806,
     "stars": 1
    },
    "shots": [
@@ -17464,7 +17792,7 @@
     "lang": null,
     "pushed": "2026-12-21T01:28:50Z",
     "size": 12,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -19243,6 +19571,40 @@
     "https://raw.githubusercontent.com/SegataKenshiro/segata-eng/HEAD/images/7-ending.png"
    ]
   },
+  "segatakenshiro/slamdunk-md-eng": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T00:45:02Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/SegataKenshiro/slamdunk-md-eng/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T00:44:53Z",
+    "desc": "From TV Animation Slam Dunk: Kyougou Makkou Taiketsu! (Mega Drive) - English translation patch",
+    "full": "SegataKenshiro/slamdunk-md-eng",
+    "lang": null,
+    "pushed": "2026-12-22T00:45:01Z",
+    "size": 143,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/SegataKenshiro/slamdunk-md-eng/HEAD/images/1-title.png",
+    "https://raw.githubusercontent.com/SegataKenshiro/slamdunk-md-eng/HEAD/images/2-story.png",
+    "https://raw.githubusercontent.com/SegataKenshiro/slamdunk-md-eng/HEAD/images/3-league.png",
+    "https://raw.githubusercontent.com/SegataKenshiro/slamdunk-md-eng/HEAD/images/4-clipboard.png",
+    "https://raw.githubusercontent.com/SegataKenshiro/slamdunk-md-eng/HEAD/images/5-match.png",
+    "https://raw.githubusercontent.com/SegataKenshiro/slamdunk-md-eng/HEAD/images/6-referee.png"
+   ]
+  },
   "selhou-lgu/kenka_bancho_4_psp_english": {
    "noRelease": true,
    "readme": {
@@ -19542,6 +19904,35 @@
     "https://raw.githubusercontent.com/shadwolf-labs/yamato3-psx1-en/HEAD/screenshots/gallery_caption.png"
    ]
   },
+  "shrxmy/aokana-vita-en": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T01:22:43Z",
+    "desc": "English patch for the Japanese PS Vita release of Ao no Kanata no Four Rhythm (PCSG00700), carried over from the Switch script",
+    "full": "Shrxmy/aokana-vita-en",
+    "lang": "Python",
+    "pushed": "2026-12-22T03:09:29Z",
+    "size": 2832,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Shrxmy/aokana-vita-en/HEAD/docs/asuka.png",
+    "https://raw.githubusercontent.com/Shrxmy/aokana-vita-en/HEAD/docs/choice.png",
+    "https://raw.githubusercontent.com/Shrxmy/aokana-vita-en/HEAD/docs/title-card.png",
+    "https://raw.githubusercontent.com/Shrxmy/aokana-vita-en/HEAD/docs/prologue.png",
+    "https://raw.githubusercontent.com/Shrxmy/aokana-vita-en/HEAD/docs/system-menu.png",
+    "https://raw.githubusercontent.com/Shrxmy/aokana-vita-en/HEAD/docs/config.png"
+   ]
+  },
   "sierbttoto/sfc-localization-harness-ci": {
    "noRelease": true,
    "readme": {
@@ -19557,8 +19948,8 @@
     "desc": "Public CI for SFC localization tools",
     "full": "sierbttoto/sfc-localization-harness-ci",
     "lang": "Python",
-    "pushed": "2026-12-22T01:55:29Z",
-    "size": 2803,
+    "pushed": "2026-12-22T10:23:43Z",
+    "size": 3006,
     "stars": 0
    },
    "shots": []
@@ -22416,34 +22807,7 @@
    "shots": []
   },
   "wii-patches/sorcery-blade-patch": {
-   "assetOs": {},
-   "readme": {
-    "patch": {
-     "cov": "Partial",
-     "ex": {
-      "gfx": true
-     }
-    },
-    "v": 1
-   },
-   "readmeLure": [],
-   "release": {
-    "date": "2026-12-19T21:37:00Z",
-    "pre": false,
-    "tag": "v0.2",
-    "url": "https://github.com/Wii-Patches/Sorcery-Blade-Patch/releases/tag/v0.2"
-   },
-   "repo": {
-    "archived": false,
-    "created": "2026-12-04T21:47:31Z",
-    "desc": "English translation patch for Sorcery Blade (WiiWare)",
-    "full": "Wii-Patches/Sorcery-Blade-Patch",
-    "lang": "Python",
-    "pushed": "2026-12-19T21:36:59Z",
-    "size": 80,
-    "stars": 2
-   },
-   "shots": []
+   "notFound": true
   },
   "wolfmanonly/we6fe-english-patch-for-ngc-": {
    "notFound": true
@@ -22468,6 +22832,43 @@
     "stars": 0
    },
    "shots": []
+  },
+  "yansgod/aot-3ds-localization-tools": {
+   "assetOs": {
+    "Windows": true
+   },
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "restore": true,
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T00:48:13Z",
+    "pre": false,
+    "tag": "v1.3.0",
+    "url": "https://github.com/YanSGod/AoT-3DS-Localization-Tools/releases/tag/v1.3.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-21T12:24:05Z",
+    "desc": "Game localization tools for Attack on Titan on 3DS. Edit scripts, match translations, replace textures and subtitle movies.",
+    "full": "YanSGod/AoT-3DS-Localization-Tools",
+    "lang": "Python",
+    "pushed": "2026-12-22T01:20:05Z",
+    "size": 7159,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/YanSGod/AoT-3DS-Localization-Tools/HEAD/screens/editor.png",
+    "https://raw.githubusercontent.com/YanSGod/AoT-3DS-Localization-Tools/HEAD/screens/tracks.png"
+   ]
   },
   "yingyangtongxue/detective-conan-kakokara-nds-en-patch": {
    "noRelease": true,
