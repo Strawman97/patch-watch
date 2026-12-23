@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-22T19:28:10Z",
+ "generated": "2026-12-23T01:28:58Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -614,7 +614,7 @@
     "lang": "Python",
     "pushed": "2026-12-10T20:15:56Z",
     "size": 2331,
-    "stars": 6
+    "stars": 7
    },
    "shots": []
   },
@@ -704,7 +704,7 @@
     "lang": "Python",
     "pushed": "2026-11-05T06:07:15Z",
     "size": 1057,
-    "stars": 13
+    "stars": 14
    },
    "shots": []
   },
@@ -1109,6 +1109,73 @@
    },
    "shots": []
   },
+  "ashnard/angeliclayer": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Complete",
+     "ex": {
+      "gameplay": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-23T01:15:16Z",
+    "pre": true,
+    "tag": "v0.12-beta",
+    "url": "https://github.com/Ashnard/angeliclayer/releases/tag/v0.12-beta"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T16:57:46Z",
+    "desc": "English fan translation of Angelic Layer: Misaki and the Dream Angels (GBA), with an optional QoL version",
+    "full": "Ashnard/angeliclayer",
+    "lang": "Python",
+    "pushed": "2026-12-23T01:15:15Z",
+    "size": 814,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "ashnard/animal-breeder-3-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Menus only",
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T18:06:57Z",
+    "pre": true,
+    "tag": "v1.0-beta",
+    "url": "https://github.com/Ashnard/animal-breeder-3-english/releases/tag/v1.0-beta"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T18:06:50Z",
+    "desc": "English fan translation patch for Animal Breeder 3 (Game Boy Color)",
+    "full": "Ashnard/animal-breeder-3-english",
+    "lang": "Python",
+    "pushed": "2026-12-22T18:06:57Z",
+    "size": 128,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Ashnard/animal-breeder-3-english/HEAD/preview/title.png",
+    "https://raw.githubusercontent.com/Ashnard/animal-breeder-3-english/HEAD/preview/home.png",
+    "https://raw.githubusercontent.com/Ashnard/animal-breeder-3-english/HEAD/preview/janken.png",
+    "https://raw.githubusercontent.com/Ashnard/animal-breeder-3-english/HEAD/preview/town.png",
+    "https://raw.githubusercontent.com/Ashnard/animal-breeder-3-english/HEAD/preview/vet.png",
+    "https://raw.githubusercontent.com/Ashnard/animal-breeder-3-english/HEAD/preview/stage.png"
+   ]
+  },
   "ashnard/animal-breeder-4-english": {
    "assetOs": {},
    "readme": {
@@ -1191,10 +1258,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-22T09:46:10Z",
+    "date": "2026-12-22T21:57:51Z",
     "pre": true,
-    "tag": "rc5",
-    "url": "https://github.com/Ashnard/goemon-ds-english/releases/tag/rc5"
+    "tag": "rc7",
+    "url": "https://github.com/Ashnard/goemon-ds-english/releases/tag/rc7"
    },
    "repo": {
     "archived": false,
@@ -1202,17 +1269,17 @@
     "desc": "English fan translation of Ganbare Goemon: Tokaidochu Oedo Tengurigaeshi no Maki (Nintendo DS)",
     "full": "Ashnard/goemon-ds-english",
     "lang": "Python",
-    "pushed": "2026-12-22T18:14:21Z",
-    "size": 5531,
-    "stars": 0
+    "pushed": "2026-12-22T21:57:48Z",
+    "size": 6328,
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/Ashnard/goemon-ds-english/HEAD/docs/screenshots/title.png",
-    "https://raw.githubusercontent.com/Ashnard/goemon-ds-english/HEAD/docs/screenshots/rc1-storybook.png",
+    "https://raw.githubusercontent.com/Ashnard/goemon-ds-english/HEAD/docs/screenshots/storybook.png",
+    "https://raw.githubusercontent.com/Ashnard/goemon-ds-english/HEAD/docs/screenshots/storybook-speaker.png",
     "https://raw.githubusercontent.com/Ashnard/goemon-ds-english/HEAD/docs/screenshots/chapter.png",
-    "https://raw.githubusercontent.com/Ashnard/goemon-ds-english/HEAD/docs/screenshots/rc3-goemon.png",
-    "https://raw.githubusercontent.com/Ashnard/goemon-ds-english/HEAD/docs/screenshots/rc3-trial.png",
-    "https://raw.githubusercontent.com/Ashnard/goemon-ds-english/HEAD/docs/screenshots/rc3-tunnel.png"
+    "https://raw.githubusercontent.com/Ashnard/goemon-ds-english/HEAD/docs/screenshots/trial.png",
+    "https://raw.githubusercontent.com/Ashnard/goemon-ds-english/HEAD/docs/screenshots/tunnel.png"
    ]
   },
   "ashnard/goemon-dynamites-en": {
@@ -5468,8 +5535,8 @@
     "desc": "Suíte corporativa de tradução e localização automatizada para o PSBBN Definitive Project (PlayStation 2) em 40 idiomas.",
     "full": "Emertels/PSBBN-Translator",
     "lang": "PowerShell",
-    "pushed": "2026-12-18T22:07:59Z",
-    "size": 9083,
+    "pushed": "2026-12-22T21:08:52Z",
+    "size": 9147,
     "stars": 2
    },
    "shots": [
@@ -5642,7 +5709,7 @@
     "lang": "Python",
     "pushed": "2026-12-21T21:03:06Z",
     "size": 141208,
-    "stars": 56
+    "stars": 57
    },
    "shots": [
     "https://img.youtube.com/vi/JagQnseBXvo/maxresdefault.jpg"
@@ -7318,7 +7385,7 @@
     "lang": "C#",
     "pushed": "2026-12-22T00:41:09Z",
     "size": 1462,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/Gxfito/haruhi-tsuisou-english-patch/HEAD/screenshots/01-title-screen.webp",
@@ -10543,10 +10610,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-22T17:56:08Z",
+    "date": "2026-12-23T01:10:05Z",
     "pre": false,
-    "tag": "BulletBattlersGBC_0.9",
-    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BulletBattlersGBC_0.9"
+    "tag": "Uno2SmallWorldGB_0.9",
+    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Uno2SmallWorldGB_0.9"
    },
    "repo": {
     "archived": false,
@@ -10554,8 +10621,8 @@
     "desc": "Game Boy and Game Boy Color translations made by Claude - Opus 5.5",
     "full": "mariovirgili/Gameboy-AI_Translation",
     "lang": null,
-    "pushed": "2026-12-22T17:58:30Z",
-    "size": 28,
+    "pushed": "2026-12-23T01:12:21Z",
+    "size": 32,
     "stars": 0
    },
    "shots": []
@@ -10576,8 +10643,8 @@
     "desc": "Mirror of Game Boy / Game Boy Color translation patches (.bps / .ips), updated daily",
     "full": "mariovirgili/Gameboy_bps_repo",
     "lang": "Python",
-    "pushed": "2026-12-22T17:57:45Z",
-    "size": 16743,
+    "pushed": "2026-12-23T01:11:55Z",
+    "size": 22177,
     "stars": 0
    },
    "shots": []
@@ -11731,7 +11798,7 @@
     "lang": "Python",
     "pushed": "2026-11-25T01:03:50Z",
     "size": 4241,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -14409,7 +14476,7 @@
     "full": "moonanon/princess-maker-4-en",
     "lang": "Python",
     "pushed": "2026-12-22T19:15:29Z",
-    "size": 2029,
+    "size": 2035,
     "stars": 0
    },
    "shots": [
@@ -14442,7 +14509,7 @@
     "full": "moonanon/princess-maker-another-world-en",
     "lang": "Python",
     "pushed": "2026-12-22T19:12:23Z",
-    "size": 581,
+    "size": 626,
     "stars": 1
    },
    "shots": [
@@ -14472,7 +14539,7 @@
     "full": "moonanon/princess-maker-go-go-princess-en",
     "lang": "Python",
     "pushed": "2026-12-22T19:01:51Z",
-    "size": 876,
+    "size": 920,
     "stars": 0
    },
    "shots": [
@@ -14533,7 +14600,7 @@
     "full": "moonanon/princess-maker-3-en",
     "lang": "Python",
     "pushed": "2026-12-22T19:15:35Z",
-    "size": 758,
+    "size": 777,
     "stars": 0
    },
    "shots": [
@@ -14844,10 +14911,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T11:23:44Z",
+    "date": "2026-12-22T23:07:50Z",
     "pre": false,
-    "tag": "v1.1",
-    "url": "https://github.com/mtlgames/dragon-knight-4-psx-en/releases/tag/v1.1"
+    "tag": "v1.2",
+    "url": "https://github.com/mtlgames/dragon-knight-4-psx-en/releases/tag/v1.2"
    },
    "repo": {
     "archived": false,
@@ -14855,8 +14922,8 @@
     "desc": "English fan translation of Dragon Knight 4 (PSX)",
     "full": "mtlgames/dragon-knight-4-psx-en",
     "lang": "Python",
-    "pushed": "2026-12-19T11:36:53Z",
-    "size": 11762,
+    "pushed": "2026-12-22T23:07:50Z",
+    "size": 11793,
     "stars": 1
    },
    "shots": [
@@ -15827,6 +15894,43 @@
    },
    "shots": []
   },
+  "nrlemo/2nd-super-robot-wars-original-generation": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "restore": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T18:44:42Z",
+    "pre": true,
+    "tag": "RC01",
+    "url": "https://github.com/Nrlemo/2nd-Super-Robot-Wars-Original-Generation/releases/tag/RC01"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T00:39:13Z",
+    "desc": "2nd Super Robot Wars Original Generation (第2次スーパーロボット大戦OG, Dai-2 Ji Sūpā Robotto Taisen Ōjī)  English Fan translation",
+    "full": "Nrlemo/2nd-Super-Robot-Wars-Original-Generation",
+    "lang": null,
+    "pushed": "2026-12-22T19:12:27Z",
+    "size": 22035,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Nrlemo/2nd-Super-Robot-Wars-Original-Generation/HEAD/screenshots/gallery/03-story-bridge.png",
+    "https://raw.githubusercontent.com/Nrlemo/2nd-Super-Robot-Wars-Original-Generation/HEAD/screenshots/gallery/01-story-tutorial-arado.png",
+    "https://raw.githubusercontent.com/Nrlemo/2nd-Super-Robot-Wars-Original-Generation/HEAD/screenshots/gallery/09-battle-quote-yang-long.png",
+    "https://raw.githubusercontent.com/Nrlemo/2nd-Super-Robot-Wars-Original-Generation/HEAD/screenshots/gallery/12-battle-preview.png",
+    "https://raw.githubusercontent.com/Nrlemo/2nd-Super-Robot-Wars-Original-Generation/HEAD/screenshots/gallery/19-intermission.png",
+    "https://raw.githubusercontent.com/Nrlemo/2nd-Super-Robot-Wars-Original-Generation/HEAD/screenshots/gallery/22-pilot-stats.png"
+   ]
+  },
   "nrlemo/dungeon-travelers-2-psp-english-patch": {
    "assetOs": {},
    "readme": {
@@ -16003,6 +16107,28 @@
     "https://raw.githubusercontent.com/Nrlemo/ToHeart2-Dungeon-Travelers-PSP-English-patch/HEAD/screenshots/gallery/05-battle.png",
     "https://raw.githubusercontent.com/Nrlemo/ToHeart2-Dungeon-Travelers-PSP-English-patch/HEAD/screenshots/gallery/06-result.png"
    ]
+  },
+  "ocelotchaser-oss/prince-of-tennis-smash-hit-2-translation": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T15:28:56Z",
+    "desc": "Partial English fan translation patch for Prince of Tennis: Smash Hit! 2 (PS2).",
+    "full": "ocelotchaser-oss/prince-of-tennis-smash-hit-2-translation",
+    "lang": null,
+    "pushed": "2026-12-22T15:29:46Z",
+    "size": 197,
+    "stars": 0
+   },
+   "shots": []
   },
   "omarxi/saiki-k-historys-greatest-disaster-en": {
    "assetOs": {},
@@ -16443,8 +16569,8 @@
     "desc": "Who is translating which Japanese-only Game Boy Advance game",
     "full": "PokemonGoDB/gameboy-advance-claims",
     "lang": "Python",
-    "pushed": "2026-12-22T16:55:02Z",
-    "size": 227,
+    "pushed": "2026-12-22T22:52:21Z",
+    "size": 253,
     "stars": 0
    },
    "shots": []
@@ -16468,8 +16594,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-22T19:27:40Z",
-    "size": 376,
+    "pushed": "2026-12-23T01:23:33Z",
+    "size": 3027,
     "stars": 2
    },
    "shots": []
@@ -16598,8 +16724,8 @@
     "desc": "Attempt at Translating X-Men vs Street Fighter on the Sega Saturn to English",
     "full": "princeendo/xmen_vs_sf_saturn_en_translation",
     "lang": "Python",
-    "pushed": "2026-11-02T16:47:09Z",
-    "size": 1890,
+    "pushed": "2026-12-22T23:49:50Z",
+    "size": 2614,
     "stars": 4
    },
    "shots": []
@@ -16873,8 +16999,8 @@
     "desc": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements and more.",
     "full": "rams95blue/rawdanger-recomp",
     "lang": "C++",
-    "pushed": "2026-12-18T02:18:42Z",
-    "size": 39693,
+    "pushed": "2026-12-22T22:17:49Z",
+    "size": 40453,
     "stars": 12
    },
    "shots": [
@@ -18684,6 +18810,44 @@
    },
    "shots": []
   },
+  "second-save/cho-aniki-ps1-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T14:32:01Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/second-save/cho-aniki-ps1-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T14:31:37Z",
+    "desc": "English fan translation of Cho Aniki: The Ultimate Invincible Galaxy's Strongest Man (PS1, SLPS-00183): movies, menus, graphics text, staff roll. No game data included.",
+    "full": "second-save/cho-aniki-ps1-en",
+    "lang": "Python",
+    "pushed": "2026-12-22T14:39:38Z",
+    "size": 2443,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/second-save/cho-aniki-ps1-en/HEAD/docs/media/cho-aniki-ps1-en.gif",
+    "https://raw.githubusercontent.com/second-save/cho-aniki-ps1-en/HEAD/docs/media/01_title.png",
+    "https://raw.githubusercontent.com/second-save/cho-aniki-ps1-en/HEAD/docs/media/02_menu.png",
+    "https://raw.githubusercontent.com/second-save/cho-aniki-ps1-en/HEAD/docs/media/03_options.png",
+    "https://raw.githubusercontent.com/second-save/cho-aniki-ps1-en/HEAD/docs/media/04_controls.png",
+    "https://raw.githubusercontent.com/second-save/cho-aniki-ps1-en/HEAD/docs/media/05_intro.png"
+   ]
+  },
   "second-save/custom-robo-v2-en": {
    "assetOs": {},
    "readme": {
@@ -18994,7 +19158,7 @@
     "lang": "Python",
     "pushed": "2026-12-11T04:31:28Z",
     "size": 727,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/legend-of-heroes-ii-pcecd-en/HEAD/docs/img/dialogue.gif",
@@ -19669,7 +19833,7 @@
     "lang": "Python",
     "pushed": "2026-12-20T11:29:17Z",
     "size": 22229,
-    "stars": 3
+    "stars": 4
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/zwei-ps2-en/HEAD/docs/media/zwei-en.gif",
@@ -19742,7 +19906,7 @@
     "lang": null,
     "pushed": "2026-11-29T17:06:28Z",
     "size": 111,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/SegataKenshiro/hokuto4-eng/HEAD/images/1-title.png",
@@ -19842,7 +20006,7 @@
     "lang": null,
     "pushed": "2026-11-29T18:09:53Z",
     "size": 1764,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/SegataKenshiro/segata-eng/HEAD/images/1-title.png",
@@ -20184,6 +20348,44 @@
     "https://raw.githubusercontent.com/shadwolf-labs/yamato3-psx1-en/HEAD/screenshots/battle_voice.png",
     "https://raw.githubusercontent.com/shadwolf-labs/yamato3-psx1-en/HEAD/screenshots/repair.png",
     "https://raw.githubusercontent.com/shadwolf-labs/yamato3-psx1-en/HEAD/screenshots/gallery_caption.png"
+   ]
+  },
+  "shintp-t/the-bistro-ps1-english": {
+   "assetOs": {
+    "Windows": true
+   },
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T23:21:38Z",
+    "pre": false,
+    "tag": "v1.1.1",
+    "url": "https://github.com/ShinTP-T/the-bistro-ps1-english/releases/tag/v1.1.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T16:47:29Z",
+    "desc": "Complete English fan translation of Syscom Entertainment's 2000 PlayStation restaurant sim The Bistro: Masters of Food & Wine",
+    "full": "ShinTP-T/the-bistro-ps1-english",
+    "lang": "Python",
+    "pushed": "2026-12-22T23:21:38Z",
+    "size": 1783,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/ShinTP-T/the-bistro-ps1-english/HEAD/docs/media/restaurant_western.png",
+    "https://raw.githubusercontent.com/ShinTP-T/the-bistro-ps1-english/HEAD/docs/media/restaurant_italian.png",
+    "https://raw.githubusercontent.com/ShinTP-T/the-bistro-ps1-english/HEAD/docs/media/restaurant_french.png",
+    "https://raw.githubusercontent.com/ShinTP-T/the-bistro-ps1-english/HEAD/docs/media/greeting.png",
+    "https://raw.githubusercontent.com/ShinTP-T/the-bistro-ps1-english/HEAD/docs/media/place.png",
+    "https://raw.githubusercontent.com/ShinTP-T/the-bistro-ps1-english/HEAD/docs/media/menu.png"
    ]
   },
   "shrxmy/aokana-vita-en": {
@@ -21331,7 +21533,7 @@
     "lang": null,
     "pushed": "2026-11-30T13:07:27Z",
     "size": 13540,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/purumui-purumui-psx-english/HEAD/screenshots/02-title-menu.png",
