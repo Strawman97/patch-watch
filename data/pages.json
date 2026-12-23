@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-pages",
- "generated": "2026-12-23T10:28:43Z",
+ "generated": "2026-12-23T19:09:36Z",
  "pages": {
   "http://code-geass-lost-colors-translation.yolasite.com": {
    "checked": "2026-12-22T10:30:12Z",
@@ -17,7 +17,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "title": "Rondo of Blood Translation"
   },
   "http://forums.magicengine.com/en/viewtopic.php?t=2312": {
@@ -414,7 +414,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "title": "Aeon Genesis ~ Screaming Mad George's Paranoiascape",
    "ver": "1.00"
   },
@@ -466,7 +466,7 @@
      "retrans": true
     }
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "dl": "https://mega.nz/file/eUwVBCSK#L-uj78xApnJSHbM7atccbXUqe2LY1sLaqt2tuFBuhSg",
    "site": "https://github.com/AGTTeam",
    "title": "Mushishi: Amefuru Sato - English Translation (Nintendo DS)"
@@ -2289,6 +2289,22 @@
    "title": "Megami Tensei 2 Materials",
    "upd": "2026-06-13T04:50:50Z"
   },
+  "https://archive.org/details/meremanoid-english": {
+   "a": {
+    "cov": "Complete",
+    "ex": {
+     "restore": true
+    }
+   },
+   "checked": "2026-12-23T19:09:36Z",
+   "plat": "PS1",
+   "shots": [
+    "https://archive.org/download/meremanoid-english/bafkreibfn4ab23m2jimp2iu5tajlmu7sfxhuc2foktuxtgtiyfuvgrhley.png"
+   ],
+   "title": "Meremanoid English Patch",
+   "upd": "2026-11-25T04:22:42Z",
+   "ver": "1.0.1"
+  },
   "https://archive.org/details/metal-max-2-eng-1.0": {
    "a": {
     "ex": {}
@@ -2496,6 +2512,16 @@
    "upd": "2021-02-12T20:29:15Z",
    "ver": "1.0"
   },
+  "https://archive.org/details/operation-phoenix-english-1.0": {
+   "a": {
+    "ex": {},
+    "mtl": true
+   },
+   "checked": "2026-12-23T19:09:36Z",
+   "plat": "PS1",
+   "title": "Operation Phoenix: English 1.0 fan translation patch for Bakusou Dekotora Densetsu (PS1)",
+   "upd": "2026-12-07T02:27:47Z"
+  },
   "https://archive.org/details/pandoras_tower_undub_patch": {
    "a": {
     "ex": {
@@ -2546,6 +2572,16 @@
    "title": "Phantasy Star 0 UNDUB patch",
    "upd": "2023-04-08T18:04:24Z",
    "ver": "1.0"
+  },
+  "https://archive.org/details/pro-yakyuu-super-league-cd-pal-english": {
+   "a": {
+    "ex": {}
+   },
+   "checked": "2026-12-23T19:09:36Z",
+   "plat": "Mega CD",
+   "title": "Pro Yakyuu Super League CD - English Translation - Mega CD PAL Conversion",
+   "upd": "2026-12-12T11:20:26Z",
+   "ver": "1.1"
   },
   "https://archive.org/details/professor_layton_ds_undub_patches": {
    "a": {
@@ -2672,7 +2708,7 @@
      "uncensor": true
     }
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "plat": "NES",
    "title": "Square's Tom Sawyer Uncensor English Patch",
    "upd": "2026-11-29T16:17:29Z"
@@ -2854,18 +2890,18 @@
    "upd": "2026-11-23T18:08:01Z",
    "ver": "1.1"
   },
-  "https://archive.org/details/shining-tears-undub-1.2": {
+  "https://archive.org/details/shining-tears-undub-1.3_202611": {
    "a": {
     "ex": {
      "restore": true
     },
     "undub": true
    },
-   "checked": "2026-12-23T10:28:43Z",
+   "checked": "2026-12-23T19:09:36Z",
    "plat": "PS2",
-   "title": "Shining Tears Restoration + Undub v1.2",
-   "upd": "2026-11-24T17:00:30Z",
-   "ver": "1.2"
+   "title": "Shining Tears Restoration + Undub v1.3",
+   "upd": "2026-11-25T03:37:48Z",
+   "ver": "1.3"
   },
   "https://archive.org/details/shining_force_exa_undub_patch": {
    "a": {
@@ -3111,15 +3147,6 @@
    "title": "Summon Night: Swordcraft Story 2 UNDUB patch",
    "upd": "2024-12-05T19:24:04Z",
    "ver": "1.0a"
-  },
-  "https://archive.org/details/super-bombliss-dx-english-gbc-patch": {
-   "a": {
-    "ex": {}
-   },
-   "checked": "2026-12-23T10:28:43Z",
-   "plat": "Game Boy Color",
-   "title": "Super Bombliss DX English Translation by cmyksoda",
-   "upd": "2026-12-22T07:36:46Z"
   },
   "https://archive.org/details/super_dragon_ball_z_ps2_undub_patch": {
    "a": {
@@ -3442,44 +3469,18 @@
    "title": "VP CotP Voice Restoration + Undub Patch",
    "upd": "2026-12-03T00:46:56Z"
   },
-  "https://archive.org/details/vpcot-p-usa-undub-v-1.1": {
+  "https://archive.org/details/vpcot-p-usa-undub-v-1.2": {
    "a": {
     "ex": {
      "restore": true
     },
     "undub": true
    },
-   "checked": "2026-12-23T10:28:43Z",
+   "checked": "2026-12-23T19:09:36Z",
    "plat": "DS",
-   "title": "VP CotP Voice Restoration + Undub Patch v1.1",
-   "upd": "2026-12-05T19:35:15Z",
-   "ver": "1.1"
-  },
-  "https://archive.org/details/vpcot-p-usa-undub-v-1.3": {
-   "a": {
-    "ex": {
-     "restore": true
-    },
-    "undub": true
-   },
-   "checked": "2026-12-23T10:28:43Z",
-   "plat": "DS",
-   "title": "VP CotP Voice Restoration + Undub Patch v1.3",
-   "upd": "2026-12-07T17:07:51Z",
-   "ver": "1.3"
-  },
-  "https://archive.org/details/vpcot-p-usa-undub-v-1.4": {
-   "a": {
-    "ex": {
-     "restore": true
-    },
-    "undub": true
-   },
-   "checked": "2026-12-23T10:28:43Z",
-   "plat": "DS",
-   "title": "VP CotP Voice Restoration + Undub Patch v1.4",
-   "upd": "2026-12-07T18:12:22Z",
-   "ver": "1.4"
+   "title": "VP CotP Voice Restoration + Undub Patch v1.2",
+   "upd": "2026-12-05T23:52:27Z",
+   "ver": "1.2"
   },
   "https://archive.org/details/warriors_orochi_2_ps2_undub_patch": {
    "a": {
@@ -3563,10 +3564,10 @@
    "ver": "1.1"
   },
   "https://assemblergames.com/threads/rel-ps2-disaster-report-sos-undub-patches-ntsc-u-pal-multi3.70477": {
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "gone": true,
    "http": 404,
-   "misses": 13
+   "misses": 14
   },
   "https://ateliertraduction.forumgaming.fr/t83-the-release-of-the-ciel-nosurge-english-patch-on-ps-vita-is-finally-here": {
    "a": {
@@ -3574,7 +3575,7 @@
     "ex": {},
     "undub": true
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "title": "The release of the Ciel nosurge English patch on PS Vita is finally here!",
    "ver": "1.01"
   },
@@ -3789,7 +3790,7 @@
      "gfx": true
     }
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "shots": [
     "https://eurdata.evoweb.uk/attachments/361/361124-3ac691ff845c3e47cf07550fae9296fd.jpg?hash=29JRwsSHwy",
     "https://eurdata.evoweb.uk/attachments/361/361138-efa115dc30418cfb40c8a89bb3156f6b.jpg?hash=6t3z9dEG8J",
@@ -3840,7 +3841,7 @@
      "gameplay": true
     }
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "dl": "https://www.dropbox.com/s/nrdpodymw6n1ebv/Super%20Thracia%20English.zip?dl=0",
    "shots": [
     "https://feuniverse.us/uploads/default/original/3X/c/5/c5bf490e9178969402b53f09a1fc0f85152104ae.png"
@@ -3864,7 +3865,7 @@
     },
     "mtl": true
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "site": "http://www.rippersanime.info",
    "title": "Most current Alpha version of the ISO - ^Ripper's Anime Page",
    "ver": "0.11"
@@ -3886,7 +3887,7 @@
    "http": 403
   },
   "https://forums.serenesforest.net/topic/107147-fe4-lil-nordion-%E2%80%93-an-update-to-project-naga-modern-names-retranslations-and-a-few-bug-fixes": {
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "http": 403
   },
   "https://forums.serenesforest.net/topic/97653-fe-gaiden-updated-namesfont-patch": {
@@ -4451,7 +4452,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "title": "Tobal 1 y 2 (Psx)",
    "ver": "0.9"
   },
@@ -4558,7 +4559,7 @@
      "retrans": true
     }
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "title": "Credits"
   },
   "https://paleabysss.neocities.org": {
@@ -4750,7 +4751,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "title": "RHDI"
   },
   "https://romhack.ing/database/content/entry/XTNsoT45QFecv-La1gSoQw/puyo-puyo-box-english-translation": {
@@ -4854,6 +4855,26 @@
    "title": "Air Zonk Restoration (English Translation) Turbografx-16",
    "upd": "2026-11-23T00:00:00Z",
    "ver": "1.0"
+  },
+  "https://romhackplaza.org/translations/blackmatrix-english-translation-sega-saturn": {
+   "a": {
+    "ex": {
+     "subs": true
+    }
+   },
+   "checked": "2026-12-23T19:09:36Z",
+   "cover": "https://romhackplaza.org/storage/entries/main-images/ELQE9xqAHUkpKrLKYInYgvwCjzV65aux5ybMvMly.png",
+   "shots": [
+    "https://romhackplaza.org/storage/entries/main-images/ELQE9xqAHUkpKrLKYInYgvwCjzV65aux5ybMvMly.png",
+    "https://romhackplaza.org/storage/entries/gallery-images/4970/f2YfOstv6iHS7gw1LISM0B7jld60rLxUWpg16F25.png",
+    "https://romhackplaza.org/storage/entries/gallery-images/4970/Flr8rMjIMJSJbtUOANW8vwAegTgF6c6KoJkAOFP9.png",
+    "https://romhackplaza.org/storage/entries/gallery-images/4970/8YIImt7wCzI2Q57kDtsimkcw4mJurHS8GaSVR58S.png",
+    "https://romhackplaza.org/storage/entries/gallery-images/4970/odw8OIGwrqoiU1yv8h7K3QyQpylhHNFtZNBXdKSt.png"
+   ],
+   "st": "Complete",
+   "title": "Black/Matrix (English Translation) SEGA Saturn",
+   "upd": "2026-12-20T00:00:00Z",
+   "ver": "1.7"
   },
   "https://romhackplaza.org/translations/bloody-warriors-shan-go-no-gyakushuu-english-translation-nes": {
    "a": {
@@ -4975,7 +4996,7 @@
      "fixes": true
     }
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "cover": "https://romhackplaza.org/storage/entries/main-images/NEmuCodjHwB6adCF4FCLyyygPvqUCp7lyxsXANud.gif",
    "shots": [
     "https://romhackplaza.org/storage/entries/main-images/NEmuCodjHwB6adCF4FCLyyygPvqUCp7lyxsXANud.gif",
@@ -5070,7 +5091,7 @@
      "fixes": true
     }
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "cover": "https://romhackplaza.org/storage/entries/main-images/vHH5w1FZ9iyEtZx1SvGjVVleLXWrdf2odHAkfc37.png",
    "shots": [
     "https://romhackplaza.org/storage/entries/main-images/vHH5w1FZ9iyEtZx1SvGjVVleLXWrdf2odHAkfc37.png",
@@ -5206,7 +5227,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "shots": [
     "https://romhackplaza.org/storage/entries/gallery-images/1949/DYcE548Yt5i2NwaYd40LRE5wRMg7RPnYoYZsBTXQ.png",
     "https://romhackplaza.org/storage/entries/gallery-images/1949/ETHA2NCnks007TNoTTi1KPkJNUZmxbVms8nUEuPN.png"
@@ -5255,7 +5276,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "cover": "https://romhackplaza.org/storage/entries/main-images/el5YKGeDcbdaCKSiOfM8iHsUVx7RMWXejsPdf44K.png",
    "shots": [
     "https://romhackplaza.org/storage/entries/main-images/el5YKGeDcbdaCKSiOfM8iHsUVx7RMWXejsPdf44K.png",
@@ -5413,7 +5434,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "cover": "https://romhackplaza.org/storage/entries/main-images/1EqqkefiKQ1Gf9LvgVCgyomB9W7ss7KWQKcC7EpZ.png",
    "shots": [
     "https://romhackplaza.org/storage/entries/main-images/1EqqkefiKQ1Gf9LvgVCgyomB9W7ss7KWQKcC7EpZ.png",
@@ -5725,7 +5746,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "cover": "https://romhackplaza.org/storage/entries/main-images/OsLZwsjERfEJ4Zw5CFiDdLztNoI6YP2kwWbPYrFt.png",
    "shots": [
     "https://romhackplaza.org/storage/entries/main-images/OsLZwsjERfEJ4Zw5CFiDdLztNoI6YP2kwWbPYrFt.png",
@@ -5743,7 +5764,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "cover": "https://romhackplaza.org/storage/entries/main-images/ojSSn6XQml9kwOQrnHcrdMS2HgwtKgJU4qzAGumD.png",
    "shots": [
     "https://romhackplaza.org/storage/entries/main-images/ojSSn6XQml9kwOQrnHcrdMS2HgwtKgJU4qzAGumD.png"
@@ -5944,7 +5965,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "title": "Dungeons & Dragons Tower of Doom English Patch",
    "upd": "2025-05-10T00:00:00Z",
    "ver": "1.0"
@@ -6286,7 +6307,7 @@
      "subs": true
     }
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "title": "Lunar 2: Eternal Blue Saturn Translation",
    "ver": "0.21d"
   },
@@ -6628,7 +6649,8 @@
      "fixes": true
     }
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
+   "http": 409,
    "shots": [
     "https://wiki.telefang.net/images/thumb/e/e1/T1_TitleScreenSpeed.png/320px-T1_TitleScreenSpeed.png"
    ],
@@ -7531,8 +7553,7 @@
      "subs": true
     }
    },
-   "checked": "2026-12-19T21:29:44Z",
-   "dl": "https://dlhb.gamebrew.org/vitahomebrews/dragonquestheroes2engvita.7z",
+   "checked": "2026-12-23T19:09:36Z",
    "shots": [
     "https://dlhb.gamebrew.org/vitahomebrews/dragonquestheroes2engvita3.png",
     "https://dlhb.gamebrew.org/vitahomebrews/dragonquestheroes2engvita4.png",
@@ -7540,7 +7561,7 @@
    ],
    "site": "https://pastebin.com/sX3yTdsW",
    "title": "Dragon Quest Heroes 2 English Vita",
-   "upd": "2026-12-17T01:36:18Z",
+   "upd": "2026-12-21T11:02:35Z",
    "ver": "0.90"
   },
   "https://www.gamebrew.org/wiki/Dragon_Quest_Monsters_-_Caravan_Heart_GBA": {
@@ -7584,8 +7605,8 @@
     "ex": {},
     "undub": true
    },
-   "checked": "2026-12-19T21:29:44Z",
-   "dl": "https://dlhb.gamebrew.org/vitahomebrews/dragons.crown.t_en.v1.09.pcsg00187.zip",
+   "checked": "2026-12-23T19:09:36Z",
+   "dl": "https://www.reddit.com/r/VitaPiracy/comments/bjgs53/dragons_crown_undub_jpnonpdrm/",
    "shots": [
     "https://dlhb.gamebrew.org/vitahomebrews/dragonscrownengvita4.png",
     "https://dlhb.gamebrew.org/vitahomebrews/dragonscrownengvita5.png",
@@ -7593,7 +7614,7 @@
    ],
    "site": "https://www.reddit.com/r/VitaPiracy/comments/bjgs53/dragons_crown_undub_jpnonpdrm/",
    "title": "Dragons Crown Undub English Patch Vita",
-   "upd": "2026-12-17T01:41:56Z",
+   "upd": "2026-12-21T10:33:29Z",
    "ver": "1.0"
   },
   "https://www.gamebrew.org/wiki/Dungeon_of_Windaria_English_translation": {
@@ -8417,15 +8438,15 @@
      "retrans": true
     }
    },
-   "checked": "2026-12-19T21:29:44Z",
-   "dl": "https://dlhb.gamebrew.org/vitahomebrews/hyperdimension2engvita.7z",
+   "checked": "2026-12-23T19:09:36Z",
+   "dl": "https://www.reddit.com/r/VitaPiracy/comments/869jt4/hyperdimension_neptunia_rebirth2_retranslation/",
    "shots": [
     "https://dlhb.gamebrew.org/vitahomebrews/hyperdimension2engvita3.png",
     "https://dlhb.gamebrew.org/vitahomebrews/hyperdimension2engvita4.png"
    ],
    "site": "https://www.reddit.com/r/VitaPiracy/comments/869jt4/hyperdimension_neptunia_rebirth2_retranslation/",
    "title": "Hyperdimension Neptunia ReBirth2 English Retranslation Vita",
-   "upd": "2026-12-17T04:55:58Z",
+   "upd": "2026-12-21T10:34:30Z",
    "ver": "2018"
   },
   "https://www.gamebrew.org/wiki/Hyperdimension_Neptunia_ReBirth_3_Retranslation_HENkaku_Vita": {
@@ -8450,14 +8471,14 @@
      "retrans": true
     }
    },
-   "checked": "2026-12-19T21:29:44Z",
-   "dl": "https://dlhb.gamebrew.org/vitahomebrews/hyperdimension.neptunia.rebirth3_v.generation.t_en.pcse00661.zip",
+   "checked": "2026-12-23T19:09:36Z",
+   "dl": "https://www.reddit.com/r/VitaPiracy/comments/8ceys7/hyperdimension_neptunia_rebirth3_retranslation/",
    "shots": [
     "https://dlhb.gamebrew.org/vitahomebrews/hyperdimension3engaltvita4.png"
    ],
    "site": "https://www.reddit.com/r/VitaPiracy/comments/8ceys7/hyperdimension_neptunia_rebirth3_retranslation/",
    "title": "Hyperdimension Neptunia ReBirth 3 Retranslation RePatch Vita",
-   "upd": "2026-12-17T04:56:10Z",
+   "upd": "2026-12-21T10:34:11Z",
    "ver": "2018"
   },
   "https://www.gamebrew.org/wiki/IAVT_Colorful_English_Vita": {
@@ -8649,7 +8670,7 @@
     "cov": "Partial",
     "ex": {}
    },
-   "checked": "2026-12-19T21:29:44Z",
+   "checked": "2026-12-23T19:09:36Z",
    "dl": "https://dlhb.gamebrew.org/vitahomebrews/kamen_rider_battridewarsousei_jp_pcsg00675.rar",
    "site": "https://froidromhacks.com/kamen-rider-battride-war-sousei-jp-pcsg00675-partial-english-patch-v0-35-alpha-vita/",
    "title": "Kamen Rider - Battride War Sousei Fan Translation Vita",
@@ -10319,7 +10340,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-19T21:29:44Z",
+   "checked": "2026-12-23T19:09:36Z",
    "dl": "https://dlhb.gamebrew.org/vitahomebrews/puyo_english_patch_vita_v09.rar",
    "shots": [
     "https://dlhb.gamebrew.org/vitahomebrews/puyopuyotetrisengvita3.png",
@@ -11106,11 +11127,11 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-19T21:29:44Z",
-   "dl": "https://dlhb.gamebrew.org/vitahomebrews/steinsgate.elite.psvita.english.patch_beta.2.0.zip",
+   "checked": "2026-12-23T19:09:36Z",
+   "dl": "https://www.reddit.com/r/steinsgate/comments/aue94j/steinsgate_elite_psvita_english_translation_patch/",
    "site": "https://www.reddit.com/r/steinsgate/comments/aue94j/steinsgate_elite_psvita_english_translation_patch/",
    "title": "SteinsGate Elite PSVita English Translation Patch Vita",
-   "upd": "2026-12-17T08:54:47Z",
+   "upd": "2026-12-21T11:02:18Z",
    "ver": "2.0 Beta"
   },
   "https://www.gamebrew.org/wiki/SteinsGate_Linear_Bound_Phenogram_English_Port_Vita": {
@@ -11392,7 +11413,7 @@
     "cov": "Menus only",
     "ex": {}
    },
-   "checked": "2026-12-19T21:29:44Z",
+   "checked": "2026-12-23T19:09:36Z",
    "dl": "https://dlhb.gamebrew.org/vitahomebrews/taikovversionengvita.7z",
    "shots": [
     "https://dlhb.gamebrew.org/vitahomebrews/taikovversionengvita3.png",
@@ -11406,7 +11427,7 @@
    ],
    "site": "https://gbatemp.net/threads/wip-taiko-drum-master-v-version-translation-project.442348/",
    "title": "Taiko Drum Master V Version - Translation Project Vita",
-   "upd": "2026-12-17T09:07:21Z",
+   "upd": "2026-12-21T11:04:45Z",
    "ver": "1.2"
   },
   "https://www.gamebrew.org/wiki/Takt_Of_Magic_English_Translation_Wii": {
@@ -11972,8 +11993,8 @@
      "subs": true
     }
    },
-   "checked": "2026-12-19T21:29:44Z",
-   "dl": "https://dlhb.gamebrew.org/vitahomebrews/trailsinthesky3rdengvita.7z?k33p0fil35",
+   "checked": "2026-12-23T19:09:36Z",
+   "dl": "https://dlhb.gamebrew.org/vitahomebrews/trailsinthesky3rdengvita.7z",
    "shots": [
     "https://dlhb.gamebrew.org/vitahomebrews/trailsinthesky3rdengvita3.png",
     "https://dlhb.gamebrew.org/vitahomebrews/trailsinthesky3rdengvita4.png",
@@ -11981,7 +12002,7 @@
    ],
    "site": "https://gbatemp.net/threads/release-trails-in-the-sky-the-3rd-evolution-english-patch.531268/",
    "title": "Trails in the Sky the 3rd Evolution English Patch Vita",
-   "upd": "2026-12-17T09:20:39Z",
+   "upd": "2026-12-21T11:06:20Z",
    "ver": "1.0"
   },
   "https://www.gamebrew.org/wiki/UPPERS_Translation_Project_Vita": {
@@ -12432,7 +12453,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-19T17:12:31Z",
+   "checked": "2026-12-23T19:09:36Z",
    "shots": [
     "https://www.marcrobledo.com/neo-geo-pocket/screenshot1.png",
     "https://www.marcrobledo.com/neo-geo-pocket/screenshot2.png",
@@ -12547,13 +12568,13 @@
    "checked": "2026-12-20T05:19:55Z"
   },
   "https://www.romhacking.net/translations/1047": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1062": {
    "checked": "2026-12-20T12:38:41Z"
   },
   "https://www.romhacking.net/translations/1063": {
-   "checked": "2026-12-19T21:29:44Z",
+   "checked": "2026-12-23T19:09:36Z",
    "http": 403
   },
   "https://www.romhacking.net/translations/1067": {
@@ -12561,7 +12582,7 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/1068": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1073": {
    "checked": "2026-12-20T05:19:55Z"
@@ -12592,7 +12613,7 @@
    "checked": "2026-12-23T10:28:43Z"
   },
   "https://www.romhacking.net/translations/116": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1172": {
    "checked": "2026-12-22T02:44:46Z",
@@ -12651,16 +12672,16 @@
    "checked": "2026-12-23T10:28:43Z"
   },
   "https://www.romhacking.net/translations/1255": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1260": {
    "checked": "2026-12-20T12:38:41Z"
   },
   "https://www.romhacking.net/translations/1264": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1269": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1270": {
    "checked": "2026-12-21T00:31:12Z"
@@ -12683,7 +12704,7 @@
    "checked": "2026-12-20T05:19:55Z"
   },
   "https://www.romhacking.net/translations/1284": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1285": {
    "checked": "2026-12-22T19:28:10Z"
@@ -12695,7 +12716,7 @@
    "checked": "2026-12-23T10:28:43Z"
   },
   "https://www.romhacking.net/translations/1308": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1314": {
    "checked": "2026-12-20T19:24:45Z"
@@ -12705,7 +12726,7 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/1329": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1333": {
    "checked": "2026-12-21T21:10:11Z"
@@ -12732,7 +12753,7 @@
    "checked": "2026-12-21T10:54:13Z"
   },
   "https://www.romhacking.net/translations/1378": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1384": {
    "checked": "2026-12-20T19:24:45Z",
@@ -12754,13 +12775,13 @@
    "checked": "2026-12-23T10:28:43Z"
   },
   "https://www.romhacking.net/translations/1395": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1398": {
    "checked": "2026-12-23T10:28:43Z"
   },
   "https://www.romhacking.net/translations/1400": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1402": {
    "checked": "2026-12-23T10:28:43Z"
@@ -12775,7 +12796,7 @@
    "checked": "2026-12-20T05:19:55Z"
   },
   "https://www.romhacking.net/translations/1420": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1422": {
    "checked": "2026-12-21T00:31:12Z"
@@ -12791,7 +12812,7 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/1444": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1447": {
    "checked": "2026-12-23T01:28:58Z"
@@ -12880,10 +12901,10 @@
    "checked": "2026-12-21T21:10:11Z"
   },
   "https://www.romhacking.net/translations/1554": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1567": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1568": {
    "checked": "2026-12-21T00:31:12Z"
@@ -12915,7 +12936,7 @@
    "checked": "2026-12-23T01:28:58Z"
   },
   "https://www.romhacking.net/translations/1599": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1603": {
    "checked": "2026-12-22T10:30:12Z"
@@ -12927,7 +12948,7 @@
    "checked": "2026-12-23T01:28:58Z"
   },
   "https://www.romhacking.net/translations/1607": {
-   "checked": "2026-12-19T21:29:44Z",
+   "checked": "2026-12-23T19:09:36Z",
    "http": 403
   },
   "https://www.romhacking.net/translations/161": {
@@ -12963,7 +12984,7 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/1646": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1649": {
    "checked": "2026-12-21T00:31:12Z"
@@ -12975,16 +12996,16 @@
    "checked": "2026-12-21T10:54:13Z"
   },
   "https://www.romhacking.net/translations/166": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/167": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1680": {
    "checked": "2026-12-20T19:24:45Z"
   },
   "https://www.romhacking.net/translations/1681": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1682": {
    "checked": "2026-12-21T10:54:13Z"
@@ -12996,7 +13017,7 @@
    "checked": "2026-12-20T19:24:45Z"
   },
   "https://www.romhacking.net/translations/1697": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1707": {
    "checked": "2026-12-20T19:24:45Z",
@@ -13051,7 +13072,7 @@
    "checked": "2026-12-20T05:19:55Z"
   },
   "https://www.romhacking.net/translations/1757": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1758": {
    "checked": "2026-12-20T05:19:55Z"
@@ -13102,7 +13123,7 @@
    "checked": "2026-12-23T10:28:43Z"
   },
   "https://www.romhacking.net/translations/1995": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1996": {
    "checked": "2026-12-22T10:30:12Z"
@@ -13148,13 +13169,13 @@
    "checked": "2026-12-23T10:28:43Z"
   },
   "https://www.romhacking.net/translations/210": {
-   "checked": "2026-12-19T17:12:31Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/212": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/214": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/2150": {
    "checked": "2026-12-21T00:31:12Z"
@@ -13166,7 +13187,7 @@
    "checked": "2026-12-20T12:38:41Z"
   },
   "https://www.romhacking.net/translations/217": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/2174": {
    "checked": "2026-12-20T19:24:45Z"
@@ -13182,7 +13203,7 @@
    "checked": "2026-12-23T01:28:58Z"
   },
   "https://www.romhacking.net/translations/2198": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/222": {
    "checked": "2026-12-23T01:28:58Z"
@@ -13207,7 +13228,7 @@
    "checked": "2026-12-21T00:31:12Z"
   },
   "https://www.romhacking.net/translations/226": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/2260": {
    "checked": "2026-12-21T10:54:13Z"
@@ -13228,7 +13249,7 @@
    "checked": "2026-12-21T00:31:12Z"
   },
   "https://www.romhacking.net/translations/23": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/2303": {
    "checked": "2026-12-21T00:31:12Z"
@@ -13243,7 +13264,7 @@
    "checked": "2026-12-22T10:30:12Z"
   },
   "https://www.romhacking.net/translations/2319": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/2322": {
    "checked": "2026-12-22T10:30:12Z"
@@ -13252,7 +13273,7 @@
    "checked": "2026-12-23T01:28:58Z"
   },
   "https://www.romhacking.net/translations/2336": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/2337": {
    "checked": "2026-12-20T19:24:45Z"
@@ -13269,7 +13290,7 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/2349": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/2369": {
    "checked": "2026-12-20T05:19:55Z"
@@ -13298,11 +13319,11 @@
    "checked": "2026-12-23T10:28:43Z"
   },
   "https://www.romhacking.net/translations/2472": {
-   "checked": "2026-12-19T21:29:44Z",
+   "checked": "2026-12-23T19:09:36Z",
    "http": 403
   },
   "https://www.romhacking.net/translations/2478": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/2488": {
    "checked": "2026-12-21T00:31:12Z"
@@ -13333,7 +13354,7 @@
    "checked": "2026-12-23T10:28:43Z"
   },
   "https://www.romhacking.net/translations/2558": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/2561": {
    "checked": "2026-12-20T19:24:45Z"
@@ -13357,10 +13378,10 @@
    "checked": "2026-12-22T10:30:12Z"
   },
   "https://www.romhacking.net/translations/2598": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/26": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/2600": {
    "checked": "2026-12-20T05:19:55Z"
@@ -13369,7 +13390,7 @@
    "checked": "2026-12-22T10:30:12Z"
   },
   "https://www.romhacking.net/translations/2624": {
-   "checked": "2026-12-19T21:29:44Z",
+   "checked": "2026-12-23T19:09:36Z",
    "http": 403
   },
   "https://www.romhacking.net/translations/2629": {
@@ -13398,7 +13419,7 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/2656": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/2659": {
    "checked": "2026-12-21T00:31:12Z"
@@ -13445,7 +13466,7 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/278": {
-   "checked": "2026-12-19T21:29:44Z",
+   "checked": "2026-12-23T19:09:36Z",
    "http": 403
   },
   "https://www.romhacking.net/translations/2780": {
@@ -13531,7 +13552,7 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/3027": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/303": {
    "checked": "2026-12-21T00:31:12Z",
@@ -13542,7 +13563,7 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/3060": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/307": {
    "checked": "2026-12-21T10:54:13Z",
@@ -13670,7 +13691,7 @@
    "checked": "2026-12-20T05:19:55Z"
   },
   "https://www.romhacking.net/translations/3388": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/3393": {
    "checked": "2026-12-20T19:24:45Z"
@@ -13734,7 +13755,7 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/35": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/3515": {
    "checked": "2026-12-22T02:44:46Z",
@@ -13816,7 +13837,7 @@
    "checked": "2026-12-20T12:38:41Z"
   },
   "https://www.romhacking.net/translations/3769": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/377": {
    "checked": "2026-12-20T12:38:41Z"
@@ -13896,7 +13917,7 @@
    "checked": "2026-12-23T10:28:43Z"
   },
   "https://www.romhacking.net/translations/4099": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/41": {
    "checked": "2026-12-21T00:31:12Z"
@@ -13950,10 +13971,10 @@
    "checked": "2026-12-23T01:28:58Z"
   },
   "https://www.romhacking.net/translations/4281": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/4291": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/4292": {
    "checked": "2026-12-20T19:24:45Z"
@@ -13977,7 +13998,7 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/4499": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/4517": {
    "checked": "2026-12-20T12:38:41Z"
@@ -13993,7 +14014,7 @@
    "checked": "2026-12-23T01:28:58Z"
   },
   "https://www.romhacking.net/translations/4573": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/4593": {
    "checked": "2026-12-23T01:28:58Z"
@@ -14023,7 +14044,7 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/470": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/483": {
    "checked": "2026-12-22T10:30:12Z",
@@ -14036,7 +14057,7 @@
    "checked": "2026-12-23T10:28:43Z"
   },
   "https://www.romhacking.net/translations/4868": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/4888": {
    "checked": "2026-12-20T05:19:55Z"
@@ -14198,13 +14219,13 @@
    "checked": "2026-12-23T01:28:58Z"
   },
   "https://www.romhacking.net/translations/56": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/5606": {
    "checked": "2026-12-20T05:19:55Z"
   },
   "https://www.romhacking.net/translations/5614": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/5621": {
    "checked": "2026-12-20T19:24:45Z"
@@ -14263,7 +14284,7 @@
    "checked": "2026-12-23T01:28:58Z"
   },
   "https://www.romhacking.net/translations/576": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/5761": {
    "checked": "2026-12-20T19:24:45Z"
@@ -14291,7 +14312,7 @@
    "checked": "2026-12-20T12:38:41Z"
   },
   "https://www.romhacking.net/translations/5809": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/5817": {
    "checked": "2026-12-20T19:24:45Z"
@@ -14341,7 +14362,7 @@
    "checked": "2026-12-22T02:44:46Z"
   },
   "https://www.romhacking.net/translations/6082": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6090": {
    "checked": "2026-12-20T05:19:55Z"
@@ -14353,7 +14374,7 @@
    "checked": "2026-12-21T00:31:12Z"
   },
   "https://www.romhacking.net/translations/615": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/616": {
    "checked": "2026-12-20T19:24:45Z"
@@ -14477,7 +14498,7 @@
    "checked": "2026-12-20T05:19:55Z"
   },
   "https://www.romhacking.net/translations/6451": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6452": {
    "checked": "2026-12-22T02:44:46Z"
@@ -14502,16 +14523,16 @@
    "checked": "2026-12-20T05:19:55Z"
   },
   "https://www.romhacking.net/translations/6507": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6510": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6511": {
    "checked": "2026-12-22T02:44:46Z"
   },
   "https://www.romhacking.net/translations/6513": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6521": {
    "checked": "2026-12-20T05:19:55Z"
@@ -14536,7 +14557,7 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/6560": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6562": {
    "checked": "2026-12-20T05:19:55Z"
@@ -14555,40 +14576,40 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/659": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6591": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/660": {
    "checked": "2026-12-21T10:54:13Z"
   },
   "https://www.romhacking.net/translations/6610": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6617": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6633": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6639": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6640": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6644": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6647": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6648": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6650": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6652": {
    "checked": "2026-12-21T21:10:11Z"
@@ -14600,7 +14621,7 @@
    "checked": "2026-12-23T01:28:58Z"
   },
   "https://www.romhacking.net/translations/6682": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/669": {
    "checked": "2026-12-22T10:30:12Z"
@@ -14609,13 +14630,13 @@
    "checked": "2026-12-20T05:19:55Z"
   },
   "https://www.romhacking.net/translations/6703": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6711": {
    "checked": "2026-12-23T01:28:58Z"
   },
   "https://www.romhacking.net/translations/6725": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/673": {
    "checked": "2026-12-20T12:38:41Z"
@@ -14624,49 +14645,49 @@
    "checked": "2026-12-23T10:28:43Z"
   },
   "https://www.romhacking.net/translations/6740": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6762": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6764": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6770": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6776": {
    "checked": "2026-12-23T01:28:58Z"
   },
   "https://www.romhacking.net/translations/6777": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6779": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/678": {
    "checked": "2026-12-23T01:28:58Z"
   },
   "https://www.romhacking.net/translations/6781": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6785": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6786": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6799": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/68": {
    "checked": "2026-12-20T05:19:55Z"
   },
   "https://www.romhacking.net/translations/6807": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6810": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/683": {
    "checked": "2026-12-20T05:19:55Z"
@@ -14675,7 +14696,7 @@
    "checked": "2026-12-23T01:28:58Z"
   },
   "https://www.romhacking.net/translations/6845": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/685": {
    "checked": "2026-12-20T05:19:55Z"
@@ -14685,10 +14706,10 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/6861": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/688": {
-   "checked": "2026-12-19T21:29:44Z",
+   "checked": "2026-12-23T19:09:36Z",
    "http": 403
   },
   "https://www.romhacking.net/translations/689": {
@@ -14706,25 +14727,25 @@
    "checked": "2026-12-21T00:31:12Z"
   },
   "https://www.romhacking.net/translations/6913": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6925": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6930": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6936": {
    "checked": "2026-12-23T10:28:43Z"
   },
   "https://www.romhacking.net/translations/6961": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6969": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6975": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/6984": {
    "checked": "2026-12-23T01:28:58Z"
@@ -14733,23 +14754,24 @@
    "checked": "2026-12-20T19:24:45Z"
   },
   "https://www.romhacking.net/translations/6993": {
-   "checked": "2026-12-19T21:29:44Z",
+   "checked": "2026-12-23T19:09:36Z",
    "http": 403
   },
   "https://www.romhacking.net/translations/700": {
    "checked": "2026-12-23T10:28:43Z"
   },
   "https://www.romhacking.net/translations/7002": {
-   "checked": "2026-12-19T17:12:31Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/7012": {
-   "checked": "2026-12-19T17:12:31Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/7021": {
    "checked": "2026-12-23T01:28:58Z"
   },
   "https://www.romhacking.net/translations/7022": {
-   "checked": "2026-12-19T17:12:31Z"
+   "checked": "2026-12-23T19:09:36Z",
+   "http": 403
   },
   "https://www.romhacking.net/translations/7047": {
    "checked": "2026-12-23T01:28:58Z"
@@ -14789,7 +14811,7 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/718": {
-   "checked": "2026-12-19T21:29:44Z",
+   "checked": "2026-12-23T19:09:36Z",
    "http": 403
   },
   "https://www.romhacking.net/translations/7209": {
@@ -14927,7 +14949,7 @@
    "checked": "2026-12-21T21:10:11Z"
   },
   "https://www.romhacking.net/translations/753": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/754": {
    "checked": "2026-12-21T00:31:12Z"
@@ -14957,7 +14979,7 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/762": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/7621": {
    "checked": "2026-12-21T21:10:11Z"
@@ -15050,7 +15072,7 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/857": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/859": {
    "checked": "2026-12-21T10:54:13Z"
@@ -15085,7 +15107,7 @@
    "checked": "2026-12-22T10:30:12Z"
   },
   "https://www.romhacking.net/translations/899": {
-   "checked": "2026-12-19T21:29:44Z"
+   "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/900": {
    "checked": "2026-12-21T00:31:12Z"

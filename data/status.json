@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-23T10:28:43Z",
+ "generated": "2026-12-23T19:09:36Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -614,7 +614,7 @@
     "lang": "Python",
     "pushed": "2026-12-10T20:15:56Z",
     "size": 2331,
-    "stars": 7
+    "stars": 8
    },
    "shots": []
   },
@@ -1500,7 +1500,7 @@
     "lang": null,
     "pushed": "2026-12-08T07:08:45Z",
     "size": 10044,
-    "stars": 6
+    "stars": 7
    },
    "shots": []
   },
@@ -1527,6 +1527,34 @@
    "shots": [
     "http://i.imgur.com/P8ypaT4.png"
    ]
+  },
+  "baxoik/dramatical-murder-re-code-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-23T04:57:50Z",
+    "pre": false,
+    "tag": "v0.9.0",
+    "url": "https://github.com/baxoik/Dramatical-Murder-re-code-english/releases/tag/v0.9.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T04:52:33Z",
+    "desc": "english patch of dramatical murder re:code for the ps vita",
+    "full": "baxoik/Dramatical-Murder-re-code-english",
+    "lang": null,
+    "pushed": "2026-12-23T04:57:50Z",
+    "size": 0,
+    "stars": 0
+   },
+   "shots": []
   },
   "baxoik/oretsuba-eng": {
    "assetOs": {},
@@ -2260,6 +2288,43 @@
     "stars": 42
    },
    "shots": []
+  },
+  "bingusdev/sonipro-translation": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-23T05:09:07Z",
+    "pre": false,
+    "tag": "v0.9.1",
+    "url": "https://github.com/BingusDev/sonipro-translation/releases/tag/v0.9.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T20:48:20Z",
+    "desc": "English fan translation patch for SoniPro (3DS). Tools, notes and English text only; no game files.",
+    "full": "BingusDev/sonipro-translation",
+    "lang": "Python",
+    "pushed": "2026-12-23T05:14:39Z",
+    "size": 4324,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/BingusDev/sonipro-translation/HEAD/docs/screenshots/main-menu.png",
+    "https://raw.githubusercontent.com/BingusDev/sonipro-translation/HEAD/docs/screenshots/office-menu.png",
+    "https://raw.githubusercontent.com/BingusDev/sonipro-translation/HEAD/docs/screenshots/story-park.png",
+    "https://raw.githubusercontent.com/BingusDev/sonipro-translation/HEAD/docs/screenshots/story-studio.png",
+    "https://raw.githubusercontent.com/BingusDev/sonipro-translation/HEAD/docs/screenshots/choice.png",
+    "https://raw.githubusercontent.com/BingusDev/sonipro-translation/HEAD/docs/screenshots/shop.png"
+   ]
   },
   "blackhowling2020/kettou-beast-wars-gbc-english": {
    "assetOs": {},
@@ -3285,6 +3350,40 @@
     "stars": 6
    },
    "shots": []
+  },
+  "cralex/murasame-gba-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-23T03:56:12Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/Cralex/murasame-gba-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T03:55:56Z",
+    "desc": "English translation patch for Famicom Mini: Nazo no Murasame-jou (GBA, The Mysterious Murasame Castle)",
+    "full": "Cralex/murasame-gba-en",
+    "lang": "Python",
+    "pushed": "2026-12-23T03:56:11Z",
+    "size": 49,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Cralex/murasame-gba-en/HEAD/docs/screenshots/title_jp.png",
+    "https://raw.githubusercontent.com/Cralex/murasame-gba-en/HEAD/docs/screenshots/title.png",
+    "https://raw.githubusercontent.com/Cralex/murasame-gba-en/HEAD/docs/screenshots/menu.png",
+    "https://raw.githubusercontent.com/Cralex/murasame-gba-en/HEAD/docs/screenshots/castle.png"
+   ]
   },
   "crisito87/operation-phoenix": {
    "assetOs": {},
@@ -5443,8 +5542,8 @@
     "desc": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
     "full": "dyzz/srw64-recomp",
     "lang": "C++",
-    "pushed": "2026-12-20T10:09:51Z",
-    "size": 238444,
+    "pushed": "2026-12-23T15:52:28Z",
+    "size": 238518,
     "stars": 62
    },
    "shots": [
@@ -5802,10 +5901,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-22T04:29:17Z",
+    "date": "2026-12-23T15:53:16Z",
     "pre": false,
-    "tag": "v1.0.1",
-    "url": "https://github.com/ExxistanceDC/Blue-Stinger-Directors-Cut/releases/tag/v1.0.1"
+    "tag": "v1.0.2",
+    "url": "https://github.com/ExxistanceDC/Blue-Stinger-Directors-Cut/releases/tag/v1.0.2"
    },
    "repo": {
     "archived": false,
@@ -5813,8 +5912,8 @@
     "desc": "An English patch for the Japanese version of the Sega Dreamcast survival-horror game, Blue Stinger",
     "full": "ExxistanceDC/Blue-Stinger-Directors-Cut",
     "lang": null,
-    "pushed": "2026-11-23T18:24:58Z",
-    "size": 151,
+    "pushed": "2026-12-23T15:53:15Z",
+    "size": 155,
     "stars": 5
    },
    "shots": [
@@ -6877,10 +6976,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-03T23:48:28Z",
+    "date": "2026-12-23T15:28:25Z",
     "pre": false,
-    "tag": "v1.2",
-    "url": "https://github.com/gingerbeardman/rakugaki-showtime-en/releases/tag/v1.2"
+    "tag": "v1.3",
+    "url": "https://github.com/gingerbeardman/rakugaki-showtime-en/releases/tag/v1.3"
    },
    "repo": {
     "archived": false,
@@ -6888,8 +6987,8 @@
     "desc": "English patch for Rakugaki Showtime (PlayStation, SLPM-86272)",
     "full": "gingerbeardman/rakugaki-showtime-en",
     "lang": "Python",
-    "pushed": "2026-12-03T23:48:28Z",
-    "size": 62,
+    "pushed": "2026-12-23T17:05:14Z",
+    "size": 72,
     "stars": 5
    },
    "shots": []
@@ -7454,8 +7553,8 @@
     "desc": "Resident Evil Outbreak File 1 & File 2 (Biohazard Outbreak) native PC port for Windows, macOS (Apple Silicon and Intel) and Linux. Recompiled from PS2, not emulated, English, online play.",
     "full": "HAB3X/OpenOutbreak",
     "lang": "C++",
-    "pushed": "2026-12-17T23:30:32Z",
-    "size": 14968,
+    "pushed": "2026-12-23T11:34:21Z",
+    "size": 15076,
     "stars": 7
    },
    "shots": []
@@ -8219,6 +8318,43 @@
     "https://raw.githubusercontent.com/IvanFerrel/dq4-partychat-eur/HEAD/docs/town_en.jpg"
    ]
   },
+  "ivanferrel/gs-mikami-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "fixes": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-23T18:48:40Z",
+    "pre": false,
+    "tag": "v1.0.3",
+    "url": "https://github.com/IvanFerrel/gs-mikami-english/releases/tag/v1.0.3"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T05:40:38Z",
+    "desc": "English translation patch for GS (Ghost Sweeper) Mikami (PC Engine Super CD-ROM2, 1994)",
+    "full": "IvanFerrel/gs-mikami-english",
+    "lang": null,
+    "pushed": "2026-12-23T18:48:39Z",
+    "size": 644,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/IvanFerrel/gs-mikami-english/HEAD/screenshots/01_title.png",
+    "https://raw.githubusercontent.com/IvanFerrel/gs-mikami-english/HEAD/screenshots/05_card_fight.png",
+    "https://raw.githubusercontent.com/IvanFerrel/gs-mikami-english/HEAD/screenshots/02_menu.png",
+    "https://raw.githubusercontent.com/IvanFerrel/gs-mikami-english/HEAD/screenshots/03_story.png",
+    "https://raw.githubusercontent.com/IvanFerrel/gs-mikami-english/HEAD/screenshots/04_gate_talk.png",
+    "https://raw.githubusercontent.com/IvanFerrel/gs-mikami-english/HEAD/screenshots/06_card_fight_2.png"
+   ]
+  },
   "ivin-santhosh/genesis": {
    "noRelease": true,
    "readme": {
@@ -8360,8 +8496,8 @@
     "desc": "Complete English localization and custom 68000 dual-CPU subtitle engine for Warau Salesman (Sega Mega-CD, 1993)",
     "full": "jadekitten/warau-salesman-en",
     "lang": "Python",
-    "pushed": "2026-12-20T20:43:24Z",
-    "size": 16177,
+    "pushed": "2026-12-23T17:49:00Z",
+    "size": 22145,
     "stars": 0
    },
    "shots": [
@@ -9771,10 +9907,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-21T21:57:37Z",
+    "date": "2026-12-23T18:39:31Z",
     "pre": true,
-    "tag": "v0.9.1",
-    "url": "https://github.com/kirameki-high/tokimeki-memorial-drama-vol1-en-saturn/releases/tag/v0.9.1"
+    "tag": "v0.9.2",
+    "url": "https://github.com/kirameki-high/tokimeki-memorial-drama-vol1-en-saturn/releases/tag/v0.9.2"
    },
    "repo": {
     "archived": false,
@@ -9782,7 +9918,7 @@
     "desc": "English fan translation patch for Tokimeki Memorial Drama Series Vol. 1: Nijiiro no Seishun (Sega Saturn)",
     "full": "kirameki-high/tokimeki-memorial-drama-vol1-en-saturn",
     "lang": "Python",
-    "pushed": "2026-12-22T01:34:37Z",
+    "pushed": "2026-12-23T18:39:31Z",
     "size": 3788,
     "stars": 1
    },
@@ -10666,10 +10802,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-23T09:03:08Z",
+    "date": "2026-12-23T18:48:10Z",
     "pre": false,
-    "tag": "BakuchouRetrieveMasterGB_0.9",
-    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetrieveMasterGB_0.9"
+    "tag": "SoukobanDensetsuGBC_0.9",
+    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SoukobanDensetsuGBC_0.9"
    },
    "repo": {
     "archived": false,
@@ -10677,8 +10813,8 @@
     "desc": "Game Boy and Game Boy Color translations made by Claude - Opus 5.5",
     "full": "mariovirgili/Gameboy-AI_Translation",
     "lang": null,
-    "pushed": "2026-12-23T09:05:55Z",
-    "size": 30,
+    "pushed": "2026-12-23T18:50:24Z",
+    "size": 34,
     "stars": 0
    },
    "shots": []
@@ -10699,8 +10835,8 @@
     "desc": "Mirror of Game Boy / Game Boy Color translation patches (.bps / .ips), updated daily",
     "full": "mariovirgili/Gameboy_bps_repo",
     "lang": "Python",
-    "pushed": "2026-12-23T09:04:46Z",
-    "size": 25936,
+    "pushed": "2026-12-23T18:48:59Z",
+    "size": 33953,
     "stars": 0
    },
    "shots": []
@@ -10825,8 +10961,8 @@
     "desc": "DynaBroCollection - Dyna Brothers 1 + 2: native Windows x64 recompilation and English fan translation (alpha)",
     "full": "MatyMeatBoy/DynaBroCollection",
     "lang": "C",
-    "pushed": "2026-12-03T22:58:41Z",
-    "size": 49406,
+    "pushed": "2026-12-23T18:39:40Z",
+    "size": 49505,
     "stars": 2
    },
    "shots": []
@@ -10855,8 +10991,8 @@
     "desc": "DynaBroCollection - Dyna Brothers 1 + 2: native Windows x64 recompilation and English fan translation (alpha)",
     "full": "MatyMeatBoy/DynaBroCollection",
     "lang": "C",
-    "pushed": "2026-12-03T22:58:41Z",
-    "size": 49406,
+    "pushed": "2026-12-23T18:39:40Z",
+    "size": 49505,
     "stars": 2
    },
    "shots": []
@@ -10911,6 +11047,42 @@
     "stars": 0
    },
    "shots": []
+  },
+  "mcm190/linda3recomp": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-22T22:17:10Z",
+    "pre": false,
+    "tag": "v1.0.0",
+    "url": "https://github.com/Mcm190/Linda3Recomp/releases/tag/v1.0.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-22T20:33:58Z",
+    "desc": "Linda3 Again (PlayStation, English fan translation) as a static PC recompilation",
+    "full": "Mcm190/Linda3Recomp",
+    "lang": "C",
+    "pushed": "2026-12-23T10:52:10Z",
+    "size": 7778,
+    "stars": 3
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Mcm190/Linda3Recomp/HEAD/docs/images/launcher-ready.jpg",
+    "https://raw.githubusercontent.com/Mcm190/Linda3Recomp/HEAD/docs/images/launcher-empty.jpg",
+    "https://raw.githubusercontent.com/Mcm190/Linda3Recomp/HEAD/docs/images/launcher-build.jpg",
+    "https://raw.githubusercontent.com/Mcm190/Linda3Recomp/HEAD/docs/images/overworld.jpg",
+    "https://raw.githubusercontent.com/Mcm190/Linda3Recomp/HEAD/docs/images/ark.jpg",
+    "https://raw.githubusercontent.com/Mcm190/Linda3Recomp/HEAD/docs/images/ozsat.jpg"
+   ]
   },
   "me2suzuran/all-kamen-rider-rider-generation-english": {
    "assetOs": {},
@@ -11915,7 +12087,7 @@
     "lang": "Python",
     "pushed": "2026-12-18T09:51:55Z",
     "size": 697,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/mtlgames/evangelion-sound-impact-en/HEAD/docs/screenshots/01-track-select.png",
@@ -14482,6 +14654,34 @@
     "https://raw.githubusercontent.com/moonanon/kisekae-series-2-oshare-nikki-en/HEAD/docs/screenshots/menu.png"
    ]
   },
+  "moonanon/licca-chan-no-oshare-nikki-en": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T01:31:20Z",
+    "desc": "English fan translation of Licca-chan no Oshare Nikki (Game Boy Advance), source only",
+    "full": "moonanon/licca-chan-no-oshare-nikki-en",
+    "lang": "Python",
+    "pushed": "2026-12-23T01:58:47Z",
+    "size": 615,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/moonanon/licca-chan-no-oshare-nikki-en/HEAD/docs/screenshots/title.png",
+    "https://raw.githubusercontent.com/moonanon/licca-chan-no-oshare-nikki-en/HEAD/docs/screenshots/intro.png",
+    "https://raw.githubusercontent.com/moonanon/licca-chan-no-oshare-nikki-en/HEAD/docs/screenshots/boutique.png",
+    "https://raw.githubusercontent.com/moonanon/licca-chan-no-oshare-nikki-en/HEAD/docs/screenshots/outfit.png",
+    "https://raw.githubusercontent.com/moonanon/licca-chan-no-oshare-nikki-en/HEAD/docs/screenshots/wardrobe.png",
+    "https://raw.githubusercontent.com/moonanon/licca-chan-no-oshare-nikki-en/HEAD/docs/screenshots/mama.png"
+   ]
+  },
   "moonanon/majokko-mari-chan-no-kisekae-monogatari-en": {
    "noRelease": true,
    "readme": {
@@ -14511,6 +14711,38 @@
     "https://raw.githubusercontent.com/moonanon/majokko-mari-chan-no-kisekae-monogatari-en/HEAD/docs/screenshots/training.png",
     "https://raw.githubusercontent.com/moonanon/majokko-mari-chan-no-kisekae-monogatari-en/HEAD/docs/screenshots/item-list.png",
     "https://raw.githubusercontent.com/moonanon/majokko-mari-chan-no-kisekae-monogatari-en/HEAD/docs/screenshots/make-outfit.png"
+   ]
+  },
+  "moonanon/misa-no-mahou-monogatari-en": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {
+      "fixes": true,
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T01:46:01Z",
+    "desc": "English fan translation of Misa no Mahou Monogatari (PlayStation, 1998), source only",
+    "full": "moonanon/misa-no-mahou-monogatari-en",
+    "lang": "Python",
+    "pushed": "2026-12-23T01:51:49Z",
+    "size": 2397,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/moonanon/misa-no-mahou-monogatari-en/HEAD/docs/screenshots/title.png",
+    "https://raw.githubusercontent.com/moonanon/misa-no-mahou-monogatari-en/HEAD/docs/screenshots/birthday.png",
+    "https://raw.githubusercontent.com/moonanon/misa-no-mahou-monogatari-en/HEAD/docs/screenshots/philim.png",
+    "https://raw.githubusercontent.com/moonanon/misa-no-mahou-monogatari-en/HEAD/docs/screenshots/week.png",
+    "https://raw.githubusercontent.com/moonanon/misa-no-mahou-monogatari-en/HEAD/docs/screenshots/status.png",
+    "https://raw.githubusercontent.com/moonanon/misa-no-mahou-monogatari-en/HEAD/docs/screenshots/festival.png"
    ]
   },
   "moonanon/princess-maker-4-en": {
@@ -14666,6 +14898,34 @@
     "https://raw.githubusercontent.com/moonanon/princess-maker-3-en/HEAD/docs/screenshots/imp.png",
     "https://raw.githubusercontent.com/moonanon/princess-maker-3-en/HEAD/docs/screenshots/the-king.png",
     "https://raw.githubusercontent.com/moonanon/princess-maker-3-en/HEAD/docs/screenshots/faery-queen.png"
+   ]
+  },
+  "moonanon/shin-kisekae-monogatari-en": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T01:50:44Z",
+    "desc": "English fan translation of Shin Kisekae Monogatari (Game Boy Advance), source only",
+    "full": "moonanon/shin-kisekae-monogatari-en",
+    "lang": "Python",
+    "pushed": "2026-12-23T01:58:52Z",
+    "size": 710,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/moonanon/shin-kisekae-monogatari-en/HEAD/docs/screenshots/title.png",
+    "https://raw.githubusercontent.com/moonanon/shin-kisekae-monogatari-en/HEAD/docs/screenshots/outfit.png",
+    "https://raw.githubusercontent.com/moonanon/shin-kisekae-monogatari-en/HEAD/docs/screenshots/downtown.png",
+    "https://raw.githubusercontent.com/moonanon/shin-kisekae-monogatari-en/HEAD/docs/screenshots/ayaka.png",
+    "https://raw.githubusercontent.com/moonanon/shin-kisekae-monogatari-en/HEAD/docs/screenshots/sparklers.png",
+    "https://raw.githubusercontent.com/moonanon/shin-kisekae-monogatari-en/HEAD/docs/screenshots/sakuragi.png"
    ]
   },
   "mr-shizzy/everybodys-golf-coca-cola-psp-english-patch": {
@@ -15217,10 +15477,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-22T00:06:23Z",
+    "date": "2026-12-23T12:04:05Z",
     "pre": false,
-    "tag": "v1.0",
-    "url": "https://github.com/mtlgames/kimi-no-yusha-en/releases/tag/v1.0"
+    "tag": "v1.1",
+    "url": "https://github.com/mtlgames/kimi-no-yusha-en/releases/tag/v1.1"
    },
    "repo": {
     "archived": false,
@@ -15228,8 +15488,8 @@
     "desc": "English fan translation of Kimi no Yusha (NDS)",
     "full": "mtlgames/kimi-no-yusha-en",
     "lang": "Python",
-    "pushed": "2026-12-22T00:06:41Z",
-    "size": 11209,
+    "pushed": "2026-12-23T12:04:04Z",
+    "size": 11245,
     "stars": 0
    },
    "shots": []
@@ -16607,6 +16867,50 @@
    },
    "shots": []
   },
+  "pokemongodb/3ds-claims": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T05:32:29Z",
+    "desc": "Nintendo 3DS translation claims and patch catalog for Retro Retold",
+    "full": "PokemonGoDB/3ds-claims",
+    "lang": "Python",
+    "pushed": "2026-12-23T12:21:40Z",
+    "size": 43,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "pokemongodb/dreamcast-claims": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T05:32:47Z",
+    "desc": "Dreamcast translation claims and patch catalog for Retro Retold",
+    "full": "PokemonGoDB/dreamcast-claims",
+    "lang": "Python",
+    "pushed": "2026-12-23T12:21:44Z",
+    "size": 36,
+    "stars": 0
+   },
+   "shots": []
+  },
   "pokemongodb/gameboy-advance-claims": {
    "noRelease": true,
    "readme": {
@@ -16625,7 +16929,7 @@
     "desc": "Who is translating which Japanese-only Game Boy Advance game",
     "full": "PokemonGoDB/gameboy-advance-claims",
     "lang": "Python",
-    "pushed": "2026-12-23T06:19:43Z",
+    "pushed": "2026-12-23T19:06:32Z",
     "size": 275,
     "stars": 0
    },
@@ -16637,8 +16941,7 @@
     "patch": {
      "cov": "Partial",
      "ex": {
-      "gfx": true,
-      "retrans": true
+      "gfx": true
      }
     },
     "v": 1
@@ -16650,9 +16953,75 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-23T09:05:26Z",
-    "size": 1075,
+    "pushed": "2026-12-23T18:51:58Z",
+    "size": 894,
     "stars": 2
+   },
+   "shots": []
+  },
+  "pokemongodb/gamecube-claims": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T05:32:19Z",
+    "desc": "GameCube translation claims and patch catalog for Retro Retold",
+    "full": "PokemonGoDB/gamecube-claims",
+    "lang": "Python",
+    "pushed": "2026-12-23T12:21:36Z",
+    "size": 31,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "pokemongodb/master-system-claims": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T05:32:33Z",
+    "desc": "Master System translation claims and patch catalog for Retro Retold",
+    "full": "PokemonGoDB/master-system-claims",
+    "lang": "Python",
+    "pushed": "2026-12-23T12:21:40Z",
+    "size": 23,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "pokemongodb/n64-claims": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T05:32:15Z",
+    "desc": "Nintendo 64 translation claims and patch catalog for Retro Retold",
+    "full": "PokemonGoDB/n64-claims",
+    "lang": "Python",
+    "pushed": "2026-12-23T12:21:35Z",
+    "size": 26,
+    "stars": 0
    },
    "shots": []
   },
@@ -16676,6 +17045,160 @@
     "lang": "Python",
     "pushed": "2026-12-23T06:19:37Z",
     "size": 52,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "pokemongodb/nes-claims": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T05:31:59Z",
+    "desc": "NES translation claims and patch catalog for Retro Retold",
+    "full": "PokemonGoDB/nes-claims",
+    "lang": "Python",
+    "pushed": "2026-12-23T12:21:33Z",
+    "size": 72,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "pokemongodb/pce-claims": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T05:33:08Z",
+    "desc": "PC Engine translation claims and patch catalog for Retro Retold",
+    "full": "PokemonGoDB/pce-claims",
+    "lang": "Python",
+    "pushed": "2026-12-23T12:21:51Z",
+    "size": 43,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "pokemongodb/ps3-claims": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T05:32:57Z",
+    "desc": "PlayStation 3 translation claims and patch catalog for Retro Retold",
+    "full": "PokemonGoDB/ps3-claims",
+    "lang": "Python",
+    "pushed": "2026-12-23T12:21:49Z",
+    "size": 42,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "pokemongodb/psp-claims": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T05:33:01Z",
+    "desc": "PSP translation claims and patch catalog for Retro Retold",
+    "full": "PokemonGoDB/psp-claims",
+    "lang": "Python",
+    "pushed": "2026-12-23T12:21:49Z",
+    "size": 68,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "pokemongodb/saturn-claims": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T05:32:43Z",
+    "desc": "Saturn translation claims and patch catalog for Retro Retold",
+    "full": "PokemonGoDB/saturn-claims",
+    "lang": "Python",
+    "pushed": "2026-12-23T12:21:44Z",
+    "size": 65,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "pokemongodb/snes-claims": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T05:32:11Z",
+    "desc": "SNES translation claims and patch catalog for Retro Retold",
+    "full": "PokemonGoDB/snes-claims",
+    "lang": "Python",
+    "pushed": "2026-12-23T12:21:33Z",
+    "size": 73,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "pokemongodb/wii-claims": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T05:32:22Z",
+    "desc": "Wii translation claims and patch catalog for Retro Retold",
+    "full": "PokemonGoDB/wii-claims",
+    "lang": "Python",
+    "pushed": "2026-12-23T12:21:38Z",
+    "size": 27,
     "stars": 0
    },
    "shots": []
@@ -19295,6 +19818,42 @@
     "https://raw.githubusercontent.com/second-save/pro-yakyuu-super-league-cd-en/HEAD/docs/new_game.png"
    ]
   },
+  "second-save/record-of-lodoss-war-pcecd-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-23T10:01:13Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/second-save/record-of-lodoss-war-pcecd-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-23T10:00:52Z",
+    "desc": "English fan translation patch for Record of Lodoss War (PC Engine Super CD-ROM2, 1992)",
+    "full": "second-save/record-of-lodoss-war-pcecd-en",
+    "lang": "Python",
+    "pushed": "2026-12-23T10:55:08Z",
+    "size": 964,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/second-save/record-of-lodoss-war-pcecd-en/HEAD/docs/img/gameplay.gif",
+    "https://raw.githubusercontent.com/second-save/record-of-lodoss-war-pcecd-en/HEAD/docs/img/title.png",
+    "https://raw.githubusercontent.com/second-save/record-of-lodoss-war-pcecd-en/HEAD/docs/img/dialogue.png",
+    "https://raw.githubusercontent.com/second-save/record-of-lodoss-war-pcecd-en/HEAD/docs/img/town.png",
+    "https://raw.githubusercontent.com/second-save/record-of-lodoss-war-pcecd-en/HEAD/docs/img/camp.png",
+    "https://raw.githubusercontent.com/second-save/record-of-lodoss-war-pcecd-en/HEAD/docs/img/battle.png"
+   ]
+  },
   "second-save/segare-ijiri-en": {
    "assetOs": {},
    "readme": {
@@ -20515,23 +21074,28 @@
    ]
   },
   "shrxmy/aokana-vita-en": {
-   "noRelease": true,
+   "assetOs": {},
    "readme": {
     "patch": {
-     "cov": "Partial",
      "ex": {}
     },
     "v": 1
    },
    "readmeLure": [],
+   "release": {
+    "date": "2026-12-23T18:03:24Z",
+    "pre": true,
+    "tag": "v0.9-beta",
+    "url": "https://github.com/Shrxmy/aokana-vita-en/releases/tag/v0.9-beta"
+   },
    "repo": {
     "archived": false,
     "created": "2026-12-22T01:22:43Z",
     "desc": "English patch for the Japanese PS Vita release of Ao no Kanata no Four Rhythm (PCSG00700), carried over from the Switch script",
     "full": "Shrxmy/aokana-vita-en",
     "lang": "Python",
-    "pushed": "2026-12-22T11:07:59Z",
-    "size": 2846,
+    "pushed": "2026-12-23T18:38:52Z",
+    "size": 2850,
     "stars": 0
    },
    "shots": [
@@ -20558,8 +21122,8 @@
     "desc": "Public CI for SFC localization tools",
     "full": "sierbttoto/sfc-localization-harness-ci",
     "lang": "Python",
-    "pushed": "2026-12-23T10:22:46Z",
-    "size": 3876,
+    "pushed": "2026-12-23T16:09:56Z",
+    "size": 4497,
     "stars": 0
    },
    "shots": []
@@ -21072,7 +21636,7 @@
     "lang": "Assembly",
     "pushed": "2026-12-11T04:34:01Z",
     "size": 3207,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/struktured-labs/trinea-dx/HEAD/docs/screenshots/title.png",
@@ -22505,7 +23069,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T02:23:55Z",
     "size": 5107,
-    "stars": 312
+    "stars": 311
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
