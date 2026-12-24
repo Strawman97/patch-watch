@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2026-12-24T10:42:04Z",
+ "generated": "2026-12-24T18:57:56Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9653,6 +9653,17 @@
     "Human translation"
    ],
    "p": "WonderSwan",
+   "src": "Romhack Plaza"
+  },
+  {
+   "fa": "2026-12-24T18:57:56Z",
+   "g": "SEGA",
+   "id": "link:https://romhackplaza.org/translations/blackmatrix-english-translation-sega-saturn",
+   "l": "https://romhackplaza.org/translations/blackmatrix-english-translation-sega-saturn",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Saturn",
    "src": "Romhack Plaza"
   },
   {
@@ -20747,6 +20758,162 @@
    "src": "GitHub"
   },
   {
+   "d": "English translation patch and standalone patcher for Combat Queen (PS2, SLPM-65169)",
+   "fa": "2026-12-24T18:57:56Z",
+   "g": "Combat Queen",
+   "id": "jadekitten/combat-queen-english",
+   "k": "jadekitten/combat-queen-english",
+   "l": "https://github.com/jadekitten/combat-queen-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "Free, unofficial English fan translation of Gintama no Sugoroku (PSP). In progress; bring your own copy of the game.",
+   "fa": "2026-12-24T18:57:56Z",
+   "g": "Gintama no Sugoroku",
+   "id": "p1r4n351/gintama-no-sugoroku-en",
+   "k": "p1r4n351/gintama-no-sugoroku-en",
+   "l": "https://github.com/P1R4N351/gintama-no-sugoroku-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "Cyber Drive Zoids for Game Boy Advance | English fan translation by StepPhone of StepHackerZ | Prerelease",
+   "fa": "2026-12-24T18:57:56Z",
+   "g": "Cyber Drive Zoids for Game Boy Advance |",
+   "id": "stepphone/cyber-drive-zoids-english",
+   "k": "stepphone/cyber-drive-zoids-english",
+   "l": "https://github.com/StepPhone/cyber-drive-zoids-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "GBA",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Next King: Koi no Sennen Oukoku (PSX)",
+   "fa": "2026-12-24T18:57:56Z",
+   "g": "Next King: Koi no Sennen Oukoku",
+   "id": "mtlgames/next-king-koi-no-sennen-oukoku-en",
+   "k": "mtlgames/next-king-koi-no-sennen-oukoku-en",
+   "l": "https://github.com/mtlgames/next-king-koi-no-sennen-oukoku-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Kumatanchi (NDS)",
+   "fa": "2026-12-24T18:57:56Z",
+   "g": "Kumatanchi",
+   "id": "mtlgames/kumatan-chi-en",
+   "k": "mtlgames/kumatan-chi-en",
+   "l": "https://github.com/mtlgames/kumatan-chi-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Efficus: Kono Omoi o Kimi ni... (PSX)",
+   "fa": "2026-12-24T18:57:56Z",
+   "g": "Efficus: Kono Omoi o Kimi ni",
+   "id": "mtlgames/efficus-kono-omoi-o-kimi-ni-en",
+   "k": "mtlgames/efficus-kono-omoi-o-kimi-ni-en",
+   "l": "https://github.com/mtlgames/efficus-kono-omoi-o-kimi-ni-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Destiny Links (NDS)",
+   "fa": "2026-12-24T18:57:56Z",
+   "g": "Destiny Links",
+   "id": "mtlgames/destiny-links-en",
+   "k": "mtlgames/destiny-links-en",
+   "l": "https://github.com/mtlgames/destiny-links-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Farland Saga: Toki no Michishirube (PSX)",
+   "fa": "2026-12-24T18:57:56Z",
+   "g": "Farland Saga: Toki no Michishirube",
+   "id": "mtlgames/farland-saga-toki-no-michishirube-en",
+   "k": "mtlgames/farland-saga-toki-no-michishirube-en",
+   "l": "https://github.com/mtlgames/farland-saga-toki-no-michishirube-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Kamonohashikamo. Aimai Seikatsu no Susume (NDS)",
+   "fa": "2026-12-24T18:57:56Z",
+   "g": "Kamonohashikamo",
+   "id": "mtlgames/kamonohashikamo-aimai-seikatsu-no-susume-en",
+   "k": "mtlgames/kamonohashikamo-aimai-seikatsu-no-susume-en",
+   "l": "https://github.com/mtlgames/kamonohashikamo-aimai-seikatsu-no-susume-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Plus Plum 2 Again Portable (PSP)",
+   "fa": "2026-12-24T18:57:56Z",
+   "g": "Plus Plum 2 Again Portable",
+   "id": "mtlgames/plus-plum-2-again-portable-jpn-psp-bahamut-en",
+   "k": "mtlgames/plus-plum-2-again-portable-jpn-psp-bahamut-en",
+   "l": "https://github.com/mtlgames/plus-plum-2-again-portable-jpn-psp-bahamut-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Bishoujo Senshi Sailor Moon SuperS: Shin Shuyaku Soudatsusen (PSX)",
+   "fa": "2026-12-24T18:57:56Z",
+   "g": "Bishoujo Senshi Sailor Moon SuperS: Shin Shuyaku Soudatsusen",
+   "id": "mtlgames/bishoujo-senshi-sailor-moon-supers-shin-shuyaku-soudatsusen-en",
+   "k": "mtlgames/bishoujo-senshi-sailor-moon-supers-shin-shuyaku-soudatsusen-en",
+   "l": "https://github.com/mtlgames/bishoujo-senshi-sailor-moon-supers-shin-shuyaku-soudatsusen-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of BackGuiner: Yomigaeru Yuusha-tachi - Service Disc (PSX)",
+   "fa": "2026-12-24T18:57:56Z",
+   "g": "BackGuiner: Yomigaeru Yuusha-tachi",
+   "id": "mtlgames/backguiner-yomigaeru-yuusha-tachi-service-disc-en",
+   "k": "mtlgames/backguiner-yomigaeru-yuusha-tachi-service-disc-en",
+   "l": "https://github.com/mtlgames/backguiner-yomigaeru-yuusha-tachi-service-disc-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Rockman ZX (Mega Man ZX) DS",
    "grp": "geo-kun",
@@ -22556,27 +22723,15 @@
    "src": "Internet Archive"
   },
   {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.4",
-   "fa": "2026-12-23T19:09:36Z",
-   "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.4",
+   "d": "Pro Yakyuu Super League CD - English Translation - Mega CD PAL Conversion",
+   "fa": "2026-12-24T01:34:45Z",
+   "g": "Pro Yakyuu Super League CD",
+   "id": "link:https://archive.org/details/pro-yakyuu-super-league-cd-pal-english",
+   "l": "https://archive.org/details/pro-yakyuu-super-league-cd-pal-english",
    "lb": [
-    "Undub"
+    "Human translation"
    ],
-   "p": "DS",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.3",
-   "fa": "2026-12-23T19:09:36Z",
-   "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.3",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.3",
-   "lb": [
-    "Undub"
-   ],
-   "p": "DS",
+   "p": "Mega CD",
    "src": "Internet Archive"
   },
   {
@@ -22592,23 +22747,23 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Super Bombliss DX English Translation by cmyksoda",
+   "d": "Operation Phoenix: English 1.0 fan translation patch for Bakusou Dekotora Densetsu (PS1)",
    "fa": "2026-12-24T10:42:04Z",
-   "g": "Super Bombliss DX",
-   "id": "link:https://archive.org/details/super-bombliss-dx-english-gbc-patch",
-   "l": "https://archive.org/details/super-bombliss-dx-english-gbc-patch",
+   "g": "Operation Phoenix",
+   "id": "link:https://archive.org/details/operation-phoenix-english-1.0",
+   "l": "https://archive.org/details/operation-phoenix-english-1.0",
    "lb": [
     "Human translation"
    ],
-   "p": "Game Boy Color",
+   "p": "PS1",
    "src": "Internet Archive"
   },
   {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.1",
+   "d": "VP CotP Voice Restoration + Undub Patch v1.2",
    "fa": "2026-12-24T10:42:04Z",
    "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.1",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.1",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.2",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.2",
    "lb": [
     "Undub"
    ],
@@ -22616,27 +22771,15 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Shining Tears Restoration + Undub v1.3",
-   "fa": "2026-12-24T10:42:04Z",
-   "g": "Shining Tears Restoration +",
-   "id": "link:https://archive.org/details/shining-tears-undub-1.3_202611",
-   "l": "https://archive.org/details/shining-tears-undub-1.3_202611",
+   "d": "Tokimeki Memorial 4 English Translation",
+   "fa": "2026-12-24T18:57:56Z",
+   "g": "Tokimeki Memorial 4",
+   "id": "link:https://archive.org/details/tokimeki_memorial_4_eng",
+   "l": "https://archive.org/details/tokimeki_memorial_4_eng",
    "lb": [
-    "Undub"
+    "Human translation"
    ],
-   "p": "PS2",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Shining Tears Restoration + Undub v1.2",
-   "fa": "2026-12-24T10:42:04Z",
-   "g": "Shining Tears Restoration +",
-   "id": "link:https://archive.org/details/shining-tears-undub-1.2",
-   "l": "https://archive.org/details/shining-tears-undub-1.2",
-   "lb": [
-    "Undub"
-   ],
-   "p": "PS2",
+   "p": "PSP",
    "src": "Internet Archive"
   },
   {
