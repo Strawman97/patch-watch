@@ -1,9 +1,9 @@
 {
  "format": "patch-watch-pages",
- "generated": "2026-12-26T10:20:27Z",
+ "generated": "2026-12-26T17:44:58Z",
  "pages": {
   "http://code-geass-lost-colors-translation.yolasite.com": {
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "http": 403
   },
   "http://crazycatz00.x10host.com/KH/kh2_patches.html": {
@@ -105,7 +105,7 @@
    "err": "<urlopen error [Errno -2] Name or service not known>"
   },
   "http://www.berserkdarkness.altervista.org/lupin-the-third-nds-patch-eng-ita": {
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "err": "<urlopen error [Errno -2] Name or service not known>"
   },
   "http://www.crystalmods.com/index.php/tales-of-hearts-ds-english-patch": {
@@ -152,7 +152,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "shots": [
     "http://www.el-hazardonline.net/El-Hazard/wiki/images/7/72/EHPC_Main.jpg",
     "http://www.el-hazardonline.net/El-Hazard/wiki/images/7/7c/Saturn_compare.jpg",
@@ -319,7 +319,7 @@
    "checked": "2026-12-25T10:49:16Z"
   },
   "http://www.shenmuedojo.net/forum/viewtopic.php?f=37&t=46933": {
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "http": 502
   },
   "http://www.swordofmoonlight.com/bbs/index.php?topic=869.0": {
@@ -357,7 +357,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "title": "Aeon Genesis ~ Dragon Squadron: Danzarb",
    "ver": "1.00"
   },
@@ -382,7 +382,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "title": "Aeon Genesis ~ Mobile Suit Gundam: Cross Dimension 0079",
    "ver": "1.00"
   },
@@ -430,7 +430,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "title": "Aeon Genesis ~ Snoopy Concert",
    "ver": "1.00"
   },
@@ -2038,7 +2038,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "plat": "DS",
    "title": "Inazuma Eleven 3 The Ogre NDS ENG Patch",
    "upd": "2026-03-20T17:23:12Z"
@@ -2048,7 +2048,7 @@
     "ex": {},
     "undub": true
    },
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "plat": "Dreamcast",
    "title": "Industrial Spy: Operation Espionage UNDUB patch",
    "upd": "2021-05-25T21:08:00Z",
@@ -2392,7 +2392,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "plat": "GBA",
    "title": "Naruto RPG: Uketsugareshi Hi no Ishi (GBA) - ENGLISH PATCH ON GBA!!",
    "upd": "2026-11-28T09:07:44Z",
@@ -2505,16 +2505,6 @@
    "upd": "2021-02-12T20:29:15Z",
    "ver": "1.0"
   },
-  "https://archive.org/details/operation-phoenix-english-1.0": {
-   "a": {
-    "ex": {},
-    "mtl": true
-   },
-   "checked": "2026-12-26T10:20:27Z",
-   "plat": "PS1",
-   "title": "Operation Phoenix: English 1.0 fan translation patch for Bakusou Dekotora Densetsu (PS1)",
-   "upd": "2026-12-07T02:27:47Z"
-  },
   "https://archive.org/details/pandoras_tower_undub_patch": {
    "a": {
     "ex": {
@@ -2565,16 +2555,6 @@
    "title": "Phantasy Star 0 UNDUB patch",
    "upd": "2023-04-08T18:04:24Z",
    "ver": "1.0"
-  },
-  "https://archive.org/details/pro-yakyuu-super-league-cd-pal-english": {
-   "a": {
-    "ex": {}
-   },
-   "checked": "2026-12-26T10:20:27Z",
-   "plat": "Mega CD",
-   "title": "Pro Yakyuu Super League CD - English Translation - Mega CD PAL Conversion",
-   "upd": "2026-12-12T11:20:26Z",
-   "ver": "1.1"
   },
   "https://archive.org/details/professor_layton_ds_undub_patches": {
    "a": {
@@ -2884,6 +2864,19 @@
    "upd": "2026-11-23T18:08:01Z",
    "ver": "1.1"
   },
+  "https://archive.org/details/shining-tears-undub-1.3_202611": {
+   "a": {
+    "ex": {
+     "restore": true
+    },
+    "undub": true
+   },
+   "checked": "2026-12-26T17:44:58Z",
+   "plat": "PS2",
+   "title": "Shining Tears Restoration + Undub v1.3",
+   "upd": "2026-11-25T03:37:48Z",
+   "ver": "1.3"
+  },
   "https://archive.org/details/shining_force_exa_undub_patch": {
    "a": {
     "ex": {
@@ -2938,7 +2931,7 @@
     },
     "undub": true
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "plat": "PS1",
    "title": "Silent Bomber UNDUB patch",
    "upd": "2024-12-24T02:36:57Z",
@@ -2974,7 +2967,7 @@
     },
     "undub": true
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "plat": "PS2",
    "title": "Sky Odyssey UNDUB patch",
    "upd": "2022-07-02T11:24:17Z",
@@ -2985,7 +2978,7 @@
     "ex": {},
     "undub": true
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "plat": "GBA",
    "title": "Sonic Battle UNDUB patch",
    "upd": "2024-12-13T02:17:42Z",
@@ -3128,6 +3121,15 @@
    "title": "Summon Night: Swordcraft Story 2 UNDUB patch",
    "upd": "2024-12-05T19:24:04Z",
    "ver": "1.0a"
+  },
+  "https://archive.org/details/super-bombliss-dx-english-gbc-patch": {
+   "a": {
+    "ex": {}
+   },
+   "checked": "2026-12-26T17:44:58Z",
+   "plat": "Game Boy Color",
+   "title": "Super Bombliss DX English Translation by cmyksoda",
+   "upd": "2026-12-22T07:36:46Z"
   },
   "https://archive.org/details/super_dragon_ball_z_ps2_undub_patch": {
    "a": {
@@ -3337,17 +3339,6 @@
    "upd": "2021-11-29T03:31:23Z",
    "ver": "1.0"
   },
-  "https://archive.org/details/tokimeki_memorial_4_eng": {
-   "a": {
-    "cov": "Complete",
-    "ex": {},
-    "mtl": true
-   },
-   "checked": "2026-12-26T10:20:27Z",
-   "plat": "PSP",
-   "title": "Tokimeki Memorial 4 English Translation",
-   "upd": "2026-12-24T15:44:30Z"
-  },
   "https://archive.org/details/tokobot_plus_motk_undub_patch": {
    "a": {
     "ex": {},
@@ -3461,18 +3452,44 @@
    "title": "VP CotP Voice Restoration + Undub Patch",
    "upd": "2026-12-03T00:46:56Z"
   },
-  "https://archive.org/details/vpcot-p-usa-undub-v-1.2": {
+  "https://archive.org/details/vpcot-p-usa-undub-v-1.1": {
    "a": {
     "ex": {
      "restore": true
     },
     "undub": true
    },
-   "checked": "2026-12-26T10:20:27Z",
+   "checked": "2026-12-26T17:44:58Z",
    "plat": "DS",
-   "title": "VP CotP Voice Restoration + Undub Patch v1.2",
-   "upd": "2026-12-05T23:52:27Z",
-   "ver": "1.2"
+   "title": "VP CotP Voice Restoration + Undub Patch v1.1",
+   "upd": "2026-12-05T19:35:15Z",
+   "ver": "1.1"
+  },
+  "https://archive.org/details/vpcot-p-usa-undub-v-1.3": {
+   "a": {
+    "ex": {
+     "restore": true
+    },
+    "undub": true
+   },
+   "checked": "2026-12-26T17:44:58Z",
+   "plat": "DS",
+   "title": "VP CotP Voice Restoration + Undub Patch v1.3",
+   "upd": "2026-12-07T17:07:51Z",
+   "ver": "1.3"
+  },
+  "https://archive.org/details/vpcot-p-usa-undub-v-1.4": {
+   "a": {
+    "ex": {
+     "restore": true
+    },
+    "undub": true
+   },
+   "checked": "2026-12-26T17:44:58Z",
+   "plat": "DS",
+   "title": "VP CotP Voice Restoration + Undub Patch v1.4",
+   "upd": "2026-12-07T18:12:22Z",
+   "ver": "1.4"
   },
   "https://archive.org/details/warriors_orochi_2_ps2_undub_patch": {
    "a": {
@@ -3805,7 +3822,7 @@
      "fixes": true
     }
    },
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "title": "DvD Translations - Puzzle Boys"
   },
   "https://elegantwarlockobelisk.tumblr.com/post/831182830798241792": {
@@ -4012,7 +4029,7 @@
    "upd": "2010-06-03T22:24:21Z"
   },
   "https://gbatemp.net/threads/completed-legend-of-heroes-trails-in-the-sky-sc-psp-undub.445307": {
-   "checked": "2026-12-22T10:30:12Z"
+   "checked": "2026-12-26T17:44:58Z"
   },
   "https://gbatemp.net/threads/cyanotype-daydream-hakuchuumu-no-aojashin-translation-mod.625925": {
    "a": {
@@ -4124,7 +4141,7 @@
    "checked": "2026-12-26T10:20:27Z"
   },
   "https://gbatemp.net/threads/inazuma-eleven-remastered-version.282494": {
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "http": 403
   },
   "https://gbatemp.net/threads/itadaki-street-ds-menu-translation.658699": {
@@ -4303,7 +4320,7 @@
    "upd": "2019-02-13T02:39:42Z"
   },
   "https://gbatemp.net/threads/rockman-zx-advent-mega-man-zx-advent-full-undub.492716": {
-   "checked": "2026-12-22T10:30:12Z"
+   "checked": "2026-12-26T17:44:58Z"
   },
   "https://gbatemp.net/threads/rockman-zx-mega-man-zx-full-undub.492408": {
    "a": {
@@ -4463,7 +4480,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "err": "HTTP Error 401: Unauthorized",
    "title": "Loading..."
   },
@@ -4893,26 +4910,6 @@
    "title": "Air Zonk Restoration (English Translation) Turbografx-16",
    "upd": "2026-11-23T00:00:00Z",
    "ver": "1.0"
-  },
-  "https://romhackplaza.org/translations/blackmatrix-english-translation-sega-saturn": {
-   "a": {
-    "ex": {
-     "subs": true
-    }
-   },
-   "checked": "2026-12-26T10:20:27Z",
-   "cover": "https://romhackplaza.org/storage/entries/main-images/ELQE9xqAHUkpKrLKYInYgvwCjzV65aux5ybMvMly.png",
-   "shots": [
-    "https://romhackplaza.org/storage/entries/main-images/ELQE9xqAHUkpKrLKYInYgvwCjzV65aux5ybMvMly.png",
-    "https://romhackplaza.org/storage/entries/gallery-images/4970/f2YfOstv6iHS7gw1LISM0B7jld60rLxUWpg16F25.png",
-    "https://romhackplaza.org/storage/entries/gallery-images/4970/Flr8rMjIMJSJbtUOANW8vwAegTgF6c6KoJkAOFP9.png",
-    "https://romhackplaza.org/storage/entries/gallery-images/4970/8YIImt7wCzI2Q57kDtsimkcw4mJurHS8GaSVR58S.png",
-    "https://romhackplaza.org/storage/entries/gallery-images/4970/odw8OIGwrqoiU1yv8h7K3QyQpylhHNFtZNBXdKSt.png"
-   ],
-   "st": "Complete",
-   "title": "Black/Matrix (English Translation) SEGA Saturn",
-   "upd": "2026-12-20T00:00:00Z",
-   "ver": "1.7"
   },
   "https://romhackplaza.org/translations/bloody-warriors-shan-go-no-gyakushuu-english-translation-nes": {
    "a": {
@@ -5392,24 +5389,6 @@
    "st": "Complete",
    "title": "Kaze No NOTAM - NOTAM of Wind (English Translation) PlayStation",
    "upd": "2025-02-26T00:00:00Z",
-   "ver": "1.0"
-  },
-  "https://romhackplaza.org/translations/kono-yo-no-hate-de-koi-o-utau-shoujo-yu-no-english-translation-sega-saturn": {
-   "a": {
-    "ex": {}
-   },
-   "checked": "2026-12-26T10:20:27Z",
-   "cover": "https://romhackplaza.org/storage/entries/main-images/sseuz49MzjPZODaDiGxvXiyVXpJ3GjOBWb7Q903d.png",
-   "shots": [
-    "https://romhackplaza.org/storage/entries/main-images/sseuz49MzjPZODaDiGxvXiyVXpJ3GjOBWb7Q903d.png",
-    "https://romhackplaza.org/storage/entries/gallery-images/5008/Dw9qAVJYcAMAq9XEnNl9AVWyygnuhThXTHBIZijm.png",
-    "https://romhackplaza.org/storage/entries/gallery-images/5008/Q6TcYVA5PPmv17h6sVMW2Lb8DiJpxCI0eNvz2t8d.png",
-    "https://romhackplaza.org/storage/entries/gallery-images/5008/OUFvyQksRfLYodR3Mmg4tYFV7zoOHATLEfnF8i0M.png",
-    "https://romhackplaza.org/storage/entries/gallery-images/5008/6qHASJvbYJmdumuKALx2dzxEEUKwTY9HsNT8fbtV.png"
-   ],
-   "st": "Complete",
-   "title": "Kono Yo no Hate de Koi o Utau Shoujo YU-NO (English Translation) SEGA Saturn",
-   "upd": "2026-12-24T00:00:00Z",
    "ver": "1.0"
   },
   "https://romhackplaza.org/translations/macross-7-ginga-no-heart-o-furuwasero-english-translation-gbc": {
@@ -6105,7 +6084,7 @@
      "retrans": true
     }
    },
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "shots": [
     "https://segaxtreme.net/attachments/camp-png.12586/",
     "https://segaxtreme.net/attachments/colon-png.12587/"
@@ -6117,7 +6096,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "shots": [
     "https://data.segaxtreme.net/attachments/7/7998-b4c131241e5e66b630738f26eaf836f7.jpg?hash=tMExJB5eZr"
    ],
@@ -6223,7 +6202,7 @@
      "subs": true
     }
    },
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "title": "Sakura Wars 2 English Translation",
    "upd": "2026-04-04T00:00:00Z",
    "ver": "1.1.0"
@@ -6232,7 +6211,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "title": "Sakura Wars English Patch",
    "upd": "2021-07-21T00:00:00Z",
    "ver": "1.91"
@@ -6420,7 +6399,7 @@
     },
     "undub": true
    },
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "title": "Magic Knight Rayearth UJ Final Version [Region Free]",
    "ver": "V1.000"
   },
@@ -6537,7 +6516,7 @@
    "ver": "0.763"
   },
   "https://serenesforest.net/forums/index.php?/topic/53111-tearring-saga-new-translation-finished-v103": {
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "http": 403
   },
   "https://sf3trans.shiningforcecentral.com/2024/10/17/sf3patch-version-25-1-released": {
@@ -6695,7 +6674,7 @@
     },
     "undub": true
    },
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "title": "r/Megaten - Digital Devil Saga 2 - Undub v1.0 [Release]",
    "ver": "1.0"
   },
@@ -6704,7 +6683,7 @@
     "ex": {},
     "undub": true
    },
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "title": "Valkyrie profile lenneth undub update | BLACKlabel translations"
   },
   "https://web.archive.org/web/20191229213424/https://www.startrinket.com/medabotsr": {
@@ -6818,7 +6797,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/7dragon2020iien.7z",
    "shots": [
     "https://www.gamebrew.org/images/c/cc/7dragon2020iien.png",
@@ -6836,7 +6815,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/7dragon2020en.7z",
    "shots": [
     "https://www.gamebrew.org/images/4/44/7dragon2020en.png",
@@ -6856,7 +6835,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://www.reddit.com/r/VitaPiracy/comments/191kjey/release_air_full_english_translation_patch_for/",
    "shots": [
     "https://dlhb.gamebrew.org/vitahomebrews/airenglishpatchvita2.png",
@@ -6930,7 +6909,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/airpspengtrans.7z",
    "shots": [
     "https://www.gamebrew.org/images/d/d2/Airpspengtrans.png",
@@ -6948,7 +6927,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/vitahomebrews/AmagamiVitaEngTrans.7z",
    "shots": [
     "https://dlhb.gamebrew.org/vitahomebrews/images/AmagamiVitaEngTrans-01.png",
@@ -7038,7 +7017,7 @@
      "subs": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/bakemonogataripatch_1.0.zip",
    "shots": [
     "https://www.gamebrew.org/images/f/f3/Bakemonogataripatch.png",
@@ -7233,7 +7212,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://www.reddit.com/r/VitaPiracy/comments/1e6ey10/release_chaoschild_english_translation/",
    "site": "https://www.reddit.com/r/VitaPiracy/comments/1e6ey10/release_chaoschild_english_translation/",
    "title": "Chaos;Child Vita - English Translation",
@@ -7301,7 +7280,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/vitahomebrews/Ciel_nosurge_EN_patch_v1_01.rar",
    "shots": [
     "https://dlhb.gamebrew.org/vitahomebrews/images/CielNosurgeVitaEngTrans-01.png",
@@ -7401,7 +7380,7 @@
     "cov": "Partial",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/danball_senki_boost_patch.zip",
    "shots": [
     "https://www.gamebrew.org/images/7/73/Danballsenkiboosten.png",
@@ -7423,7 +7402,7 @@
     "cov": "Complete",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/danganronpapspen.7z?k33p0fil35",
    "shots": [
     "https://www.gamebrew.org/images/9/96/Danganronpapspen.png",
@@ -7552,7 +7531,7 @@
     "cov": "Complete",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/digimon_adventure_english_patch_1.2.zip",
    "shots": [
     "https://www.gamebrew.org/images/d/df/Digimonadventurepspen.png",
@@ -7595,7 +7574,7 @@
      "retrans": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://gbatemp.net/threads/release-digimon-story-cyber-sleuth-hackers-memory-complete-definitive-edition.619509/",
    "site": "https://gbatemp.net/threads/release-digimon-story-cyber-sleuth-hackers-memory-complete-definitive-edition.619509/",
    "title": "Digimon Story Cyber Sleuth Hackers Memory English Translation Vita",
@@ -7629,7 +7608,7 @@
      "subs": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/dwrd_patch_1.1.rar",
    "shots": [
     "https://www.gamebrew.org/images/2/20/Dwredigitizepatch.png",
@@ -7684,7 +7663,7 @@
     "ex": {},
     "mtl": true
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/dqffitadakien.rar",
    "shots": [
     "https://www.gamebrew.org/images/f/fe/Dqffitadakien.png",
@@ -7738,7 +7717,7 @@
      "fixes": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://nishishitranslations.wordpress.com/patches/",
    "shots": [
     "https://www.gamebrew.org/images/9/99/Amagamiebikoreengtrans.png",
@@ -7777,7 +7756,7 @@
     "cov": "Complete",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/echo_night_eng.v1.00.rar",
    "shots": [
     "https://www.gamebrew.org/images/f/f6/Echonightpspen.png",
@@ -7796,7 +7775,7 @@
     "cov": "Complete",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://www.romhacking.net/translations/3679/",
    "shots": [
     "https://www.gamebrew.org/images/e/eb/Aonokisekien.png",
@@ -7834,7 +7813,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://gbatemp.net/threads/release-ever17-the-out-of-infinity-psp-english-translation.469362/",
    "shots": [
     "https://www.gamebrew.org/images/5/51/Ever17theoutofinfinitypengtrans.png",
@@ -7845,7 +7824,7 @@
    ],
    "site": "https://gbatemp.net/threads/release-ever17-the-out-of-infinity-psp-english-translation.469362/",
    "title": "Ever17: The Out of Infinity Premium Edition PSP - English Translation",
-   "upd": "2026-12-17T12:53:33Z"
+   "upd": "2026-12-23T05:42:35Z"
   },
   "https://www.gamebrew.org/wiki/F-Zero_-_Climax_GBA": {
    "a": {
@@ -7916,7 +7895,7 @@
      "subs": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/fate_extra_ccc_patch_12_08_23.zip",
    "shots": [
     "https://www.gamebrew.org/images/f/f3/Fateextracccpspengtrans.png",
@@ -7935,7 +7914,7 @@
      "retrans": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://www.romhacking.net/translations/1966/",
    "shots": [
     "https://www.gamebrew.org/images/5/50/Fftype0en.png",
@@ -8044,7 +8023,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/fushiginfuuraishiren4plusengtrans.7z",
    "shots": [
     "https://www.gamebrew.org/images/e/e5/Fushiginfuuraishiren4plusengtrans.png",
@@ -8065,7 +8044,7 @@
     "ex": {},
     "mtl": true
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/shiren3_v001.7z",
    "shots": [
     "https://www.gamebrew.org/images/4/49/Shirenpspen.png",
@@ -8101,7 +8080,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/nodamiki_ga_slapstick_wonderland_en_1.0_patch.zip",
    "shots": [
     "https://www.gamebrew.org/images/c/cd/GAGeijutsukaArtDCSWPSPEngTrans.png",
@@ -8240,7 +8219,7 @@
     },
     "mtl": true
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/godeater2pspengtrans.7z",
    "shots": [
     "https://www.gamebrew.org/images/3/30/Godeater2pspengtrans.png",
@@ -8260,8 +8239,8 @@
      "subs": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
-   "dl": "https://dlhb.gamebrew.org/psphomebrew/godeaterburstpspengtrans.7z",
+   "checked": "2026-12-26T17:44:58Z",
+   "dl": "https://gbatemp.net/threads/god-eater-1-burst-2-proper-english-patch-thread.616777/post-10426071",
    "shots": [
     "https://www.gamebrew.org/images/5/5a/Godeaterburstpspengtrans.png",
     "https://dlhb.gamebrew.org/psphomebrew/godeaterburstpspengtrans2.png",
@@ -8272,14 +8251,14 @@
    ],
    "site": "https://gbatemp.net/threads/god-eater-1-burst-2-proper-english-patch-thread.616777/post-10426071",
    "title": "God Eater Burst PSP - English Translation",
-   "upd": "2026-12-17T12:56:36Z",
+   "upd": "2026-12-25T10:05:29Z",
    "ver": "1.0"
   },
   "https://www.gamebrew.org/wiki/God_Eater_Offshot_Vita_-_English_Translation": {
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://gbatemp.net/threads/god-eater-offshot-e.669411/",
    "shots": [
     "https://www.gamebrew.org/thumb.php?f=GodEaterOffshotVitaEngTrans.png&width=600",
@@ -8298,7 +8277,7 @@
     "cov": "Complete",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/gkhpatch_v1.16_final.zip",
    "shots": [
     "https://www.gamebrew.org/images/5/5a/Grandknightshistoryen.png",
@@ -8316,7 +8295,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://www.reddit.com/r/VitaPiracy/comments/1i5x067/release_grisaia_phantom_trigger_0102_english/",
    "shots": [
     "https://dlhb.gamebrew.org/vitahomebrews/images/GrisaiaPhantomTrigger0102VitaEngTrans-01.png",
@@ -8363,7 +8342,7 @@
     },
     "mtl": true
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://www.reddit.com/r/vitahacks/comments/1g4vc9b/gundemoniums_psv_machine_retranslation_mod/",
    "site": "https://www.reddit.com/r/vitahacks/comments/1g4vc9b/gundemoniums_psv_machine_retranslation_mod/",
    "title": "Gundemoniums Retranslation Mod Vita",
@@ -8375,7 +8354,7 @@
     "ex": {},
     "undub": true
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/gurumin_undub.zip",
    "shots": [
     "https://www.gamebrew.org/images/d/d3/Guruminundub2.png",
@@ -8396,7 +8375,7 @@
     },
     "pct": 100
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/hacklingpspen.7z?k33p0fil35",
    "shots": [
     "https://www.gamebrew.org/images/3/3c/Hacklingpspen.png",
@@ -8455,7 +8434,7 @@
     },
     "pct": 99
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/projectdivaextenden.7z",
    "shots": [
     "https://www.gamebrew.org/images/c/c7/Projectdivaextenden.png",
@@ -8476,7 +8455,7 @@
      "retrans": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/projectdiva1en.7z?k33p0fil353",
    "shots": [
     "https://www.gamebrew.org/images/c/ce/Projectdiva1en.png",
@@ -8494,7 +8473,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/hatsunemikuprojectdiva2ndengtrans.7z",
    "shots": [
     "https://www.gamebrew.org/images/2/2c/Hatsunemikuprojectdiva2ndengtrans.png",
@@ -8515,7 +8494,7 @@
      "fixes": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/projectdiva2en.7z",
    "shots": [
     "https://www.gamebrew.org/images/2/2d/Projectdiva2en.png",
@@ -8604,7 +8583,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://gbatemp.net/threads/release-island-english-version.643597/",
    "shots": [
     "https://dlhb.gamebrew.org/vitahomebrews/islandvitaengtrans-01.png",
@@ -8642,7 +8621,7 @@
     "cov": "Partial",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/imas_sp_tl_041.zip",
    "shots": [
     "https://www.gamebrew.org/images/4/49/Idolmastersppatch.png",
@@ -8747,8 +8726,8 @@
     "cov": "Complete",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
-   "dl": "https://dlhb.gamebrew.org/psphomebrew/konhoukagolivepspengtrans.7z",
+   "checked": "2026-12-26T17:44:58Z",
+   "dl": "https://frain-breeze.github.io/kon/",
    "shots": [
     "https://www.gamebrew.org/images/2/20/Konhoukagolivepspengtrans-02.png",
     "https://dlhb.gamebrew.org/psphomebrew/konhoukagolivepspengtrans-08.png",
@@ -8759,7 +8738,7 @@
    ],
    "site": "https://frain-breeze.github.io/kon/",
    "title": "K-ON! Houkago Live!! PSP - English Translation",
-   "upd": "2026-12-17T12:59:23Z",
+   "upd": "2026-12-25T09:59:06Z",
    "ver": "2023"
   },
   "https://www.gamebrew.org/wiki/Kamen_Rider_-_Battride_War_Sousei_Fan_Translation_Vita": {
@@ -8822,7 +8801,7 @@
      "restore": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/kidousenshigundamgnyankvpspengtrans.7z",
    "shots": [
     "https://www.gamebrew.org/images/f/f7/Kidousenshigundamgnyankvpspengtrans.png",
@@ -8842,7 +8821,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/gvgn_plus_1.5.rar",
    "shots": [
     "https://www.gamebrew.org/images/b/bd/Kidousenshigundamgundamvsengtrans.png",
@@ -8860,7 +8839,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/bbsfmpatch.7z",
    "shots": [
     "https://www.gamebrew.org/images/9/93/Bbsfmpatch.png",
@@ -8935,7 +8914,7 @@
      "retrans": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://www.teamk4l.com/",
    "shots": [
     "https://www.gamebrew.org/images/1/10/Kurohyouryugagotokupspengtrans.png",
@@ -8955,7 +8934,7 @@
      "gfx": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://www.teamk4l.com/",
    "shots": [
     "https://www.gamebrew.org/images/0/0b/Kurohyou2ryugagotokupspengtrans.png",
@@ -8993,7 +8972,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/lpragnaroken.7z?1120",
    "shots": [
     "https://www.gamebrew.org/images/f/f3/Lpragnaroken.png",
@@ -9014,7 +8993,7 @@
      "subs": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/LR_EN_v1.7z",
    "shots": [
     "https://www.gamebrew.org/images/f/f6/Lastrankerpspen.png",
@@ -9051,7 +9030,7 @@
      "gfx": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/littlebustersceen.7z?k33p0fil35",
    "shots": [
     "https://www.gamebrew.org/images/f/f0/Littlebustersceen.png",
@@ -9132,11 +9111,11 @@
     },
     "undub": true
    },
-   "checked": "2026-12-22T19:28:10Z",
-   "dl": "https://dlhb.gamebrew.org/psphomebrew/silver_star_harmony_complete_undub_patch_1.0.zip",
-   "site": "https://www.romhacking.net/hacks/4060/",
+   "checked": "2026-12-26T17:44:58Z",
+   "dl": "https://www.romhacking.net/hacks/4060/",
+   "site": "https://www.reddit.com/r/JRPG/comments/8tfb3w/psp_lunar_silver_star_harmony_complete_undub_usa/",
    "title": "Lunar - Silver Star Harmony Complete Undub PSP",
-   "upd": "2024-06-21T02:33:09Z",
+   "upd": "2026-12-25T10:08:07Z",
    "ver": "1.0"
   },
   "https://www.gamebrew.org/wiki/Madoka_Magica_The_Battle_Pentagram_Translation_Project_Vita": {
@@ -9182,7 +9161,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://vividtranslations.com/2018/05/23/nanoha-psp-english-patches/",
    "shots": [
     "https://www.gamebrew.org/images/d/df/Mslnasthebattleofacespspengtrans.png",
@@ -9202,7 +9181,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://vividtranslations.com/2018/05/23/nanoha-psp-english-patches/",
    "shots": [
     "https://www.gamebrew.org/images/1/11/Mslnasthegearsofdestinypspengtrans.png",
@@ -9427,7 +9406,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/mhp3rd_english_patch_tmo_psp_5.0.0.zip",
    "shots": [
     "https://www.gamebrew.org/images/e/ea/Mhd3den.png",
@@ -9636,7 +9615,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/nayuta_v415_translation.zip",
    "shots": [
     "https://www.gamebrew.org/images/e/ef/Nayutanokisekien.png",
@@ -9658,7 +9637,7 @@
      "retrans": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/nayutaretranslationpatch.7z",
    "shots": [
     "https://www.gamebrew.org/images/b/bb/Nayutaretranslationpatch.png",
@@ -9719,7 +9698,7 @@
      "restore": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://github.com/bibarub/N7-psp-english/releases",
    "shots": [
     "https://www.gamebrew.org/images/9/97/Never7theendofinfinitypspengtrans.png",
@@ -9731,7 +9710,7 @@
    "site": "https://gbatemp.net/threads/release-never7-the-end-of-infinity-psp-english-translation.557697/",
    "st": "Scenes",
    "title": "Never7: The End of Infinity PSP - English Translation",
-   "upd": "2026-12-17T12:00:52Z",
+   "upd": "2026-12-23T05:41:35Z",
    "ver": "0.3"
   },
   "https://www.gamebrew.org/wiki/New_Game_The_Challenge_Stage_English_Patch_Vita": {
@@ -9966,7 +9945,7 @@
     "cov": "Complete",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/oreimotsuzukuenpatch.7z?k33p0fil35",
    "shots": [
     "https://www.gamebrew.org/images/5/57/Oreimotsuzukuenpatch.png",
@@ -10035,7 +10014,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/persona2eterpunishmentpspengltrans.7z",
    "shots": [
     "https://www.gamebrew.org/images/6/64/Persona2eterpunishmentpspengltrans.png",
@@ -10071,7 +10050,7 @@
      "subs": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/PSPo2InfinityEnglishv2.7z",
    "shots": [
     "https://www.gamebrew.org/images/7/79/Pspo2infinityen.png",
@@ -10093,7 +10072,7 @@
     "cov": "Complete",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/pkp_patched_v0_9_3.zip",
    "shots": [
     "https://www.gamebrew.org/images/e/e3/Phantomkingdomportableen.png",
@@ -10155,7 +10134,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/planetarian_psp_english_patch.rar",
    "shots": [
     "https://www.gamebrew.org/images/2/2d/Planetarianpspen.png",
@@ -10325,7 +10304,7 @@
     "cov": "Partial",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/puellamagimadokamagicaportablepspengtrans.7z",
    "shots": [
     "https://www.gamebrew.org/images/d/d8/Puellamagimadokamagicaportablepspengtrans.png",
@@ -10492,7 +10471,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/queensbladespiralchaospspengtrans.7z",
    "shots": [
     "https://www.gamebrew.org/images/1/11/Queensbladespiralchaospspengtrans.png",
@@ -10513,7 +10492,7 @@
      "subs": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/rtt2patch.7z",
    "shots": [
     "https://www.gamebrew.org/images/2/2e/Rtt2patch.png",
@@ -10550,7 +10529,7 @@
      "port": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/remember11theageofinfinitypspengtrans.7z",
    "shots": [
     "https://www.gamebrew.org/images/e/eb/Remember11theageofinfinitypspengtrans.png",
@@ -10728,8 +10707,8 @@
      "gfx": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
-   "dl": "https://dlhb.gamebrew.org/psphomebrew/ggenerationoverworlden.7z?k33p0fil35",
+   "checked": "2026-12-26T17:44:58Z",
+   "dl": "https://gbatemp.net/threads/sd-gundam-g-generation-overworld-english-translation.369219/",
    "shots": [
     "https://www.gamebrew.org/images/e/e6/Ggenerationoverworlden.png",
     "https://dlhb.gamebrew.org/psphomebrew/ggenerationoverworlden2.png",
@@ -10739,7 +10718,7 @@
    ],
    "site": "https://gbatemp.net/threads/sd-gundam-g-generation-overworld-english-translation.369219/",
    "title": "SD Gundam G Generation Overworld Translation PSP",
-   "upd": "2024-05-08T10:33:49Z",
+   "upd": "2026-12-23T15:16:04Z",
    "ver": "1.1HQ"
   },
   "https://www.gamebrew.org/wiki/SaGa_2_-_Legend_of_the_Relics_-_Goddess_of_Destiny": {
@@ -10845,7 +10824,7 @@
     },
     "pct": 40
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://eternalnyaboronofficial.weebly.com/download-hall.html",
    "shots": [
     "https://www.gamebrew.org/images/5/5e/Sakurasounopetnakanojopspengtrans.png",
@@ -10864,7 +10843,7 @@
     "cov": "Complete",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://gbatemp.net/threads/release-senmomo-english-version.674834/",
    "site": "https://gbatemp.net/threads/release-senmomo-english-version.674834/",
    "title": "Sen no Hatou Tsukisome no Kouki Vita - English Translation",
@@ -10877,7 +10856,7 @@
      "gfx": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/vc3_patch2.zip",
    "shots": [
     "https://www.gamebrew.org/images/a/a8/Valkyria3pspen.png",
@@ -10936,7 +10915,7 @@
     "ex": {},
     "mtl": true
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/shiningbladepspengtrans.7z",
    "shots": [
     "https://www.gamebrew.org/images/3/3a/Shiningbladepspengtrans.png"
@@ -10952,7 +10931,7 @@
      "uncensor": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/gfos1engpatch.7z",
    "shots": [
     "https://www.gamebrew.org/images/a/a8/Gfos1engpatch.png",
@@ -10973,7 +10952,7 @@
     },
     "pct": 100
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/gfos2engpatch.7z?k33p0fil35",
    "shots": [
     "https://www.gamebrew.org/images/b/b8/Gfos2engpatch.png",
@@ -10995,7 +10974,7 @@
     },
     "pct": 95
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/soltriggerpspengtrans.7z",
    "shots": [
     "https://www.gamebrew.org/images/6/69/Soltriggerpspengtrans.png",
@@ -11033,7 +11012,7 @@
     "cov": "Complete",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/soranowotoen.7z",
    "shots": [
     "https://www.gamebrew.org/images/0/03/Soranowotoen.png",
@@ -11054,7 +11033,7 @@
      "gfx": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/resonancepsppatch.zip",
    "shots": [
     "https://www.gamebrew.org/images/c/cd/Battleresonancepatch.png",
@@ -11175,7 +11154,7 @@
     "cov": "Complete",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/steinsgatemydarlingsembracepspengtrans.7z",
    "shots": [
     "https://www.gamebrew.org/images/7/79/Steinsgatemydarlingsembracepspengtrans.png",
@@ -11192,7 +11171,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/steinsgatepspengtrans.7z",
    "shots": [
     "https://www.gamebrew.org/images/8/8c/Steinsgatepspengtrans.png",
@@ -11266,7 +11245,7 @@
     "cov": "Complete",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/stormloverkaipatch_v09.zip",
    "shots": [
     "https://www.gamebrew.org/images/b/b6/Stormloverkaipatch.png",
@@ -11289,7 +11268,7 @@
      "gfx": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/npjh50622_texture.rar",
    "shots": [
     "https://www.gamebrew.org/images/6/60/Strikewitchestexturepack.png",
@@ -11311,8 +11290,8 @@
     },
     "mtl": true
    },
-   "checked": "2026-12-22T19:28:10Z",
-   "dl": "https://dlhb.gamebrew.org/psphomebrew/suikodenwovenpatch.7z?k33p0fil35",
+   "checked": "2026-12-26T17:44:58Z",
+   "dl": "https://archive.org/details/suikoden-woven-web-of-the-centuries.-7z",
    "shots": [
     "https://www.gamebrew.org/images/1/10/Suikodenwovenpatch.png",
     "https://dlhb.gamebrew.org/psphomebrew/suikodenwovenpatch2.png",
@@ -11324,7 +11303,7 @@
    ],
    "site": "https://suikodenwoven.website/",
    "title": "Suikoden - Woven Web of the Centuries Translation PSP",
-   "upd": "2024-05-08T10:33:47Z",
+   "upd": "2026-12-23T15:19:39Z",
    "ver": "1.0.2"
   },
   "https://www.gamebrew.org/wiki/Summon_Night_X_Tears_Crown_Translation": {
@@ -11350,7 +11329,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/superdanganronpa2engtrans.7z",
    "shots": [
     "https://www.gamebrew.org/images/9/96/Superdanganronpa2engtrans.png",
@@ -11392,7 +11371,7 @@
     },
     "pct": 50
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/2018_09_05_v101_typos_titles_soul_no_patchers.zip",
    "shots": [
     "https://www.gamebrew.org/images/4/43/Superrobotwarsaen.png",
@@ -11470,7 +11449,7 @@
      "subs": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://www.romhacking.net/forum/index.php?topic=24976.0",
    "shots": [
     "https://www.gamebrew.org/images/3/3b/Suzumiyaharuhinoyakusokuengtrans.png",
@@ -11491,8 +11470,10 @@
      "gfx": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/swordartonlineinfimopspengtrans.7z",
+   "http": 404,
+   "misses": 1,
    "shots": [
     "https://www.gamebrew.org/images/0/09/Swordartonlineinfimopspengtrans.png",
     "https://dlhb.gamebrew.org/psphomebrew/swordartonlineinfimopspengtrans-01.png",
@@ -11551,7 +11532,7 @@
     "cov": "Partial",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/vitahomebrews/talesofinnocencerengvita.7z",
    "shots": [
     "https://dlhb.gamebrew.org/vitahomebrews/talesofinnocencerengvita3.png",
@@ -11566,7 +11547,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/vitahomebrews/talesofheartsinfievoeng.7z?k33p0fil35",
    "shots": [
     "https://dlhb.gamebrew.org/vitahomebrews/talesofheartsinfievoeng-01.png",
@@ -11627,7 +11608,7 @@
     "cov": "Menus only",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/rebirth_psp_eng_patch_v0.5.zip",
    "shots": [
     "https://www.gamebrew.org/images/2/27/Rebirthpspmenupatch.png",
@@ -11668,7 +11649,7 @@
     "cov": "Complete",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/mhpatch-0.4.7z",
    "shots": [
     "https://www.gamebrew.org/images/f/f3/Milkholmespatch.png",
@@ -11744,7 +11725,7 @@
     "cov": "Complete",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/thehauntedzoneeng.7z",
    "shots": [
     "https://www.gamebrew.org/images/4/40/Thehauntedzoneeng.png",
@@ -11827,7 +11808,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/toarukagakunorailgunpspengtrans.7z",
    "shots": [
     "https://www.gamebrew.org/images/5/5c/Toarukagakunorailgunpspengtrans.png",
@@ -11845,7 +11826,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://jerutz.wordpress.com/2019/03/17/index-psp-patch-complete/",
    "shots": [
     "https://www.gamebrew.org/images/0/08/Toarumajutsunoindexengtrans.png",
@@ -11925,7 +11906,7 @@
     "cov": "Complete",
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/patch_gs3p20150614.zip",
    "shots": [
     "https://www.gamebrew.org/images/e/e2/Girlside3pspen.png",
@@ -11982,7 +11963,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/toradora.en.1.10.zip",
    "shots": [
     "https://www.gamebrew.org/images/6/69/Toradorapspen.png",
@@ -12000,7 +11981,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/vitahomebrews/TouchBattleTankEnglishVita.zip",
    "shots": [
     "https://dlhb.gamebrew.org/vitahomebrews/images/TouchBattleTankSPVitaEngTrans-01.png",
@@ -12018,7 +11999,7 @@
      "gfx": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/toukidenkiwamipapengtrans.7z",
    "shots": [
     "https://www.gamebrew.org/images/8/89/ToukidenKiwamiPSPEngTrans.png",
@@ -12163,7 +12144,7 @@
     },
     "mtl": true
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/way_of_the_samurai_portable_version_002.rar",
    "shots": [
     "https://www.gamebrew.org/images/a/ab/Samuraidouportableen.png",
@@ -12235,7 +12216,7 @@
      "subs": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/yarudora_1_patcher_v1.1.zip",
    "shots": [
     "https://www.gamebrew.org/images/e/ec/Yarudoradcpatch.png",
@@ -12251,7 +12232,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/yarudorasampaguitapspengtrans.7z",
    "shots": [
     "https://www.gamebrew.org/images/0/03/Yarudorasampaguitapspengtrans.png",
@@ -12271,7 +12252,7 @@
      "gfx": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/ysvstrailspatch.7z",
    "shots": [
     "https://www.gamebrew.org/images/9/98/Ysvstrailspatch.png",
@@ -12293,7 +12274,7 @@
      "subs": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/yugioharcvtagfspspengtrans.7z",
    "shots": [
     "https://www.gamebrew.org/images/2/2e/YuGiOhARCVTagFSPSPEngTrans.png",
@@ -12316,7 +12297,7 @@
      "retrans": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/TF6_proper_english_retranslation_PSP.7z",
    "shots": [
     "https://www.gamebrew.org/images/a/a9/Tf6pspretranslation.png",
@@ -12350,7 +12331,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/y30s_patch_v102.zip",
    "shots": [
     "https://www.gamebrew.org/images/1/1f/Yuusha30sen.png",
@@ -12422,7 +12403,7 @@
      "gameplay": true
     }
    },
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "dl": "https://dlhb.gamebrew.org/psphomebrew/Disaster_Report_3_EN_v1_1.7z",
    "shots": [
     "https://www.gamebrew.org/images/8/8c/Disasterreport3en.png",
@@ -12569,7 +12550,7 @@
    "a": {
     "ex": {}
    },
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "title": "Patch Clan"
   },
   "https://www.phantomriverstone.com/2020/09/shenmue-undub-definitive-edition-video.html": {
@@ -12585,7 +12566,7 @@
    "title": "Shenmue Undub: Definitive Edition | Video & Download"
   },
   "https://www.pokecommunity.com/showthread.php?t=365959": {
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "http": 403
   },
   "https://www.pokecommunity.com/threads/pocketrgb-en-a-full-red-green-and-blue-translation-of-the-original-pocket-monsters.492958": {
@@ -12724,7 +12705,7 @@
    "checked": "2026-12-24T10:42:04Z"
   },
   "https://www.romhacking.net/translations/1182": {
-   "checked": "2026-12-22T10:30:12Z"
+   "checked": "2026-12-26T17:44:58Z"
   },
   "https://www.romhacking.net/translations/1189": {
    "checked": "2026-12-24T01:34:45Z"
@@ -12785,7 +12766,7 @@
    "checked": "2026-12-25T10:49:16Z"
   },
   "https://www.romhacking.net/translations/1272": {
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "http": 403
   },
   "https://www.romhacking.net/translations/1275": {
@@ -12833,7 +12814,7 @@
    "checked": "2026-12-24T01:34:45Z"
   },
   "https://www.romhacking.net/translations/1354": {
-   "checked": "2026-12-22T10:30:12Z"
+   "checked": "2026-12-26T17:44:58Z"
   },
   "https://www.romhacking.net/translations/1355": {
    "checked": "2026-12-24T18:57:56Z"
@@ -12968,7 +12949,8 @@
    "checked": "2026-12-24T01:34:45Z"
   },
   "https://www.romhacking.net/translations/1500": {
-   "checked": "2026-12-22T10:30:12Z"
+   "checked": "2026-12-26T17:44:58Z",
+   "http": 403
   },
   "https://www.romhacking.net/translations/1502": {
    "checked": "2026-12-24T01:34:45Z"
@@ -13037,7 +13019,7 @@
    "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/1603": {
-   "checked": "2026-12-22T10:30:12Z"
+   "checked": "2026-12-26T17:44:58Z"
   },
   "https://www.romhacking.net/translations/1604": {
    "checked": "2026-12-23T01:28:58Z"
@@ -13263,7 +13245,7 @@
    "checked": "2026-12-25T01:28:12Z"
   },
   "https://www.romhacking.net/translations/2096": {
-   "checked": "2026-12-22T10:30:12Z"
+   "checked": "2026-12-26T17:44:58Z"
   },
   "https://www.romhacking.net/translations/2098": {
    "checked": "2026-12-23T10:28:43Z"
@@ -13334,7 +13316,7 @@
    "checked": "2026-12-25T10:49:16Z"
   },
   "https://www.romhacking.net/translations/2263": {
-   "checked": "2026-12-22T10:30:12Z"
+   "checked": "2026-12-26T17:44:58Z"
   },
   "https://www.romhacking.net/translations/228": {
    "checked": "2026-12-23T10:28:43Z"
@@ -13379,7 +13361,7 @@
    "checked": "2026-12-24T18:57:56Z"
   },
   "https://www.romhacking.net/translations/2339": {
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "http": 403
   },
   "https://www.romhacking.net/translations/234": {
@@ -13432,7 +13414,7 @@
    "checked": "2026-12-24T18:57:56Z"
   },
   "https://www.romhacking.net/translations/2492": {
-   "checked": "2026-12-22T10:30:12Z"
+   "checked": "2026-12-26T17:44:58Z"
   },
   "https://www.romhacking.net/translations/2493": {
    "checked": "2026-12-25T10:49:16Z",
@@ -13487,7 +13469,7 @@
    "checked": "2026-12-24T01:34:45Z"
   },
   "https://www.romhacking.net/translations/2616": {
-   "checked": "2026-12-22T10:30:12Z"
+   "checked": "2026-12-26T17:44:58Z"
   },
   "https://www.romhacking.net/translations/2624": {
    "checked": "2026-12-23T19:09:36Z",
@@ -13594,7 +13576,7 @@
    "http": 403
   },
   "https://www.romhacking.net/translations/2814": {
-   "checked": "2026-12-22T10:30:12Z"
+   "checked": "2026-12-26T17:44:58Z"
   },
   "https://www.romhacking.net/translations/2835": {
    "checked": "2026-12-23T10:28:43Z",
@@ -13973,7 +13955,7 @@
    "checked": "2026-12-24T01:34:45Z"
   },
   "https://www.romhacking.net/translations/3907": {
-   "checked": "2026-12-22T10:30:12Z"
+   "checked": "2026-12-26T17:44:58Z"
   },
   "https://www.romhacking.net/translations/392": {
    "checked": "2026-12-24T01:34:45Z"
@@ -14137,7 +14119,7 @@
    "checked": "2026-12-23T01:28:58Z"
   },
   "https://www.romhacking.net/translations/466": {
-   "checked": "2026-12-22T19:28:10Z",
+   "checked": "2026-12-26T17:44:58Z",
    "http": 403
   },
   "https://www.romhacking.net/translations/467": {
@@ -14494,7 +14476,7 @@
    "checked": "2026-12-24T01:34:45Z"
   },
   "https://www.romhacking.net/translations/620": {
-   "checked": "2026-12-22T10:30:12Z"
+   "checked": "2026-12-26T17:44:58Z"
   },
   "https://www.romhacking.net/translations/622": {
    "checked": "2026-12-26T10:20:27Z",
@@ -14726,7 +14708,7 @@
    "checked": "2026-12-23T19:09:36Z"
   },
   "https://www.romhacking.net/translations/669": {
-   "checked": "2026-12-22T10:30:12Z"
+   "checked": "2026-12-26T17:44:58Z"
   },
   "https://www.romhacking.net/translations/67": {
    "checked": "2026-12-24T01:34:45Z"
@@ -14994,7 +14976,7 @@
    "checked": "2026-12-23T01:28:58Z"
   },
   "https://www.romhacking.net/translations/7414": {
-   "checked": "2026-12-22T10:30:12Z"
+   "checked": "2026-12-26T17:44:58Z"
   },
   "https://www.romhacking.net/translations/7417": {
    "checked": "2026-12-26T10:20:27Z"
@@ -15275,7 +15257,7 @@
    "ver": "1.0"
   },
   "https://www.tapatalk.com/groups/tulunk_village/the-bugsite-translation-patch-t1012.html": {
-   "checked": "2026-12-22T10:30:12Z",
+   "checked": "2026-12-26T17:44:58Z",
    "http": 403
   },
   "https://www.tapatalk.com/groups/vpw2dojo/english-patch-t336.html": {

@@ -2707,6 +2707,12 @@
    "region": "North America",
    "url": "https://images.launchbox-app.com/5c05d3ec-7280-471a-9262-ec20f4901140.jpg"
   },
+  "link:https://archive.org/details/pro-yakyuu-super-league-cd-pal-english": {
+   "id": "34312",
+   "name": "Pro Yakyuu Super League CD",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/5c40ae4c-d7e1-49a9-ac15-6a57c47b2cef.jpg"
+  },
   "link:https://archive.org/details/professor_layton_ds_undub_patches#professor-layton-and-the-curious-village": {
    "id": "6869",
    "name": "Professor Layton and the Curious Village",
@@ -2953,12 +2959,6 @@
    "region": "North America",
    "url": "https://images.launchbox-app.com/4cf734c7-3312-4b01-92be-6dd5989a16d1.jpg"
   },
-  "link:https://archive.org/details/super-bombliss-dx-english-gbc-patch": {
-   "id": "171785",
-   "name": "Super Bombliss DX",
-   "region": "Japan",
-   "url": "https://images.launchbox-app.com/ca3fdf4b-328d-4d48-b238-4cf180542a41.png"
-  },
   "link:https://archive.org/details/super_dragon_ball_z_ps2_undub_patch": {
    "id": "16719",
    "name": "Super Dragon Ball Z",
@@ -3054,6 +3054,12 @@
    "name": "The Sword of Etheria",
    "region": "Europe",
    "url": "https://images.launchbox-app.com/be64fda9-b00c-40e0-9914-2f9486dc8b02.jpg"
+  },
+  "link:https://archive.org/details/tokimeki_memorial_4_eng": {
+   "id": "143494",
+   "name": "Tokimeki Memorial 4",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/12426f34-294e-49ba-9232-566cd5f1071c.jpg"
   },
   "link:https://archive.org/details/tokobot_plus_motk_undub_patch": {
    "id": "15047",
@@ -3432,12 +3438,6 @@
    "name": "Musou Orochi 2 Special",
    "region": "Japan",
    "url": "https://images.launchbox-app.com/7ba9f974-ba7b-4db6-b832-d9779b233b90.png"
-  },
-  "link:https://gbatemp.net/threads/element-hunter-translation-project.188015": {
-   "id": "180886",
-   "name": "Element Hunters",
-   "region": "Japan",
-   "url": "https://images.launchbox-app.com/546d0d4a-25bd-46c6-b4d6-678718a571ef.jpg"
   },
   "link:https://gbatemp.net/threads/eng-lord-of-apocalypse-vita.550365": {
    "id": "457000",
@@ -11665,6 +11665,12 @@
    "region": "Japan",
    "url": "https://images.launchbox-app.com/b79812a2-a54b-4c29-b8d1-de85efabb26c.jpg"
   },
+  "mtlgames/element-hunters-en": {
+   "id": "180886",
+   "name": "Element Hunters",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/546d0d4a-25bd-46c6-b4d6-678718a571ef.jpg"
+  },
   "mtlgames/falcata-astran-pardma-no-monshou-en": {
    "id": "158241",
    "name": "Falcata: Astran Pardma no Monshou",
@@ -11761,6 +11767,12 @@
    "region": "Japan",
    "url": "https://images.launchbox-app.com/c7e63246-18a6-4b49-acf8-1f3944a1d54a.jpg"
   },
+  "mtlgames/monster-complete-world-en": {
+   "id": "160360",
+   "name": "Monster Complete World",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/f1707bb3-d43b-4610-88d7-9ad08dc0f887.jpg"
+  },
   "mtlgames/next-king-koi-no-sennen-oukoku-en": {
    "id": "186532",
    "name": "Next King: Koi no Sennen Oukoku",
@@ -11850,6 +11862,12 @@
    "name": "Tsubasa Chronicle",
    "region": "Japan",
    "url": "https://images.launchbox-app.com/45d4eb6e-e858-41c9-b40e-10bba9658eff.jpg"
+  },
+  "mtlgames/yatsu-hakamura-en": {
+   "id": "187003",
+   "name": "Yatsuhaka Mura",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/91753a76-87a8-4a70-b96d-2bedb10f9ea0.jpg"
   },
   "muorosaaa/sugar-sugar-rune-ps2-en-patch": {
    "id": "422723",
@@ -12703,6 +12721,12 @@
    "region": "Japan",
    "url": "https://images.launchbox-app.com/30030486-1f24-4bf2-83e2-f671abc664a3.jpg"
   },
+  "trumisery/seiryuu_densetsu_monbit_-pcecd-eng-trumisery-": {
+   "id": "156822",
+   "name": "Seiryuu Densetsu Monbit",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/2e24f131-41dc-4394-acf4-6f883d58b174.jpg"
+  },
   "vinheim3/sakurawars1-disasm": {
    "id": "25986",
    "name": "游戏王 怪兽胶囊GB",
@@ -12866,6 +12890,6 @@
    "url": "https://images.launchbox-app.com/0bcf3ccf-273d-4678-bf8c-424ca4239ddc.jpg"
   }
  },
- "generated": "2026-12-26T10:20:27Z",
+ "generated": "2026-12-26T17:44:58Z",
  "version": 1
 }
