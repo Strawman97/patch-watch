@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2026-12-26T01:22:37Z",
+ "generated": "2026-12-26T10:20:27Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9675,28 +9675,6 @@
     "Human translation"
    ],
    "p": "Dreamcast",
-   "src": "Romhack Plaza"
-  },
-  {
-   "fa": "2026-12-26T01:22:37Z",
-   "g": "SEGA",
-   "id": "link:https://romhackplaza.org/translations/kono-yo-no-hate-de-koi-o-utau-shoujo-yu-no-english-translation-sega-saturn",
-   "l": "https://romhackplaza.org/translations/kono-yo-no-hate-de-koi-o-utau-shoujo-yu-no-english-translation-sega-saturn",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Saturn",
-   "src": "Romhack Plaza"
-  },
-  {
-   "fa": "2026-12-26T01:22:37Z",
-   "g": "SEGA",
-   "id": "link:https://romhackplaza.org/translations/blackmatrix-english-translation-sega-saturn",
-   "l": "https://romhackplaza.org/translations/blackmatrix-english-translation-sega-saturn",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Saturn",
    "src": "Romhack Plaza"
   },
   {
@@ -21805,6 +21783,136 @@
    "src": "GitHub"
   },
   {
+   "d": "Unofficial English patch for Little Busters! Converted Edition on PS Vita (PCSG00007), using the official English script",
+   "fa": "2026-12-26T10:20:27Z",
+   "g": "Little Busters! Converted Edition",
+   "id": "shrxmy/little-busters-vita-en",
+   "k": "shrxmy/little-busters-vita-en",
+   "l": "https://github.com/Shrxmy/little-busters-vita-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS Vita",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation for The Quintessential Quintuplets: Gotopazu Story (Nintendo Switch). Machine-translated, all lines reviewed by hand. Requires your own copy of the game.",
+   "fa": "2026-12-26T10:20:27Z",
+   "g": "Quintessential Quintuplets: Gotopazu Story",
+   "id": "qwin-translations/qq-gotopazustory-english-translation",
+   "k": "qwin-translations/qq-gotopazustory-english-translation",
+   "l": "https://github.com/qwin-translations/QQ-GotopazuStory-English-Translation",
+   "lb": [
+    "Machine translation"
+   ],
+   "p": "Switch",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Kaitou Ranma Miyabi (PS1)",
+   "fa": "2026-12-26T10:20:27Z",
+   "g": "Kaitou Ranma Miyabi",
+   "id": "mtlgames/kaitou-ranma-miyabi-en",
+   "k": "mtlgames/kaitou-ranma-miyabi-en",
+   "l": "https://github.com/mtlgames/kaitou-ranma-miyabi-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Shinseiden Megaseed: Fukkatsu-hen (PS1)",
+   "fa": "2026-12-26T10:20:27Z",
+   "g": "Shinseiden Megaseed: Fukkatsu-hen",
+   "id": "mtlgames/shinseiden-megaseed-fukkatsu-hen-en",
+   "k": "mtlgames/shinseiden-megaseed-fukkatsu-hen-en",
+   "l": "https://github.com/mtlgames/shinseiden-megaseed-fukkatsu-hen-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Falcata: Astran Pardma no Monshou (PS1)",
+   "fa": "2026-12-26T10:20:27Z",
+   "g": "Falcata: Astran Pardma no Monshou",
+   "id": "mtlgames/falcata-astran-pardma-no-monshou-en",
+   "k": "mtlgames/falcata-astran-pardma-no-monshou-en",
+   "l": "https://github.com/mtlgames/falcata-astran-pardma-no-monshou-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Moero! Nekketsu Rhythm Damashii: Osu! Tatakae! Ouendan 2 (NDS)",
+   "fa": "2026-12-26T10:20:27Z",
+   "g": "Moero! Nekketsu Rhythm Damashii: Osu! Tatakae! Ouendan 2",
+   "id": "mtlgames/moero-nekketsu-rhythm-damashii-osu-tatakae-ouendan-2-en",
+   "k": "mtlgames/moero-nekketsu-rhythm-damashii-osu-tatakae-ouendan-2-en",
+   "l": "https://github.com/mtlgames/moero-nekketsu-rhythm-damashii-osu-tatakae-ouendan-2-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Osu! Tatakae! Ouendan (NDS)",
+   "fa": "2026-12-26T10:20:27Z",
+   "g": "Osu! Tatakae! Ouendan",
+   "id": "mtlgames/osu-tatakae-ouendan-en",
+   "k": "mtlgames/osu-tatakae-ouendan-en",
+   "l": "https://github.com/mtlgames/osu-tatakae-ouendan-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Gachasute! Dyna Device Blue and Dino Device Red (GBA)",
+   "fa": "2026-12-26T10:20:27Z",
+   "g": "Gachasute! Dyna Device Blue and Dino Device Red",
+   "id": "mtlgames/gachasute-dyna-device-blue-en",
+   "k": "mtlgames/gachasute-dyna-device-blue-en",
+   "l": "https://github.com/mtlgames/gachasute-dyna-device-blue-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "GBA",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Shingata Medarot: Kuwagata Version and Kabuto Version (GBA)",
+   "fa": "2026-12-26T10:20:27Z",
+   "g": "Shingata Medarot: Kuwagata Version and Kabuto Version",
+   "id": "mtlgames/shingata-medarot-kuwagata-version-en",
+   "k": "mtlgames/shingata-medarot-kuwagata-version-en",
+   "l": "https://github.com/mtlgames/shingata-medarot-kuwagata-version-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "GBA",
+   "src": "GitHub"
+  },
+  {
+   "d": "Karuta DS: fan-made English remake of DS Shigureden for Nintendo DS",
+   "fa": "2026-12-26T10:20:27Z",
+   "g": "Shigureden Ds",
+   "id": "grouchoglasses42/shigureden-ds",
+   "k": "grouchoglasses42/shigureden-ds",
+   "l": "https://github.com/GrouchoGlasses42/shigureden-ds",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Rockman ZX (Mega Man ZX) DS",
    "grp": "geo-kun",
@@ -23626,30 +23734,6 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Operation Phoenix: English 1.0 fan translation patch for Bakusou Dekotora Densetsu (PS1)",
-   "fa": "2026-12-25T10:49:16Z",
-   "g": "Operation Phoenix",
-   "id": "link:https://archive.org/details/operation-phoenix-english-1.0",
-   "l": "https://archive.org/details/operation-phoenix-english-1.0",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "PS1",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.2",
-   "fa": "2026-12-25T10:49:16Z",
-   "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.2",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.2",
-   "lb": [
-    "Undub"
-   ],
-   "p": "DS",
-   "src": "Internet Archive"
-  },
-  {
    "d": "WonderSwan Color - English Translation Patches (BPS) (2026-12-25)",
    "fa": "2026-12-25T18:51:02Z",
    "g": "WonderSwan Color",
@@ -23686,15 +23770,27 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Tokimeki Memorial 4 English Translation",
+   "d": "VP CotP Voice Restoration + Undub Patch v1.4",
    "fa": "2026-12-25T18:51:02Z",
-   "g": "Tokimeki Memorial 4",
-   "id": "link:https://archive.org/details/tokimeki_memorial_4_eng",
-   "l": "https://archive.org/details/tokimeki_memorial_4_eng",
+   "g": "VP CotP Voice Restoration +",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.4",
    "lb": [
-    "Human translation"
+    "Undub"
    ],
-   "p": "PSP",
+   "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "VP CotP Voice Restoration + Undub Patch v1.3",
+   "fa": "2026-12-25T18:51:02Z",
+   "g": "VP CotP Voice Restoration +",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.3",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.3",
+   "lb": [
+    "Undub"
+   ],
+   "p": "DS",
    "src": "Internet Archive"
   },
   {
@@ -23710,15 +23806,39 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Pro Yakyuu Super League CD - English Translation - Mega CD PAL Conversion",
-   "fa": "2026-12-26T01:22:37Z",
-   "g": "Pro Yakyuu Super League CD",
-   "id": "link:https://archive.org/details/pro-yakyuu-super-league-cd-pal-english",
-   "l": "https://archive.org/details/pro-yakyuu-super-league-cd-pal-english",
+   "d": "Super Bombliss DX English Translation by cmyksoda",
+   "fa": "2026-12-26T10:20:27Z",
+   "g": "Super Bombliss DX",
+   "id": "link:https://archive.org/details/super-bombliss-dx-english-gbc-patch",
+   "l": "https://archive.org/details/super-bombliss-dx-english-gbc-patch",
    "lb": [
     "Human translation"
    ],
-   "p": "Mega CD",
+   "p": "Game Boy Color",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "VP CotP Voice Restoration + Undub Patch v1.1",
+   "fa": "2026-12-26T10:20:27Z",
+   "g": "VP CotP Voice Restoration +",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.1",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.1",
+   "lb": [
+    "Undub"
+   ],
+   "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Shining Tears Restoration + Undub v1.3",
+   "fa": "2026-12-26T10:20:27Z",
+   "g": "Shining Tears Restoration +",
+   "id": "link:https://archive.org/details/shining-tears-undub-1.3_202611",
+   "l": "https://archive.org/details/shining-tears-undub-1.3_202611",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PS2",
    "src": "Internet Archive"
   },
   {
