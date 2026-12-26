@@ -2707,12 +2707,6 @@
    "region": "North America",
    "url": "https://images.launchbox-app.com/5c05d3ec-7280-471a-9262-ec20f4901140.jpg"
   },
-  "link:https://archive.org/details/pro-yakyuu-super-league-cd-pal-english": {
-   "id": "34312",
-   "name": "Pro Yakyuu Super League CD",
-   "region": "Japan",
-   "url": "https://images.launchbox-app.com/5c40ae4c-d7e1-49a9-ac15-6a57c47b2cef.jpg"
-  },
   "link:https://archive.org/details/professor_layton_ds_undub_patches#professor-layton-and-the-curious-village": {
    "id": "6869",
    "name": "Professor Layton and the Curious Village",
@@ -2959,6 +2953,12 @@
    "region": "North America",
    "url": "https://images.launchbox-app.com/4cf734c7-3312-4b01-92be-6dd5989a16d1.jpg"
   },
+  "link:https://archive.org/details/super-bombliss-dx-english-gbc-patch": {
+   "id": "171785",
+   "name": "Super Bombliss DX",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/ca3fdf4b-328d-4d48-b238-4cf180542a41.png"
+  },
   "link:https://archive.org/details/super_dragon_ball_z_ps2_undub_patch": {
    "id": "16719",
    "name": "Super Dragon Ball Z",
@@ -3054,12 +3054,6 @@
    "name": "The Sword of Etheria",
    "region": "Europe",
    "url": "https://images.launchbox-app.com/be64fda9-b00c-40e0-9914-2f9486dc8b02.jpg"
-  },
-  "link:https://archive.org/details/tokimeki_memorial_4_eng": {
-   "id": "143494",
-   "name": "Tokimeki Memorial 4",
-   "region": "Japan",
-   "url": "https://images.launchbox-app.com/12426f34-294e-49ba-9232-566cd5f1071c.jpg"
   },
   "link:https://archive.org/details/tokobot_plus_motk_undub_patch": {
    "id": "15047",
@@ -11665,6 +11659,12 @@
    "region": "Japan",
    "url": "https://images.launchbox-app.com/b79812a2-a54b-4c29-b8d1-de85efabb26c.jpg"
   },
+  "mtlgames/dun-dam-dungeons-dam-en": {
+   "id": "181295",
+   "name": "Dun-Dam: Dungeons & Dam",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/bef6676a-edec-4952-a732-cd7f809ad1cd.jpg"
+  },
   "mtlgames/element-hunters-en": {
    "id": "180886",
    "name": "Element Hunters",
@@ -11713,6 +11713,18 @@
    "region": "Japan",
    "url": "https://images.launchbox-app.com/d1071be1-53a1-4f6b-908b-84476e6868bc.jpg"
   },
+  "mtlgames/hayarigami-2-ds-toshidensetsu-kaii-jiken-en": {
+   "id": "182003",
+   "name": "Hayarigami 2 DS: Toshidensetsu Kaii Jiken",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/1686db17-e177-4499-8f6a-1614f6376d3c.jpg"
+  },
+  "mtlgames/hayarigami-ds-toshi-densetsu-kaii-jiken-en": {
+   "id": "182004",
+   "name": "Hayarigami DS: Toshi Densetsu Kaii Jiken",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/2947cd64-a0b8-409c-a802-15c6d2ebbb07.jpg"
+  },
   "mtlgames/himitsu-sentai-metamor-v-deluxe-en": {
    "id": "185640",
    "name": "Himitsu Sentai Metamor V Deluxe",
@@ -11754,6 +11766,12 @@
    "name": "Metal Saga: Hagane no Kisetsu",
    "region": "Japan",
    "url": "https://images.launchbox-app.com/993c8cbe-247a-453d-b425-15ad834e608f.jpg"
+  },
+  "mtlgames/mite-wa-ikenai-en": {
+   "id": "191484",
+   "name": "Mite wa Ikenai",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/fe8ab3d3-bcc7-47cc-a6d0-7d0b2c1a25f0.jpg"
   },
   "mtlgames/mizuki-shigeru-no-youkai-hyakkiyakou-en": {
    "id": "137596",
@@ -11868,6 +11886,12 @@
    "name": "Yatsuhaka Mura",
    "region": "Japan",
    "url": "https://images.launchbox-app.com/91753a76-87a8-4a70-b96d-2bedb10f9ea0.jpg"
+  },
+  "mtlgames/yuuwaku-office-renaika-en": {
+   "id": "185881",
+   "name": "Yuuwaku Office Ren'aika",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/c5df36ca-f9da-4bb8-9de5-5ef073fc4557.jpg"
   },
   "muorosaaa/sugar-sugar-rune-ps2-en-patch": {
    "id": "422723",
@@ -12890,6 +12914,6 @@
    "url": "https://images.launchbox-app.com/0bcf3ccf-273d-4678-bf8c-424ca4239ddc.jpg"
   }
  },
- "generated": "2026-12-26T17:44:58Z",
+ "generated": "2026-12-26T22:05:38Z",
  "version": 1
 }
