@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2026-12-25T18:51:02Z",
+ "generated": "2026-12-26T01:22:37Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9664,6 +9664,39 @@
     "Human translation"
    ],
    "p": "3DS",
+   "src": "Romhack Plaza"
+  },
+  {
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "SEGA",
+   "id": "link:https://romhackplaza.org/translations/jade-rune-project-jade-english-translation-sega-dreamcast",
+   "l": "https://romhackplaza.org/translations/jade-rune-project-jade-english-translation-sega-dreamcast",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Dreamcast",
+   "src": "Romhack Plaza"
+  },
+  {
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "SEGA",
+   "id": "link:https://romhackplaza.org/translations/kono-yo-no-hate-de-koi-o-utau-shoujo-yu-no-english-translation-sega-saturn",
+   "l": "https://romhackplaza.org/translations/kono-yo-no-hate-de-koi-o-utau-shoujo-yu-no-english-translation-sega-saturn",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Saturn",
+   "src": "Romhack Plaza"
+  },
+  {
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "SEGA",
+   "id": "link:https://romhackplaza.org/translations/blackmatrix-english-translation-sega-saturn",
+   "l": "https://romhackplaza.org/translations/blackmatrix-english-translation-sega-saturn",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Saturn",
    "src": "Romhack Plaza"
   },
   {
@@ -21538,6 +21571,240 @@
    "src": "GitHub"
   },
   {
+   "d": "English translation mod for Zoids Wild Infinity Blast (Japanese Switch release). Ready-to-install Eden and Atmosphere downloads.",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "Zoids Wild Infinity Blast",
+   "id": "stepphone/zoids-wild-infinity-blast-translation",
+   "k": "stepphone/zoids-wild-infinity-blast-translation",
+   "l": "https://github.com/StepPhone/zoids-wild-infinity-blast-translation",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Switch",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for Another Mind (PlayStation, Square, 1998)",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "Another Mind",
+   "id": "jadekitten/another-mind-en",
+   "k": "jadekitten/another-mind-en",
+   "l": "https://github.com/jadekitten/another-mind-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Black/Matrix II (PS2)",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "Black/Matrix II",
+   "id": "mtlgames/black-matrix-ii-en",
+   "k": "mtlgames/black-matrix-ii-en",
+   "l": "https://github.com/mtlgames/black-matrix-ii-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation patch for Jikkyou World Soccer 2: Fighting Eleven (SNES, 1995), with subtitles for the announcer",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "Jikkyou World Soccer 2: Fighting Eleven",
+   "id": "ivanferrel/fighting-eleven-english",
+   "k": "ivanferrel/fighting-eleven-english",
+   "l": "https://github.com/IvanFerrel/fighting-eleven-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "SNES",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Riot Stars (PSX)",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "Riot Stars",
+   "id": "mtlgames/riot-stars-en",
+   "k": "mtlgames/riot-stars-en",
+   "l": "https://github.com/mtlgames/riot-stars-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "Open-source, vendor-neutral C++20 runtime for generation-bound identification and mitigation intent for localized path, link, switch, queue, or resource saturation inside a larger fabric.",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "Hotspot Governor",
+   "id": "summonlabs/hotspot-governor",
+   "k": "summonlabs/hotspot-governor",
+   "l": "https://github.com/summonlabs/Hotspot-Governor",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Switch",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for The Monopoly Game 2 (Super Famicom, Tomy/APE, 1995)",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "Monopoly Game 2",
+   "id": "jadekitten/monopoly-game-2-en",
+   "k": "jadekitten/monopoly-game-2-en",
+   "l": "https://github.com/jadekitten/monopoly-game-2-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "SNES",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for SD Gundam G Generation DS (NDS)",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "Ggds",
+   "id": "xales67/ggds-english",
+   "k": "xales67/ggds-english",
+   "l": "https://github.com/Xales67/ggds-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for Charumera (PlayStation, 1999)",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "Charumera",
+   "id": "ashnard/charumera-english",
+   "k": "ashnard/charumera-english",
+   "l": "https://github.com/Ashnard/charumera-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "Project Cocoa — English fan translation of Kyoro-chan no Purikura Daisakusen (PlayStation, 1999).",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "Project Cocoa",
+   "id": "crisito87/project-cocoa",
+   "k": "crisito87/project-cocoa",
+   "l": "https://github.com/Crisito87/project-cocoa",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "A recomp of Cardcaptor Sakura Tomoyo no Video Daisakusen (Dreamcast) that runs natively on original Xbox, with an English fan-translation",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "CCS Tomoyo X",
+   "id": "onionmastori2/ccs-tomoyo-x",
+   "k": "onionmastori2/ccs-tomoyo-x",
+   "l": "https://github.com/OnionMastori2/CCS-Tomoyo-X",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Dreamcast",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for Tales of the World: Summoner's Lineage (Game Boy Advance)",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "Tales of the World: Summoner's Lineage",
+   "id": "ashnard/summoners-lineage-english",
+   "k": "ashnard/summoners-lineage-english",
+   "l": "https://github.com/Ashnard/summoners-lineage-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "GBA",
+   "src": "GitHub"
+  },
+  {
+   "d": "English and Latin American Spanish fan translation patches for Cardcaptor Sakura: Tomoeda Shougakkou Daiundoukai (Game Boy Color)",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "Cardcaptor Sakura: Tomoeda Shougakkou Daiundoukai",
+   "id": "ashnard/cardcaptor-sakura-gbc-translation",
+   "k": "ashnard/cardcaptor-sakura-gbc-translation",
+   "l": "https://github.com/Ashnard/cardcaptor-sakura-gbc-translation",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Game Boy Color",
+   "src": "GitHub"
+  },
+  {
+   "d": "Imabikisō Enhanced Edition: a fan-made PC edition of the PS3 horror visual novel, in English. Bring your own disc. Unofficial.",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "Imabikisou Pc",
+   "id": "yasindevs/imabikisou-pc",
+   "k": "yasindevs/imabikisou-pc",
+   "l": "https://github.com/yasindevs/imabikisou-pc",
+   "lb": [
+    "Machine translation"
+   ],
+   "p": "PS3",
+   "src": "GitHub"
+  },
+  {
+   "d": "Unofficial English patch for Haikyu!! Cross Team Match! (Nintendo 3DS). Requires your own copy of the game.",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "Haikyu!! Cross Team Match!",
+   "id": "xbunez/haikyuu-cross-team-match-english",
+   "k": "xbunez/haikyuu-cross-team-match-english",
+   "l": "https://github.com/xBuneZ/haikyuu-cross-team-match-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "3DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for Kidou Senshi Gundam: Gihren no Yabou - Zeon Dokuritsu Sensouki (Mobile Suit Gundam: Gihren's Ambition / Gihren's Greed - War for Zeon Independence), Bandai 2002, PlayStation 2 (PS2).",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "Kidou Senshi Gundam: Gihren no Yabou",
+   "id": "shadwolf-labs/gundam-gihren-warforzeon-ps2-en",
+   "k": "shadwolf-labs/gundam-gihren-warforzeon-ps2-en",
+   "l": "https://github.com/shadwolf-labs/gundam-gihren-warforzeon-ps2-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for Kidou Senshi Gundam: Gihren no Yabou - Zeon no Keifu (Mobile Suit Gundam: Gihren's Ambition / Gihren's Greed - Blood of Zeon), Bandai 2000, PlayStation (PS1). Both discs.",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "Kidou Senshi Gundam: Gihren no Yabou",
+   "id": "shadwolf-labs/gundam-gihren-bloodofzeon-psx1-en",
+   "k": "shadwolf-labs/gundam-gihren-bloodofzeon-psx1-en",
+   "l": "https://github.com/shadwolf-labs/gundam-gihren-bloodofzeon-psx1-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for Kidou Senshi Gundam Senki: Lost War Chronicles (Mobile Suit Gundam: Lost War Chronicles), Bandai 2002, PlayStation 2 (PS2).",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "Gundamlwc",
+   "id": "shadwolf-labs/gundamlwc-ps2-en",
+   "k": "shadwolf-labs/gundamlwc-ps2-en",
+   "l": "https://github.com/shadwolf-labs/gundamlwc-ps2-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Rockman ZX (Mega Man ZX) DS",
    "grp": "geo-kun",
@@ -23359,51 +23626,27 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Super Bombliss DX English Translation by cmyksoda",
+   "d": "Operation Phoenix: English 1.0 fan translation patch for Bakusou Dekotora Densetsu (PS1)",
    "fa": "2026-12-25T10:49:16Z",
-   "g": "Super Bombliss DX",
-   "id": "link:https://archive.org/details/super-bombliss-dx-english-gbc-patch",
-   "l": "https://archive.org/details/super-bombliss-dx-english-gbc-patch",
+   "g": "Operation Phoenix",
+   "id": "link:https://archive.org/details/operation-phoenix-english-1.0",
+   "l": "https://archive.org/details/operation-phoenix-english-1.0",
    "lb": [
     "Human translation"
    ],
-   "p": "Game Boy Color",
+   "p": "PS1",
    "src": "Internet Archive"
   },
   {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.1",
+   "d": "VP CotP Voice Restoration + Undub Patch v1.2",
    "fa": "2026-12-25T10:49:16Z",
    "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.1",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.1",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.2",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.2",
    "lb": [
     "Undub"
    ],
    "p": "DS",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Shining Tears Restoration + Undub v1.3",
-   "fa": "2026-12-25T10:49:16Z",
-   "g": "Shining Tears Restoration +",
-   "id": "link:https://archive.org/details/shining-tears-undub-1.3_202611",
-   "l": "https://archive.org/details/shining-tears-undub-1.3_202611",
-   "lb": [
-    "Undub"
-   ],
-   "p": "PS2",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Shining Tears Restoration + Undub v1.2",
-   "fa": "2026-12-25T10:49:16Z",
-   "g": "Shining Tears Restoration +",
-   "id": "link:https://archive.org/details/shining-tears-undub-1.2",
-   "l": "https://archive.org/details/shining-tears-undub-1.2",
-   "lb": [
-    "Undub"
-   ],
-   "p": "PS2",
    "src": "Internet Archive"
   },
   {
@@ -23421,7 +23664,7 @@
   {
    "d": "TEST - WonderSwan Color - English Translation Patches (BPS) (2026-12-25)",
    "fa": "2026-12-25T18:51:02Z",
-   "g": "TEST - WonderSwan Color",
+   "g": "TEST",
    "id": "link:https://archive.org/details/wonderswan-color-en-patches-test-20261225",
    "l": "https://archive.org/details/wonderswan-color-en-patches-test-20261225",
    "lb": [
@@ -23443,27 +23686,39 @@
    "src": "Internet Archive"
   },
   {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.4",
+   "d": "Tokimeki Memorial 4 English Translation",
    "fa": "2026-12-25T18:51:02Z",
-   "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.4",
+   "g": "Tokimeki Memorial 4",
+   "id": "link:https://archive.org/details/tokimeki_memorial_4_eng",
+   "l": "https://archive.org/details/tokimeki_memorial_4_eng",
    "lb": [
-    "Undub"
+    "Human translation"
    ],
-   "p": "DS",
+   "p": "PSP",
    "src": "Internet Archive"
   },
   {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.3",
-   "fa": "2026-12-25T18:51:02Z",
-   "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.3",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.3",
+   "d": "WonderSwan - English Translation Patches (BPS) (2026-12-25)",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "WonderSwan",
+   "id": "link:https://archive.org/details/wonderswan-english-translation-patches",
+   "l": "https://archive.org/details/wonderswan-english-translation-patches",
    "lb": [
-    "Undub"
+    "Human translation"
    ],
-   "p": "DS",
+   "p": "WonderSwan Color",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Pro Yakyuu Super League CD - English Translation - Mega CD PAL Conversion",
+   "fa": "2026-12-26T01:22:37Z",
+   "g": "Pro Yakyuu Super League CD",
+   "id": "link:https://archive.org/details/pro-yakyuu-super-league-cd-pal-english",
+   "l": "https://archive.org/details/pro-yakyuu-super-league-cd-pal-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Mega CD",
    "src": "Internet Archive"
   },
   {
