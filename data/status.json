@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-27T19:53:08Z",
+ "generated": "2026-12-28T01:22:36Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -198,61 +198,10 @@
    ]
   },
   "adamissa1995/bikkuriman-2000-english": {
-   "assetOs": {},
-   "readme": {
-    "patch": {
-     "ex": {}
-    },
-    "v": 1
-   },
-   "readmeLure": [],
-   "release": {
-    "date": "2026-12-14T01:29:13Z",
-    "pre": true,
-    "tag": "v0.9-beta",
-    "url": "https://github.com/AdamIssa1995/bikkuriman-2000-english/releases/tag/v0.9-beta"
-   },
-   "repo": {
-    "archived": false,
-    "created": "2026-12-14T01:28:27Z",
-    "desc": "English fan translation patch for Bikkuriman 2000 Charging Card GB (GBC)",
-    "full": "AdamIssa1995/bikkuriman-2000-english",
-    "lang": null,
-    "pushed": "2026-12-14T01:29:13Z",
-    "size": 0,
-    "stars": 0
-   },
-   "shots": []
+   "notFound": true
   },
   "adamissa1995/duel-masters-nettou-battle-arena-gcn-english-patch": {
-   "assetOs": {},
-   "readme": {
-    "patch": {
-     "cov": "Complete",
-     "ex": {
-      "gfx": true
-     }
-    },
-    "v": 1
-   },
-   "readmeLure": [],
-   "release": {
-    "date": "2026-12-14T10:54:19Z",
-    "pre": false,
-    "tag": "v0.9",
-    "url": "https://github.com/AdamIssa1995/Duel-Masters-Nettou-Battle-Arena-GCN-English-Patch/releases/tag/v0.9"
-   },
-   "repo": {
-    "archived": false,
-    "created": "2026-12-14T10:39:49Z",
-    "desc": "A full english patch of the Japan exclusive Gamecube title: Duel Masters Nettou Battle Arena. Everything here should be translated from Menus, cards, battles, dialogue.",
-    "full": "AdamIssa1995/Duel-Masters-Nettou-Battle-Arena-GCN-English-Patch",
-    "lang": "Python",
-    "pushed": "2026-12-14T10:54:19Z",
-    "size": 11894,
-    "stars": 2
-   },
-   "shots": []
+   "notFound": true
   },
   "adrianojbc/zero4-champ-rr-english": {
    "assetOs": {},
@@ -539,18 +488,17 @@
    "readme": {
     "patch": {
      "ex": {
-      "gfx": true,
-      "restore": true
+      "gfx": true
      }
     },
     "v": 1
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-21T00:21:20Z",
+    "date": "2026-12-27T23:15:35Z",
     "pre": false,
-    "tag": "v2.23",
-    "url": "https://github.com/Akoi89/DQMJ3P-english-fixed/releases/tag/v2.23"
+    "tag": "v2.25",
+    "url": "https://github.com/Akoi89/DQMJ3P-english-fixed/releases/tag/v2.25"
    },
    "repo": {
     "archived": false,
@@ -558,17 +506,22 @@
     "desc": "Dragon Quest Monsters: Joker 3 Professional (3DS), the 2021 English fan translation rebuilt with its defects fixed. Two xdelta patches for the Japanese game.",
     "full": "Akoi89/DQMJ3P-english-fixed",
     "lang": "PowerShell",
-    "pushed": "2026-12-23T21:08:38Z",
-    "size": 535581,
+    "pushed": "2026-12-28T00:24:50Z",
+    "size": 565466,
     "stars": 24
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/Akoi89/DQMJ3P-english-fixed/HEAD/images/reactor.png",
+    "https://raw.githubusercontent.com/Akoi89/DQMJ3P-english-fixed/HEAD/images/monster-info.png"
+   ]
   },
   "akoi89/ie123-3ds-english-patch": {
    "assetOs": {},
    "readme": {
     "patch": {
      "ex": {
+      "gfx": true,
+      "restore": true,
       "subs": true
      },
      "mtl": true
@@ -577,10 +530,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-23T01:51:04Z",
+    "date": "2026-12-27T23:14:28Z",
     "pre": false,
-    "tag": "version-5.1",
-    "url": "https://github.com/Akoi89/ie123-3ds-english-patch/releases/tag/version-5.1"
+    "tag": "version-6.0",
+    "url": "https://github.com/Akoi89/ie123-3ds-english-patch/releases/tag/version-6.0"
    },
    "repo": {
     "archived": false,
@@ -588,11 +541,15 @@
     "desc": "English patch for Inazuma Eleven 1, 2, 3!! on 3DS (all three games, English or Japanese voices)",
     "full": "Akoi89/ie123-3ds-english-patch",
     "lang": "Python",
-    "pushed": "2026-12-23T01:51:04Z",
-    "size": 373,
+    "pushed": "2026-12-28T00:25:17Z",
+    "size": 1351,
     "stars": 7
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/Akoi89/ie123-3ds-english-patch/HEAD/images/ie1-blog.png",
+    "https://raw.githubusercontent.com/Akoi89/ie123-3ds-english-patch/HEAD/images/ie2-god-hand.png",
+    "https://raw.githubusercontent.com/Akoi89/ie123-3ds-english-patch/HEAD/images/ie3-mark.png"
+   ]
   },
   "akoi89/mhxx-english-fixup": {
    "assetOs": {},
@@ -688,19 +645,17 @@
    "assetOs": {},
    "readme": {
     "patch": {
-     "ex": {
-      "gfx": true
-     },
+     "ex": {},
      "mtl": true
     },
     "v": 1
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-10-12T06:20:39Z",
+    "date": "2026-12-28T00:36:15Z",
     "pre": false,
-    "tag": "fixup-14",
-    "url": "https://github.com/Akoi89/rocketslime-3ds-english-fixup/releases/tag/fixup-14"
+    "tag": "fixup-16",
+    "url": "https://github.com/Akoi89/rocketslime-3ds-english-fixup/releases/tag/fixup-16"
    },
    "repo": {
     "archived": false,
@@ -708,11 +663,16 @@
     "desc": "Unofficial fix-up for Team Rocket Slime's English RC1 translation of Slime MoriMori Dragon Quest 3 (3DS), as one xdelta patch. No game data.",
     "full": "Akoi89/rocketslime-3ds-english-fixup",
     "lang": "Python",
-    "pushed": "2026-10-12T06:20:38Z",
+    "pushed": "2026-12-28T01:13:19Z",
     "size": 129,
     "stars": 14
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/Akoi89/rocketslime-3ds-english-fixup/HEAD/images/title.png",
+    "https://raw.githubusercontent.com/Akoi89/rocketslime-3ds-english-fixup/HEAD/images/dialogue.png",
+    "https://raw.githubusercontent.com/Akoi89/rocketslime-3ds-english-fixup/HEAD/images/battle.png",
+    "https://raw.githubusercontent.com/Akoi89/rocketslime-3ds-english-fixup/HEAD/images/manor.png"
+   ]
   },
   "akoi89/tgaa-3ds-english-patch": {
    "assetOs": {},
@@ -1672,7 +1632,7 @@
     "lang": null,
     "pushed": "2026-12-08T07:08:45Z",
     "size": 10044,
-    "stars": 7
+    "stars": 8
    },
    "shots": []
   },
@@ -2790,6 +2750,33 @@
     "pushed": "2024-09-04T10:25:42Z",
     "size": 3313,
     "stars": 1
+   },
+   "shots": []
+  },
+  "boisterr/amagami-japan-ebkore-plus-full-translation-merged-by-boisterr-": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-27T19:48:26Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/Boisterr/Amagami-Japan-ebKore-Plus-Full-Translation-Merged-by-Boisterr-/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-27T19:42:33Z",
+    "desc": "The original Ebikore+ patch had separate patch files for translation. After dozens of tries I managed to merge them and run the full patch on a psp emulator for both pc and android. In my playthrough all the dialogues and events were translated, though i could have missed some. Feedback are appreciated.",
+    "full": "Boisterr/Amagami-Japan-ebKore-Plus-Full-Translation-Merged-by-Boisterr-",
+    "lang": null,
+    "pushed": "2026-12-27T19:48:26Z",
+    "size": 2,
+    "stars": 0
    },
    "shots": []
   },
@@ -5520,6 +5507,36 @@
     "https://raw.githubusercontent.com/DerekPascarella/VirtuaCop2-EnglishPatchDreamcast/main/screenshot.png"
    ]
   },
+  "desoftrocky/ps2_lupin_is_dead_zenigata_is_in_love": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-27T15:22:16Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/desoftrocky/ps2_lupin_is_dead_zenigata_is_in_love/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-27T14:58:54Z",
+    "desc": "An unofficial, non-profit fan translation of Lupin ni wa Shi o, Zenigata ni wa Koi o - Japanese PS2 game",
+    "full": "desoftrocky/ps2_lupin_is_dead_zenigata_is_in_love",
+    "lang": "Python",
+    "pushed": "2026-12-27T15:52:26Z",
+    "size": 3054,
+    "stars": 1
+   },
+   "shots": []
+  },
   "deucebucket/sabers-shc-english-patch": {
    "assetOs": {},
    "readme": {
@@ -5930,6 +5947,27 @@
     "https://raw.githubusercontent.com/dyzz/srw64-recomp/HEAD/web/public/media/history-en.webp",
     "https://raw.githubusercontent.com/dyzz/srw64-recomp/HEAD/web/public/media/prebattle-en.webp"
    ]
+  },
+  "e-m-b-e-r/digimon-lost-evolution-english-disassembly": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-25T00:51:10Z",
+    "desc": "A disassembly of Digimon Story Lost Evolution (english edition). Romhack me.",
+    "full": "E-M-B-E-R/digimon-lost-evolution-english-disassembly",
+    "lang": "Assembly",
+    "pushed": "2026-12-27T20:46:25Z",
+    "size": 26644,
+    "stars": 0
+   },
+   "shots": []
   },
   "eadmaster/pcrown": {
    "assetOs": {},
@@ -6653,7 +6691,7 @@
     "full": "EyeEye-1/DQ-Yangus-Mystery-Dungeon",
     "lang": null,
     "pushed": "2026-12-27T19:52:15Z",
-    "size": 15670,
+    "size": 15673,
     "stars": 4
    },
    "shots": [
@@ -8105,7 +8143,7 @@
     "lang": "C++",
     "pushed": "2026-12-24T12:25:25Z",
     "size": 48913,
-    "stars": 9
+    "stars": 10
    },
    "shots": [
     "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/v0.11.1/freezer-after.png",
@@ -8268,6 +8306,35 @@
     "https://raw.githubusercontent.com/HAB3X/OpenOutbreak/HEAD/docs/images/game/options-saves-file2.png",
     "https://raw.githubusercontent.com/HAB3X/OpenOutbreak/HEAD/docs/images/game/options-help-file2.png",
     "https://raw.githubusercontent.com/HAB3X/OpenOutbreak/HEAD/docs/images/game/options-display-file2.png"
+   ]
+  },
+  "herske-dot/428-shibuya-scramble-psp-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-27T18:53:29Z",
+    "pre": false,
+    "tag": "v1.0.1",
+    "url": "https://github.com/herske-dot/428-shibuya-scramble-psp-english/releases/tag/v1.0.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-27T18:16:45Z",
+    "desc": "English patch for 428: Shibuya Scramble on PSP (ULJS00219), using the official PC translation. Tested on real hardware.",
+    "full": "herske-dot/428-shibuya-scramble-psp-english",
+    "lang": null,
+    "pushed": "2026-12-27T18:59:59Z",
+    "size": 701,
+    "stars": 3
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/herske-dot/428-shibuya-scramble-psp-english/HEAD/screenshots_japanese_english.png"
    ]
   },
   "herske-dot/machi-psp-english-patch": {
@@ -9079,10 +9146,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-23T18:48:40Z",
+    "date": "2026-12-27T23:38:23Z",
     "pre": false,
-    "tag": "v1.0.3",
-    "url": "https://github.com/IvanFerrel/gs-mikami-english/releases/tag/v1.0.3"
+    "tag": "v1.0.4",
+    "url": "https://github.com/IvanFerrel/gs-mikami-english/releases/tag/v1.0.4"
    },
    "repo": {
     "archived": false,
@@ -9090,17 +9157,17 @@
     "desc": "English translation patch for GS (Ghost Sweeper) Mikami (PC Engine Super CD-ROM2, 1994)",
     "full": "IvanFerrel/gs-mikami-english",
     "lang": null,
-    "pushed": "2026-12-23T19:18:41Z",
-    "size": 802,
+    "pushed": "2026-12-27T23:38:22Z",
+    "size": 994,
     "stars": 0
    },
    "shots": [
     "https://raw.githubusercontent.com/IvanFerrel/gs-mikami-english/HEAD/screenshots/01_title.png",
     "https://raw.githubusercontent.com/IvanFerrel/gs-mikami-english/HEAD/screenshots/05_card_fight.png",
-    "https://raw.githubusercontent.com/IvanFerrel/gs-mikami-english/HEAD/screenshots/02_menu.png",
-    "https://raw.githubusercontent.com/IvanFerrel/gs-mikami-english/HEAD/screenshots/03_story.png",
-    "https://raw.githubusercontent.com/IvanFerrel/gs-mikami-english/HEAD/screenshots/04_gate_talk.png",
-    "https://raw.githubusercontent.com/IvanFerrel/gs-mikami-english/HEAD/screenshots/06_card_fight_2.png"
+    "https://raw.githubusercontent.com/IvanFerrel/gs-mikami-english/HEAD/screenshots/09_town_map.png",
+    "https://raw.githubusercontent.com/IvanFerrel/gs-mikami-english/HEAD/screenshots/16_map_names.png",
+    "https://raw.githubusercontent.com/IvanFerrel/gs-mikami-english/HEAD/screenshots/17_karaoke.png",
+    "https://raw.githubusercontent.com/IvanFerrel/gs-mikami-english/HEAD/screenshots/18_store.png"
    ]
   },
   "ivanferrel/makeruna-makendou-english": {
@@ -9521,6 +9588,78 @@
     "https://raw.githubusercontent.com/jadekitten/monopoly-game-2-en/HEAD/screenshots/4_quiz.png",
     "https://raw.githubusercontent.com/jadekitten/monopoly-game-2-en/HEAD/screenshots/5_casino.png",
     "https://raw.githubusercontent.com/jadekitten/monopoly-game-2-en/HEAD/screenshots/6_debug_menu.png"
+   ]
+  },
+  "jadekitten/pachi-para-14-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-27T17:07:37Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/jadekitten/pachi-para-14-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-27T17:06:42Z",
+    "desc": "English fan translation patch for Pachi Para 14 (PS2, SLPS-25787)",
+    "full": "jadekitten/pachi-para-14-en",
+    "lang": null,
+    "pushed": "2026-12-27T17:08:53Z",
+    "size": 4372,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/jadekitten/pachi-para-14-en/HEAD/screenshots/1-machine-settings.png",
+    "https://raw.githubusercontent.com/jadekitten/pachi-para-14-en/HEAD/screenshots/2-story.png",
+    "https://raw.githubusercontent.com/jadekitten/pachi-para-14-en/HEAD/screenshots/4-pamphlets.png",
+    "https://raw.githubusercontent.com/jadekitten/pachi-para-14-en/HEAD/screenshots/5-video.png"
+   ]
+  },
+  "jadekitten/rampo-saturn-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-27T19:22:52Z",
+    "pre": false,
+    "tag": "v1.1",
+    "url": "https://github.com/jadekitten/rampo-saturn-en/releases/tag/v1.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-27T17:11:28Z",
+    "desc": "English fan translation patch for Rampo (Sega Saturn, 1995, GS-9011)",
+    "full": "jadekitten/rampo-saturn-en",
+    "lang": "PowerShell",
+    "pushed": "2026-12-27T19:23:03Z",
+    "size": 1446,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/jadekitten/rampo-saturn-en/HEAD/screenshots/title.png",
+    "https://raw.githubusercontent.com/jadekitten/rampo-saturn-en/HEAD/screenshots/intro.png",
+    "https://raw.githubusercontent.com/jadekitten/rampo-saturn-en/HEAD/screenshots/subtitle.png",
+    "https://raw.githubusercontent.com/jadekitten/rampo-saturn-en/HEAD/screenshots/town.png",
+    "https://raw.githubusercontent.com/jadekitten/rampo-saturn-en/HEAD/screenshots/card.png",
+    "https://raw.githubusercontent.com/jadekitten/rampo-saturn-en/HEAD/screenshots/letter.png"
    ]
   },
   "jadekitten/tengai-makyou-4-en": {
@@ -11214,7 +11353,7 @@
     "desc": "English fan translation patch for Tokimeki Memorial Drama Series Vol. 1: Nijiiro no Seishun (Sega Saturn)",
     "full": "kirameki-high/tokimeki-memorial-drama-vol1-en-saturn",
     "lang": "Python",
-    "pushed": "2026-12-25T00:01:56Z",
+    "pushed": "2026-12-28T01:18:28Z",
     "size": 4818,
     "stars": 2
    },
@@ -12160,10 +12299,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-27T16:10:28Z",
+    "date": "2026-12-27T22:16:30Z",
     "pre": false,
-    "tag": "OishiiCakeYasanGBC_0.9",
-    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OishiiCakeYasanGBC_0.9"
+    "tag": "ConanUndergroundParkGB_0.9",
+    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanUndergroundParkGB_0.9"
    },
    "repo": {
     "archived": false,
@@ -12171,8 +12310,8 @@
     "desc": "Game Boy and Game Boy Color translations made by Claude - Opus 5.5",
     "full": "mariovirgili/Gameboy-AI_Translation",
     "lang": null,
-    "pushed": "2026-12-27T16:12:15Z",
-    "size": 91,
+    "pushed": "2026-12-27T22:19:37Z",
+    "size": 92,
     "stars": 3
    },
    "shots": []
@@ -12193,8 +12332,8 @@
     "desc": "Mirror of Game Boy / Game Boy Color translation patches (.bps / .ips), updated daily",
     "full": "mariovirgili/Gameboy_bps_repo",
     "lang": "Python",
-    "pushed": "2026-12-27T16:12:23Z",
-    "size": 65099,
+    "pushed": "2026-12-27T22:18:26Z",
+    "size": 66574,
     "stars": 0
    },
    "shots": []
@@ -12248,7 +12387,7 @@
     "lang": "Python",
     "pushed": "2024-09-16T21:36:41Z",
     "size": 102,
-    "stars": 80
+    "stars": 81
    },
    "shots": [
     "https://i.imgur.com/PKN5SND.jpg",
@@ -15651,7 +15790,7 @@
     "lang": "Python",
     "pushed": "2026-12-27T08:04:39Z",
     "size": 1684,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -17443,7 +17582,7 @@
     "lang": "Python",
     "pushed": "2026-12-27T08:38:00Z",
     "size": 981,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -17892,9 +18031,9 @@
     "desc": "English fan translation of Kamiyo Gakuen Genkouroku: Kuru Nu Gi A (PS2)",
     "full": "mtlgames/kamiyo-gakuen-genkouroku-kuru-nu-gi-a-en",
     "lang": "Python",
-    "pushed": "2026-12-27T12:36:21Z",
-    "size": 3767,
-    "stars": 0
+    "pushed": "2026-12-27T20:04:16Z",
+    "size": 3947,
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/mtlgames/kamiyo-gakuen-genkouroku-kuru-nu-gi-a-en/HEAD/docs/screenshots/01_title.png",
@@ -18189,7 +18328,7 @@
     "lang": "Python",
     "pushed": "2026-12-27T08:38:00Z",
     "size": 1218,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -18686,7 +18825,7 @@
     "lang": "Python",
     "pushed": "2026-12-27T08:38:00Z",
     "size": 7074,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -19337,10 +19476,10 @@
    "repo": {
     "archived": false,
     "created": "2026-12-23T23:34:21Z",
-    "desc": "English fan translation patch for Suzumiya Haruhi no Tomadoi (The Perplexity of Haruhi Suzumiya) for PlayStation 2 (PS2).",
+    "desc": "AI-assisted English fan translation patch for Suzumiya Haruhi no Tomadoi (The Perplexity of Haruhi Suzumiya) for PlayStation 2 (PS2).",
     "full": "muriloX61/haruhi-tomadoi-translation",
     "lang": null,
-    "pushed": "2026-12-27T18:48:04Z",
+    "pushed": "2026-12-27T21:07:26Z",
     "size": 51,
     "stars": 0
    },
@@ -20522,8 +20661,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-27T16:11:50Z",
-    "size": 2467,
+    "pushed": "2026-12-27T23:43:04Z",
+    "size": 2607,
     "stars": 2
    },
    "shots": []
@@ -21283,9 +21422,9 @@
     "desc": "Breath of Fire III (PlayStation: American, Japanese, French or German disc) as a native game for Windows, Linux and Android: fast loading, widescreen up to 48:9, sharp 3D, smooth motion, touch, save states, rewind, maps, warp, Field Guide, randomizer, Archipelago, hacks and translations. Bring your own disc.",
     "full": "rages4calm/BreathOfFire3PSXRecomp",
     "lang": "C++",
-    "pushed": "2026-12-27T19:12:48Z",
-    "size": 13904,
-    "stars": 84
+    "pushed": "2026-12-27T19:54:03Z",
+    "size": 13905,
+    "stars": 87
    },
    "shots": [
     "https://raw.githubusercontent.com/rages4calm/BreathOfFire3PSXRecomp/HEAD/docs/images/ultrawide-harbor.jpg",
@@ -21312,10 +21451,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-27T01:59:12Z",
+    "date": "2026-12-27T23:48:46Z",
     "pre": false,
-    "tag": "v0.3.35",
-    "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/tag/v0.3.35"
+    "tag": "v0.3.38",
+    "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/tag/v0.3.38"
    },
    "repo": {
     "archived": false,
@@ -21323,9 +21462,9 @@
     "desc": "Breath of Fire (SNES) as a native game for Windows, Linux and Android. Supports Breath of Fire Definitive Edition with its rewritten story, fan translations, widescreen up to 32:9, smooth motion, shaders, touch controls, GBA battle UI, randomizer, Archipelago, automap, music packs, RetroAchievements. Bring your own ROM.",
     "full": "rages4calm/BreathOfFireSNESRecomp",
     "lang": "C",
-    "pushed": "2026-12-27T01:59:12Z",
-    "size": 5223,
-    "stars": 61
+    "pushed": "2026-12-27T23:48:45Z",
+    "size": 5449,
+    "stars": 62
    },
    "shots": [
     "https://raw.githubusercontent.com/rages4calm/BreathOfFireSNESRecomp/HEAD/docs/images/world-map.png",
@@ -21362,9 +21501,9 @@
     "desc": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements and more.",
     "full": "rams95blue/rawdanger-recomp",
     "lang": "C++",
-    "pushed": "2026-12-27T19:06:29Z",
-    "size": 56344,
-    "stars": 13
+    "pushed": "2026-12-27T20:12:30Z",
+    "size": 58363,
+    "stars": 15
    },
    "shots": [
     "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-convention-center.jpg",
@@ -21528,10 +21667,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-27T19:46:37Z",
+    "date": "2026-12-27T21:09:54Z",
     "pre": false,
-    "tag": "v0.45.1",
-    "url": "https://github.com/rannicco-cyber/tennis-no-oujisama-saikyou-team-en/releases/tag/v0.45.1"
+    "tag": "v0.5",
+    "url": "https://github.com/rannicco-cyber/tennis-no-oujisama-saikyou-team-en/releases/tag/v0.5"
    },
    "repo": {
     "archived": false,
@@ -21539,8 +21678,8 @@
     "desc": "English translation and visual/60fps polish for Tennis no Oujisama - Saikyou Team o Kessei seyo! (PS2, SLPM_656.80)",
     "full": "rannicco-cyber/tennis-no-oujisama-saikyou-team-en",
     "lang": "Python",
-    "pushed": "2026-12-27T19:46:27Z",
-    "size": 3247,
+    "pushed": "2026-12-27T21:09:44Z",
+    "size": 3718,
     "stars": 0
    },
    "shots": []
@@ -27912,7 +28051,7 @@
     "lang": null,
     "pushed": "2026-12-24T23:11:51Z",
     "size": 8669,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/kuon-no-kizuna-sairinshou-ps2-english/HEAD/screenshots/01_title.png",
@@ -29014,7 +29153,7 @@
     "full": "tienlt2406/rogue-galaxy-recomp",
     "lang": "C++",
     "pushed": "2026-12-27T19:53:33Z",
-    "size": 10248,
+    "size": 10253,
     "stars": 0
    },
    "shots": []
@@ -30387,11 +30526,11 @@
    "repo": {
     "archived": false,
     "created": "2026-12-21T12:24:05Z",
-    "desc": "Game localization tools for Attack on Titan on 3DS. Edit scripts, match translations, replace textures and subtitle movies.",
+    "desc": "AoT 3DS Localization Studio · YanSGod | Attack on Titan game localization tools for CHAIN, Future Coordinates and Escape from Certain Death. 进击的巨人 3DS 汉化工具，支持脚本翻译、贴图改字、视频字幕和字体检查。",
     "full": "YanSGod/AoT-3DS-Localization-Tools",
     "lang": "Python",
-    "pushed": "2026-12-27T18:28:12Z",
-    "size": 7183,
+    "pushed": "2026-12-27T22:55:42Z",
+    "size": 7204,
     "stars": 0
    },
    "shots": [
