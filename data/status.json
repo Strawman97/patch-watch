@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-28T01:22:36Z",
+ "generated": "2026-12-28T11:54:38Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -271,10 +271,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-27T05:39:37Z",
+    "date": "2026-12-28T03:42:39Z",
     "pre": false,
-    "tag": "v0.3.5",
-    "url": "https://github.com/aggc01/phantasy-star-nova-recomp/releases/tag/v0.3.5"
+    "tag": "v0.3.6",
+    "url": "https://github.com/aggc01/phantasy-star-nova-recomp/releases/tag/v0.3.6"
    },
    "repo": {
     "archived": false,
@@ -282,9 +282,9 @@
     "desc": "Fork of Project Nativ (TheLostPantheon/nativ) focused on Phantasy Star Nova: the Japanese PS Vita game recompiled as a native Windows program, with English, 60 FPS and HD. Bring your own game.",
     "full": "aggc01/phantasy-star-nova-recomp",
     "lang": "C",
-    "pushed": "2026-12-27T05:43:20Z",
-    "size": 36548,
-    "stars": 52
+    "pushed": "2026-12-28T03:46:15Z",
+    "size": 42527,
+    "stars": 53
    },
    "shots": []
   },
@@ -507,7 +507,7 @@
     "full": "Akoi89/DQMJ3P-english-fixed",
     "lang": "PowerShell",
     "pushed": "2026-12-28T00:24:50Z",
-    "size": 565466,
+    "size": 565893,
     "stars": 24
    },
    "shots": [
@@ -635,11 +635,17 @@
     "desc": "Sega's official English text and voices carried onto the Japanese 3DS Puyo Puyo Tetris, DLC included",
     "full": "Akoi89/puyopuyotetris-3ds-english-patch",
     "lang": "Python",
-    "pushed": "2026-12-27T01:35:37Z",
-    "size": 516,
+    "pushed": "2026-12-28T10:11:11Z",
+    "size": 2944,
     "stars": 4
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/Akoi89/puyopuyotetris-3ds-english-patch/HEAD/images/match.png",
+    "https://raw.githubusercontent.com/Akoi89/puyopuyotetris-3ds-english-patch/HEAD/images/story-before.png",
+    "https://raw.githubusercontent.com/Akoi89/puyopuyotetris-3ds-english-patch/HEAD/images/story-after.png",
+    "https://raw.githubusercontent.com/Akoi89/puyopuyotetris-3ds-english-patch/HEAD/images/mission-before.png",
+    "https://raw.githubusercontent.com/Akoi89/puyopuyotetris-3ds-english-patch/HEAD/images/mission-after.png"
+   ]
   },
   "akoi89/rocketslime-3ds-english-fixup": {
    "assetOs": {},
@@ -664,7 +670,7 @@
     "full": "Akoi89/rocketslime-3ds-english-fixup",
     "lang": "Python",
     "pushed": "2026-12-28T01:13:19Z",
-    "size": 129,
+    "size": 1507,
     "stars": 14
    },
    "shots": [
@@ -1359,10 +1365,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-24T02:14:46Z",
+    "date": "2026-12-28T01:38:42Z",
     "pre": true,
-    "tag": "v1.0-es-rc3",
-    "url": "https://github.com/Ashnard/goemon-dynamites-en/releases/tag/v1.0-es-rc3"
+    "tag": "v1.0-rc4",
+    "url": "https://github.com/Ashnard/goemon-dynamites-en/releases/tag/v1.0-rc4"
    },
    "repo": {
     "archived": false,
@@ -1370,8 +1376,8 @@
     "desc": "English fan translation patch for Ganbare Goemon: Seikūshi Dynamites Arawaru!! (Game Boy Color)",
     "full": "Ashnard/goemon-dynamites-en",
     "lang": "Python",
-    "pushed": "2026-12-24T02:14:46Z",
-    "size": 312,
+    "pushed": "2026-12-28T01:38:39Z",
+    "size": 357,
     "stars": 0
    },
    "shots": [
@@ -1429,10 +1435,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-26T03:50:51Z",
+    "date": "2026-12-28T07:42:32Z",
     "pre": true,
-    "tag": "rc7",
-    "url": "https://github.com/Ashnard/narikiri-dungeon-english/releases/tag/rc7"
+    "tag": "rc9",
+    "url": "https://github.com/Ashnard/narikiri-dungeon-english/releases/tag/rc9"
    },
    "repo": {
     "archived": false,
@@ -1440,17 +1446,17 @@
     "desc": "English fan translation of Tales of Phantasia: Narikiri Dungeon (Game Boy Color)",
     "full": "Ashnard/narikiri-dungeon-english",
     "lang": "Python",
-    "pushed": "2026-12-26T03:50:38Z",
-    "size": 8227,
+    "pushed": "2026-12-28T07:42:30Z",
+    "size": 8803,
     "stars": 5
    },
    "shots": [
-    "https://raw.githubusercontent.com/Ashnard/narikiri-dungeon-english/HEAD/docs/screenshots/rc7/01_title.png",
-    "https://raw.githubusercontent.com/Ashnard/narikiri-dungeon-english/HEAD/docs/screenshots/rc7/02_story.png",
-    "https://raw.githubusercontent.com/Ashnard/narikiri-dungeon-english/HEAD/docs/screenshots/rc7/03_village.png",
-    "https://raw.githubusercontent.com/Ashnard/narikiri-dungeon-english/HEAD/docs/screenshots/rc7/04_world_map.png",
-    "https://raw.githubusercontent.com/Ashnard/narikiri-dungeon-english/HEAD/docs/screenshots/rc7/05_battle.png",
-    "https://raw.githubusercontent.com/Ashnard/narikiri-dungeon-english/HEAD/docs/screenshots/rc7/06_status.png"
+    "https://raw.githubusercontent.com/Ashnard/narikiri-dungeon-english/HEAD/docs/screenshots/rc8/01_title.png",
+    "https://raw.githubusercontent.com/Ashnard/narikiri-dungeon-english/HEAD/docs/screenshots/rc8/02_story.png",
+    "https://raw.githubusercontent.com/Ashnard/narikiri-dungeon-english/HEAD/docs/screenshots/rc8/03_village.png",
+    "https://raw.githubusercontent.com/Ashnard/narikiri-dungeon-english/HEAD/docs/screenshots/rc8/04_world_map.png",
+    "https://raw.githubusercontent.com/Ashnard/narikiri-dungeon-english/HEAD/docs/screenshots/rc8/05_battle.png",
+    "https://raw.githubusercontent.com/Ashnard/narikiri-dungeon-english/HEAD/docs/screenshots/rc8/06_status.png"
    ]
   },
   "ashnard/summoners-lineage-english": {
@@ -1544,7 +1550,7 @@
     "lang": "Python",
     "pushed": "2026-12-27T18:25:46Z",
     "size": 1263,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -1725,10 +1731,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-25T18:12:22Z",
+    "date": "2026-12-28T05:52:01Z",
     "pre": false,
-    "tag": "v1.0.0",
-    "url": "https://github.com/baxoik/sweet-pool-vita-eng/releases/tag/v1.0.0"
+    "tag": "v1.1.0",
+    "url": "https://github.com/baxoik/sweet-pool-vita-eng/releases/tag/v1.1.0"
    },
    "repo": {
     "archived": false,
@@ -1736,7 +1742,7 @@
     "desc": "english patch of sweet pool for the vita",
     "full": "baxoik/sweet-pool-vita-eng",
     "lang": null,
-    "pushed": "2026-12-25T18:12:21Z",
+    "pushed": "2026-12-28T05:52:01Z",
     "size": 0,
     "stars": 1
    },
@@ -2893,7 +2899,7 @@
     "lang": "Rust",
     "pushed": "2026-12-25T18:21:33Z",
     "size": 5791,
-    "stars": 28
+    "stars": 29
    },
    "shots": [
     "https://raw.githubusercontent.com/bquenin/ventris/HEAD/docs/images/tod2-dialogue.png",
@@ -2928,7 +2934,7 @@
     "lang": "C",
     "pushed": "2026-11-06T19:25:08Z",
     "size": 117,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -3595,8 +3601,8 @@
     "desc": "Operation Phoenix — English and Brazilian Portuguese fan translations of Bakusou Dekotora Densetsu (PlayStation, 1998).",
     "full": "Crisito87/operation-phoenix",
     "lang": "Python",
-    "pushed": "2026-12-25T22:08:24Z",
-    "size": 1713,
+    "pushed": "2026-12-28T01:42:49Z",
+    "size": 1719,
     "stars": 3
    },
    "shots": [
@@ -3630,8 +3636,8 @@
     "desc": "Project Broadcast — English fan translation of SatelliTV (PlayStation, 1998).",
     "full": "Crisito87/project-broadcast",
     "lang": null,
-    "pushed": "2026-12-25T21:42:46Z",
-    "size": 180,
+    "pushed": "2026-12-28T01:41:22Z",
+    "size": 182,
     "stars": 0
    },
    "shots": [
@@ -3665,8 +3671,8 @@
     "desc": "Project Cocoa — English fan translation of Kyoro-chan no Purikura Daisakusen (PlayStation, 1999).",
     "full": "Crisito87/project-cocoa",
     "lang": null,
-    "pushed": "2026-12-25T22:14:33Z",
-    "size": 265,
+    "pushed": "2026-12-28T01:41:31Z",
+    "size": 271,
     "stars": 0
    },
    "shots": [
@@ -3702,8 +3708,8 @@
     "desc": "Project Jade — English fan translation of Rune Jade (Dreamcast, 2000).",
     "full": "Crisito87/project-jade",
     "lang": null,
-    "pushed": "2026-12-26T01:04:11Z",
-    "size": 1719,
+    "pushed": "2026-12-28T01:43:03Z",
+    "size": 1721,
     "stars": 2
    },
    "shots": [
@@ -3737,8 +3743,8 @@
     "desc": "Project Kitchen — English fan translation of Ore no Ryouri (PlayStation, 1999).",
     "full": "Crisito87/project-kitchen",
     "lang": null,
-    "pushed": "2026-12-25T22:08:26Z",
-    "size": 895,
+    "pushed": "2026-12-28T01:41:50Z",
+    "size": 898,
     "stars": 0
    },
    "shots": [
@@ -4684,10 +4690,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-24T19:50:17Z",
+    "date": "2026-12-28T06:58:57Z",
     "pre": true,
-    "tag": "v0.1.0-beta.2",
-    "url": "https://github.com/daneekaexe/photokano-psp-fan-translation/releases/tag/v0.1.0-beta.2"
+    "tag": "v0.1.0-beta.3",
+    "url": "https://github.com/daneekaexe/photokano-psp-fan-translation/releases/tag/v0.1.0-beta.3"
    },
    "repo": {
     "archived": false,
@@ -4695,8 +4701,8 @@
     "desc": "English fan translation of the original PhotoKano for PSP, with an old-school anime fansub style",
     "full": "daneekaexe/photokano-psp-fan-translation",
     "lang": null,
-    "pushed": "2026-12-24T20:02:10Z",
-    "size": 14,
+    "pushed": "2026-12-28T07:10:27Z",
+    "size": 23,
     "stars": 1
    },
    "shots": []
@@ -5533,7 +5539,7 @@
     "lang": "Python",
     "pushed": "2026-12-27T15:52:26Z",
     "size": 3054,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -5876,8 +5882,8 @@
     "desc": "",
     "full": "dtungsten/Sega-Saturn-Godzilla-Archipelago-Shock-English-Translation",
     "lang": "Python",
-    "pushed": "2026-12-27T06:31:49Z",
-    "size": 222,
+    "pushed": "2026-12-28T02:11:07Z",
+    "size": 237,
     "stars": 0
    },
    "shots": []
@@ -5963,7 +5969,7 @@
     "desc": "A disassembly of Digimon Story Lost Evolution (english edition). Romhack me.",
     "full": "E-M-B-E-R/digimon-lost-evolution-english-disassembly",
     "lang": "Assembly",
-    "pushed": "2026-12-27T20:46:25Z",
+    "pushed": "2026-12-28T04:55:38Z",
     "size": 26644,
     "stars": 0
    },
@@ -6083,8 +6089,8 @@
     "desc": "Suíte corporativa de tradução e localização automatizada para o PSBBN Definitive Project (PlayStation 2) em 40 idiomas.",
     "full": "Emertels/PSBBN-Translator",
     "lang": "PowerShell",
-    "pushed": "2026-12-22T21:08:52Z",
-    "size": 9147,
+    "pushed": "2026-12-28T10:31:53Z",
+    "size": 9175,
     "stars": 2
    },
    "shots": [
@@ -7706,7 +7712,7 @@
     "lang": null,
     "pushed": "2026-12-13T13:53:18Z",
     "size": 7,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -7970,7 +7976,7 @@
     "lang": null,
     "pushed": "2026-12-23T03:12:14Z",
     "size": 3,
-    "stars": 11
+    "stars": 12
    },
    "shots": []
   },
@@ -7997,7 +8003,7 @@
     "lang": null,
     "pushed": "2026-12-26T23:49:13Z",
     "size": 2,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -8026,7 +8032,7 @@
     "lang": null,
     "pushed": "2026-12-26T02:42:07Z",
     "size": 2,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -8050,7 +8056,7 @@
     "lang": "Python",
     "pushed": "2026-12-26T23:16:11Z",
     "size": 508,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/GrouchoGlasses42/shin-onigashima-release/HEAD/screenshots/title.png",
@@ -8080,7 +8086,7 @@
     "lang": "Python",
     "pushed": "2026-12-26T23:16:13Z",
     "size": 696,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/GrouchoGlasses42/yuyuki-release/HEAD/screenshots/title.png",
@@ -8141,17 +8147,17 @@
     "desc": "Unofficial x64 Direct3D 9 patch for GTA Vice City Stories 20th Anniversary Edition with PS2-style post effects and localized graphics options.",
     "full": "gta191977649/SkyGfx-VCS",
     "lang": "C++",
-    "pushed": "2026-12-24T12:25:25Z",
-    "size": 48913,
+    "pushed": "2026-12-28T10:20:15Z",
+    "size": 80706,
     "stars": 10
    },
    "shots": [
+    "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/ps2-comparison.png",
     "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/v0.11.1/freezer-after.png",
     "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/v0.11.1/lamp-before.png",
     "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/v0.11.1/lamp-after.png",
     "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/v0.11.0/clouds-before.png",
-    "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/v0.11.0/clouds-after.png",
-    "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/v0.11.0/sun-before.png"
+    "https://raw.githubusercontent.com/gta191977649/SkyGfx-VCS/HEAD/screenshots/v0.11.0/clouds-after.png"
    ]
   },
   "guiaugusti/bomberman-land-3-english": {
@@ -8183,7 +8189,7 @@
     "lang": "Python",
     "pushed": "2026-12-01T12:29:27Z",
     "size": 1479,
-    "stars": 4
+    "stars": 5
    },
    "shots": [
     "https://raw.githubusercontent.com/GuiAugusti/bomberman-land-3-english/HEAD/images/screenshots/fountain.webp",
@@ -8250,13 +8256,13 @@
     "date": "2026-12-22T00:38:10Z",
     "pre": false,
     "tag": "v1.0",
-    "url": "https://github.com/Gxfito/haruhi-tsuisou-english-patch/releases/tag/v1.0"
+    "url": "https://github.com/Gxfito/suzumiya-haruhi-no-tsuisou-english-patch/releases/tag/v1.0"
    },
    "repo": {
     "archived": false,
     "created": "2026-12-21T09:01:36Z",
     "desc": "An AI English translation for Suzumiya Haruhi no Tsuisou for Playstation 3",
-    "full": "Gxfito/haruhi-tsuisou-english-patch",
+    "full": "Gxfito/suzumiya-haruhi-no-tsuisou-english-patch",
     "lang": "C#",
     "pushed": "2026-12-22T00:41:09Z",
     "size": 1462,
@@ -9157,8 +9163,8 @@
     "desc": "English translation patch for GS (Ghost Sweeper) Mikami (PC Engine Super CD-ROM2, 1994)",
     "full": "IvanFerrel/gs-mikami-english",
     "lang": null,
-    "pushed": "2026-12-27T23:38:22Z",
-    "size": 994,
+    "pushed": "2026-12-28T02:43:08Z",
+    "size": 995,
     "stars": 0
    },
    "shots": [
@@ -9220,10 +9226,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-24T14:46:37Z",
+    "date": "2026-12-28T04:39:40Z",
     "pre": false,
-    "tag": "v1.9.1",
-    "url": "https://github.com/IvanFerrel/perfect-eleven-english/releases/tag/v1.9.1"
+    "tag": "v1.9.2",
+    "url": "https://github.com/IvanFerrel/perfect-eleven-english/releases/tag/v1.9.2"
    },
    "repo": {
     "archived": false,
@@ -9231,8 +9237,8 @@
     "desc": "English translation patch for Jikkyou World Soccer: Perfect Eleven (SNES, 1994), with subtitles for the announcer",
     "full": "IvanFerrel/perfect-eleven-english",
     "lang": null,
-    "pushed": "2026-12-25T05:40:55Z",
-    "size": 829,
+    "pushed": "2026-12-28T04:47:36Z",
+    "size": 979,
     "stars": 0
    },
    "shots": [
@@ -9457,6 +9463,37 @@
    },
    "shots": []
   },
+  "jadekitten/dark-tales-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-28T01:13:58Z",
+    "pre": false,
+    "tag": "v1.1",
+    "url": "https://github.com/jadekitten/dark-tales-en/releases/tag/v1.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-28T01:13:49Z",
+    "desc": "English fan translation patch for Dark Tales: From the Lost Soul (PS1, SLPS-02316)",
+    "full": "jadekitten/dark-tales-en",
+    "lang": null,
+    "pushed": "2026-12-28T01:13:58Z",
+    "size": 926,
+    "stars": 0
+   },
+   "shots": []
+  },
   "jadekitten/eurasia-express-murder-en": {
    "assetOs": {},
    "readme": {
@@ -9524,6 +9561,42 @@
     "https://raw.githubusercontent.com/jadekitten/hyaku-monogatari-en/HEAD/screenshots/video.png"
    ]
   },
+  "jadekitten/kero-kero-king-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-27T21:03:08Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/jadekitten/kero-kero-king-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-27T21:03:00Z",
+    "desc": "English fan translation patch for Kero Kero King (PS1, SLPM-86621), the prequel to Ribbit King",
+    "full": "jadekitten/kero-kero-king-en",
+    "lang": null,
+    "pushed": "2026-12-27T21:03:08Z",
+    "size": 853,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/jadekitten/kero-kero-king-en/HEAD/screenshots/1-main-menu.png",
+    "https://raw.githubusercontent.com/jadekitten/kero-kero-king-en/HEAD/screenshots/2-video.png",
+    "https://raw.githubusercontent.com/jadekitten/kero-kero-king-en/HEAD/screenshots/3-notebook.png",
+    "https://raw.githubusercontent.com/jadekitten/kero-kero-king-en/HEAD/screenshots/5-match.png"
+   ]
+  },
   "jadekitten/kuro-no-juusan-en": {
    "assetOs": {},
    "readme": {
@@ -9554,6 +9627,42 @@
     "stars": 0
    },
    "shots": []
+  },
+  "jadekitten/mainichi-neko-youbi-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-27T23:42:15Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/jadekitten/mainichi-neko-youbi-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-27T23:42:03Z",
+    "desc": "English fan translation patch for Mainichi Neko Youbi / Every Day Is Cat Day (PS1, SLPS-01249)",
+    "full": "jadekitten/mainichi-neko-youbi-en",
+    "lang": null,
+    "pushed": "2026-12-27T23:42:14Z",
+    "size": 1022,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/jadekitten/mainichi-neko-youbi-en/HEAD/screenshots/1-adopting.png",
+    "https://raw.githubusercontent.com/jadekitten/mainichi-neko-youbi-en/HEAD/screenshots/2-status.png",
+    "https://raw.githubusercontent.com/jadekitten/mainichi-neko-youbi-en/HEAD/screenshots/3-encyclopedia.png",
+    "https://raw.githubusercontent.com/jadekitten/mainichi-neko-youbi-en/HEAD/screenshots/5-cat-show.png"
+   ]
   },
   "jadekitten/monopoly-game-2-en": {
    "assetOs": {},
@@ -9603,10 +9712,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-27T17:07:37Z",
+    "date": "2026-12-28T01:49:14Z",
     "pre": false,
-    "tag": "v1.0",
-    "url": "https://github.com/jadekitten/pachi-para-14-en/releases/tag/v1.0"
+    "tag": "v1.1",
+    "url": "https://github.com/jadekitten/pachi-para-14-en/releases/tag/v1.1"
    },
    "repo": {
     "archived": false,
@@ -9614,8 +9723,8 @@
     "desc": "English fan translation patch for Pachi Para 14 (PS2, SLPS-25787)",
     "full": "jadekitten/pachi-para-14-en",
     "lang": null,
-    "pushed": "2026-12-27T17:08:53Z",
-    "size": 4372,
+    "pushed": "2026-12-28T01:49:14Z",
+    "size": 4373,
     "stars": 0
    },
    "shots": [
@@ -11354,7 +11463,7 @@
     "full": "kirameki-high/tokimeki-memorial-drama-vol1-en-saturn",
     "lang": "Python",
     "pushed": "2026-12-28T01:18:28Z",
-    "size": 4818,
+    "size": 5078,
     "stars": 2
    },
    "shots": [
@@ -12299,10 +12408,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-27T22:16:30Z",
+    "date": "2026-12-28T06:31:59Z",
     "pre": false,
-    "tag": "ConanUndergroundParkGB_0.9",
-    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanUndergroundParkGB_0.9"
+    "tag": "AnpanmanFiveTowersGBC_0.9",
+    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnpanmanFiveTowersGBC_0.9"
    },
    "repo": {
     "archived": false,
@@ -12310,8 +12419,8 @@
     "desc": "Game Boy and Game Boy Color translations made by Claude - Opus 5.5",
     "full": "mariovirgili/Gameboy-AI_Translation",
     "lang": null,
-    "pushed": "2026-12-27T22:19:37Z",
-    "size": 92,
+    "pushed": "2026-12-28T06:34:06Z",
+    "size": 93,
     "stars": 3
    },
    "shots": []
@@ -12332,8 +12441,8 @@
     "desc": "Mirror of Game Boy / Game Boy Color translation patches (.bps / .ips), updated daily",
     "full": "mariovirgili/Gameboy_bps_repo",
     "lang": "Python",
-    "pushed": "2026-12-27T22:18:26Z",
-    "size": 66574,
+    "pushed": "2026-12-28T06:33:23Z",
+    "size": 67150,
     "stars": 0
    },
    "shots": []
@@ -12647,10 +12756,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-27T08:12:22Z",
+    "date": "2026-12-28T09:21:45Z",
     "pre": false,
-    "tag": "tr_EN-US+nightly.20261227",
-    "url": "https://github.com/Medabots/medarot3/releases/tag/tr_EN-US%2Bnightly.20261227"
+    "tag": "tr_EN+nightly.20261228",
+    "url": "https://github.com/Medabots/medarot3/releases/tag/tr_EN%2Bnightly.20261228"
    },
    "repo": {
     "archived": false,
@@ -12658,8 +12767,8 @@
     "desc": "Medarot 3 GBC disassembly/translation",
     "full": "Medabots/medarot3",
     "lang": "Assembly",
-    "pushed": "2026-12-27T08:12:22Z",
-    "size": 9951,
+    "pushed": "2026-12-28T09:21:45Z",
+    "size": 10014,
     "stars": 50
    },
    "shots": []
@@ -12830,7 +12939,7 @@
     "lang": "Python",
     "pushed": "2026-10-23T01:36:52Z",
     "size": 622,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -17253,10 +17362,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-26T22:00:30Z",
+    "date": "2026-12-28T07:46:23Z",
     "pre": false,
-    "tag": "v1.0",
-    "url": "https://github.com/mtlgames/dun-dam-dungeons-dam-en/releases/tag/v1.0"
+    "tag": "v1.1",
+    "url": "https://github.com/mtlgames/dun-dam-dungeons-dam-en/releases/tag/v1.1"
    },
    "repo": {
     "archived": false,
@@ -17264,8 +17373,8 @@
     "desc": "English fan translation of Dun-Dam: Dungeons & Dam (NDS)",
     "full": "mtlgames/dun-dam-dungeons-dam-en",
     "lang": "Python",
-    "pushed": "2026-12-26T22:02:28Z",
-    "size": 4063,
+    "pushed": "2026-12-28T07:47:05Z",
+    "size": 4143,
     "stars": 0
    },
    "shots": []
@@ -17915,6 +18024,33 @@
    },
    "shots": []
   },
+  "mtlgames/heavens-will-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-28T00:11:12Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/heavens-will-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-26T23:35:23Z",
+    "desc": "English fan translation of Heaven's Will (PSP)",
+    "full": "mtlgames/heavens-will-en",
+    "lang": "Python",
+    "pushed": "2026-12-28T00:14:17Z",
+    "size": 965,
+    "stars": 0
+   },
+   "shots": []
+  },
   "mtlgames/himiko-den-renge-en": {
    "assetOs": {},
    "readme": {
@@ -18243,6 +18379,35 @@
    },
    "shots": []
   },
+  "mtlgames/lunar-wing-toki-o-koeta-seisen-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-28T00:16:22Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/lunar-wing-toki-o-koeta-seisen-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-27T13:18:11Z",
+    "desc": "English fan translation of Lunar Wing: Toki o Koeta Seisen (PSX)",
+    "full": "mtlgames/lunar-wing-toki-o-koeta-seisen-en",
+    "lang": "Python",
+    "pushed": "2026-12-28T00:19:02Z",
+    "size": 1709,
+    "stars": 0
+   },
+   "shots": []
+  },
   "mtlgames/meru-purana-en": {
    "assetOs": {},
    "readme": {
@@ -18445,6 +18610,35 @@
     "lang": "Python",
     "pushed": "2026-12-27T07:53:32Z",
     "size": 5147,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/mystic-ark-maboroshi-gekijou-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-28T00:41:51Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/mystic-ark-maboroshi-gekijou-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-27T12:29:34Z",
+    "desc": "English fan translation of Mystic Ark: Maboroshi Gekijou (PSX)",
+    "full": "mtlgames/mystic-ark-maboroshi-gekijou-en",
+    "lang": "Python",
+    "pushed": "2026-12-28T00:41:51Z",
+    "size": 1864,
     "stars": 0
    },
    "shots": []
@@ -18733,6 +18927,35 @@
     "lang": "Python",
     "pushed": "2026-12-27T07:54:16Z",
     "size": 470,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/seirei-shoukan-princess-of-darkness-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-28T00:18:39Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/seirei-shoukan-princess-of-darkness-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-27T13:23:07Z",
+    "desc": "English fan translation of Seirei Shoukan: Princess of Darkness (PSX)",
+    "full": "mtlgames/seirei-shoukan-princess-of-darkness-en",
+    "lang": "Python",
+    "pushed": "2026-12-28T00:40:53Z",
+    "size": 1306,
     "stars": 0
    },
    "shots": []
@@ -19236,6 +19459,65 @@
     "lang": "Python",
     "pushed": "2026-12-27T07:55:31Z",
     "size": 4179,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/weiss-schwarz-portable-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-28T00:07:07Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/weiss-schwarz-portable-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-26T13:58:00Z",
+    "desc": "English fan translation of Weiss Schwarz Portable: Boost Weiss and Boost Schwarz (PSP)",
+    "full": "mtlgames/weiss-schwarz-portable-en",
+    "lang": "Python",
+    "pushed": "2026-12-28T00:19:26Z",
+    "size": 10283,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/weiss-schwarz-portable-second-turn-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-28T00:06:34Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/weiss-schwarz-portable-second-turn-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-26T13:58:17Z",
+    "desc": "English fan translation of Weiss Schwarz Portable: Second Turn (PSP)",
+    "full": "mtlgames/weiss-schwarz-portable-second-turn-en",
+    "lang": "Python",
+    "pushed": "2026-12-28T00:07:34Z",
+    "size": 5626,
     "stars": 0
    },
    "shots": []
@@ -20661,8 +20943,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-27T23:43:04Z",
-    "size": 2607,
+    "pushed": "2026-12-28T06:32:42Z",
+    "size": 2652,
     "stars": 2
    },
    "shots": []
@@ -21176,9 +21458,9 @@
     "desc": "A work-in-progress English translation patch for the Japanese virtual pet/storytelling game, Doko Demo Issyo on the PlayStation Portable.",
     "full": "pumpkinhasapatch/dokodemo-psp-english",
     "lang": "Python",
-    "pushed": "2026-12-20T12:01:09Z",
+    "pushed": "2026-12-28T05:21:45Z",
     "size": 6197,
-    "stars": 103
+    "stars": 104
    },
    "shots": [
     "https://raw.githubusercontent.com/pumpkinhasapatch/dokodemo-psp-english/HEAD/textures/GUI/TITLE/TITLE.png",
@@ -21424,7 +21706,7 @@
     "lang": "C++",
     "pushed": "2026-12-27T19:54:03Z",
     "size": 13905,
-    "stars": 87
+    "stars": 89
    },
    "shots": [
     "https://raw.githubusercontent.com/rages4calm/BreathOfFire3PSXRecomp/HEAD/docs/images/ultrawide-harbor.jpg",
@@ -21503,7 +21785,7 @@
     "lang": "C++",
     "pushed": "2026-12-27T20:12:30Z",
     "size": 58363,
-    "stars": 15
+    "stars": 16
    },
    "shots": [
     "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-convention-center.jpg",
@@ -23009,7 +23291,7 @@
     "lang": null,
     "pushed": "2026-11-01T20:06:17Z",
     "size": 1537,
-    "stars": 5
+    "stars": 6
    },
    "shots": [
     "https://raw.githubusercontent.com/rowdorfin/RowdyTranslation/HEAD/images/title-screen.jpg",
@@ -25131,7 +25413,7 @@
     "lang": "Python",
     "pushed": "2026-12-24T09:05:21Z",
     "size": 3549,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/shadwolf-labs/evagfsteelse-ps2-en/HEAD/screenshots/title.png",
@@ -25204,7 +25486,7 @@
     "lang": "Python",
     "pushed": "2026-12-24T09:05:27Z",
     "size": 6365,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/shadwolf-labs/evasecretof-ps2-en/HEAD/screenshots/title.png",
@@ -25240,7 +25522,7 @@
     "lang": "Python",
     "pushed": "2026-12-24T09:05:29Z",
     "size": 2563,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/shadwolf-labs/evatyping-ps2-en/HEAD/screenshots/title.png",
@@ -25488,7 +25770,7 @@
     "lang": "Python",
     "pushed": "2026-12-26T21:39:36Z",
     "size": 2095,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/shadwolf-labs/gundam-gihren-warforzeon-ps2-en/HEAD/screenshots/title.png",
@@ -25668,7 +25950,7 @@
     "lang": "Python",
     "pushed": "2026-12-25T19:22:49Z",
     "size": 3546,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/shadwolf-labs/gundamlwc-ps2-en/HEAD/screenshots/title.png",
@@ -25914,7 +26196,7 @@
     "lang": "Python",
     "pushed": "2026-12-24T09:06:02Z",
     "size": 963,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/shadwolf-labs/macrossvfx2-psx1-en/HEAD/screenshots/title.png",
@@ -26151,10 +26433,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-23T02:21:32Z",
+    "date": "2026-12-28T02:34:31Z",
     "pre": false,
-    "tag": "v1.0",
-    "url": "https://github.com/shadwolf-labs/ranma2-pce-en/releases/tag/v1.0"
+    "tag": "v1.1",
+    "url": "https://github.com/shadwolf-labs/ranma2-pce-en/releases/tag/v1.1"
    },
    "repo": {
     "archived": false,
@@ -26162,8 +26444,8 @@
     "desc": "English fan translation patch for Ranma 1/2: Toraware no Hanayome (The Captured Bride), NCS/Masaya 1991, PC Engine CD-ROM2.",
     "full": "shadwolf-labs/ranma2-pce-en",
     "lang": "Python",
-    "pushed": "2026-12-24T09:06:23Z",
-    "size": 355,
+    "pushed": "2026-12-28T02:34:31Z",
+    "size": 409,
     "stars": 1
    },
    "shots": [
@@ -26171,7 +26453,8 @@
     "https://raw.githubusercontent.com/shadwolf-labs/ranma2-pce-en/HEAD/screenshots/03_signs.png",
     "https://raw.githubusercontent.com/shadwolf-labs/ranma2-pce-en/HEAD/screenshots/04_story.png",
     "https://raw.githubusercontent.com/shadwolf-labs/ranma2-pce-en/HEAD/screenshots/05_kick.png",
-    "https://raw.githubusercontent.com/shadwolf-labs/ranma2-pce-en/HEAD/screenshots/06_intro.png"
+    "https://raw.githubusercontent.com/shadwolf-labs/ranma2-pce-en/HEAD/screenshots/06_intro.png",
+    "https://raw.githubusercontent.com/shadwolf-labs/ranma2-pce-en/HEAD/screenshots/07_fight.png"
    ]
   },
   "shadwolf-labs/ranma3-pce-en": {
@@ -26583,7 +26866,7 @@
     "lang": "Python",
     "pushed": "2026-12-24T09:06:54Z",
     "size": 5444,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://raw.githubusercontent.com/shadwolf-labs/zgundam-vs-ps2-en/HEAD/screenshots/title.png",
@@ -26718,8 +27001,8 @@
     "desc": "Public CI for SFC localization tools",
     "full": "sierbttoto/sfc-localization-harness-ci",
     "lang": "Python",
-    "pushed": "2026-12-27T16:44:23Z",
-    "size": 5758,
+    "pushed": "2026-12-28T10:13:25Z",
+    "size": 5791,
     "stars": 0
    },
    "shots": []
@@ -29469,7 +29752,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T02:23:55Z",
     "size": 5107,
-    "stars": 310
+    "stars": 312
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
@@ -30425,8 +30708,8 @@
     "desc": "English fan translation patch for SD Gundam G Generation DS (NDS)",
     "full": "Xales67/ggds-english",
     "lang": null,
-    "pushed": "2026-12-27T18:22:11Z",
-    "size": 7404,
+    "pushed": "2026-12-28T10:33:14Z",
+    "size": 7408,
     "stars": 0
    },
    "shots": [
