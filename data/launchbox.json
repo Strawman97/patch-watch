@@ -2749,12 +2749,6 @@
    "region": "North America",
    "url": "https://images.launchbox-app.com/5c05d3ec-7280-471a-9262-ec20f4901140.jpg"
   },
-  "link:https://archive.org/details/pro-yakyuu-super-league-cd-pal-english": {
-   "id": "34312",
-   "name": "Pro Yakyuu Super League CD",
-   "region": "Japan",
-   "url": "https://images.launchbox-app.com/5c40ae4c-d7e1-49a9-ac15-6a57c47b2cef.jpg"
-  },
   "link:https://archive.org/details/professor_layton_ds_undub_patches#professor-layton-and-the-curious-village": {
    "id": "6869",
    "name": "Professor Layton and the Curious Village",
@@ -3001,6 +2995,12 @@
    "region": "North America",
    "url": "https://images.launchbox-app.com/4cf734c7-3312-4b01-92be-6dd5989a16d1.jpg"
   },
+  "link:https://archive.org/details/super-bombliss-dx-english-gbc-patch": {
+   "id": "171785",
+   "name": "Super Bombliss DX",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/ca3fdf4b-328d-4d48-b238-4cf180542a41.png"
+  },
   "link:https://archive.org/details/super_dragon_ball_z_ps2_undub_patch": {
    "id": "16719",
    "name": "Super Dragon Ball Z",
@@ -3096,12 +3096,6 @@
    "name": "The Sword of Etheria",
    "region": "Europe",
    "url": "https://images.launchbox-app.com/be64fda9-b00c-40e0-9914-2f9486dc8b02.jpg"
-  },
-  "link:https://archive.org/details/tokimeki_memorial_4_eng": {
-   "id": "143494",
-   "name": "Tokimeki Memorial 4",
-   "region": "Japan",
-   "url": "https://images.launchbox-app.com/12426f34-294e-49ba-9232-566cd5f1071c.jpg"
   },
   "link:https://archive.org/details/tokobot_plus_motk_undub_patch": {
    "id": "15047",
@@ -11935,6 +11929,12 @@
    "region": "Japan",
    "url": "https://images.launchbox-app.com/4d64d8db-c6de-4283-8988-f193c1d2b11c.jpg"
   },
+  "mtlgames/ore-no-dungeon-en": {
+   "id": "171371",
+   "name": "Ore no Dungeon",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/5140e7bc-cbe3-4a47-9eb8-440ba2526f14.jpg"
+  },
   "mtlgames/osu-tatakae-ouendan-en": {
    "id": "6797",
    "name": "Osu! Tatakae! Ouendan",
@@ -12054,6 +12054,12 @@
    "name": "Tsubasa Chronicle",
    "region": "Japan",
    "url": "https://images.launchbox-app.com/45d4eb6e-e858-41c9-b40e-10bba9658eff.jpg"
+  },
+  "mtlgames/twinkle-crusaders-starlit-brave-en": {
+   "id": "175224",
+   "name": "Twinkle Crusaders Starlit Brave",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/6661e42b-f29e-4f7a-9ba7-541984fb450a.jpg"
   },
   "mtlgames/weiss-schwarz-portable-en": {
    "id": "172312",
@@ -12595,6 +12601,12 @@
    "region": "Japan",
    "url": "https://images.launchbox-app.com/d22b8cfd-20e6-4679-aecc-992a5c13cc60.jpg"
   },
+  "shadwolf-labs/macross30-ps3-en": {
+   "id": "182025",
+   "name": "Macross 30: Ginga o Tsunagu Utagoe",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/f1985b19-2063-4dcf-a919-8dc655753842.jpg"
+  },
   "shadwolf-labs/megazone23-ps3-en": {
    "id": "178776",
    "name": "Megazone 23: Aoi Garland",
@@ -13100,6 +13112,6 @@
    "url": "https://images.launchbox-app.com/0bcf3ccf-273d-4678-bf8c-424ca4239ddc.jpg"
   }
  },
- "generated": "2026-12-28T11:54:38Z",
+ "generated": "2026-12-28T22:44:21Z",
  "version": 1
 }
