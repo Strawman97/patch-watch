@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2026-12-28T22:44:21Z",
+ "generated": "2026-12-29T07:25:55Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9675,6 +9675,28 @@
     "Human translation"
    ],
    "p": "Dreamcast",
+   "src": "Romhack Plaza"
+  },
+  {
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "SEGA",
+   "id": "link:https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
+   "l": "https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Saturn",
+   "src": "Romhack Plaza"
+  },
+  {
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "SEGA",
+   "id": "link:https://romhackplaza.org/translations/kono-yo-no-hate-de-koi-o-utau-shoujo-yu-no-english-translation-sega-saturn",
+   "l": "https://romhackplaza.org/translations/kono-yo-no-hate-de-koi-o-utau-shoujo-yu-no-english-translation-sega-saturn",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Saturn",
    "src": "Romhack Plaza"
   },
   {
@@ -22862,6 +22884,265 @@
    "src": "GitHub"
   },
   {
+   "d": "English fan translation of Fox Junction (PSX)",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Fox Junction",
+   "id": "mtlgames/fox-junction-en",
+   "k": "mtlgames/fox-junction-en",
+   "l": "https://github.com/mtlgames/fox-junction-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation project for Genesis of Aquarion on PlayStation 2",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Genesis of Aquarion",
+   "id": "retro-trans/genesis-of-aquarion",
+   "k": "retro-trans/genesis-of-aquarion",
+   "l": "https://github.com/retro-trans/Genesis-of-Aquarion",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Salaryman Champ: Tatakau Salaryman (PSX)",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Salaryman Champ: Tatakau Salaryman",
+   "id": "mtlgames/salaryman-champ-tatakau-salaryman-en",
+   "k": "mtlgames/salaryman-champ-tatakau-salaryman-en",
+   "l": "https://github.com/mtlgames/salaryman-champ-tatakau-salaryman-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Psychometrer Eiji (PSX)",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Psychometrer Eiji",
+   "id": "mtlgames/psychometrer-eiji-en",
+   "k": "mtlgames/psychometrer-eiji-en",
+   "l": "https://github.com/mtlgames/psychometrer-eiji-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation of Gundam Battle Chronicle for PSP (Japan, ULJS-00122).",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Gundam Battle Chronicle",
+   "id": "retro-trans/gundam-battle-chronicle",
+   "k": "retro-trans/gundam-battle-chronicle",
+   "l": "https://github.com/retro-trans/Gundam-Battle-Chronicle",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for Puyo Puyo Fever 2 (Nintendo DS)",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Puyo Puyo Fever 2",
+   "id": "the-milky-man/puyo-puyo-fever-2-english",
+   "k": "the-milky-man/puyo-puyo-fever-2-english",
+   "l": "https://github.com/the-milky-man/puyo-puyo-fever-2-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Gundam Battle Online for Sega Dreamcast",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Gundam Battle Online",
+   "id": "retro-trans/gundam-battle-online",
+   "k": "retro-trans/gundam-battle-online",
+   "l": "https://github.com/retro-trans/Gundam-Battle-Online",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Dreamcast",
+   "src": "GitHub"
+  },
+  {
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Wee",
+   "id": "mariosjaque/wee-3ds-english",
+   "k": "mariosjaque/wee-3ds-english",
+   "l": "https://github.com/mariosjaque/wee-3ds-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "3DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "Apply this to your own game ISO using the XDelta patcher. This is the original translation by Lemnisca Translations for PC, which I ported to the PS2 with significant help from Anthropic AI.",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "IO",
+   "id": "iii-nsdnt/io_ps2_english_translation_patch",
+   "k": "iii-nsdnt/io_ps2_english_translation_patch",
+   "l": "https://github.com/III-NSDNT/IO_PS2_English_Translation_Patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation patch of Aura Battler Dunbine: Seisenshi Densetsu (PlayStation)",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Aura Battler Dunbine: Seisenshi Densetsu",
+   "id": "retro-trans/aura-battler-dunbine",
+   "k": "retro-trans/aura-battler-dunbine",
+   "l": "https://github.com/retro-trans/Aura-Battler-Dunbine",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Gundam Battle Royale for PSP (ULJS-00083).",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Gundam Battle Royale",
+   "id": "retro-trans/gundam-battle-royale",
+   "k": "retro-trans/gundam-battle-royale",
+   "l": "https://github.com/retro-trans/Gundam-Battle-Royale",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Hexamoon Guardians (PSX)",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Hexamoon Guardians",
+   "id": "mtlgames/hexamoon-guardians-en",
+   "k": "mtlgames/hexamoon-guardians-en",
+   "l": "https://github.com/mtlgames/hexamoon-guardians-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of School Rumble: Neesan Jiken Desu! (PSP)",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "School Rumble: Neesan Jiken Desu!",
+   "id": "mtlgames/school-rumble-neesan-jiken-desu-en",
+   "k": "mtlgames/school-rumble-neesan-jiken-desu-en",
+   "l": "https://github.com/mtlgames/school-rumble-neesan-jiken-desu-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Hyper Crazy Climber (PSX)",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Hyper Crazy Climber",
+   "id": "mtlgames/hyper-crazy-climber-en",
+   "k": "mtlgames/hyper-crazy-climber-en",
+   "l": "https://github.com/mtlgames/hyper-crazy-climber-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation patch, toolchain, and asset generators for Nendoroid Generation (PSP / ULJS-00441)",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Nendoroidgeneng",
+   "id": "awest813/nendoroidgeneng",
+   "k": "awest813/nendoroidgeneng",
+   "l": "https://github.com/awest813/nendoroidgeneng",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Sekai wa Atashi de Mawatteru: Hikari to Yami no Princess (PSP)",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Sekai wa Atashi de Mawatteru: Hikari to Yami no Princess",
+   "id": "mtlgames/sekai-ha-atashi-de-mawatteru-en",
+   "k": "mtlgames/sekai-ha-atashi-de-mawatteru-en",
+   "l": "https://github.com/mtlgames/sekai-ha-atashi-de-mawatteru-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation patch and open-source tools for Silent Möbius: Gen'ei no Datenshi (PlayStation, SLPS-01803)",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Silent Moebius",
+   "id": "lukabratzee/silent-moebius-ps1-english",
+   "k": "lukabratzee/silent-moebius-ps1-english",
+   "l": "https://github.com/Lukabratzee/silent-moebius-ps1-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "(AI) English fan translation for Hamster Club-i on PS1",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Hamster Club-i",
+   "id": "fursoftware/hamster-club-i-english",
+   "k": "fursoftware/hamster-club-i-english",
+   "l": "https://github.com/fursoftware/hamster-club-i-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for Nobunaga no Yabou DS (Nobunaga's Ambition DS, Nintendo DS)",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Nobunaga no Yabou DS",
+   "id": "damon-daemon/nobunaga-ds-english",
+   "k": "damon-daemon/nobunaga-ds-english",
+   "l": "https://github.com/damon-daemon/nobunaga-ds-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Kurumi Miracle (PlayStation, 1997)",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Kurumi Miracle",
+   "id": "moonanon/kurumi-miracle-en",
+   "k": "moonanon/kurumi-miracle-en",
+   "l": "https://github.com/moonanon/kurumi-miracle-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Rockman ZX (Mega Man ZX) DS",
    "grp": "geo-kun",
@@ -24719,51 +25000,87 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Super Bombliss DX English Translation by cmyksoda",
-   "fa": "2026-12-28T01:22:36Z",
-   "g": "Super Bombliss DX",
-   "id": "link:https://archive.org/details/super-bombliss-dx-english-gbc-patch",
-   "l": "https://archive.org/details/super-bombliss-dx-english-gbc-patch",
+   "d": "Tokimeki Memorial 4 English Translation",
+   "fa": "2026-12-28T11:54:38Z",
+   "g": "Tokimeki Memorial 4",
+   "id": "link:https://archive.org/details/tokimeki_memorial_4_eng",
+   "l": "https://archive.org/details/tokimeki_memorial_4_eng",
    "lb": [
     "Human translation"
    ],
-   "p": "Game Boy Color",
+   "p": "PSP",
    "src": "Internet Archive"
   },
   {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.4",
-   "fa": "2026-12-28T01:22:36Z",
-   "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.4",
+   "d": "Pro Yakyuu Super League CD - English Translation - Mega CD PAL Conversion",
+   "fa": "2026-12-28T11:54:38Z",
+   "g": "Pro Yakyuu Super League CD",
+   "id": "link:https://archive.org/details/pro-yakyuu-super-league-cd-pal-english",
+   "l": "https://archive.org/details/pro-yakyuu-super-league-cd-pal-english",
    "lb": [
-    "Undub"
+    "Human translation"
    ],
-   "p": "DS",
+   "p": "Mega CD",
    "src": "Internet Archive"
   },
   {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.3",
-   "fa": "2026-12-28T01:22:36Z",
-   "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.3",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.3",
-   "lb": [
-    "Undub"
-   ],
-   "p": "DS",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.1",
+   "d": "VP CotP Voice Restoration + Undub Patch v1.4.1",
    "fa": "2026-12-28T22:44:21Z",
    "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.1",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.1",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4.1",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.4.1",
    "lb": [
     "Undub"
    ],
    "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "VP CotP Voice Restoration + Undub Patch v1.2",
+   "fa": "2026-12-28T22:44:21Z",
+   "g": "VP CotP Voice Restoration +",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.2",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.2",
+   "lb": [
+    "Undub"
+   ],
+   "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "The Legend of Zelda: Triforce of the Gods (Zelda no Densetsu: Kamigami no Triforce) — Super Famicom Instruction Manual [English Translation, SHVC-ZL]",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "The Legend of Zelda: Triforce of the Gods (Zelda no Densetsu: Kamigami no Triforce) — Super Famicom Instruction Manual",
+   "id": "link:https://archive.org/details/zelda-no-densetsu-kamigami-no-triforce-manual-english",
+   "l": "https://archive.org/details/zelda-no-densetsu-kamigami-no-triforce-manual-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "SNES",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Operation Phoenix: English 1.0 fan translation patch for Bakusou Dekotora Densetsu (PS1)",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Operation Phoenix",
+   "id": "link:https://archive.org/details/operation-phoenix-english-1.0",
+   "l": "https://archive.org/details/operation-phoenix-english-1.0",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Shining Tears Restoration + Undub v1.3",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "Shining Tears Restoration +",
+   "id": "link:https://archive.org/details/shining-tears-undub-1.3_202611",
+   "l": "https://archive.org/details/shining-tears-undub-1.3_202611",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PS2",
    "src": "Internet Archive"
   },
   {
