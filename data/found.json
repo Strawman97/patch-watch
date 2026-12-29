@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2026-12-29T07:25:55Z",
+ "generated": "2026-12-29T17:25:22Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9675,28 +9675,6 @@
     "Human translation"
    ],
    "p": "Dreamcast",
-   "src": "Romhack Plaza"
-  },
-  {
-   "fa": "2026-12-29T07:25:55Z",
-   "g": "SEGA",
-   "id": "link:https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
-   "l": "https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Saturn",
-   "src": "Romhack Plaza"
-  },
-  {
-   "fa": "2026-12-29T07:25:55Z",
-   "g": "SEGA",
-   "id": "link:https://romhackplaza.org/translations/kono-yo-no-hate-de-koi-o-utau-shoujo-yu-no-english-translation-sega-saturn",
-   "l": "https://romhackplaza.org/translations/kono-yo-no-hate-de-koi-o-utau-shoujo-yu-no-english-translation-sega-saturn",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Saturn",
    "src": "Romhack Plaza"
   },
   {
@@ -23143,6 +23121,227 @@
    "src": "GitHub"
   },
   {
+   "d": "English fan translation patch for Sangokushi DS 2 (Romance of the Three Kingdoms, Nintendo DS)",
+   "fa": "2026-12-29T17:25:22Z",
+   "g": "Sangokushi DS 2",
+   "id": "damon-daemon/sangokushi-ds-2-english",
+   "k": "damon-daemon/sangokushi-ds-2-english",
+   "l": "https://github.com/damon-daemon/sangokushi-ds-2-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "(AI) English fan translation for Hoshi de Hakken!! Tamagotchi on PS1",
+   "fa": "2026-12-29T17:25:22Z",
+   "g": "Hoshi de Hakken!! Tamagotchi",
+   "id": "fursoftware/hoshi-de-hakken-tamagotchi-english",
+   "k": "fursoftware/hoshi-de-hakken-tamagotchi-english",
+   "l": "https://github.com/fursoftware/hoshi-de-hakken-tamagotchi-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "Makes the hard parts of Batocera easy, with a controller: multi-disc games, HD texture packs, Wii U and 3DS updates and DLC, DOS, ScummVM and PC ports, ROM hacks and translations, raphnet adapters and Steam Controllers. Nearly everything ca",
+   "fa": "2026-12-29T17:25:22Z",
+   "g": "Omakasera",
+   "id": "rmach89/omakasera",
+   "k": "rmach89/omakasera",
+   "l": "https://github.com/rmach89/Omakasera",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Wii U",
+   "src": "GitHub"
+  },
+  {
+   "d": "English and Brazilian Portuguese fan patches for The House in Fata Morgana (Nintendo 3DS). Game not included.",
+   "fa": "2026-12-29T17:25:22Z",
+   "g": "House in Fata Morgana",
+   "id": "thiagoperalti/fata-morgana-3ds",
+   "k": "thiagoperalti/fata-morgana-3ds",
+   "l": "https://github.com/ThiagoPeralti/fata-morgana-3ds",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "3DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "Unofficial English patch for The War of Genesis III Part II on Windows. Original Korean game required.",
+   "fa": "2026-12-29T17:25:22Z",
+   "g": "Warofgenesis3Part2Englishpatch",
+   "id": "miquelangelfuentes/warofgenesis3part2englishpatch",
+   "k": "miquelangelfuentes/warofgenesis3part2englishpatch",
+   "l": "https://github.com/miquelangelfuentes/warofgenesis3part2englishpatch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Mega Drive",
+   "src": "GitHub"
+  },
+  {
+   "d": "Tantei Jinguji Saburo (PS2) English translation scripts and xdelta patches, built with GameTrans",
+   "fa": "2026-12-29T17:25:22Z",
+   "g": "Tantei Jinguji Saburo",
+   "id": "maliquem/tantei-jinguji-saburo-ps2-english-translation",
+   "k": "maliquem/tantei-jinguji-saburo-ps2-english-translation",
+   "l": "https://github.com/maliquem/Tantei-Jinguji-Saburo-PS2-English-Translation",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "Tantei Jinguji Saburo (PS1) English translation scripts and xdelta patches, built with GameTrans",
+   "fa": "2026-12-29T17:25:22Z",
+   "g": "Tantei Jinguji Saburo",
+   "id": "maliquem/tantei-jinguji-saburo-ps1-english-translation",
+   "k": "maliquem/tantei-jinguji-saburo-ps1-english-translation",
+   "l": "https://github.com/maliquem/Tantei-Jinguji-Saburo-PS1-English-Translation",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "An English translation patch for the Japanese exclusive Sega Saturn game, Crows",
+   "fa": "2026-12-29T17:25:22Z",
+   "g": "Crows The Battle Action",
+   "id": "exxistancedc/crows-the-battle-action-english-translation",
+   "k": "exxistancedc/crows-the-battle-action-english-translation",
+   "l": "https://github.com/ExxistanceDC/Crows-The-Battle-Action-English-Translation",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Saturn",
+   "src": "GitHub"
+  },
+  {
+   "d": "Wild Arms 2nd Ignition (PS1) English retranslation — translation scripts, comparison screenshots, and xdelta patches",
+   "fa": "2026-12-29T17:25:22Z",
+   "g": "Wild Arms 2 Retranslation",
+   "id": "maliquem/wild-arms-2-english-retranslation",
+   "k": "maliquem/wild-arms-2-english-retranslation",
+   "l": "https://github.com/maliquem/Wild-Arms-2-English-Retranslation",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation v1.0 for Record of Lodoss War: Eiyuu Sensou (Sega Mega-CD). Full script, title, menus, maps and movie subtitles. BPS and xdelta patches. AI-directed by Retch.",
+   "fa": "2026-12-29T17:25:22Z",
+   "g": "Lodoss War",
+   "id": "retcherez/lodoss-war-mega-cd-english",
+   "k": "retcherez/lodoss-war-mega-cd-english",
+   "l": "https://github.com/RetchERez/Lodoss-War-Mega-CD-English",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Mega CD",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation patch and open-source tools for Kindaichi Shounen no Jikenbo: Jigoku Yuuen Satsujin Jiken (PlayStation, SLPS-01340/01341)",
+   "fa": "2026-12-29T17:25:22Z",
+   "g": "Kindaichi Hell Park",
+   "id": "lukabratzee/kindaichi-hell-park-ps1-english",
+   "k": "lukabratzee/kindaichi-hell-park-ps1-english",
+   "l": "https://github.com/Lukabratzee/kindaichi-hell-park-ps1-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "Constructeur Python FFX PS2 PAL FR Undub 60 Hz et mode FR 60 Hz via pnatch (PCSX2)",
+   "fa": "2026-12-29T17:25:22Z",
+   "g": "Constructeur Python FFX PS2 PAL FR",
+   "id": "pelludo/ffx-ps2-pal-fr-undub-60hz",
+   "k": "pelludo/ffx-ps2-pal-fr-undub-60hz",
+   "l": "https://github.com/pelludo/ffx-ps2-pal-fr-undub-60hz",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation patch and open-source tools for Kindaichi Shounen no Jikenbo: Hihoutou, Aratanaru Sangeki (PlayStation, SLPS-00601)",
+   "fa": "2026-12-29T17:25:22Z",
+   "g": "Kindaichi Hihou Island",
+   "id": "lukabratzee/kindaichi-hihou-island-ps1-english",
+   "k": "lukabratzee/kindaichi-hihou-island-ps1-english",
+   "l": "https://github.com/Lukabratzee/kindaichi-hihou-island-ps1-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for Oz no Mahoutsukai - Another World - Rung Rung",
+   "fa": "2026-12-29T17:25:22Z",
+   "g": "Oz no Mahoutsukai",
+   "id": "suddenlythis/oz-no-mahoutsukai-another-world-rung-rung-psx-english",
+   "k": "suddenlythis/oz-no-mahoutsukai-another-world-rung-rung-psx-english",
+   "l": "https://github.com/suddenlythis/oz-no-mahoutsukai-another-world-rung-rung-psx-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Exodus Guilty (PSX)",
+   "fa": "2026-12-29T17:25:22Z",
+   "g": "Exodus Guilty",
+   "id": "mtlgames/exodus-guilty-en",
+   "k": "mtlgames/exodus-guilty-en",
+   "l": "https://github.com/mtlgames/exodus-guilty-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "Tales of the World: Radiant Mythology 2 (PSP) | English and Latin American Spanish fan translations | Final release 1.0 · Versión final 1.0",
+   "fa": "2026-12-29T17:25:22Z",
+   "g": "Tales Of The World RM2",
+   "id": "ashnard/talesoftheworldrm2-translation",
+   "k": "ashnard/talesoftheworldrm2-translation",
+   "l": "https://github.com/Ashnard/TalesOfTheWorldRM2-Translation",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for Musapey's Choco Marker (Dreamcast)",
+   "fa": "2026-12-29T17:25:22Z",
+   "g": "Musapey's Choco Marker",
+   "id": "fursoftware/choco-marker-english-patch",
+   "k": "fursoftware/choco-marker-english-patch",
+   "l": "https://github.com/fursoftware/choco-marker-english-patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Dreamcast",
+   "src": "GitHub"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Rockman ZX (Mega Man ZX) DS",
    "grp": "geo-kun",
@@ -25000,47 +25199,11 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Tokimeki Memorial 4 English Translation",
-   "fa": "2026-12-28T11:54:38Z",
-   "g": "Tokimeki Memorial 4",
-   "id": "link:https://archive.org/details/tokimeki_memorial_4_eng",
-   "l": "https://archive.org/details/tokimeki_memorial_4_eng",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "PSP",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Pro Yakyuu Super League CD - English Translation - Mega CD PAL Conversion",
-   "fa": "2026-12-28T11:54:38Z",
-   "g": "Pro Yakyuu Super League CD",
-   "id": "link:https://archive.org/details/pro-yakyuu-super-league-cd-pal-english",
-   "l": "https://archive.org/details/pro-yakyuu-super-league-cd-pal-english",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Mega CD",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.4.1",
+   "d": "VP CotP Voice Restoration + Undub Patch v1.1",
    "fa": "2026-12-28T22:44:21Z",
    "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4.1",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.4.1",
-   "lb": [
-    "Undub"
-   ],
-   "p": "DS",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.2",
-   "fa": "2026-12-28T22:44:21Z",
-   "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.2",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.2",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.1",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.1",
    "lb": [
     "Undub"
    ],
@@ -25060,23 +25223,47 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Operation Phoenix: English 1.0 fan translation patch for Bakusou Dekotora Densetsu (PS1)",
+   "d": "Super Bombliss DX English Translation by cmyksoda",
    "fa": "2026-12-29T07:25:55Z",
-   "g": "Operation Phoenix",
-   "id": "link:https://archive.org/details/operation-phoenix-english-1.0",
-   "l": "https://archive.org/details/operation-phoenix-english-1.0",
+   "g": "Super Bombliss DX",
+   "id": "link:https://archive.org/details/super-bombliss-dx-english-gbc-patch",
+   "l": "https://archive.org/details/super-bombliss-dx-english-gbc-patch",
    "lb": [
     "Human translation"
    ],
-   "p": "PS1",
+   "p": "Game Boy Color",
    "src": "Internet Archive"
   },
   {
-   "d": "Shining Tears Restoration + Undub v1.3",
+   "d": "VP CotP Voice Restoration + Undub Patch v1.4",
    "fa": "2026-12-29T07:25:55Z",
+   "g": "VP CotP Voice Restoration +",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.4",
+   "lb": [
+    "Undub"
+   ],
+   "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "VP CotP Voice Restoration + Undub Patch v1.3",
+   "fa": "2026-12-29T07:25:55Z",
+   "g": "VP CotP Voice Restoration +",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.3",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.3",
+   "lb": [
+    "Undub"
+   ],
+   "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Shining Tears Restoration + Undub v1.2",
+   "fa": "2026-12-29T17:25:22Z",
    "g": "Shining Tears Restoration +",
-   "id": "link:https://archive.org/details/shining-tears-undub-1.3_202611",
-   "l": "https://archive.org/details/shining-tears-undub-1.3_202611",
+   "id": "link:https://archive.org/details/shining-tears-undub-1.2",
+   "l": "https://archive.org/details/shining-tears-undub-1.2",
    "lb": [
     "Undub"
    ],
