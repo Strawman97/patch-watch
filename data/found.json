@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2026-12-29T23:46:56Z",
+ "generated": "2026-12-30T06:51:52Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9675,28 +9675,6 @@
     "Human translation"
    ],
    "p": "Dreamcast",
-   "src": "Romhack Plaza"
-  },
-  {
-   "fa": "2026-12-29T23:46:56Z",
-   "g": "SEGA",
-   "id": "link:https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
-   "l": "https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Saturn",
-   "src": "Romhack Plaza"
-  },
-  {
-   "fa": "2026-12-29T23:46:56Z",
-   "g": "SEGA",
-   "id": "link:https://romhackplaza.org/translations/kono-yo-no-hate-de-koi-o-utau-shoujo-yu-no-english-translation-sega-saturn",
-   "l": "https://romhackplaza.org/translations/kono-yo-no-hate-de-koi-o-utau-shoujo-yu-no-english-translation-sega-saturn",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Saturn",
    "src": "Romhack Plaza"
   },
   {
@@ -23559,6 +23537,149 @@
    "src": "GitHub"
   },
   {
+   "d": "DRAGON QUEST HEROES I-II For Nintendo Switch - English patch",
+   "fa": "2026-12-30T06:51:52Z",
+   "g": "DRAGON QUEST HEROES I-II For Nintendo Switch",
+   "id": "generic-gamers/dq-heroes-i-ii-english-patch",
+   "k": "generic-gamers/dq-heroes-i-ii-english-patch",
+   "l": "https://github.com/generic-gamers/DQ-Heroes-I-II-English-Patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Switch",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of 3x3 Eyes: Sanjiyan Henjo (PC Engine Super CD-ROM² / Arcade Card, 1994)",
+   "fa": "2026-12-30T06:51:52Z",
+   "g": "3x3 Eyes: Sanjiyan Henjo",
+   "id": "second-save/3x3-eyes-pcecd-en",
+   "k": "second-save/3x3-eyes-pcecd-en",
+   "l": "https://github.com/second-save/3x3-eyes-pcecd-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PC Engine",
+   "src": "GitHub"
+  },
+  {
+   "d": "An English patch for David Douillet Judo for the Playstation 2 that was released with no English language option.",
+   "fa": "2026-12-30T06:51:52Z",
+   "g": "David Douillet Judo",
+   "id": "trentonwr-cmd/david-douillet-judo-ps2-english-translation",
+   "k": "trentonwr-cmd/david-douillet-judo-ps2-english-translation",
+   "l": "https://github.com/trentonwr-cmd/David-Douillet-Judo-PS2-English-Translation",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Genso Suikoden: Tsumugareshi Hyakunen no Toki (PSP)",
+   "fa": "2026-12-30T06:51:52Z",
+   "g": "Genso Suikoden: Tsumugareshi Hyakunen no Toki",
+   "id": "mtlgames/genso-suikoden-tsumugareshi-hyakunen-no-toki-en",
+   "k": "mtlgames/genso-suikoden-tsumugareshi-hyakunen-no-toki-en",
+   "l": "https://github.com/mtlgames/genso-suikoden-tsumugareshi-hyakunen-no-toki-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for Macross: Do You Remember Love? Hybrid Pack game (Watashi no Kare wa Pilot 2012 / My Boyfriend's a Pilot 2012), Bandai Namco 2012, PlayStation 3 (PS3).",
+   "fa": "2026-12-30T06:51:52Z",
+   "g": "Macross: Do You Remember Love? Hybrid Pack game",
+   "id": "shadwolf-labs/macross_dyrl_myboyfriendsapilot2012-ps3-en",
+   "k": "shadwolf-labs/macross_dyrl_myboyfriendsapilot2012-ps3-en",
+   "l": "https://github.com/shadwolf-labs/macross_dyrl_myboyfriendsapilot2012-ps3-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS3",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of m [emu]: Kimi o Tsutaete (PSX)",
+   "fa": "2026-12-30T06:51:52Z",
+   "g": "m: Kimi o Tsutaete",
+   "id": "mtlgames/m-kimi-o-tsutaete-en",
+   "k": "mtlgames/m-kimi-o-tsutaete-en",
+   "l": "https://github.com/mtlgames/m-kimi-o-tsutaete-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation patch for the 3DS game Fate/kaleid liner Prisma Illya (needs your own copy of the game)",
+   "fa": "2026-12-30T06:51:52Z",
+   "g": "3DS game Fate/kaleid liner Prisma Illya",
+   "id": "azizmtg/prisma-illya-english",
+   "k": "azizmtg/prisma-illya-english",
+   "l": "https://github.com/AzizMtg/prisma-illya-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "3DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for Sangokushi DS (Romance of the Three Kingdoms, Nintendo DS)",
+   "fa": "2026-12-30T06:51:52Z",
+   "g": "Sangokushi DS",
+   "id": "damon-daemon/sangokushi-ds-english",
+   "k": "damon-daemon/sangokushi-ds-english",
+   "l": "https://github.com/damon-daemon/sangokushi-ds-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for Road Warrior 2050 (Simple 2000 Series Vol. 112: The Tousou Highway 2), D3 Publisher 2006, PlayStation 2 (PS2).",
+   "fa": "2026-12-30T06:51:52Z",
+   "g": "Road Warrior 2050",
+   "id": "shadwolf-labs/roadwarrior2050-ps2-en",
+   "k": "shadwolf-labs/roadwarrior2050-ps2-en",
+   "l": "https://github.com/shadwolf-labs/roadwarrior2050-ps2-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for Uchuu Senkan Yamato: Iscandar e no Tsuioku (Space Battleship Yamato: Reminiscences of Iscandar), Bandai/BEC 2004, PlayStation 2 (PS2).",
+   "fa": "2026-12-30T06:51:52Z",
+   "g": "Yamato1",
+   "id": "shadwolf-labs/yamato1-ps2-en",
+   "k": "shadwolf-labs/yamato1-ps2-en",
+   "l": "https://github.com/shadwolf-labs/yamato1-ps2-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation patch for Nobunaga no Yabou: Shouseiroku with Power-Up Kit (PlayStation)",
+   "fa": "2026-12-30T06:51:52Z",
+   "g": "Nobunaga no Yabou: Shouseiroku with Power-Up Kit",
+   "id": "damon-daemon/nobunaga-shouseiroku-puk-english",
+   "k": "damon-daemon/nobunaga-shouseiroku-puk-english",
+   "l": "https://github.com/damon-daemon/nobunaga-shouseiroku-puk-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Rockman ZX (Mega Man ZX) DS",
    "grp": "geo-kun",
@@ -25428,35 +25549,11 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Tokimeki Memorial 4 English Translation",
-   "fa": "2026-12-29T17:25:22Z",
-   "g": "Tokimeki Memorial 4",
-   "id": "link:https://archive.org/details/tokimeki_memorial_4_eng",
-   "l": "https://archive.org/details/tokimeki_memorial_4_eng",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "PSP",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Pro Yakyuu Super League CD - English Translation - Mega CD PAL Conversion",
-   "fa": "2026-12-29T17:25:22Z",
-   "g": "Pro Yakyuu Super League CD",
-   "id": "link:https://archive.org/details/pro-yakyuu-super-league-cd-pal-english",
-   "l": "https://archive.org/details/pro-yakyuu-super-league-cd-pal-english",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Mega CD",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.4.1",
+   "d": "VP CotP Voice Restoration + Undub Patch v1.1",
    "fa": "2026-12-29T23:46:56Z",
    "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4.1",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.4.1",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.1",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.1",
    "lb": [
     "Undub"
    ],
@@ -25464,27 +25561,63 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Operation Phoenix: English 1.0 fan translation patch for Bakusou Dekotora Densetsu (PS1)",
-   "fa": "2026-12-29T23:46:56Z",
-   "g": "Operation Phoenix",
-   "id": "link:https://archive.org/details/operation-phoenix-english-1.0",
-   "l": "https://archive.org/details/operation-phoenix-english-1.0",
+   "d": "Super Bombliss DX English Translation by cmyksoda",
+   "fa": "2026-12-30T06:51:52Z",
+   "g": "Super Bombliss DX",
+   "id": "link:https://archive.org/details/super-bombliss-dx-english-gbc-patch",
+   "l": "https://archive.org/details/super-bombliss-dx-english-gbc-patch",
    "lb": [
     "Human translation"
    ],
-   "p": "PS1",
+   "p": "Game Boy Color",
    "src": "Internet Archive"
   },
   {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.2",
-   "fa": "2026-12-29T23:46:56Z",
+   "d": "VP CotP Voice Restoration + Undub Patch v1.4",
+   "fa": "2026-12-30T06:51:52Z",
    "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.2",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.2",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.4",
    "lb": [
     "Undub"
    ],
    "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "VP CotP Voice Restoration + Undub Patch v1.3",
+   "fa": "2026-12-30T06:51:52Z",
+   "g": "VP CotP Voice Restoration +",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.3",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.3",
+   "lb": [
+    "Undub"
+   ],
+   "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Shining Tears Restoration + Undub v1.3",
+   "fa": "2026-12-30T06:51:52Z",
+   "g": "Shining Tears Restoration +",
+   "id": "link:https://archive.org/details/shining-tears-undub-1.3_202611",
+   "l": "https://archive.org/details/shining-tears-undub-1.3_202611",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PS2",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Shining Tears Restoration + Undub v1.2",
+   "fa": "2026-12-30T06:51:52Z",
+   "g": "Shining Tears Restoration +",
+   "id": "link:https://archive.org/details/shining-tears-undub-1.2",
+   "l": "https://archive.org/details/shining-tears-undub-1.2",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PS2",
    "src": "Internet Archive"
   },
   {
@@ -26697,19 +26830,6 @@
     "Human translation"
    ],
    "p": "PC Engine CD",
-   "src": "Credited on CDRomance"
-  },
-  {
-   "fa": "2026-10-23T17:17:32Z",
-   "g": "Genso Suikoden: Tsumugareshi Hyakunen no Toki",
-   "grp": "Twisted Phoenix Game Translation",
-   "id": "link:https://suikodenwoven.website",
-   "jp": "幻想水滸伝 紡がれし百年の時",
-   "l": "https://suikodenwoven.website",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "PSP",
    "src": "Credited on CDRomance"
   },
   {

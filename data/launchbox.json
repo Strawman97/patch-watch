@@ -421,6 +421,12 @@
    "region": "Japan",
    "url": "https://images.launchbox-app.com/70af30cc-7d10-4e35-8d0d-6670c6fd81ff.jpg"
   },
+  "damon-daemon/nobunaga-shouseiroku-puk-english": {
+   "id": "225492",
+   "name": "Nobunaga no Yabou: Shouseiroku with Power-Up Kit",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/2a3404f8-5353-4c37-9a56-afb10d3c0bc3.jpg"
+  },
   "damon-daemon/nobunaga-soutenroku-puk-english": {
    "id": "443183",
    "name": "Nobunaga no Yabou: Soutenroku with Power-Up Kit",
@@ -480,6 +486,12 @@
    "name": "Rekishi Simulation Game: Sangokushi DS 3",
    "region": "Japan",
    "url": "https://images.launchbox-app.com/cbe79512-3bb3-49b4-a6a1-998017702eae.jpg"
+  },
+  "damon-daemon/sangokushi-ds-english": {
+   "id": "185428",
+   "name": "Rekishi Simulation Game: Sangokushi DS",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/dc0305f4-e87e-4b11-804a-75e8dcc82ee7.png"
   },
   "damon-daemon/sangokushi-eiketsuden-english": {
    "id": "162247",
@@ -2797,12 +2809,6 @@
    "region": "North America",
    "url": "https://images.launchbox-app.com/5c05d3ec-7280-471a-9262-ec20f4901140.jpg"
   },
-  "link:https://archive.org/details/pro-yakyuu-super-league-cd-pal-english": {
-   "id": "34312",
-   "name": "Pro Yakyuu Super League CD",
-   "region": "Japan",
-   "url": "https://images.launchbox-app.com/5c40ae4c-d7e1-49a9-ac15-6a57c47b2cef.jpg"
-  },
   "link:https://archive.org/details/professor_layton_ds_undub_patches#professor-layton-and-the-curious-village": {
    "id": "6869",
    "name": "Professor Layton and the Curious Village",
@@ -3049,6 +3055,12 @@
    "region": "North America",
    "url": "https://images.launchbox-app.com/4cf734c7-3312-4b01-92be-6dd5989a16d1.jpg"
   },
+  "link:https://archive.org/details/super-bombliss-dx-english-gbc-patch": {
+   "id": "171785",
+   "name": "Super Bombliss DX",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/ca3fdf4b-328d-4d48-b238-4cf180542a41.png"
+  },
   "link:https://archive.org/details/super_dragon_ball_z_ps2_undub_patch": {
    "id": "16719",
    "name": "Super Dragon Ball Z",
@@ -3144,12 +3156,6 @@
    "name": "The Sword of Etheria",
    "region": "Europe",
    "url": "https://images.launchbox-app.com/be64fda9-b00c-40e0-9914-2f9486dc8b02.jpg"
-  },
-  "link:https://archive.org/details/tokimeki_memorial_4_eng": {
-   "id": "143494",
-   "name": "Tokimeki Memorial 4",
-   "region": "Japan",
-   "url": "https://images.launchbox-app.com/12426f34-294e-49ba-9232-566cd5f1071c.jpg"
   },
   "link:https://archive.org/details/tokobot_plus_motk_undub_patch": {
    "id": "15047",
@@ -4494,12 +4500,6 @@
    "name": "Summon Night: Craft Sword Monogatari: Hajimari no Ishi",
    "region": "Japan",
    "url": "https://images.launchbox-app.com/21d94d34-7e10-4d20-b247-31cb25bcc35b.jpg"
-  },
-  "link:https://suikodenwoven.website": {
-   "id": "171056",
-   "name": "Genso Suikoden: Tsumugareshi Hyakunen no Toki",
-   "region": "Japan",
-   "url": "https://images.launchbox-app.com/d24b9d00-77ee-4909-98e6-624a82326fd4.jpg"
   },
   "link:https://tongariboushipatchtool.wordpress.com/2026/05/10/new-release-yay": {
    "id": "191534",
@@ -11857,6 +11857,12 @@
    "region": "Japan",
    "url": "https://images.launchbox-app.com/e77a2850-96bd-402d-9a9b-2d21e0577fc3.jpg"
   },
+  "mtlgames/genso-suikoden-tsumugareshi-hyakunen-no-toki-en": {
+   "id": "171056",
+   "name": "Genso Suikoden: Tsumugareshi Hyakunen no Toki",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/d24b9d00-77ee-4909-98e6-624a82326fd4.jpg"
+  },
   "mtlgames/geometry-duel-en": {
    "id": "185504",
    "name": "Geometry Duel",
@@ -11964,6 +11970,12 @@
    "name": "Lunar Wing: Toki O Koeta Seisen",
    "region": "Japan",
    "url": "https://images.launchbox-app.com/246a20d8-a0b2-4b29-a794-6d0fe93afaa3.jpg"
+  },
+  "mtlgames/m-kimi-o-tsutaete-en": {
+   "id": "186195",
+   "name": "m: Kimi o Tsutaete",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/7f511daf-bd86-492f-8470-1b7e2a187ce2.jpg"
   },
   "mtlgames/meru-purana-en": {
    "id": "160285",
@@ -13117,6 +13129,12 @@
    "region": "Japan",
    "url": "https://images.launchbox-app.com/30030486-1f24-4bf2-83e2-f671abc664a3.jpg"
   },
+  "trentonwr-cmd/david-douillet-judo-ps2-english-translation": {
+   "id": "139401",
+   "name": "David Douillet Judo",
+   "region": "Europe",
+   "url": "https://images.launchbox-app.com/cdd6bc79-f111-463a-9385-0b90bf7e6e6a.jpg"
+  },
   "trumisery/seiryuu_densetsu_monbit_-pcecd-eng-trumisery-": {
    "id": "156822",
    "name": "Seiryuu Densetsu Monbit",
@@ -13286,6 +13304,6 @@
    "url": "https://images.launchbox-app.com/0bcf3ccf-273d-4678-bf8c-424ca4239ddc.jpg"
   }
  },
- "generated": "2026-12-29T23:46:56Z",
+ "generated": "2026-12-30T06:51:52Z",
  "version": 1
 }
