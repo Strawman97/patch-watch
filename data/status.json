@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-31T17:22:38Z",
+ "generated": "2026-12-31T23:44:50Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -1849,7 +1849,7 @@
     "lang": "Python",
     "pushed": "2026-12-30T01:24:34Z",
     "size": 198,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -3303,7 +3303,7 @@
     "lang": "Assembly",
     "pushed": "2026-11-03T23:49:04Z",
     "size": 7717,
-    "stars": 69
+    "stars": 70
    },
    "shots": [
     "https://raw.githubusercontent.com/ButThouMust/kamaitachi-sfc-english/HEAD/repo%20images/title%20screen%20screenshot.png",
@@ -4449,7 +4449,7 @@
     "full": "damon-daemon/nobunaga-shouseiroku-puk-english",
     "lang": "Python",
     "pushed": "2026-12-31T17:20:55Z",
-    "size": 1111,
+    "size": 1110,
     "stars": 1
    },
    "shots": [
@@ -6262,6 +6262,40 @@
     "https://raw.githubusercontent.com/DorkCraft/derby-stallion-96-english/HEAD/screenshots/02-paddock.png",
     "https://raw.githubusercontent.com/DorkCraft/derby-stallion-96-english/HEAD/screenshots/07-podium.png",
     "https://raw.githubusercontent.com/DorkCraft/derby-stallion-96-english/HEAD/screenshots/08-winner.png"
+   ]
+  },
+  "dorkcraft/taikou-risshiden-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-31T12:08:18Z",
+    "pre": true,
+    "tag": "v0.12-beta",
+    "url": "https://github.com/DorkCraft/taikou-risshiden-english/releases/tag/v0.12-beta"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-31T11:48:18Z",
+    "desc": "English fan translation patch for Taikou Risshiden (Super Famicom, 1993)",
+    "full": "DorkCraft/taikou-risshiden-english",
+    "lang": null,
+    "pushed": "2026-12-31T12:08:18Z",
+    "size": 210,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/DorkCraft/taikou-risshiden-english/HEAD/screenshots/01-title.png",
+    "https://raw.githubusercontent.com/DorkCraft/taikou-risshiden-english/HEAD/screenshots/02-abilities.png",
+    "https://raw.githubusercontent.com/DorkCraft/taikou-risshiden-english/HEAD/screenshots/03-map.png",
+    "https://raw.githubusercontent.com/DorkCraft/taikou-risshiden-english/HEAD/screenshots/04-council.png",
+    "https://raw.githubusercontent.com/DorkCraft/taikou-risshiden-english/HEAD/screenshots/05-war-camp.png",
+    "https://raw.githubusercontent.com/DorkCraft/taikou-risshiden-english/HEAD/screenshots/06-siege.png"
    ]
   },
   "dorothymothercomputer/eldoradogate-english": {
@@ -13593,8 +13627,8 @@
     "desc": "",
     "full": "mariosjaque/wee-3ds-english",
     "lang": "Python",
-    "pushed": "2026-12-30T07:31:18Z",
-    "size": 357,
+    "pushed": "2026-12-31T22:15:00Z",
+    "size": 371,
     "stars": 0
    },
    "shots": []
@@ -13610,10 +13644,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-31T17:21:50Z",
+    "date": "2026-12-31T21:10:14Z",
     "pre": false,
-    "tag": "StudyBoy5GB_0.9",
-    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy5GB_0.9"
+    "tag": "DonQuijoteRidesGBC_0.9",
+    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DonQuijoteRidesGBC_0.9"
    },
    "repo": {
     "archived": false,
@@ -13621,8 +13655,8 @@
     "desc": "Game Boy and Game Boy Color translations made by Claude - Opus 5.5",
     "full": "mariovirgili/Gameboy-AI_Translation",
     "lang": null,
-    "pushed": "2026-12-31T17:21:50Z",
-    "size": 110,
+    "pushed": "2026-12-31T23:26:45Z",
+    "size": 113,
     "stars": 4
    },
    "shots": []
@@ -13649,8 +13683,8 @@
     "desc": "Mirror of Game Boy / Game Boy Color translation patches (.bps / .ips), updated daily",
     "full": "mariovirgili/Gameboy_bps_repo",
     "lang": "Python",
-    "pushed": "2026-12-31T15:51:48Z",
-    "size": 78780,
+    "pushed": "2026-12-31T23:25:47Z",
+    "size": 83004,
     "stars": 0
    },
    "shots": []
@@ -17482,6 +17516,37 @@
    },
    "shots": []
   },
+  "moonanon/breath-of-fire-1-en": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-31T17:06:30Z",
+    "desc": "English fan translation of Breath of Fire: The Dragon Warrior (Game Boy Advance)",
+    "full": "moonanon/breath-of-fire-1-en",
+    "lang": "Python",
+    "pushed": "2026-12-31T19:38:06Z",
+    "size": 516,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/moonanon/breath-of-fire-1-en/HEAD/docs/screenshots/title.png",
+    "https://raw.githubusercontent.com/moonanon/breath-of-fire-1-en/HEAD/docs/screenshots/dream.png",
+    "https://raw.githubusercontent.com/moonanon/breath-of-fire-1-en/HEAD/docs/screenshots/fire.png",
+    "https://raw.githubusercontent.com/moonanon/breath-of-fire-1-en/HEAD/docs/screenshots/battle.png",
+    "https://raw.githubusercontent.com/moonanon/breath-of-fire-1-en/HEAD/docs/screenshots/world.png",
+    "https://raw.githubusercontent.com/moonanon/breath-of-fire-1-en/HEAD/docs/screenshots/menu.png"
+   ]
+  },
   "moonanon/elkrone-no-atelier-en": {
    "noRelease": true,
    "readme": {
@@ -19337,7 +19402,7 @@
     "lang": "Python",
     "pushed": "2026-12-31T15:29:43Z",
     "size": 2500,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -20149,6 +20214,40 @@
     "stars": 0
    },
    "shots": []
+  },
+  "mtlgames/mahou-shoujo-lyrical-nanoha-as-portable-dl-magazine-digital-nanoha-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-31T11:06:35Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/mahou-shoujo-lyrical-nanoha-as-portable-dl-magazine-digital-nanoha-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-31T10:58:05Z",
+    "desc": "English fan translation of Magical Girl Lyrical Nanoha A's Portable: DL Magazine Digital Nanoha (PSP)",
+    "full": "mtlgames/mahou-shoujo-lyrical-nanoha-as-portable-dl-magazine-digital-nanoha-en",
+    "lang": "Python",
+    "pushed": "2026-12-31T11:06:35Z",
+    "size": 1354,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/mtlgames/mahou-shoujo-lyrical-nanoha-as-portable-dl-magazine-digital-nanoha-en/HEAD/docs/screenshots/01-title.png",
+    "https://raw.githubusercontent.com/mtlgames/mahou-shoujo-lyrical-nanoha-as-portable-dl-magazine-digital-nanoha-en/HEAD/docs/screenshots/02-menu.png",
+    "https://raw.githubusercontent.com/mtlgames/mahou-shoujo-lyrical-nanoha-as-portable-dl-magazine-digital-nanoha-en/HEAD/docs/screenshots/03-clock-settings.png",
+    "https://raw.githubusercontent.com/mtlgames/mahou-shoujo-lyrical-nanoha-as-portable-dl-magazine-digital-nanoha-en/HEAD/docs/screenshots/04-controls.png"
+   ]
   },
   "mtlgames/meru-purana-en": {
    "assetOs": {},
@@ -22491,6 +22590,42 @@
     "https://raw.githubusercontent.com/Nrlemo/2nd-Super-Robot-Wars-Original-Generation/HEAD/screenshots/gallery/22-pilot-stats.png"
    ]
   },
+  "nrlemo/after-ps2-english-patch": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-31T15:57:14Z",
+    "pre": true,
+    "tag": "beta1",
+    "url": "https://github.com/Nrlemo/After-PS2-English-Patch/releases/tag/beta1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-31T05:44:18Z",
+    "desc": "English fan translation of After... ~Wasureenu Kizuna~ (PS2, SLPM-65481). Beta xdelta patch, install guide and screenshots. Variable-width font, translated script and menu graphics.",
+    "full": "Nrlemo/After-PS2-English-Patch",
+    "lang": "Shell",
+    "pushed": "2026-12-31T16:01:38Z",
+    "size": 14938,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Nrlemo/After-PS2-English-Patch/HEAD/screenshots/gallery/01-title.png",
+    "https://raw.githubusercontent.com/Nrlemo/After-PS2-English-Patch/HEAD/screenshots/gallery/05-date-card.png",
+    "https://raw.githubusercontent.com/Nrlemo/After-PS2-English-Patch/HEAD/screenshots/gallery/03-wake-up.png",
+    "https://raw.githubusercontent.com/Nrlemo/After-PS2-English-Patch/HEAD/screenshots/gallery/07-nagisa-kanami.png",
+    "https://raw.githubusercontent.com/Nrlemo/After-PS2-English-Patch/HEAD/screenshots/gallery/08-academy.png",
+    "https://raw.githubusercontent.com/Nrlemo/After-PS2-English-Patch/HEAD/screenshots/gallery/14-choices.png"
+   ]
+  },
   "nrlemo/dungeon-travelers-2-psp-english-patch": {
    "assetOs": {},
    "readme": {
@@ -23335,8 +23470,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-31T16:00:01Z",
-    "size": 1164,
+    "pushed": "2026-12-31T21:13:33Z",
+    "size": 1389,
     "stars": 2
    },
    "shots": []
@@ -23757,6 +23892,44 @@
    },
    "shots": []
   },
+  "prock78/dragon-knight-graffiti-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Complete",
+     "ex": {
+      "fixes": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-31T10:18:37Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/Prock78/Dragon-Knight-Graffiti-English/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-31T10:12:42Z",
+    "desc": "Unofficial English translation of Dragon Knight & Graffiti (1995) for PC Engine Super CD-ROM², featuring a standalone multiplatform patcher. ",
+    "full": "Prock78/Dragon-Knight-Graffiti-English",
+    "lang": null,
+    "pushed": "2026-12-31T11:39:28Z",
+    "size": 283,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/Prock78/Dragon-Knight-Graffiti-English/HEAD/Dragon%20Knight%20-%20TOWN%20CONFIG%20V2-0001.png",
+    "https://raw.githubusercontent.com/Prock78/Dragon-Knight-Graffiti-English/HEAD/Dragon%20Knight%20%26%20Graffiti%20%28English%20v1.0%29-0000.png",
+    "https://raw.githubusercontent.com/Prock78/Dragon-Knight-Graffiti-English/HEAD/Dragon%20Knight%20%26%20Graffiti%20%28English%20v1.0%29-0006.png",
+    "https://raw.githubusercontent.com/Prock78/Dragon-Knight-Graffiti-English/HEAD/Dragon%20Knight%20%26%20Graffiti%20%28English%20v1.0%29-0008.png",
+    "https://raw.githubusercontent.com/Prock78/Dragon-Knight-Graffiti-English/HEAD/Dragon%20Knight%20%26%20Graffiti%20%28English%20v1.0%29-0013.png",
+    "https://raw.githubusercontent.com/Prock78/Dragon-Knight-Graffiti-English/HEAD/Dragon%20Knight%20%26%20Graffiti%20%28English%20v1.0%29-0016.png"
+   ]
+  },
   "promptpirate-x/evangelion-64-english": {
    "assetOs": {},
    "readme": {
@@ -24109,10 +24282,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-31T16:27:38Z",
+    "date": "2026-12-31T18:19:00Z",
     "pre": false,
-    "tag": "v1.3.3",
-    "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v1.3.3"
+    "tag": "v1.3.4",
+    "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v1.3.4"
    },
    "repo": {
     "archived": false,
@@ -24120,9 +24293,9 @@
     "desc": "Breath of Fire III (PlayStation: American, Japanese, French or German disc) as a native game for Windows, Linux and Android: fast loading, widescreen up to 48:9, sharp 3D, smooth motion, touch, save states, rewind, maps, warp, Field Guide, randomizer, Archipelago, hacks and translations. Bring your own disc.",
     "full": "rages4calm/BreathOfFire3PSXRecomp",
     "lang": "C++",
-    "pushed": "2026-12-31T16:11:34Z",
-    "size": 14631,
-    "stars": 95
+    "pushed": "2026-12-31T18:09:33Z",
+    "size": 14634,
+    "stars": 98
    },
    "shots": [
     "https://raw.githubusercontent.com/rages4calm/BreathOfFire3PSXRecomp/HEAD/docs/images/ultrawide-harbor.jpg",
@@ -24162,7 +24335,7 @@
     "lang": "C",
     "pushed": "2026-12-31T15:33:50Z",
     "size": 6310,
-    "stars": 68
+    "stars": 69
    },
    "shots": [
     "https://raw.githubusercontent.com/rages4calm/BreathOfFireSNESRecomp/HEAD/docs/images/world-map.png",
@@ -24188,10 +24361,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-31T00:34:37Z",
+    "date": "2026-12-31T19:32:12Z",
     "pre": false,
-    "tag": "v0.10.68",
-    "url": "https://github.com/rams95blue/rawdanger-recomp/releases/tag/v0.10.68"
+    "tag": "v0.10.71",
+    "url": "https://github.com/rams95blue/rawdanger-recomp/releases/tag/v0.10.71"
    },
    "repo": {
     "archived": false,
@@ -24199,8 +24372,8 @@
     "desc": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements and more.",
     "full": "rams95blue/rawdanger-recomp",
     "lang": "C++",
-    "pushed": "2026-12-31T02:45:38Z",
-    "size": 54919,
+    "pushed": "2026-12-31T23:21:45Z",
+    "size": 57410,
     "stars": 16
    },
    "shots": [
@@ -24458,7 +24631,7 @@
     "full": "Renascene/PSPCatalog-Localization-Index",
     "lang": null,
     "pushed": "2026-12-31T16:44:06Z",
-    "size": 16,
+    "size": 17,
     "stars": 0
    },
    "shots": []
@@ -25341,6 +25514,36 @@
     "https://raw.githubusercontent.com/retro-trans/Kengo-3/HEAD/docs/social-preview.jpg"
    ]
   },
+  "retro-trans/kinnikuman-muscle-generations": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "restore": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-31T07:39:46Z",
+    "pre": false,
+    "tag": "v0.8.0",
+    "url": "https://github.com/retro-trans/Kinnikuman-Muscle-Generations/releases/tag/v0.8.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-31T06:57:16Z",
+    "desc": "English fan translation of Kinnikuman Muscle Generations for PSP (ULJS-00046 v1.02).",
+    "full": "retro-trans/Kinnikuman-Muscle-Generations",
+    "lang": "Python",
+    "pushed": "2026-12-31T07:39:33Z",
+    "size": 480,
+    "stars": 0
+   },
+   "shots": []
+  },
   "retro-trans/marionette-handler": {
    "assetOs": {},
    "readme": {
@@ -25424,6 +25627,37 @@
     "pushed": "2026-12-31T00:25:57Z",
     "size": 329,
     "stars": 0
+   },
+   "shots": []
+  },
+  "retro-trans/nadesico-the-mission": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "restore": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-31T07:12:49Z",
+    "pre": false,
+    "tag": "v0.8.0",
+    "url": "https://github.com/retro-trans/Nadesico-the-Mission/releases/tag/v0.8.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-31T06:41:15Z",
+    "desc": "English fan translation of Martian Successor Nadesico: The Mission for Dreamcast",
+    "full": "retro-trans/Nadesico-the-Mission",
+    "lang": "Python",
+    "pushed": "2026-12-31T07:12:49Z",
+    "size": 840,
+    "stars": 1
    },
    "shots": []
   },
@@ -25664,6 +25898,35 @@
    },
    "shots": []
   },
+  "retro-trans/srw-sc2": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-31T14:28:31Z",
+    "pre": false,
+    "tag": "v0.8.0",
+    "url": "https://github.com/retro-trans/SRW-SC2/releases/tag/v0.8.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-31T14:22:12Z",
+    "desc": "English fan translation of Super Robot Wars Scramble Commander the 2nd for PlayStation 2 (SLPS-25750)",
+    "full": "retro-trans/SRW-SC2",
+    "lang": "Python",
+    "pushed": "2026-12-31T14:28:30Z",
+    "size": 4067,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/retro-trans/SRW-SC2/HEAD/work/ui/release/command-bar.png"
+   ]
+  },
   "retro-trans/sunrise-eiyuutan-2": {
    "assetOs": {},
    "readme": {
@@ -25819,6 +26082,69 @@
     "stars": 4
    },
    "shots": []
+  },
+  "retro-trans/world-neverland-2-plus": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {
+      "gfx": true,
+      "restore": true,
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-31T14:55:42Z",
+    "pre": false,
+    "tag": "v0.8.0",
+    "url": "https://github.com/retro-trans/World-Neverland-2-Plus/releases/tag/v0.8.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-31T14:13:46Z",
+    "desc": "English fan translation of World Neverland 2 Plus for Dreamcast (Japan, T5303M V1.001)",
+    "full": "retro-trans/World-Neverland-2-Plus",
+    "lang": "Python",
+    "pushed": "2026-12-31T14:55:42Z",
+    "size": 1728,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "retro-trans/zoids-tactics": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-31T14:23:38Z",
+    "pre": false,
+    "tag": "v0.8.0",
+    "url": "https://github.com/retro-trans/Zoids-Tactics/releases/tag/v0.8.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-31T14:18:19Z",
+    "desc": "English fan translation of Zoids Tactics for PlayStation 2 (SLPM-66007)",
+    "full": "retro-trans/Zoids-Tactics",
+    "lang": "Python",
+    "pushed": "2026-12-31T14:23:38Z",
+    "size": 4650,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/retro-trans/Zoids-Tactics/HEAD/work/ui/en/intermission.png"
+   ]
   },
   "retrogamingreloaded/black-matrix-translation": {
    "assetOs": {},
@@ -26117,6 +26443,7 @@
    "assetOs": {},
    "readme": {
     "patch": {
+     "cov": "Menus only",
      "ex": {
       "gfx": true
      }
@@ -26125,10 +26452,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-31T16:12:27Z",
+    "date": "2026-12-31T17:58:56Z",
     "pre": false,
-    "tag": "v2.10.1",
-    "url": "https://github.com/rmach89/Omakasera/releases/tag/v2.10.1"
+    "tag": "v2.11.1",
+    "url": "https://github.com/rmach89/Omakasera/releases/tag/v2.11.1"
    },
    "repo": {
     "archived": false,
@@ -26136,8 +26463,8 @@
     "desc": "Makes the hard parts of Batocera easy, with a controller: multi-disc games, HD texture packs, Wii U and 3DS updates and DLC, DOS, ScummVM and PC ports, ROM hacks and translations, raphnet adapters and Steam Controllers. Nearly everything can be undone.",
     "full": "rmach89/Omakasera",
     "lang": "Python",
-    "pushed": "2026-12-31T16:12:26Z",
-    "size": 11325,
+    "pushed": "2026-12-31T17:58:55Z",
+    "size": 11525,
     "stars": 0
    },
    "shots": [
@@ -27639,7 +27966,7 @@
     "lang": "Python",
     "pushed": "2026-12-30T03:33:31Z",
     "size": 7809,
-    "stars": 3
+    "stars": 4
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/smt-if-english/HEAD/docs/opening.gif",
@@ -32334,6 +32661,42 @@
     "https://raw.githubusercontent.com/suddenlythis/purumui-purumui-psx-english/HEAD/screenshots/08-goddess-temple.png"
    ]
   },
+  "suddenlythis/revive-sosei-dreamcast-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-29T22:42:58Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/suddenlythis/revive-sosei-dreamcast-english/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-29T22:42:14Z",
+    "desc": "English fan translation patch for Revive... Sosei",
+    "full": "suddenlythis/revive-sosei-dreamcast-english",
+    "lang": null,
+    "pushed": "2026-12-31T08:15:30Z",
+    "size": 2233,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/suddenlythis/revive-sosei-dreamcast-english/HEAD/screenshots/01_title.png",
+    "https://raw.githubusercontent.com/suddenlythis/revive-sosei-dreamcast-english/HEAD/screenshots/02_prologue.png",
+    "https://raw.githubusercontent.com/suddenlythis/revive-sosei-dreamcast-english/HEAD/screenshots/03_lobby.png",
+    "https://raw.githubusercontent.com/suddenlythis/revive-sosei-dreamcast-english/HEAD/screenshots/04_command_bar.png",
+    "https://raw.githubusercontent.com/suddenlythis/revive-sosei-dreamcast-english/HEAD/screenshots/05_name_entry.png",
+    "https://raw.githubusercontent.com/suddenlythis/revive-sosei-dreamcast-english/HEAD/screenshots/06_cliff.png"
+   ]
+  },
   "suddenlythis/robinlloyd-psx-english": {
    "assetOs": {},
    "readme": {
@@ -34338,10 +34701,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T21:36:51Z",
+    "date": "2026-12-31T22:04:45Z",
     "pre": false,
-    "tag": "v1.1.0",
-    "url": "https://github.com/Wii-Patches/And-Kensaku-Patch/releases/tag/v1.1.0"
+    "tag": "v1.1.1",
+    "url": "https://github.com/Wii-Patches/And-Kensaku-Patch/releases/tag/v1.1.1"
    },
    "repo": {
     "archived": false,
@@ -34349,8 +34712,8 @@
     "desc": "WIP: English translation patch for And-Kensaku (Wii)",
     "full": "Wii-Patches/And-Kensaku-Patch",
     "lang": "Python",
-    "pushed": "2026-12-28T22:31:21Z",
-    "size": 1964,
+    "pushed": "2026-12-31T23:11:33Z",
+    "size": 1969,
     "stars": 4
    },
    "shots": []
@@ -34405,7 +34768,7 @@
     "desc": "English translation patch for Chindōchū!! Pōru no Daibōken (珍道中!!ポールの大冒険) (WiiWare)",
     "full": "Wii-Patches/Pauls-Great-Adventure-Patch",
     "lang": "Python",
-    "pushed": "2026-12-19T21:37:02Z",
+    "pushed": "2026-12-31T23:12:34Z",
     "size": 61,
     "stars": 3
    },
@@ -34440,8 +34803,8 @@
     "desc": "English fan translation patch for SD Gundam G Generation DS (NDS)",
     "full": "Xales67/ggds-english",
     "lang": null,
-    "pushed": "2026-12-31T13:31:11Z",
-    "size": 7870,
+    "pushed": "2026-12-31T17:54:51Z",
+    "size": 7872,
     "stars": 0
    },
    "shots": [
