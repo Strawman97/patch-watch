@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2026-12-31T23:44:50Z",
+ "generated": "2027-01-01T07:16:58Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9686,28 +9686,6 @@
     "Human translation"
    ],
    "p": "PC Engine CD",
-   "src": "Romhack Plaza"
-  },
-  {
-   "fa": "2026-12-31T23:44:50Z",
-   "g": "SEGA",
-   "id": "link:https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
-   "l": "https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Saturn",
-   "src": "Romhack Plaza"
-  },
-  {
-   "fa": "2026-12-31T23:44:50Z",
-   "g": "SEGA",
-   "id": "link:https://romhackplaza.org/translations/kono-yo-no-hate-de-koi-o-utau-shoujo-yu-no-english-translation-sega-saturn",
-   "l": "https://romhackplaza.org/translations/kono-yo-no-hate-de-koi-o-utau-shoujo-yu-no-english-translation-sega-saturn",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Saturn",
    "src": "Romhack Plaza"
   },
   {
@@ -24479,6 +24457,375 @@
    "src": "GitHub"
   },
   {
+   "d": "Unofficial native Windows port of Magic: The Gathering for Dreamcast. Standalone Builder and RecompLauncher support, with English or original Japanese tutorial narration.",
+   "fa": "2026-12-31T23:44:50Z",
+   "g": "Mtg Dreamcast Recomp",
+   "id": "matrixblad77/mtg-dreamcast-recomp",
+   "k": "matrixblad77/mtg-dreamcast-recomp",
+   "l": "https://github.com/matrixblad77/mtg-dreamcast-recomp",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Dreamcast",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Dengeki Gakuen RPG: Cross of Venus (NDS)",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Dengeki Gakuen RPG: Cross of Venus",
+   "id": "mtlgames/dengeki-gakuen-rpg-cross-of-venus-en",
+   "k": "mtlgames/dengeki-gakuen-rpg-cross-of-venus-en",
+   "l": "https://github.com/mtlgames/dengeki-gakuen-rpg-cross-of-venus-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of TV Animation X: Unmei no Sentaku (PSX)",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "TV Animation X: Unmei no Sentaku",
+   "id": "mtlgames/tv-animation-x-unmei-no-sentaku-en",
+   "k": "mtlgames/tv-animation-x-unmei-no-sentaku-en",
+   "l": "https://github.com/mtlgames/tv-animation-x-unmei-no-sentaku-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Pandora Project: The Logic Master (PSX)",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Pandora Project: The Logic Master",
+   "id": "mtlgames/pandora-project-the-logic-master-en",
+   "k": "mtlgames/pandora-project-the-logic-master-en",
+   "l": "https://github.com/mtlgames/pandora-project-the-logic-master-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Hayarigami 2 Portable: Keishichou Kaii Jiken File (PSP)",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Hayarigami 2 Portable: Keishichou Kaii Jiken File",
+   "id": "mtlgames/hayarigami-2-portable-en",
+   "k": "mtlgames/hayarigami-2-portable-en",
+   "l": "https://github.com/mtlgames/hayarigami-2-portable-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Narisokonai Eiyuutan: Taiyou to Tsuki no Monogatari (PSP)",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Narisokonai Eiyuutan: Taiyou to Tsuki no Monogatari",
+   "id": "mtlgames/narisokonai-eiyuutan-taiyou-to-tsuki-no-monogatari-en",
+   "k": "mtlgames/narisokonai-eiyuutan-taiyou-to-tsuki-no-monogatari-en",
+   "l": "https://github.com/mtlgames/narisokonai-eiyuutan-taiyou-to-tsuki-no-monogatari-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Onmyou Taisenki: Byakko Enbu (PS2)",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Onmyou Taisenki: Byakko Enbu",
+   "id": "mtlgames/onmyou-taisenki-byakko-enbu-en",
+   "k": "mtlgames/onmyou-taisenki-byakko-enbu-en",
+   "l": "https://github.com/mtlgames/onmyou-taisenki-byakko-enbu-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Twinkle Star Sprites: La Petite Princesse (PS2)",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Twinkle Star Sprites: La Petite Princesse",
+   "id": "mtlgames/twinkle-star-sprites-la-petite-princesse-en",
+   "k": "mtlgames/twinkle-star-sprites-la-petite-princesse-en",
+   "l": "https://github.com/mtlgames/twinkle-star-sprites-la-petite-princesse-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Kh 1525 Ps4",
+   "id": "flared90/kh-1525-undub-ps4",
+   "k": "flared90/kh-1525-undub-ps4",
+   "l": "https://github.com/Flared90/kh-1525-undub-ps4",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PS4",
+   "src": "GitHub"
+  },
+  {
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Kh3 Ps4",
+   "id": "flared90/kh3-undub-ps4",
+   "k": "flared90/kh3-undub-ps4",
+   "l": "https://github.com/Flared90/kh3-undub-ps4",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PS4",
+   "src": "GitHub"
+  },
+  {
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Kh Ddd Ps4",
+   "id": "flared90/kh-ddd-undub-ps4",
+   "k": "flared90/kh-ddd-undub-ps4",
+   "l": "https://github.com/Flared90/kh-ddd-undub-ps4",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PS4",
+   "src": "GitHub"
+  },
+  {
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Ffxiii 2 Ps3",
+   "id": "flared90/ffxiii-2-undub-ps3",
+   "k": "flared90/ffxiii-2-undub-ps3",
+   "l": "https://github.com/Flared90/ffxiii-2-undub-ps3",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PS3",
+   "src": "GitHub"
+  },
+  {
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Last Remnant Ps4",
+   "id": "flared90/last-remnant-undub-ps4",
+   "k": "flared90/last-remnant-undub-ps4",
+   "l": "https://github.com/Flared90/last-remnant-undub-ps4",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PS4",
+   "src": "GitHub"
+  },
+  {
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Ffxiii Ps3",
+   "id": "flared90/ffxiii-undub-ps3",
+   "k": "flared90/ffxiii-undub-ps3",
+   "l": "https://github.com/Flared90/ffxiii-undub-ps3",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PS3",
+   "src": "GitHub"
+  },
+  {
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Crisis Core",
+   "id": "flared90/crisis-core-undub-psp",
+   "k": "flared90/crisis-core-undub-psp",
+   "l": "https://github.com/Flared90/crisis-core-undub-psp",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Bbs Ps3",
+   "id": "flared90/bbs-undub-ps3",
+   "k": "flared90/bbs-undub-ps3",
+   "l": "https://github.com/Flared90/bbs-undub-ps3",
+   "lb": [
+    "Undub"
+   ],
+   "p": "PS3",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Dengeki Gakuen RPG: Cross of Venus Special (NDS)",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Dengeki Gakuen RPG: Cross of Venus Special",
+   "id": "mtlgames/dengeki-gakuen-rpg-cross-of-venus-special-en",
+   "k": "mtlgames/dengeki-gakuen-rpg-cross-of-venus-special-en",
+   "l": "https://github.com/mtlgames/dengeki-gakuen-rpg-cross-of-venus-special-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Horizon in the Middle of Nowhere Portable (PSP)",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Horizon in the Middle of Nowhere Portable",
+   "id": "mtlgames/kyoukai-senjou-no-horizon-portable-en",
+   "k": "mtlgames/kyoukai-senjou-no-horizon-portable-en",
+   "l": "https://github.com/mtlgames/kyoukai-senjou-no-horizon-portable-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "X and Mega Man are off the PSP! Mega Man Maverick Hunter X + Mega Man Powered Up, recompiled into native Windows programs. One launcher, no emulator: up to 4K, ultrawide, controller icons, CRT filters, texture packs, English and Spanish. Br",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Dual Buster Recompiled",
+   "id": "zakurolovingdeath/dualbusterrecompiled",
+   "k": "zakurolovingdeath/dualbusterrecompiled",
+   "l": "https://github.com/ZakuroLovingDeath/DualBusterRecompiled",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of MasMon Kids: The Another World of the Master of Monsters (PSX)",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "MasMon Kids: The Another World of the Master of Monsters",
+   "id": "mtlgames/masmon-kids-the-another-world-of-the-master-of-monsters-en",
+   "k": "mtlgames/masmon-kids-the-another-world-of-the-master-of-monsters-en",
+   "l": "https://github.com/mtlgames/masmon-kids-the-another-world-of-the-master-of-monsters-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Agarest Senki Mariage (PSP)",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Agarest Senki Mariage",
+   "id": "mtlgames/agarest-senki-mariage-en",
+   "k": "mtlgames/agarest-senki-mariage-en",
+   "l": "https://github.com/mtlgames/agarest-senki-mariage-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Elvandia Story (PS2)",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Elvandia Story",
+   "id": "mtlgames/elvandia-story-en",
+   "k": "mtlgames/elvandia-story-en",
+   "l": "https://github.com/mtlgames/elvandia-story-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Pandora Max Series Vol. 5: Gochachiru (PSX)",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Pandora Max Series Vol",
+   "id": "mtlgames/pandora-max-series-vol-5-gochachiru-en",
+   "k": "mtlgames/pandora-max-series-vol-5-gochachiru-en",
+   "l": "https://github.com/mtlgames/pandora-max-series-vol-5-gochachiru-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "Source for an unofficial English patch for Gunvari Collection + Time Crisis (PS2, Japan)",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Gunvari Collection + Time Crisis",
+   "id": "sensemakesnone/gunvari-collection-english-patch",
+   "k": "sensemakesnone/gunvari-collection-english-patch",
+   "l": "https://github.com/SenseMakesNone/gunvari-collection-english-patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Toshinden (Wii, RO4JDA, Takara Tomy 2009): story, movie subtitles, menus, moves, graphics text, staff roll. No game data included.",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Toshinden",
+   "id": "second-save/toshinden-wii-en",
+   "k": "second-save/toshinden-wii-en",
+   "l": "https://github.com/second-save/toshinden-wii-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Wii",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of BFS - Blue Forest Story: Kaze no Fuin (PlayStation, Right Stuff)",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Blue Forest Story",
+   "id": "second-save/blue-forest-story-ps1-en",
+   "k": "second-save/blue-forest-story-ps1-en",
+   "l": "https://github.com/second-save/blue-forest-story-ps1-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Monster Race (PS1, SLPM-86143): story, menus, race commentary, graphics text, staff roll. No game data included.",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Monster Race",
+   "id": "second-save/monster-race-en",
+   "k": "second-save/monster-race-en",
+   "l": "https://github.com/second-save/monster-race-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of The Airs (PSX)",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Airs",
+   "id": "mtlgames/airs-the-en",
+   "k": "mtlgames/airs-the-en",
+   "l": "https://github.com/mtlgames/airs-the-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of Magna Carta Portable (PSP)",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Magna Carta Portable",
+   "id": "mtlgames/magna-carta-portable-en",
+   "k": "mtlgames/magna-carta-portable-en",
+   "l": "https://github.com/mtlgames/magna-carta-portable-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PSP",
+   "src": "GitHub"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Rockman ZX (Mega Man ZX) DS",
    "grp": "geo-kun",
@@ -26384,59 +26731,71 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Warau Salesman - English Translation - Mega CD PAL Conversion",
-   "fa": "2026-12-31T17:22:38Z",
-   "g": "Warau Salesman",
-   "id": "link:https://archive.org/details/warau-salesman-english-pal",
-   "l": "https://archive.org/details/warau-salesman-english-pal",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Mega CD",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Tokimeki Memorial 4 English Translation",
-   "fa": "2026-12-31T17:22:38Z",
-   "g": "Tokimeki Memorial 4",
-   "id": "link:https://archive.org/details/tokimeki_memorial_4_eng",
-   "l": "https://archive.org/details/tokimeki_memorial_4_eng",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "PSP",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Pro Yakyuu Super League CD - English Translation - Mega CD PAL Conversion",
-   "fa": "2026-12-31T17:22:38Z",
-   "g": "Pro Yakyuu Super League CD",
-   "id": "link:https://archive.org/details/pro-yakyuu-super-league-cd-pal-english",
-   "l": "https://archive.org/details/pro-yakyuu-super-league-cd-pal-english",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Mega CD",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Operation Phoenix: English 1.0 fan translation patch for Bakusou Dekotora Densetsu (PS1)",
-   "fa": "2026-12-31T17:22:38Z",
-   "g": "Operation Phoenix",
-   "id": "link:https://archive.org/details/operation-phoenix-english-1.0",
-   "l": "https://archive.org/details/operation-phoenix-english-1.0",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "PS1",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.4.1",
+   "d": "VP CotP Voice Restoration + Undub Patch v1.4",
    "fa": "2026-12-31T23:44:50Z",
    "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4.1",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.4.1",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.4",
+   "lb": [
+    "Undub"
+   ],
+   "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "VP CotP Voice Restoration + Undub Patch v1.3",
+   "fa": "2026-12-31T23:44:50Z",
+   "g": "VP CotP Voice Restoration +",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.3",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.3",
+   "lb": [
+    "Undub"
+   ],
+   "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "aethrone's Proofread MapleStory DS English translation by Houst",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "aethrone's Proofread MapleStory DS",
+   "id": "link:https://archive.org/details/maple-story-eng-houst-proofread",
+   "l": "https://archive.org/details/maple-story-eng-houst-proofread",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "Super Bombliss DX English Translation by cmyksoda",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "Super Bombliss DX",
+   "id": "link:https://archive.org/details/super-bombliss-dx-english-gbc-patch",
+   "l": "https://archive.org/details/super-bombliss-dx-english-gbc-patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Game Boy Color",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "VP CotP Voice Restoration + Undub Patch v1.2",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "VP CotP Voice Restoration +",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.2",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.2",
+   "lb": [
+    "Undub"
+   ],
+   "p": "DS",
+   "src": "Internet Archive"
+  },
+  {
+   "d": "VP CotP Voice Restoration + Undub Patch v1.1",
+   "fa": "2027-01-01T07:16:58Z",
+   "g": "VP CotP Voice Restoration +",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.1",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.1",
    "lb": [
     "Undub"
    ],

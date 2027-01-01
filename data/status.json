@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2026-12-31T23:44:50Z",
+ "generated": "2027-01-01T07:16:58Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -1682,10 +1682,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-30T20:33:35Z",
+    "date": "2027-01-01T02:53:27Z",
     "pre": false,
-    "tag": "v1.1.1-es-419",
-    "url": "https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.1.1-es-419"
+    "tag": "v1.1.2-es-419",
+    "url": "https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.1.2-es-419"
    },
    "repo": {
     "archived": false,
@@ -1693,8 +1693,8 @@
     "desc": "Tales of the World: Radiant Mythology 2 (PSP) | English and Latin American Spanish fan translations | Final release 1.0 · Versión final 1.0",
     "full": "Ashnard/TalesOfTheWorldRM2-Translation",
     "lang": "Python",
-    "pushed": "2026-12-30T21:06:25Z",
-    "size": 16984,
+    "pushed": "2027-01-01T02:57:00Z",
+    "size": 17082,
     "stars": 1
    },
    "shots": [
@@ -3178,6 +3178,33 @@
     "https://raw.githubusercontent.com/bquenin/ventris/HEAD/docs/images/top-dialogue.png",
     "https://raw.githubusercontent.com/bquenin/ventris/HEAD/docs/images/top-status.png"
    ]
+  },
+  "brande77/gingaeiyuudensetsurecomp": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-31T17:31:49Z",
+    "pre": false,
+    "tag": "v1.0.0",
+    "url": "https://github.com/brande77/GingaEiyuuDensetsuRecomp/releases/tag/v1.0.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-29T13:22:32Z",
+    "desc": "Native Windows static recompilation port of Ginga Eiyuu Densetsu (Legend of the Galactic Heroes, Famicom, 1988) built on NESRecomp, with a host-side English text overlay and recomp-ui.",
+    "full": "brande77/GingaEiyuuDensetsuRecomp",
+    "lang": "C",
+    "pushed": "2026-12-31T17:41:40Z",
+    "size": 169,
+    "stars": 1
+   },
+   "shots": []
   },
   "brande77/sd-battle-oozumou-recomp": {
    "assetOs": {},
@@ -5813,7 +5840,7 @@
     "lang": null,
     "pushed": "2025-03-18T14:36:21Z",
     "size": 318,
-    "stars": 6
+    "stars": 7
    },
    "shots": [
     "https://raw.githubusercontent.com/DerekPascarella/UniversalDreamcastPatcher/main/screenshots/screenshot.png",
@@ -6409,17 +6436,19 @@
    "assetOs": {},
    "readme": {
     "patch": {
-     "ex": {},
+     "ex": {
+      "subs": true
+     },
      "mtl": true
     },
     "v": 1
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-23T02:48:51Z",
+    "date": "2027-01-01T04:35:50Z",
     "pre": false,
-    "tag": "v1.0.0",
-    "url": "https://github.com/dtungsten/Sega-Saturn-Godzilla-Archipelago-Shock-English-Translation/releases/tag/v1.0.0"
+    "tag": "v1.1.0",
+    "url": "https://github.com/dtungsten/Sega-Saturn-Godzilla-Archipelago-Shock-English-Translation/releases/tag/v1.1.0"
    },
    "repo": {
     "archived": false,
@@ -6427,8 +6456,8 @@
     "desc": "",
     "full": "dtungsten/Sega-Saturn-Godzilla-Archipelago-Shock-English-Translation",
     "lang": "Python",
-    "pushed": "2026-12-30T06:44:48Z",
-    "size": 249,
+    "pushed": "2027-01-01T05:31:32Z",
+    "size": 297,
     "stars": 0
    },
    "shots": []
@@ -9197,10 +9226,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-31T10:24:39Z",
+    "date": "2027-01-01T05:13:42Z",
     "pre": false,
-    "tag": "v0.5.1-beta",
-    "url": "https://github.com/HAB3X/OpenOutbreak/releases/tag/v0.5.1-beta"
+    "tag": "v0.5.2-beta",
+    "url": "https://github.com/HAB3X/OpenOutbreak/releases/tag/v0.5.2-beta"
    },
    "repo": {
     "archived": false,
@@ -9208,9 +9237,9 @@
     "desc": "Native PC port of Biohazard Outbreak File 1 and File 2 (Resident Evil Outbreak) for Windows, macOS and Linux. Built from source, in English, with online play.",
     "full": "HAB3X/OpenOutbreak",
     "lang": "C",
-    "pushed": "2026-12-31T10:24:38Z",
-    "size": 24370,
-    "stars": 9
+    "pushed": "2027-01-01T05:13:41Z",
+    "size": 24460,
+    "stars": 18
    },
    "shots": [
     "https://raw.githubusercontent.com/HAB3X/OpenOutbreak/HEAD/docs/images/frame-rate.webp",
@@ -9571,8 +9600,8 @@
     "desc": "Yo-kai Watch 4++ statically recompiled into native Windows and Linux builds. w/120++ fps, ultrawide support, DLSS FSR XeSS + Framegen, Keyboard and Mouse, Online and Mod support. Bring your own dump: no game files or keys included.",
     "full": "ILFforever/YW4Recomp",
     "lang": "C",
-    "pushed": "2026-12-31T10:14:31Z",
-    "size": 145167,
+    "pushed": "2027-01-01T01:33:28Z",
+    "size": 145490,
     "stars": 59
    },
    "shots": [
@@ -10131,6 +10160,40 @@
     "https://raw.githubusercontent.com/IvanFerrel/ranma-neighborhood-brawl-english/HEAD/screenshots/04_bonus.png",
     "https://raw.githubusercontent.com/IvanFerrel/ranma-neighborhood-brawl-english/HEAD/screenshots/08_ending.png",
     "https://raw.githubusercontent.com/IvanFerrel/ranma-neighborhood-brawl-english/HEAD/screenshots/05_extras.png"
+   ]
+  },
+  "ivanferrel/rushing-beat-run-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2027-01-01T04:21:07Z",
+    "pre": false,
+    "tag": "v1.0.2",
+    "url": "https://github.com/IvanFerrel/rushing-beat-run-english/releases/tag/v1.0.2"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-31T23:20:29Z",
+    "desc": "English translation patch for Rushing Beat Ran: Fukusei Toshi (SNES, 1992), the Japanese version of Brawl Brothers, with an extra mode",
+    "full": "IvanFerrel/rushing-beat-run-english",
+    "lang": null,
+    "pushed": "2027-01-01T04:59:45Z",
+    "size": 279,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/IvanFerrel/rushing-beat-run-english/HEAD/screenshots/01_title.png",
+    "https://raw.githubusercontent.com/IvanFerrel/rushing-beat-run-english/HEAD/screenshots/02_story.png",
+    "https://raw.githubusercontent.com/IvanFerrel/rushing-beat-run-english/HEAD/screenshots/03_map.png",
+    "https://raw.githubusercontent.com/IvanFerrel/rushing-beat-run-english/HEAD/screenshots/04_fight.png",
+    "https://raw.githubusercontent.com/IvanFerrel/rushing-beat-run-english/HEAD/screenshots/05_ending.png",
+    "https://raw.githubusercontent.com/IvanFerrel/rushing-beat-run-english/HEAD/screenshots/06_extra_mode.png"
    ]
   },
   "ivanferrel/satellaview-magazines-english": {
@@ -13151,10 +13214,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-03T18:03:27Z",
+    "date": "2027-01-01T01:37:36Z",
     "pre": false,
-    "tag": "1.3",
-    "url": "https://github.com/Loco-Motive/GLC-English-Translation/releases/tag/1.3"
+    "tag": "1.4",
+    "url": "https://github.com/Loco-Motive/GLC-English-Translation/releases/tag/1.4"
    },
    "repo": {
     "archived": false,
@@ -13162,8 +13225,8 @@
     "desc": "A 100% English translation of the  Japanese GBA game Guru Logic Champ",
     "full": "Loco-Motive/GLC-English-Translation",
     "lang": null,
-    "pushed": "2026-12-03T18:05:32Z",
-    "size": 1327,
+    "pushed": "2027-01-01T01:40:42Z",
+    "size": 1593,
     "stars": 10
    },
    "shots": []
@@ -13644,10 +13707,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-31T21:10:14Z",
+    "date": "2027-01-01T04:03:26Z",
     "pre": false,
-    "tag": "DonQuijoteRidesGBC_0.9",
-    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DonQuijoteRidesGBC_0.9"
+    "tag": "KanjiDePuzzleGBC_0.9",
+    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiDePuzzleGBC_0.9"
    },
    "repo": {
     "archived": false,
@@ -13655,8 +13718,8 @@
     "desc": "Game Boy and Game Boy Color translations made by Claude - Opus 5.5",
     "full": "mariovirgili/Gameboy-AI_Translation",
     "lang": null,
-    "pushed": "2026-12-31T23:26:45Z",
-    "size": 113,
+    "pushed": "2027-01-01T04:06:28Z",
+    "size": 116,
     "stars": 4
    },
    "shots": []
@@ -13683,8 +13746,8 @@
     "desc": "Mirror of Game Boy / Game Boy Color translation patches (.bps / .ips), updated daily",
     "full": "mariovirgili/Gameboy_bps_repo",
     "lang": "Python",
-    "pushed": "2026-12-31T23:25:47Z",
-    "size": 83004,
+    "pushed": "2027-01-01T04:05:39Z",
+    "size": 77855,
     "stars": 0
    },
    "shots": []
@@ -13738,7 +13801,7 @@
     "lang": "Python",
     "pushed": "2024-09-16T21:36:41Z",
     "size": 102,
-    "stars": 81
+    "stars": 82
    },
    "shots": [
     "https://i.imgur.com/PKN5SND.jpg",
@@ -17376,10 +17439,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-05T06:43:27Z",
+    "date": "2027-01-01T03:17:29Z",
     "pre": false,
-    "tag": "v0.91",
-    "url": "https://github.com/mlastes1987/odysselya-eng/releases/tag/v0.91"
+    "tag": "odysselya-ii-v0.9",
+    "url": "https://github.com/mlastes1987/odysselya-eng/releases/tag/odysselya-ii-v0.9"
    },
    "repo": {
     "archived": false,
@@ -17387,8 +17450,8 @@
     "desc": "English translation for Shinseiki Odysselya and Shinseiki Odysselya II for SNES, only the patch, no game files or tools.",
     "full": "mlastes1987/odysselya-eng",
     "lang": null,
-    "pushed": "2026-12-05T06:52:30Z",
-    "size": 622,
+    "pushed": "2027-01-01T03:17:28Z",
+    "size": 623,
     "stars": 3
    },
    "shots": []
@@ -17545,6 +17608,39 @@
     "https://raw.githubusercontent.com/moonanon/breath-of-fire-1-en/HEAD/docs/screenshots/battle.png",
     "https://raw.githubusercontent.com/moonanon/breath-of-fire-1-en/HEAD/docs/screenshots/world.png",
     "https://raw.githubusercontent.com/moonanon/breath-of-fire-1-en/HEAD/docs/screenshots/menu.png"
+   ]
+  },
+  "moonanon/breath-of-fire-2-en": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {
+      "fixes": true,
+      "gfx": true,
+      "retrans": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-31T19:23:08Z",
+    "desc": "English fan translation of Breath of Fire II: Child of Destiny (Game Boy Advance)",
+    "full": "moonanon/breath-of-fire-2-en",
+    "lang": "Python",
+    "pushed": "2026-12-31T19:38:09Z",
+    "size": 608,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/moonanon/breath-of-fire-2-en/HEAD/docs/screenshots/title.png",
+    "https://raw.githubusercontent.com/moonanon/breath-of-fire-2-en/HEAD/docs/screenshots/prologue.png",
+    "https://raw.githubusercontent.com/moonanon/breath-of-fire-2-en/HEAD/docs/screenshots/eye.png",
+    "https://raw.githubusercontent.com/moonanon/breath-of-fire-2-en/HEAD/docs/screenshots/destiny.png",
+    "https://raw.githubusercontent.com/moonanon/breath-of-fire-2-en/HEAD/docs/screenshots/guild.png",
+    "https://raw.githubusercontent.com/moonanon/breath-of-fire-2-en/HEAD/docs/screenshots/dragon.png"
    ]
   },
   "moonanon/elkrone-no-atelier-en": {
@@ -20238,8 +20334,8 @@
     "desc": "English fan translation of Magical Girl Lyrical Nanoha A's Portable: DL Magazine Digital Nanoha (PSP)",
     "full": "mtlgames/mahou-shoujo-lyrical-nanoha-as-portable-dl-magazine-digital-nanoha-en",
     "lang": "Python",
-    "pushed": "2026-12-31T11:06:35Z",
-    "size": 1354,
+    "pushed": "2027-01-01T01:59:20Z",
+    "size": 1463,
     "stars": 0
    },
    "shots": [
@@ -22147,7 +22243,7 @@
     "lang": "Python",
     "pushed": "2026-12-14T20:24:32Z",
     "size": 8699,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -22746,10 +22842,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-10-31T17:49:29Z",
+    "date": "2027-01-01T02:59:24Z",
     "pre": false,
-    "tag": "v1.01",
-    "url": "https://github.com/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver/releases/tag/v1.01"
+    "tag": "v1.02",
+    "url": "https://github.com/Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver/releases/tag/v1.02"
    },
    "repo": {
     "archived": false,
@@ -22757,8 +22853,8 @@
     "desc": "Super Robot Wars Alpha (PSX) English Ver. — fan translation patch (xdelta) for Super Robot Taisen Alpha (SLPS-02636)",
     "full": "Nrlemo/Super-Robot-Wars-Alpha-PSX-English-Ver",
     "lang": "Python",
-    "pushed": "2026-10-31T17:51:31Z",
-    "size": 6088,
+    "pushed": "2027-01-01T02:59:41Z",
+    "size": 6337,
     "stars": 10
    },
    "shots": [
@@ -22935,7 +23031,7 @@
     "desc": "A recomp of Triggerheart Exelica (Dreamcast) that runs natively on original Xbox, with an English fan-translation",
     "full": "OnionMastori2/Triggerheart-X",
     "lang": "C",
-    "pushed": "2026-12-28T11:03:39Z",
+    "pushed": "2027-01-01T07:11:24Z",
     "size": 1651,
     "stars": 0
    },
@@ -23049,7 +23145,7 @@
     "lang": "C++",
     "pushed": "2026-12-08T08:40:14Z",
     "size": 1020,
-    "stars": 7
+    "stars": 8
    },
    "shots": [
     "https://raw.githubusercontent.com/OZZ0AB/tsukihime-vita/HEAD/assets/livearea/bg.png"
@@ -23470,8 +23566,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2026-12-31T21:13:33Z",
-    "size": 1389,
+    "pushed": "2027-01-01T05:01:17Z",
+    "size": 2015,
     "stars": 2
    },
    "shots": []
@@ -24372,9 +24468,9 @@
     "desc": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements and more.",
     "full": "rams95blue/rawdanger-recomp",
     "lang": "C++",
-    "pushed": "2026-12-31T23:21:45Z",
-    "size": 57410,
-    "stars": 16
+    "pushed": "2027-01-01T01:27:00Z",
+    "size": 61837,
+    "stars": 17
    },
    "shots": [
     "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-convention-center.jpg",
@@ -26450,12 +26546,14 @@
     },
     "v": 1
    },
-   "readmeLure": [],
+   "readmeLure": [
+    "password"
+   ],
    "release": {
-    "date": "2026-12-31T17:58:56Z",
+    "date": "2027-01-01T05:16:56Z",
     "pre": false,
-    "tag": "v2.11.1",
-    "url": "https://github.com/rmach89/Omakasera/releases/tag/v2.11.1"
+    "tag": "v2.15.0",
+    "url": "https://github.com/rmach89/Omakasera/releases/tag/v2.15.0"
    },
    "repo": {
     "archived": false,
@@ -26463,8 +26561,8 @@
     "desc": "Makes the hard parts of Batocera easy, with a controller: multi-disc games, HD texture packs, Wii U and 3DS updates and DLC, DOS, ScummVM and PC ports, ROM hacks and translations, raphnet adapters and Steam Controllers. Nearly everything can be undone.",
     "full": "rmach89/Omakasera",
     "lang": "Python",
-    "pushed": "2026-12-31T17:58:55Z",
-    "size": 11525,
+    "pushed": "2027-01-01T05:16:55Z",
+    "size": 12453,
     "stars": 0
    },
    "shots": [
@@ -26607,8 +26705,8 @@
     "desc": "An English translation for the PlayStation game Firemen 2",
     "full": "robtechyt/firemen2-pete-and-danny-translation",
     "lang": "Python",
-    "pushed": "2026-12-28T09:51:41Z",
-    "size": 39679,
+    "pushed": "2027-01-01T05:56:30Z",
+    "size": 39711,
     "stars": 0
    },
    "shots": []
@@ -28963,10 +29061,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-23T01:37:02Z",
+    "date": "2027-01-01T03:44:54Z",
     "pre": false,
-    "tag": "v1.0",
-    "url": "https://github.com/shadwolf-labs/evadetective-ps2-en/releases/tag/v1.0"
+    "tag": "v1.1",
+    "url": "https://github.com/shadwolf-labs/evadetective-ps2-en/releases/tag/v1.1"
    },
    "repo": {
     "archived": false,
@@ -28974,8 +29072,8 @@
     "desc": "English fan translation patch for Meitantei Evangelion (Detective Evangelion), Broccoli 2007, PlayStation 2 (PS2).",
     "full": "shadwolf-labs/evadetective-ps2-en",
     "lang": "Python",
-    "pushed": "2026-12-30T00:49:28Z",
-    "size": 5093,
+    "pushed": "2027-01-01T03:44:54Z",
+    "size": 5096,
     "stars": 1
    },
    "shots": [
@@ -33156,6 +33254,37 @@
    },
    "shots": []
   },
+  "suppanikkaa/stardew-valley-psp-english": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [
+    "filehost"
+   ],
+   "release": {
+    "date": "2026-12-31T18:18:02Z",
+    "pre": false,
+    "tag": "v1.0.0",
+    "url": "https://github.com/suppanikkaa/stardew-valley-PSP-English/releases/tag/v1.0.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-31T17:42:53Z",
+    "desc": "",
+    "full": "suppanikkaa/stardew-valley-PSP-English",
+    "lang": "Python",
+    "pushed": "2026-12-31T18:18:40Z",
+    "size": 4455,
+    "stars": 1
+   },
+   "shots": []
+  },
   "surematu88/macross-ps2-en": {
    "assetOs": {},
    "readme": {
@@ -33342,10 +33471,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-29T04:24:09Z",
+    "date": "2027-01-01T06:07:59Z",
     "pre": false,
-    "tag": "v1.0",
-    "url": "https://github.com/the-milky-man/puyo-puyo-fever-2-english/releases/tag/v1.0"
+    "tag": "v1.1",
+    "url": "https://github.com/the-milky-man/puyo-puyo-fever-2-english/releases/tag/v1.1"
    },
    "repo": {
     "archived": false,
@@ -33353,7 +33482,7 @@
     "desc": "English fan translation patch for Puyo Puyo Fever 2 (Nintendo DS)",
     "full": "the-milky-man/puyo-puyo-fever-2-english",
     "lang": null,
-    "pushed": "2026-12-29T04:24:09Z",
+    "pushed": "2027-01-01T06:07:59Z",
     "size": 200,
     "stars": 0
    },
@@ -33615,6 +33744,37 @@
    },
    "shots": []
   },
+  "trumisery/hellfire-s-pcescd-english-trumisery-v1.0": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-31T18:57:09Z",
+    "pre": false,
+    "tag": "Hellfire_S_PCESCD_English",
+    "url": "https://github.com/trumisery/Hellfire-S-PCESCD-English-TruMisery-v1.0/releases/tag/Hellfire_S_PCESCD_English"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-31T18:47:34Z",
+    "desc": "Unofficial English Translation of Hellfire S for the PC Engine",
+    "full": "trumisery/Hellfire-S-PCESCD-English-TruMisery-v1.0",
+    "lang": null,
+    "pushed": "2026-12-31T18:57:08Z",
+    "size": 1497,
+    "stars": 1
+   },
+   "shots": []
+  },
   "trumisery/seiryuu_densetsu_monbit_-pcecd-eng-trumisery-": {
    "assetOs": {},
    "readme": {
@@ -33847,7 +34007,7 @@
     "lang": "Python",
     "pushed": "2026-11-29T02:23:55Z",
     "size": 5107,
-    "stars": 315
+    "stars": 314
    },
    "shots": [
     "https://raw.githubusercontent.com/Vnnc1/gow-native-pc/HEAD/docs/tag-ratone-tend.png"
@@ -33940,7 +34100,7 @@
     "lang": "Rust",
     "pushed": "2026-12-31T15:27:45Z",
     "size": 20822,
-    "stars": 6
+    "stars": 7
    },
    "shots": [
     "https://raw.githubusercontent.com/vVKamiVv/Open-Catbox-Project/HEAD/site/name.png",
@@ -34218,6 +34378,36 @@
    },
    "shots": []
   },
+  "wakabayashy/guilty-gear-x-plus-ps2-english": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "ex": {
+      "port": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-31T21:07:48Z",
+    "desc": "English localization of Guilty Gear X Plus for PS2 - Official localization port with translated Plus-exclusive content.",
+    "full": "wakabayashy/Guilty-Gear-X-Plus-PS2-English",
+    "lang": null,
+    "pushed": "2026-12-31T21:14:04Z",
+    "size": 671,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/wakabayashy/Guilty-Gear-X-Plus-PS2-English/HEAD/screenshots/title-screen.webp",
+    "https://raw.githubusercontent.com/wakabayashy/Guilty-Gear-X-Plus-PS2-English/HEAD/screenshots/main-menu.webp",
+    "https://raw.githubusercontent.com/wakabayashy/Guilty-Gear-X-Plus-PS2-English/HEAD/screenshots/justice-select.webp",
+    "https://raw.githubusercontent.com/wakabayashy/Guilty-Gear-X-Plus-PS2-English/HEAD/screenshots/justice-moves.webp",
+    "https://raw.githubusercontent.com/wakabayashy/Guilty-Gear-X-Plus-PS2-English/HEAD/screenshots/gameplay.webp",
+    "https://raw.githubusercontent.com/wakabayashy/Guilty-Gear-X-Plus-PS2-English/HEAD/screenshots/command-list.webp"
+   ]
+  },
   "wakabayashy/hokuto-no-ken-ps2-english": {
    "assetOs": {},
    "readme": {
@@ -34331,6 +34521,64 @@
     "stars": 3
    },
    "shots": []
+  },
+  "wakabayashy/melty-blood-act-cadenza-ps2-english": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-31T21:14:52Z",
+    "desc": "Complete English fan translation of Melty Blood Act Cadenza for PS2.",
+    "full": "wakabayashy/Melty-Blood-Act-Cadenza-PS2-English",
+    "lang": null,
+    "pushed": "2026-12-31T21:20:50Z",
+    "size": 532,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/wakabayashy/Melty-Blood-Act-Cadenza-PS2-English/HEAD/screenshots/main-menu.webp",
+    "https://raw.githubusercontent.com/wakabayashy/Melty-Blood-Act-Cadenza-PS2-English/HEAD/screenshots/character-select.webp",
+    "https://raw.githubusercontent.com/wakabayashy/Melty-Blood-Act-Cadenza-PS2-English/HEAD/screenshots/story-dialogue-1.webp",
+    "https://raw.githubusercontent.com/wakabayashy/Melty-Blood-Act-Cadenza-PS2-English/HEAD/screenshots/story-dialogue-2.webp",
+    "https://raw.githubusercontent.com/wakabayashy/Melty-Blood-Act-Cadenza-PS2-English/HEAD/screenshots/stage-intro.webp",
+    "https://raw.githubusercontent.com/wakabayashy/Melty-Blood-Act-Cadenza-PS2-English/HEAD/screenshots/gameplay.webp"
+   ]
+  },
+  "wakabayashy/melty-blood-actress-again-ps2-english": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2026-12-31T21:14:47Z",
+    "desc": "Official PC English localization port to Melty Blood Actress Again for PS2.",
+    "full": "wakabayashy/Melty-Blood-Actress-Again-PS2-English",
+    "lang": null,
+    "pushed": "2026-12-31T21:20:36Z",
+    "size": 525,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/wakabayashy/Melty-Blood-Actress-Again-PS2-English/HEAD/screenshots/title-screen.webp",
+    "https://raw.githubusercontent.com/wakabayashy/Melty-Blood-Actress-Again-PS2-English/HEAD/screenshots/main-menu.webp",
+    "https://raw.githubusercontent.com/wakabayashy/Melty-Blood-Actress-Again-PS2-English/HEAD/screenshots/character-select.webp",
+    "https://raw.githubusercontent.com/wakabayashy/Melty-Blood-Actress-Again-PS2-English/HEAD/screenshots/story-dialogue.webp",
+    "https://raw.githubusercontent.com/wakabayashy/Melty-Blood-Actress-Again-PS2-English/HEAD/screenshots/versus.webp",
+    "https://raw.githubusercontent.com/wakabayashy/Melty-Blood-Actress-Again-PS2-English/HEAD/screenshots/gameplay.webp"
+   ]
   },
   "wakabayashy/saint-seiya-omega-ultimate-cosmo-psp-english": {
    "assetOs": {},
@@ -34713,7 +34961,7 @@
     "full": "Wii-Patches/And-Kensaku-Patch",
     "lang": "Python",
     "pushed": "2026-12-31T23:11:33Z",
-    "size": 1969,
+    "size": 1972,
     "stars": 4
    },
    "shots": []
