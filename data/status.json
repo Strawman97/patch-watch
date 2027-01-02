@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2027-01-02T06:48:29Z",
+ "generated": "2027-01-02T16:26:19Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -342,7 +342,7 @@
     "lang": "C",
     "pushed": "2026-12-31T15:55:34Z",
     "size": 59106,
-    "stars": 55
+    "stars": 56
    },
    "shots": []
   },
@@ -573,9 +573,10 @@
    "readme": {
     "patch": {
      "ex": {
-      "gfx": true
-     },
-     "mtl": true
+      "fixes": true,
+      "gfx": true,
+      "restore": true
+     }
     },
     "v": 1
    },
@@ -589,18 +590,20 @@
    "repo": {
     "archived": false,
     "created": "2026-09-13T18:01:15Z",
-    "desc": "Dragon Quest Monsters: Joker 3 Professional (3DS), the 2021 English fan translation rebuilt with its defects fixed. Two xdelta patches for the Japanese game.",
+    "desc": "English patch for Dragon Quest Monsters: Joker 3 Professional (3DS): an updated version of the 2021 fan translation with crash fixes, translation corrections and restored monster names.",
     "full": "Akoi89/DQMJ3P-english-fixed",
     "lang": "PowerShell",
-    "pushed": "2027-01-02T04:17:01Z",
-    "size": 567152,
+    "pushed": "2027-01-02T13:06:43Z",
+    "size": 569686,
     "stars": 24
    },
    "shots": [
     "https://raw.githubusercontent.com/Akoi89/DQMJ3P-english-fixed/HEAD/images/title.png",
     "https://raw.githubusercontent.com/Akoi89/DQMJ3P-english-fixed/HEAD/images/dialogue.png",
     "https://raw.githubusercontent.com/Akoi89/DQMJ3P-english-fixed/HEAD/images/battle.png",
-    "https://raw.githubusercontent.com/Akoi89/DQMJ3P-english-fixed/HEAD/images/reactor.png"
+    "https://raw.githubusercontent.com/Akoi89/DQMJ3P-english-fixed/HEAD/images/reactor.png",
+    "https://raw.githubusercontent.com/Akoi89/DQMJ3P-english-fixed/HEAD/images/battle-2021.png",
+    "https://raw.githubusercontent.com/Akoi89/DQMJ3P-english-fixed/HEAD/images/battle-now.png"
    ]
   },
   "akoi89/dqxi-3ds-english-voices": {
@@ -624,11 +627,11 @@
    "repo": {
     "archived": false,
     "created": "2026-12-28T21:42:32Z",
-    "desc": "English voices for Dragon Quest XI on the 3DS, an add-on for World Tree Translation's English patch v1.1",
+    "desc": "Fan-made English voice add-on for Dragon Quest XI on Nintendo 3DS, covering cutscenes, battles and all six story movies with the voices from Dragon Quest XI S. Requires World Tree's English patch v1.2.",
     "full": "Akoi89/dqxi-3ds-english-voices",
     "lang": null,
-    "pushed": "2027-01-02T01:10:33Z",
-    "size": 1498,
+    "pushed": "2027-01-02T13:06:47Z",
+    "size": 1517,
     "stars": 1
    },
    "shots": [
@@ -642,7 +645,7 @@
    "readme": {
     "patch": {
      "ex": {
-      "gfx": true,
+      "fixes": true,
       "restore": true,
       "subs": true
      },
@@ -652,19 +655,19 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-27T23:14:28Z",
+    "date": "2027-01-02T12:46:39Z",
     "pre": false,
-    "tag": "version-6.0",
-    "url": "https://github.com/Akoi89/ie123-3ds-english-patch/releases/tag/version-6.0"
+    "tag": "version-6.1",
+    "url": "https://github.com/Akoi89/ie123-3ds-english-patch/releases/tag/version-6.1"
    },
    "repo": {
     "archived": false,
     "created": "2026-12-07T05:49:46Z",
-    "desc": "English patch for Inazuma Eleven 1, 2, 3!! on 3DS (all three games, English or Japanese voices)",
+    "desc": "Unofficial English patch for the Nintendo 3DS collection Inazuma Eleven 1, 2, 3!!, covering all six versions with English or Japanese voices. For the Japanese eShop release.",
     "full": "Akoi89/ie123-3ds-english-patch",
     "lang": "Python",
-    "pushed": "2026-12-28T21:09:10Z",
-    "size": 1446,
+    "pushed": "2027-01-02T13:09:23Z",
+    "size": 1771,
     "stars": 8
    },
    "shots": [
@@ -694,11 +697,11 @@
    "repo": {
     "archived": false,
     "created": "2026-12-30T10:47:15Z",
-    "desc": "English patch for the Japanese DS game Inazuma Eleven 3: The Ogre, using the official English from Team Ogre Attacks!",
+    "desc": "English patch for the original Japanese DS version of Inazuma Eleven 3: The Ogre, using the official English from Team Ogre Attacks! Builds on Nomura-RH's 2025 patch and adds an English keyboard, menus and help pages. Goes directly on the Japanese game.",
     "full": "Akoi89/ie3-ogre-ds-english-patch",
     "lang": "Python",
-    "pushed": "2026-12-31T02:12:31Z",
-    "size": 716,
+    "pushed": "2027-01-02T13:06:53Z",
+    "size": 722,
     "stars": 0
    },
    "shots": [
@@ -732,11 +735,11 @@
    "repo": {
     "archived": false,
     "created": "2026-12-30T13:00:28Z",
-    "desc": "English version of Inazuma Eleven Origins, AdriSylver's Spanish fan game for the DS, as one xdelta patch",
+    "desc": "English translation of AdriSylver's Inazuma Eleven Origins, a Nintendo DS fan game with its own ten-chapter story, new teams, players and special moves. One xdelta patch for the English (European) Inazuma Eleven.",
     "full": "Akoi89/inazuma-eleven-origins-english",
     "lang": null,
-    "pushed": "2026-12-31T00:53:39Z",
-    "size": 1445,
+    "pushed": "2027-01-02T13:06:58Z",
+    "size": 1460,
     "stars": 0
    },
    "shots": [
@@ -752,26 +755,28 @@
    "assetOs": {},
    "readme": {
     "patch": {
-     "ex": {},
+     "ex": {
+      "restore": true
+     },
      "mtl": true
     },
     "v": 1
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-17T05:54:16Z",
+    "date": "2027-01-02T13:33:31Z",
     "pre": false,
-    "tag": "fix-up-1",
-    "url": "https://github.com/Akoi89/mhxx-english-fixup/releases/tag/fix-up-1"
+    "tag": "fix-up-2",
+    "url": "https://github.com/Akoi89/mhxx-english-fixup/releases/tag/fix-up-2"
    },
    "repo": {
     "archived": false,
     "created": "2026-12-17T05:53:53Z",
-    "desc": "Corrected build of klark231's English patch for Monster Hunter Double Cross (3DS), as xdelta patches for the official update",
+    "desc": "English patch for Monster Hunter XX (Double Cross) on 3DS: an updated version of klark231's V3.1, which uses Capcom's official English. Adds event quests, event Palicoes and an English manual, at 30 or 60 fps. Ready-made CIA or xdelta patches.",
     "full": "Akoi89/mhxx-english-fixup",
     "lang": "HTML",
-    "pushed": "2026-12-17T06:18:48Z",
-    "size": 24070,
+    "pushed": "2027-01-02T13:46:54Z",
+    "size": 49979,
     "stars": 1
    },
    "shots": []
@@ -784,8 +789,7 @@
     "patch": {
      "ex": {
       "gfx": true
-     },
-     "mtl": true
+     }
     },
     "v": 1
    },
@@ -799,18 +803,20 @@
    "repo": {
     "archived": false,
     "created": "2026-08-21T06:28:29Z",
-    "desc": "Play Gyakuten Kenji 2 on the Nintendo DS with Capcom's official English localization: script, title logo, episode titles, Logic keyword cards and voice clips. Tools only, no game data.",
+    "desc": "Puts Capcom's official English script, names, voice clips and title logo into Ace Attorney Investigations 2 on the Nintendo DS. Goes on top of the AAI2 Final v2 fan translation.",
     "full": "Akoi89/prosecutors-path",
     "lang": "Python",
-    "pushed": "2027-01-02T03:17:16Z",
-    "size": 3792,
+    "pushed": "2027-01-02T13:07:00Z",
+    "size": 4179,
     "stars": 9
    },
    "shots": [
     "https://raw.githubusercontent.com/Akoi89/prosecutors-path/HEAD/images/title.png",
     "https://raw.githubusercontent.com/Akoi89/prosecutors-path/HEAD/images/dialogue.png",
     "https://raw.githubusercontent.com/Akoi89/prosecutors-path/HEAD/images/investigation.png",
-    "https://raw.githubusercontent.com/Akoi89/prosecutors-path/HEAD/images/logic.png"
+    "https://raw.githubusercontent.com/Akoi89/prosecutors-path/HEAD/images/logic.png",
+    "https://raw.githubusercontent.com/Akoi89/prosecutors-path/HEAD/images/compare/nameplate_fan.png",
+    "https://raw.githubusercontent.com/Akoi89/prosecutors-path/HEAD/images/compare/nameplate_port.png"
    ]
   },
   "akoi89/puyopuyotetris-3ds-english-patch": {
@@ -834,11 +840,11 @@
    "repo": {
     "archived": false,
     "created": "2026-09-04T22:41:10Z",
-    "desc": "Sega's official English text and voices carried onto the Japanese 3DS Puyo Puyo Tetris, DLC included",
+    "desc": "Fan-made English patch for Puyo Puyo Tetris on Nintendo 3DS, using Sega's official localization from the Steam release. Covers Adventure mode, menus and DLC story chapters, with English or Japanese voices.",
     "full": "Akoi89/puyopuyotetris-3ds-english-patch",
     "lang": "Python",
-    "pushed": "2026-12-28T10:11:11Z",
-    "size": 2944,
+    "pushed": "2027-01-02T13:07:02Z",
+    "size": 3073,
     "stars": 4
    },
    "shots": [
@@ -853,7 +859,10 @@
    "assetOs": {},
    "readme": {
     "patch": {
-     "ex": {},
+     "ex": {
+      "fixes": true,
+      "restore": true
+     },
      "mtl": true
     },
     "v": 1
@@ -868,11 +877,11 @@
    "repo": {
     "archived": false,
     "created": "2026-09-11T23:32:35Z",
-    "desc": "Unofficial fix-up for Team Rocket Slime's English RC1 translation of Slime MoriMori Dragon Quest 3 (3DS), as one xdelta patch. No game data.",
+    "desc": "Unofficial update to Team Rocket Slime's RC1 English translation of Slime MoriMori Dragon Quest 3 (Rocket Slime 3DS). Fixes mistranslations, text overflow and cut-off menu words, and removes RC1's SD card check before every file. One xdelta patch for your own copy of the Japanese game; no game data.",
     "full": "Akoi89/rocketslime-3ds-english-fixup",
     "lang": "Python",
-    "pushed": "2026-12-28T01:13:19Z",
-    "size": 1507,
+    "pushed": "2027-01-02T13:07:04Z",
+    "size": 1520,
     "stars": 14
    },
    "shots": [
@@ -887,9 +896,9 @@
    "readme": {
     "patch": {
      "ex": {
+      "restore": true,
       "subs": true
-     },
-     "mtl": true
+     }
     },
     "v": 1
    },
@@ -903,11 +912,11 @@
    "repo": {
     "archived": false,
     "created": "2026-08-31T04:35:56Z",
-    "desc": "Capcom's official English text and voices from The Great Ace Attorney Chronicles carried onto the Japanese 3DS games, DLC included",
+    "desc": "English patch for both Great Ace Attorney games on Nintendo 3DS, with Capcom's official localization from The Great Ace Attorney Chronicles, English or Japanese voices, and the DLC in English.",
     "full": "Akoi89/tgaa-3ds-english-patch",
     "lang": "Python",
-    "pushed": "2026-12-29T11:24:24Z",
-    "size": 4119,
+    "pushed": "2027-01-02T13:07:06Z",
+    "size": 4306,
     "stars": 16
    },
    "shots": [
@@ -1050,7 +1059,7 @@
     "lang": "HTML",
     "pushed": "2026-10-10T19:15:59Z",
     "size": 7791,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
@@ -1727,8 +1736,8 @@
     "desc": "Tales of the World: Radiant Mythology 2 (PSP) | English and Latin American Spanish fan translations | Final release 1.0 · Versión final 1.0",
     "full": "Ashnard/TalesOfTheWorldRM2-Translation",
     "lang": "Python",
-    "pushed": "2027-01-02T03:03:26Z",
-    "size": 17188,
+    "pushed": "2027-01-02T09:24:36Z",
+    "size": 17197,
     "stars": 1
    },
    "shots": [
@@ -1993,7 +2002,34 @@
     "lang": null,
     "pushed": "2026-12-26T21:32:30Z",
     "size": 0,
-    "stars": 0
+    "stars": 1
+   },
+   "shots": []
+  },
+  "baxoik/higurashi_sui_eng": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2027-01-02T01:38:51Z",
+    "pre": false,
+    "tag": "v1.0.0",
+    "url": "https://github.com/baxoik/higurashi_sui_eng/releases/tag/v1.0.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2027-01-02T01:33:30Z",
+    "desc": "english patch for Higurashi Sui on  the vita",
+    "full": "baxoik/higurashi_sui_eng",
+    "lang": null,
+    "pushed": "2027-01-02T01:38:50Z",
+    "size": 0,
+    "stars": 2
    },
    "shots": []
   },
@@ -3701,7 +3737,7 @@
     "lang": "Assembly",
     "pushed": "2026-12-30T18:09:10Z",
     "size": 13623,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -4498,10 +4534,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-31T17:20:56Z",
+    "date": "2027-01-02T15:12:38Z",
     "pre": true,
-    "tag": "v0.9.2",
-    "url": "https://github.com/damon-daemon/nobunaga-shouseiroku-puk-english/releases/tag/v0.9.2"
+    "tag": "v0.9.3",
+    "url": "https://github.com/damon-daemon/nobunaga-shouseiroku-puk-english/releases/tag/v0.9.3"
    },
    "repo": {
     "archived": false,
@@ -4509,8 +4545,8 @@
     "desc": "English translation patch for Nobunaga no Yabou: Shouseiroku with Power-Up Kit (PlayStation)",
     "full": "damon-daemon/nobunaga-shouseiroku-puk-english",
     "lang": "Python",
-    "pushed": "2026-12-31T17:20:55Z",
-    "size": 1110,
+    "pushed": "2027-01-02T15:12:38Z",
+    "size": 1112,
     "stars": 1
    },
    "shots": [
@@ -6823,7 +6859,7 @@
     "lang": "Assembly",
     "pushed": "2026-12-08T00:25:07Z",
     "size": 5601,
-    "stars": 10
+    "stars": 11
    },
    "shots": []
   },
@@ -8945,6 +8981,37 @@
    },
    "shots": []
   },
+  "gopicolo/trails-sky-psp-voice": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {}
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2027-01-02T02:31:58Z",
+    "pre": false,
+    "tag": "v0.4.0",
+    "url": "https://github.com/gopicolo/trails-sky-psp-voice/releases/tag/v0.4.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-28T20:28:15Z",
+    "desc": "Japanese voice acting for the English PSP version of The Legend of Heroes: Trails in the Sky, using the Evolution voices.",
+    "full": "gopicolo/trails-sky-psp-voice",
+    "lang": "C++",
+    "pushed": "2027-01-02T11:31:31Z",
+    "size": 5479,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/gopicolo/trails-sky-psp-voice/HEAD/docs/images/window-fc.png",
+    "https://raw.githubusercontent.com/gopicolo/trails-sky-psp-voice/HEAD/docs/images/window-sc.png",
+    "https://raw.githubusercontent.com/gopicolo/trails-sky-psp-voice/HEAD/docs/images/window-3rd.png"
+   ]
+  },
   "gorillakenobi/digimon-tamers-saturn-en": {
    "assetOs": {},
    "readme": {
@@ -9455,7 +9522,7 @@
     "lang": "C",
     "pushed": "2027-01-01T22:03:05Z",
     "size": 23493,
-    "stars": 38
+    "stars": 43
    },
    "shots": [
     "https://raw.githubusercontent.com/HAB3X/OpenOutbreak/HEAD/docs/images/frame-rate.webp",
@@ -13855,10 +13922,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-29T16:20:28Z",
+    "date": "2027-01-02T11:27:50Z",
     "pre": false,
-    "tag": "v0.3",
-    "url": "https://github.com/maliquem/Tantei-Jinguji-Saburo-PS1-English-Translation/releases/tag/v0.3"
+    "tag": "v1.1.0",
+    "url": "https://github.com/maliquem/Tantei-Jinguji-Saburo-PS1-English-Translation/releases/tag/v1.1.0"
    },
    "repo": {
     "archived": false,
@@ -13866,8 +13933,8 @@
     "desc": "Tantei Jinguji Saburo (PS1) English translation scripts and xdelta patches, built with GameTrans",
     "full": "maliquem/Tantei-Jinguji-Saburo-PS1-English-Translation",
     "lang": null,
-    "pushed": "2026-12-29T16:20:49Z",
-    "size": 9751,
+    "pushed": "2027-01-02T11:42:43Z",
+    "size": 10775,
     "stars": 0
    },
    "shots": []
@@ -13886,10 +13953,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-31T15:00:30Z",
+    "date": "2027-01-02T12:37:50Z",
     "pre": false,
-    "tag": "v1.0.0",
-    "url": "https://github.com/maliquem/Tantei-Jinguji-Saburo-PS2-English-Translation/releases/tag/v1.0.0"
+    "tag": "v1.1.0",
+    "url": "https://github.com/maliquem/Tantei-Jinguji-Saburo-PS2-English-Translation/releases/tag/v1.1.0"
    },
    "repo": {
     "archived": false,
@@ -13897,11 +13964,18 @@
     "desc": "Tantei Jinguji Saburo (PS2) English translation scripts and xdelta patches, built with GameTrans",
     "full": "maliquem/Tantei-Jinguji-Saburo-PS2-English-Translation",
     "lang": "Python",
-    "pushed": "2026-12-31T15:00:29Z",
-    "size": 8197,
+    "pushed": "2027-01-02T12:37:50Z",
+    "size": 20041,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/maliquem/Tantei-Jinguji-Saburo-PS2-English-Translation/HEAD/images/fotos/1_black_1_title.png",
+    "https://raw.githubusercontent.com/maliquem/Tantei-Jinguji-Saburo-PS2-English-Translation/HEAD/images/fotos/1_black_2.png",
+    "https://raw.githubusercontent.com/maliquem/Tantei-Jinguji-Saburo-PS2-English-Translation/HEAD/images/fotos/1_black_3.png",
+    "https://raw.githubusercontent.com/maliquem/Tantei-Jinguji-Saburo-PS2-English-Translation/HEAD/images/fotos/1_black_4.png",
+    "https://raw.githubusercontent.com/maliquem/Tantei-Jinguji-Saburo-PS2-English-Translation/HEAD/images/fotos/2_blue_1_title.png",
+    "https://raw.githubusercontent.com/maliquem/Tantei-Jinguji-Saburo-PS2-English-Translation/HEAD/images/fotos/2_blue_2.png"
+   ]
   },
   "maliquem/wild-arms-2-english-retranslation": {
    "assetOs": {},
@@ -13929,7 +14003,7 @@
     "lang": null,
     "pushed": "2027-01-02T00:14:51Z",
     "size": 5977,
-    "stars": 1
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/maliquem/Wild-Arms-2-English-Retranslation/HEAD/comparativo/01_character_select.png",
@@ -13972,10 +14046,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2027-01-01T22:48:29Z",
+    "date": "2027-01-02T07:51:59Z",
     "pre": false,
-    "tag": "GimmickLandGBC_0.9",
-    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9"
+    "tag": "KisekaeHamsterGBC_0.9",
+    "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KisekaeHamsterGBC_0.9"
    },
    "repo": {
     "archived": false,
@@ -13983,7 +14057,7 @@
     "desc": "Game Boy and Game Boy Color translations made by Claude - Opus 5.5",
     "full": "mariovirgili/Gameboy-AI_Translation",
     "lang": null,
-    "pushed": "2027-01-01T22:51:59Z",
+    "pushed": "2027-01-02T12:40:51Z",
     "size": 109,
     "stars": 4
    },
@@ -14011,8 +14085,8 @@
     "desc": "Mirror of Game Boy / Game Boy Color translation patches (.bps / .ips), updated daily",
     "full": "mariovirgili/Gameboy_bps_repo",
     "lang": "Python",
-    "pushed": "2027-01-01T22:51:00Z",
-    "size": 87692,
+    "pushed": "2027-01-02T11:46:29Z",
+    "size": 88698,
     "stars": 0
    },
    "shots": []
@@ -14325,7 +14399,7 @@
     "full": "Mcm190/Linda3Recomp",
     "lang": "C",
     "pushed": "2027-01-02T06:18:49Z",
-    "size": 7778,
+    "size": 7783,
     "stars": 7
    },
    "shots": [
@@ -15996,10 +16070,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-17T04:32:38Z",
+    "date": "2027-01-02T10:45:17Z",
     "pre": false,
-    "tag": "v1.0.3",
-    "url": "https://github.com/mtlgames/granbo/releases/tag/v1.0.3"
+    "tag": "v1.1",
+    "url": "https://github.com/mtlgames/granbo/releases/tag/v1.1"
    },
    "repo": {
     "archived": false,
@@ -16007,8 +16081,8 @@
     "desc": "English fan translation of Granbo (GBA)",
     "full": "mtlgames/granbo",
     "lang": "Python",
-    "pushed": "2026-12-18T04:48:14Z",
-    "size": 1058,
+    "pushed": "2027-01-02T12:12:11Z",
+    "size": 1329,
     "stars": 2
    },
    "shots": [
@@ -19381,10 +19455,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-27T05:34:47Z",
+    "date": "2027-01-02T12:13:14Z",
     "pre": false,
-    "tag": "v1.1",
-    "url": "https://github.com/mtlgames/element-hunters-en/releases/tag/v1.1"
+    "tag": "v1.2",
+    "url": "https://github.com/mtlgames/element-hunters-en/releases/tag/v1.2"
    },
    "repo": {
     "archived": false,
@@ -19392,8 +19466,8 @@
     "desc": "English fan translation of Element Hunters (NDS)",
     "full": "mtlgames/element-hunters-en",
     "lang": "Python",
-    "pushed": "2026-12-27T07:36:10Z",
-    "size": 2392,
+    "pushed": "2027-01-02T12:13:13Z",
+    "size": 2417,
     "stars": 0
    },
    "shots": []
@@ -20760,6 +20834,35 @@
     "lang": "Python",
     "pushed": "2026-12-30T00:20:27Z",
     "size": 1352,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "mtlgames/lucky-star-net-idol-meister-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2027-01-01T21:51:39Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/mtlgames/lucky-star-net-idol-meister-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-26T13:57:44Z",
+    "desc": "English fan translation of Lucky Star: Net Idol Meister (PSP)",
+    "full": "mtlgames/lucky-star-net-idol-meister-en",
+    "lang": "Python",
+    "pushed": "2027-01-02T01:16:06Z",
+    "size": 13745,
     "stars": 0
    },
    "shots": []
@@ -24382,8 +24485,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2027-01-02T04:48:51Z",
-    "size": 1317,
+    "pushed": "2027-01-02T16:25:59Z",
+    "size": 1344,
     "stars": 2
    },
    "shots": []
@@ -24935,8 +25038,8 @@
     "desc": "A work-in-progress English translation patch for the Japanese virtual pet/storytelling game, Doko Demo Issyo on the PlayStation Portable.",
     "full": "pumpkinhasapatch/dokodemo-psp-english",
     "lang": "Python",
-    "pushed": "2027-01-02T03:55:37Z",
-    "size": 8115,
+    "pushed": "2027-01-02T07:19:58Z",
+    "size": 8168,
     "stars": 104
    },
    "shots": [
@@ -25194,10 +25297,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2027-01-02T00:40:00Z",
+    "date": "2027-01-02T06:56:18Z",
     "pre": false,
-    "tag": "v1.3.6",
-    "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v1.3.6"
+    "tag": "v1.3.7",
+    "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v1.3.7"
    },
    "repo": {
     "archived": false,
@@ -25206,8 +25309,8 @@
     "full": "rages4calm/BreathOfFire3PSXRecomp",
     "lang": "C++",
     "pushed": "2027-01-02T06:47:02Z",
-    "size": 14779,
-    "stars": 101
+    "size": 16215,
+    "stars": 102
    },
    "shots": [
     "https://raw.githubusercontent.com/rages4calm/BreathOfFire3PSXRecomp/HEAD/docs/images/ultrawide-harbor.jpg",
@@ -25284,17 +25387,17 @@
     "desc": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements and more.",
     "full": "rams95blue/rawdanger-recomp",
     "lang": "C++",
-    "pushed": "2027-01-01T01:27:00Z",
-    "size": 61837,
+    "pushed": "2027-01-02T12:54:50Z",
+    "size": 66679,
     "stars": 18
    },
    "shots": [
-    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-convention-center.jpg",
-    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-downtown-street.jpg",
-    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-norcal-factory.jpg",
-    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-station-plaza.jpg",
-    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-convenience-store.jpg",
-    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/modern.png"
+    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-taxi-cascade-pass.jpg",
+    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-taxi-drivers-seat.jpg",
+    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-banquet-hall.jpg",
+    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-convention-lobby.jpg",
+    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-flooded-basement.jpg",
+    "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-flashlight.jpg"
    ]
   },
   "randomprojectsfactory/albert-odyssey-saturn-subtitles": {
@@ -25542,8 +25645,8 @@
     "desc": "RENASCENE Legacy: PSP - Translation Patch Pack - Index",
     "full": "Renascene/PSPCatalog-Localization-Index",
     "lang": null,
-    "pushed": "2027-01-01T10:15:31Z",
-    "size": 18,
+    "pushed": "2027-01-02T10:01:25Z",
+    "size": 19,
     "stars": 0
    },
    "shots": []
@@ -26569,7 +26672,7 @@
     "lang": "Python",
     "pushed": "2026-12-31T07:12:49Z",
     "size": 840,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -28162,7 +28265,7 @@
     "lang": "Python",
     "pushed": "2027-01-01T01:08:37Z",
     "size": 3540,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/blue-forest-story-ps1-en/HEAD/docs/media/blue-forest-story-ps1-en.gif",
@@ -28621,7 +28724,7 @@
     "lang": "Python",
     "pushed": "2027-01-01T01:02:21Z",
     "size": 3661,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/monster-race-en/HEAD/docs/media/monster-race-en.gif",
@@ -28696,7 +28799,7 @@
     "lang": "Python",
     "pushed": "2026-12-30T12:27:05Z",
     "size": 1972,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/nadia-pcecd-en/HEAD/docs/media/nadia-en.gif",
@@ -28744,6 +28847,44 @@
     "https://raw.githubusercontent.com/second-save/odo-odo-oddity-en/HEAD/docs/media/tutorial.png"
    ]
   },
+  "second-save/princess-quest-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2027-01-02T00:35:38Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/second-save/princess-quest-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2027-01-02T00:35:10Z",
+    "desc": "English fan translation of Princess Quest (Sega Saturn, T-24603G): story, menus, battles, movie subtitles, graphics text, staff roll. No disc image included.",
+    "full": "second-save/princess-quest-en",
+    "lang": "Python",
+    "pushed": "2027-01-02T00:35:38Z",
+    "size": 2246,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/second-save/princess-quest-en/HEAD/docs/media/princess-quest-en.gif",
+    "https://raw.githubusercontent.com/second-save/princess-quest-en/HEAD/docs/media/01_title.png",
+    "https://raw.githubusercontent.com/second-save/princess-quest-en/HEAD/docs/media/02_theme_song.png",
+    "https://raw.githubusercontent.com/second-save/princess-quest-en/HEAD/docs/media/03_prologue.png",
+    "https://raw.githubusercontent.com/second-save/princess-quest-en/HEAD/docs/media/04_princesses.png",
+    "https://raw.githubusercontent.com/second-save/princess-quest-en/HEAD/docs/media/05_story.png"
+   ]
+  },
   "second-save/pro-yakyuu-super-league-cd-en": {
    "assetOs": {},
    "readme": {
@@ -28776,6 +28917,119 @@
     "https://raw.githubusercontent.com/second-save/pro-yakyuu-super-league-cd-en/HEAD/docs/lineup.png",
     "https://raw.githubusercontent.com/second-save/pro-yakyuu-super-league-cd-en/HEAD/docs/batter_card.png",
     "https://raw.githubusercontent.com/second-save/pro-yakyuu-super-league-cd-en/HEAD/docs/new_game.png"
+   ]
+  },
+  "second-save/pup-breeder-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2027-01-02T00:23:13Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/second-save/pup-breeder-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2027-01-02T00:22:59Z",
+    "desc": "English fan translation of Pup-Breeder (Sega Saturn, T-29301G): logo, menus, prologue, tutorial, 27 missions, all graphics text. No game data included.",
+    "full": "second-save/pup-breeder-en",
+    "lang": "Python",
+    "pushed": "2027-01-02T00:23:13Z",
+    "size": 3535,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/second-save/pup-breeder-en/HEAD/docs/media/pup-breeder-en.gif",
+    "https://raw.githubusercontent.com/second-save/pup-breeder-en/HEAD/docs/media/01_title.png",
+    "https://raw.githubusercontent.com/second-save/pup-breeder-en/HEAD/docs/media/02_goddess.png",
+    "https://raw.githubusercontent.com/second-save/pup-breeder-en/HEAD/docs/media/03_letter.png",
+    "https://raw.githubusercontent.com/second-save/pup-breeder-en/HEAD/docs/media/04_elsie.png",
+    "https://raw.githubusercontent.com/second-save/pup-breeder-en/HEAD/docs/media/05_carna.png"
+   ]
+  },
+  "second-save/quovadis-2-saturn-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2027-01-02T00:31:43Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/second-save/quovadis-2-saturn-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2027-01-02T00:30:44Z",
+    "desc": "English fan translation of QuoVadis 2: Planet Assault Ovan Rei (Sega Saturn, Glams 1997): voice and movie subtitles, menus, graphics text, staff roll. No game data included.",
+    "full": "second-save/quovadis-2-saturn-en",
+    "lang": "Python",
+    "pushed": "2027-01-02T00:34:19Z",
+    "size": 4412,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/second-save/quovadis-2-saturn-en/HEAD/docs/media/quovadis2-saturn-en.gif",
+    "https://raw.githubusercontent.com/second-save/quovadis-2-saturn-en/HEAD/docs/media/01_title.png",
+    "https://raw.githubusercontent.com/second-save/quovadis-2-saturn-en/HEAD/docs/media/02_movie.png",
+    "https://raw.githubusercontent.com/second-save/quovadis-2-saturn-en/HEAD/docs/media/03_dialogue.png",
+    "https://raw.githubusercontent.com/second-save/quovadis-2-saturn-en/HEAD/docs/media/04_orders.png",
+    "https://raw.githubusercontent.com/second-save/quovadis-2-saturn-en/HEAD/docs/media/05_objectives.png"
+   ]
+  },
+  "second-save/quovadis-saturn-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "gfx": true,
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2027-01-02T00:35:18Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/second-save/quovadis-saturn-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2027-01-02T00:34:48Z",
+    "desc": "English fan translation of QuoVadis (Sega Saturn, Glams, 1995): story, battles, menus, graphics text, subtitled movies, staff roll. No game data included.",
+    "full": "second-save/quovadis-saturn-en",
+    "lang": "Python",
+    "pushed": "2027-01-02T01:16:00Z",
+    "size": 2202,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/second-save/quovadis-saturn-en/HEAD/docs/media/quovadis-en.gif",
+    "https://raw.githubusercontent.com/second-save/quovadis-saturn-en/HEAD/docs/media/01_title.png",
+    "https://raw.githubusercontent.com/second-save/quovadis-saturn-en/HEAD/docs/media/02_opening.png",
+    "https://raw.githubusercontent.com/second-save/quovadis-saturn-en/HEAD/docs/media/03_hal.png",
+    "https://raw.githubusercontent.com/second-save/quovadis-saturn-en/HEAD/docs/media/04_dialogue.png",
+    "https://raw.githubusercontent.com/second-save/quovadis-saturn-en/HEAD/docs/media/05_bridge.png"
    ]
   },
   "second-save/record-of-lodoss-war-ii-pcecd-en": {
@@ -28960,6 +29214,43 @@
     "https://raw.githubusercontent.com/second-save/smt-if-english/HEAD/docs/screenshots/04_quiz.png",
     "https://raw.githubusercontent.com/second-save/smt-if-english/HEAD/docs/screenshots/05_majinnou.png",
     "https://raw.githubusercontent.com/second-save/smt-if-english/HEAD/docs/screenshots/07_yumi.png"
+   ]
+  },
+  "second-save/sorvice-saturn-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2027-01-02T00:33:34Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/second-save/sorvice-saturn-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2027-01-02T00:33:22Z",
+    "desc": "English fan translation of SORVICE (Sega Saturn, T-16609G, Altron 1998): story, shops, duels, Runes, menus, graphics text. No game data included.",
+    "full": "second-save/sorvice-saturn-en",
+    "lang": "Python",
+    "pushed": "2027-01-02T00:33:34Z",
+    "size": 3309,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/second-save/sorvice-saturn-en/HEAD/docs/media/sorvice-en.gif",
+    "https://raw.githubusercontent.com/second-save/sorvice-saturn-en/HEAD/docs/media/01_title.png",
+    "https://raw.githubusercontent.com/second-save/sorvice-saturn-en/HEAD/docs/media/02_opening.png",
+    "https://raw.githubusercontent.com/second-save/sorvice-saturn-en/HEAD/docs/media/03_rico.png",
+    "https://raw.githubusercontent.com/second-save/sorvice-saturn-en/HEAD/docs/media/04_ash.png",
+    "https://raw.githubusercontent.com/second-save/sorvice-saturn-en/HEAD/docs/media/05_sunset.png"
    ]
   },
   "second-save/super-famista-2-en": {
@@ -29369,9 +29660,9 @@
     "desc": "English fan translation of Toshinden (Wii, RO4JDA, Takara Tomy 2009): story, movie subtitles, menus, moves, graphics text, staff roll. No game data included.",
     "full": "second-save/toshinden-wii-en",
     "lang": "Python",
-    "pushed": "2027-01-01T01:27:26Z",
-    "size": 9624,
-    "stars": 0
+    "pushed": "2027-01-02T13:42:00Z",
+    "size": 9626,
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/second-save/toshinden-wii-en/HEAD/docs/media/toshinden-en.gif",
@@ -29454,6 +29745,43 @@
     "https://raw.githubusercontent.com/second-save/twinbee-rpg-en/HEAD/docs/media/04_madoka.png",
     "https://raw.githubusercontent.com/second-save/twinbee-rpg-en/HEAD/docs/media/05_pastel.png",
     "https://raw.githubusercontent.com/second-save/twinbee-rpg-en/HEAD/docs/media/06_warumon_bomb.png"
+   ]
+  },
+  "second-save/virus-saturn-en": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     },
+     "mtl": true
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2027-01-02T00:41:13Z",
+    "pre": false,
+    "tag": "v1.0",
+    "url": "https://github.com/second-save/virus-saturn-en/releases/tag/v1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2027-01-02T00:40:19Z",
+    "desc": "English fan translation of Virus (Sega Saturn, Hudson Soft 1997): story, menus, movie subtitles, graphics text, staff roll. No game data included.",
+    "full": "second-save/virus-saturn-en",
+    "lang": "Python",
+    "pushed": "2027-01-02T00:41:13Z",
+    "size": 4865,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/second-save/virus-saturn-en/HEAD/docs/media/virus-saturn-en.gif",
+    "https://raw.githubusercontent.com/second-save/virus-saturn-en/HEAD/docs/media/01_title.png",
+    "https://raw.githubusercontent.com/second-save/virus-saturn-en/HEAD/docs/media/02_chapter.png",
+    "https://raw.githubusercontent.com/second-save/virus-saturn-en/HEAD/docs/media/03_story.png",
+    "https://raw.githubusercontent.com/second-save/virus-saturn-en/HEAD/docs/media/04_movie.png",
+    "https://raw.githubusercontent.com/second-save/virus-saturn-en/HEAD/docs/media/05_amul.png"
    ]
   },
   "second-save/zwei-ps2-en": {
@@ -32063,11 +32391,14 @@
     "desc": "English patch for the Japanese Zoids Saga GBA Rom ",
     "full": "SneekyMellon/Zoids-Saga-GBA-English-Patch",
     "lang": null,
-    "pushed": "2026-10-19T06:57:55Z",
+    "pushed": "2027-01-02T16:20:33Z",
     "size": 300,
     "stars": 1
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/SneekyMellon/Zoids-Saga-GBA-English-Patch/HEAD/docs/screenshots/field_and_guides.png",
+    "https://raw.githubusercontent.com/SneekyMellon/Zoids-Saga-GBA-English-Patch/HEAD/docs/screenshots/battle.png"
+   ]
   },
   "sonicman69/bebop-ps2-english": {
    "assetOs": {},
@@ -32876,10 +33207,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T23:26:20Z",
+    "date": "2027-01-02T07:15:38Z",
     "pre": false,
-    "tag": "v1.0",
-    "url": "https://github.com/suddenlythis/endonesia-ps2-english/releases/tag/v1.0"
+    "tag": "v1.0.1",
+    "url": "https://github.com/suddenlythis/endonesia-ps2-english/releases/tag/v1.0.1"
    },
    "repo": {
     "archived": false,
@@ -32887,8 +33218,8 @@
     "desc": "Endonesia (PS2) English translation",
     "full": "suddenlythis/endonesia-ps2-english",
     "lang": null,
-    "pushed": "2026-12-20T00:48:07Z",
-    "size": 6985,
+    "pushed": "2027-01-02T07:15:37Z",
+    "size": 8148,
     "stars": 4
    },
    "shots": [
@@ -34867,9 +35198,9 @@
     "desc": "Modern Macross VF-X2 PSX recompilation with Vulkan, PGXP, fast loading, English localization tooling, and diagnostic support",
     "full": "Tzeentchnet/Macross-VFX2-Recomp",
     "lang": "C++",
-    "pushed": "2026-12-06T08:14:45Z",
-    "size": 184,
-    "stars": 5
+    "pushed": "2027-01-02T10:39:42Z",
+    "size": 1113,
+    "stars": 6
    },
    "shots": []
   },
@@ -36125,8 +36456,8 @@
     "desc": "English fan translation patch for SD Gundam G Generation DS (NDS)",
     "full": "Xales67/ggds-english",
     "lang": null,
-    "pushed": "2027-01-01T16:55:44Z",
-    "size": 7884,
+    "pushed": "2027-01-02T12:58:07Z",
+    "size": 7886,
     "stars": 0
    },
    "shots": [
@@ -36310,6 +36641,32 @@
     "https://raw.githubusercontent.com/yingyangtongxue/detective-conan-kakokara-nds-en-patch/HEAD/docs/screenshots/chapter_select_en.png"
    ]
   },
+  "yingyangtongxue/detective-conan-skateboard-run-switch-en-patch": {
+   "noRelease": true,
+   "readme": {
+    "patch": {
+     "cov": "Partial",
+     "ex": {
+      "gfx": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "repo": {
+    "archived": false,
+    "created": "2027-01-02T06:09:36Z",
+    "desc": "Detective Conan: Skateboard Run — English Translation Patch (Nintendo Switch)",
+    "full": "yingyangtongxue/detective-conan-skateboard-run-switch-en-patch",
+    "lang": "Python",
+    "pushed": "2027-01-02T15:39:01Z",
+    "size": 1351,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/yingyangtongxue/detective-conan-skateboard-run-switch-en-patch/HEAD/docs/screenshots/title_screen_en.png"
+   ]
+  },
   "yome-cmd/harvestmoonforgirl-english": {
    "assetOs": {},
    "readme": {
@@ -36363,7 +36720,7 @@
     "lang": "C++",
     "pushed": "2027-01-01T07:50:48Z",
     "size": 2213,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/ZakuroLovingDeath/DualBusterRecompiled/HEAD/docs/launcher.png",

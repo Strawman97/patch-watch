@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-found",
- "generated": "2027-01-02T06:48:29Z",
+ "generated": "2027-01-02T16:26:19Z",
  "projects": [
   {
    "fa": "2026-10-22T09:18:31Z",
@@ -9689,14 +9689,14 @@
    "src": "Romhack Plaza"
   },
   {
-   "fa": "2027-01-02T06:48:29Z",
-   "g": "SEGA",
-   "id": "link:https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
-   "l": "https://romhackplaza.org/translations/the-conveni-2-zenkoku-chain-tenkai-da-english-translation-sega-saturn",
+   "fa": "2027-01-02T16:26:19Z",
+   "g": "Nintendo",
+   "id": "link:https://romhackplaza.org/translations/elminage-gothic-3d-remix-ulm-zakir-and-the-dark-rites-english-10-english-translation-nintendo-3ds",
+   "l": "https://romhackplaza.org/translations/elminage-gothic-3d-remix-ulm-zakir-and-the-dark-rites-english-10-english-translation-nintendo-3ds",
    "lb": [
     "Human translation"
    ],
-   "p": "Saturn",
+   "p": "3DS",
    "src": "Romhack Plaza"
   },
   {
@@ -25096,6 +25096,123 @@
    "src": "GitHub"
   },
   {
+   "d": "Fan-made orchestral music pack for Dragon Quest XI on Nintendo 3DS, replacing 97 of the 109 tracks with recordings from the official Dragon Quest albums. Doesn't need an English patch.",
+   "fa": "2027-01-02T06:48:29Z",
+   "g": "Dqxi 3Ds Orchestral Music",
+   "id": "akoi89/dqxi-3ds-orchestral-music",
+   "k": "akoi89/dqxi-3ds-orchestral-music",
+   "l": "https://github.com/Akoi89/dqxi-3ds-orchestral-music",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "3DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation of The Little Kingdom of Eltoria / Chiisana Oukoku Erutoria (PS1, SLPS-02750): story, menus, battles, movies, graphics text, staff roll. No game data included.",
+   "fa": "2027-01-02T16:26:19Z",
+   "g": "Little Kingdom of Eltoria / Chiisana Oukoku Erutoria",
+   "id": "second-save/little-kingdom-of-eltoria-en",
+   "k": "second-save/little-kingdom-of-eltoria-en",
+   "l": "https://github.com/second-save/little-kingdom-of-eltoria-en",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "(AI) English fan translation for Doko Demo Hamster 2 on PS1",
+   "fa": "2027-01-02T16:26:19Z",
+   "g": "Doko Demo Hamster 2",
+   "id": "fursoftware/doko-demo-hamster-2-english",
+   "k": "fursoftware/doko-demo-hamster-2-english",
+   "l": "https://github.com/fursoftware/doko-demo-hamster-2-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English fan translation patch for the PS1 game Doko Demo Hamster 4 - Doki Doki Sugoroku Daibouken! (SLPS-03250)",
+   "fa": "2027-01-02T16:26:19Z",
+   "g": "Doko Demo Hamster 4",
+   "id": "fursoftware/doko-demo-hamster-4-english",
+   "k": "fursoftware/doko-demo-hamster-4-english",
+   "l": "https://github.com/fursoftware/doko-demo-hamster-4-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English patch for Inazuma Eleven GO Galaxy (Big Bang and Supernova) on 3DS: the fan translation with more of the game in English, many fixes and the v1.2.0 update built in",
+   "fa": "2027-01-02T16:26:19Z",
+   "g": "Inazuma Eleven GO Galaxy",
+   "id": "akoi89/iego-galaxy-3ds-english-patch",
+   "k": "akoi89/iego-galaxy-3ds-english-patch",
+   "l": "https://github.com/Akoi89/iego-galaxy-3ds-english-patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "3DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "The English translation of Wizardry: Boukyaku no Isan is now available for playtesting!",
+   "fa": "2027-01-02T16:26:19Z",
+   "g": "Wizardry: Boukyaku no Isan is now available for playtesting!",
+   "id": "juanchogamer98/-nds-wizardry-boukyaku-no-isan-english-translation-patch",
+   "k": "juanchogamer98/-nds-wizardry-boukyaku-no-isan-english-translation-patch",
+   "l": "https://github.com/JuanchoGamer98/-NDS-Wizardry-Boukyaku-no-Isan-English-Translation-Patch",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "DS",
+   "src": "GitHub"
+  },
+  {
+   "d": "(AI) English fan translation for Doko Demo Hamster: Bi! Click Tankentai on PS1",
+   "fa": "2027-01-02T16:26:19Z",
+   "g": "Doko Demo Hamster: Bi! Click Tankentai",
+   "id": "fursoftware/doko-demo-hamster-click-explorers-english",
+   "k": "fursoftware/doko-demo-hamster-click-explorers-english",
+   "l": "https://github.com/fursoftware/doko-demo-hamster-click-explorers-english",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS1",
+   "src": "GitHub"
+  },
+  {
+   "d": "English translation and modernization of The War of Genesis series",
+   "fa": "2027-01-02T16:26:19Z",
+   "g": "War of",
+   "id": "maliquem/war-of-genesis-project",
+   "k": "maliquem/war-of-genesis-project",
+   "l": "https://github.com/maliquem/War-of-Genesis-Project",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "Mega Drive",
+   "src": "GitHub"
+  },
+  {
+   "d": "Complete English fan translation patch (v1.0.0) for Hungry Ghosts (PS2, SCPS-15046). No game files included.",
+   "fa": "2027-01-02T16:26:19Z",
+   "g": "Hungry Ghosts",
+   "id": "maliquem/hungry-ghosts-english-translation",
+   "k": "maliquem/hungry-ghosts-english-translation",
+   "l": "https://github.com/maliquem/Hungry-Ghosts-English-Translation",
+   "lb": [
+    "Human translation"
+   ],
+   "p": "PS2",
+   "src": "GitHub"
+  },
+  {
    "fa": "2026-10-22T09:57:51Z",
    "g": "Rockman ZX (Mega Man ZX) DS",
    "grp": "geo-kun",
@@ -27013,47 +27130,11 @@
    "src": "Internet Archive"
   },
   {
-   "d": "Warau Salesman - English Translation - Mega CD PAL Conversion",
-   "fa": "2027-01-01T17:36:30Z",
-   "g": "Warau Salesman",
-   "id": "link:https://archive.org/details/warau-salesman-english-pal",
-   "l": "https://archive.org/details/warau-salesman-english-pal",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Mega CD",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Tokimeki Memorial 4 English Translation",
-   "fa": "2027-01-01T17:36:30Z",
-   "g": "Tokimeki Memorial 4",
-   "id": "link:https://archive.org/details/tokimeki_memorial_4_eng",
-   "l": "https://archive.org/details/tokimeki_memorial_4_eng",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "PSP",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "Pro Yakyuu Super League CD - English Translation - Mega CD PAL Conversion",
-   "fa": "2027-01-01T17:36:30Z",
-   "g": "Pro Yakyuu Super League CD",
-   "id": "link:https://archive.org/details/pro-yakyuu-super-league-cd-pal-english",
-   "l": "https://archive.org/details/pro-yakyuu-super-league-cd-pal-english",
-   "lb": [
-    "Human translation"
-   ],
-   "p": "Mega CD",
-   "src": "Internet Archive"
-  },
-  {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.4.1",
+   "d": "VP CotP Voice Restoration + Undub Patch v1.4",
    "fa": "2027-01-01T23:53:00Z",
    "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4.1",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.4.1",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.4",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.4",
    "lb": [
     "Undub"
    ],
@@ -27061,11 +27142,11 @@
    "src": "Internet Archive"
   },
   {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.2",
-   "fa": "2027-01-02T06:48:29Z",
+   "d": "VP CotP Voice Restoration + Undub Patch v1.3",
+   "fa": "2027-01-01T23:53:00Z",
    "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.2",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.2",
+   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.3",
+   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.3",
    "lb": [
     "Undub"
    ],
@@ -27073,15 +27154,15 @@
    "src": "Internet Archive"
   },
   {
-   "d": "VP CotP Voice Restoration + Undub Patch v1.1",
+   "d": "Super Bombliss DX English Translation by cmyksoda",
    "fa": "2027-01-02T06:48:29Z",
-   "g": "VP CotP Voice Restoration +",
-   "id": "link:https://archive.org/details/vpcot-p-usa-undub-v-1.1",
-   "l": "https://archive.org/details/vpcot-p-usa-undub-v-1.1",
+   "g": "Super Bombliss DX",
+   "id": "link:https://archive.org/details/super-bombliss-dx-english-gbc-patch",
+   "l": "https://archive.org/details/super-bombliss-dx-english-gbc-patch",
    "lb": [
-    "Undub"
+    "Human translation"
    ],
-   "p": "DS",
+   "p": "Game Boy Color",
    "src": "Internet Archive"
   },
   {
