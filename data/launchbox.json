@@ -2863,6 +2863,12 @@
    "region": "North America",
    "url": "https://images.launchbox-app.com/5c05d3ec-7280-471a-9262-ec20f4901140.jpg"
   },
+  "link:https://archive.org/details/pro-yakyuu-super-league-cd-pal-english": {
+   "id": "34312",
+   "name": "Pro Yakyuu Super League CD",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/5c40ae4c-d7e1-49a9-ac15-6a57c47b2cef.jpg"
+  },
   "link:https://archive.org/details/professor_layton_ds_undub_patches#professor-layton-and-the-curious-village": {
    "id": "6869",
    "name": "Professor Layton and the Curious Village",
@@ -3121,12 +3127,6 @@
    "region": "North America",
    "url": "https://images.launchbox-app.com/4cf734c7-3312-4b01-92be-6dd5989a16d1.jpg"
   },
-  "link:https://archive.org/details/super-bombliss-dx-english-gbc-patch": {
-   "id": "171785",
-   "name": "Super Bombliss DX",
-   "region": "Japan",
-   "url": "https://images.launchbox-app.com/ca3fdf4b-328d-4d48-b238-4cf180542a41.png"
-  },
   "link:https://archive.org/details/super_dragon_ball_z_ps2_undub_patch": {
    "id": "16719",
    "name": "Super Dragon Ball Z",
@@ -3223,6 +3223,12 @@
    "region": "Europe",
    "url": "https://images.launchbox-app.com/be64fda9-b00c-40e0-9914-2f9486dc8b02.jpg"
   },
+  "link:https://archive.org/details/tokimeki_memorial_4_eng": {
+   "id": "143494",
+   "name": "Tokimeki Memorial 4",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/12426f34-294e-49ba-9232-566cd5f1071c.jpg"
+  },
   "link:https://archive.org/details/tokobot_plus_motk_undub_patch": {
    "id": "15047",
    "name": "Tokobot Plus: Mysteries of the Karakuri",
@@ -3270,6 +3276,12 @@
    "name": "Virtua Quest",
    "region": "North America",
    "url": "https://images.launchbox-app.com/0bb6f19e-a370-465f-a72d-d0e2896417c5.jpg"
+  },
+  "link:https://archive.org/details/warau-salesman-english-pal": {
+   "id": "27808",
+   "name": "Warau Salesman",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/35280145-32b4-4cac-b8ce-d49f34b9a06a.jpg"
   },
   "link:https://archive.org/details/warriors_orochi_2_ps2_undub_patch": {
    "id": "23860",
@@ -12109,6 +12121,12 @@
    "region": "Japan",
    "url": "https://images.launchbox-app.com/875fe81c-6f1f-4ed7-868f-e23c3fb29415.jpg"
   },
+  "mtlgames/lucky-star-net-idol-meister-en": {
+   "id": "28933",
+   "name": "Lucky * Star: Net Idol Meister",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/6066938f-7cd9-4bf0-92bb-21f977e82b00.jpg"
+  },
   "mtlgames/lunar-wing-toki-o-koeta-seisen-en": {
    "id": "159954",
    "name": "Lunar Wing: Toki O Koeta Seisen",
@@ -13009,11 +13027,29 @@
    "region": "Japan",
    "url": "https://images.launchbox-app.com/3aeddb73-440b-4e0f-a8bf-7fc8e4ffac3b.jpg"
   },
+  "second-save/princess-quest-en": {
+   "id": "175503",
+   "name": "Princess Quest",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/198e2f78-8373-45cb-bdd9-66473a939e3e.jpg"
+  },
   "second-save/pro-yakyuu-super-league-cd-en": {
    "id": "34312",
    "name": "Pro Yakyuu Super League CD",
    "region": "Japan",
    "url": "https://images.launchbox-app.com/5c40ae4c-d7e1-49a9-ac15-6a57c47b2cef.jpg"
+  },
+  "second-save/pup-breeder-en": {
+   "id": "157140",
+   "name": "Pup-Breeder",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/9a6e2e4a-aaaa-46c7-bfe8-037ff4a28d5e.jpg"
+  },
+  "second-save/quovadis-saturn-en": {
+   "id": "157147",
+   "name": "QuoVadis",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/fdbf7a90-63a2-4b98-a31c-221a9914999f.jpg"
   },
   "second-save/segare-ijiri-en": {
    "id": "162269",
@@ -13026,6 +13062,12 @@
    "name": "Shin Megami Tensei if...",
    "region": "Japan",
    "url": "https://images.launchbox-app.com/r2_d653d8d7-790a-4e34-abfc-10859ce5c063.jpg"
+  },
+  "second-save/sorvice-saturn-en": {
+   "id": "181893",
+   "name": "Sorvice",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/ab490213-406a-40f0-9594-47b8eab3e966.jpg"
   },
   "second-save/super-famista-2-en": {
    "id": "132639",
@@ -13086,6 +13128,12 @@
    "name": "TwinBee-RPG",
    "region": "Japan",
    "url": "https://images.launchbox-app.com/2dd436ca-17e0-42a5-937c-06ee3306269c.jpg"
+  },
+  "second-save/virus-saturn-en": {
+   "id": "157344",
+   "name": "Virus",
+   "region": "Japan",
+   "url": "https://images.launchbox-app.com/d6fe5f0f-eb33-4760-b241-13849362cde1.jpg"
   },
   "second-save/zwei-ps2-en": {
    "id": "177072",
@@ -13694,6 +13742,6 @@
    "url": "https://images.launchbox-app.com/0bcf3ccf-273d-4678-bf8c-424ca4239ddc.jpg"
   }
  },
- "generated": "2027-01-01T23:53:00Z",
+ "generated": "2027-01-02T06:48:29Z",
  "version": 1
 }

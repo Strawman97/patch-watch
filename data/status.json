@@ -1,6 +1,6 @@
 {
  "format": "patch-watch-status",
- "generated": "2027-01-01T23:53:00Z",
+ "generated": "2027-01-02T06:48:29Z",
  "repos": {
   "0megadestr0yer/gundam-breaker-2-english-patch-1.0": {
    "assetOs": {},
@@ -564,7 +564,7 @@
     "lang": null,
     "pushed": "2026-12-29T00:10:17Z",
     "size": 14893,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -574,7 +574,8 @@
     "patch": {
      "ex": {
       "gfx": true
-     }
+     },
+     "mtl": true
     },
     "v": 1
    },
@@ -591,13 +592,15 @@
     "desc": "Dragon Quest Monsters: Joker 3 Professional (3DS), the 2021 English fan translation rebuilt with its defects fixed. Two xdelta patches for the Japanese game.",
     "full": "Akoi89/DQMJ3P-english-fixed",
     "lang": "PowerShell",
-    "pushed": "2026-12-28T00:24:50Z",
-    "size": 565893,
+    "pushed": "2027-01-02T04:17:01Z",
+    "size": 567152,
     "stars": 24
    },
    "shots": [
-    "https://raw.githubusercontent.com/Akoi89/DQMJ3P-english-fixed/HEAD/images/reactor.png",
-    "https://raw.githubusercontent.com/Akoi89/DQMJ3P-english-fixed/HEAD/images/monster-info.png"
+    "https://raw.githubusercontent.com/Akoi89/DQMJ3P-english-fixed/HEAD/images/title.png",
+    "https://raw.githubusercontent.com/Akoi89/DQMJ3P-english-fixed/HEAD/images/dialogue.png",
+    "https://raw.githubusercontent.com/Akoi89/DQMJ3P-english-fixed/HEAD/images/battle.png",
+    "https://raw.githubusercontent.com/Akoi89/DQMJ3P-english-fixed/HEAD/images/reactor.png"
    ]
   },
   "akoi89/dqxi-3ds-english-voices": {
@@ -624,8 +627,8 @@
     "desc": "English voices for Dragon Quest XI on the 3DS, an add-on for World Tree Translation's English patch v1.1",
     "full": "Akoi89/dqxi-3ds-english-voices",
     "lang": null,
-    "pushed": "2026-12-31T15:02:21Z",
-    "size": 1493,
+    "pushed": "2027-01-02T01:10:33Z",
+    "size": 1498,
     "stars": 1
    },
    "shots": [
@@ -788,10 +791,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-29T07:06:09Z",
+    "date": "2027-01-02T03:10:53Z",
     "pre": false,
-    "tag": "v1.11.7",
-    "url": "https://github.com/Akoi89/prosecutors-path/releases/tag/v1.11.7"
+    "tag": "v1.11.8",
+    "url": "https://github.com/Akoi89/prosecutors-path/releases/tag/v1.11.8"
    },
    "repo": {
     "archived": false,
@@ -799,8 +802,8 @@
     "desc": "Play Gyakuten Kenji 2 on the Nintendo DS with Capcom's official English localization: script, title logo, episode titles, Logic keyword cards and voice clips. Tools only, no game data.",
     "full": "Akoi89/prosecutors-path",
     "lang": "Python",
-    "pushed": "2026-12-29T07:03:58Z",
-    "size": 3350,
+    "pushed": "2027-01-02T03:17:16Z",
+    "size": 3792,
     "stars": 9
    },
    "shots": [
@@ -1713,10 +1716,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2027-01-01T02:53:27Z",
+    "date": "2027-01-02T03:05:39Z",
     "pre": false,
-    "tag": "v1.1.2-es-419",
-    "url": "https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.1.2-es-419"
+    "tag": "v1.1.3-es-419",
+    "url": "https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.1.3-es-419"
    },
    "repo": {
     "archived": false,
@@ -1724,8 +1727,8 @@
     "desc": "Tales of the World: Radiant Mythology 2 (PSP) | English and Latin American Spanish fan translations | Final release 1.0 · Versión final 1.0",
     "full": "Ashnard/TalesOfTheWorldRM2-Translation",
     "lang": "Python",
-    "pushed": "2027-01-01T02:57:00Z",
-    "size": 17082,
+    "pushed": "2027-01-02T03:03:26Z",
+    "size": 17188,
     "stars": 1
    },
    "shots": [
@@ -6552,8 +6555,8 @@
     "desc": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
     "full": "dyzz/srw64-recomp",
     "lang": "C++",
-    "pushed": "2026-12-31T14:40:32Z",
-    "size": 255716,
+    "pushed": "2027-01-02T02:32:24Z",
+    "size": 255774,
     "stars": 63
    },
    "shots": [
@@ -9452,7 +9455,7 @@
     "lang": "C",
     "pushed": "2027-01-01T22:03:05Z",
     "size": 23493,
-    "stars": 34
+    "stars": 38
    },
    "shots": [
     "https://raw.githubusercontent.com/HAB3X/OpenOutbreak/HEAD/docs/images/frame-rate.webp",
@@ -9486,7 +9489,7 @@
     "lang": null,
     "pushed": "2026-12-27T18:59:59Z",
     "size": 701,
-    "stars": 3
+    "stars": 4
    },
    "shots": [
     "https://raw.githubusercontent.com/herske-dot/428-shibuya-scramble-psp-english/HEAD/screenshots_japanese_english.png"
@@ -9516,7 +9519,7 @@
     "lang": null,
     "pushed": "2026-12-17T22:19:23Z",
     "size": 7,
-    "stars": 3
+    "stars": 4
    },
    "shots": []
   },
@@ -9541,7 +9544,7 @@
     "lang": null,
     "pushed": "2026-12-01T23:14:15Z",
     "size": 20,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -9813,8 +9816,8 @@
     "desc": "Yo-kai Watch 4++ statically recompiled into native Windows and Linux builds. w/120++ fps, ultrawide support, DLSS FSR XeSS + Framegen, Keyboard and Mouse, Online and Mod support. Bring your own dump: no game files or keys included.",
     "full": "ILFforever/YW4Recomp",
     "lang": "C",
-    "pushed": "2027-01-01T14:40:18Z",
-    "size": 143310,
+    "pushed": "2027-01-02T03:13:14Z",
+    "size": 143525,
     "stars": 60
    },
    "shots": [
@@ -13183,7 +13186,7 @@
     "lang": "Assembly",
     "pushed": "2026-08-26T01:37:35Z",
     "size": 91371,
-    "stars": 227
+    "stars": 228
    },
    "shots": [
     "https://user-images.githubusercontent.com/77897370/117694591-50db8180-b18d-11eb-852d-7aaedf63c962.png",
@@ -13913,10 +13916,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2027-01-01T07:32:44Z",
+    "date": "2027-01-02T00:14:52Z",
     "pre": false,
-    "tag": "v1.1.2",
-    "url": "https://github.com/maliquem/Wild-Arms-2-English-Retranslation/releases/tag/v1.1.2"
+    "tag": "v1.2.0",
+    "url": "https://github.com/maliquem/Wild-Arms-2-English-Retranslation/releases/tag/v1.2.0"
    },
    "repo": {
     "archived": false,
@@ -13924,8 +13927,8 @@
     "desc": "Wild Arms 2nd Ignition (PS1) English retranslation — translation scripts, comparison screenshots, and xdelta patches",
     "full": "maliquem/Wild-Arms-2-English-Retranslation",
     "lang": null,
-    "pushed": "2027-01-01T07:32:23Z",
-    "size": 5496,
+    "pushed": "2027-01-02T00:14:51Z",
+    "size": 5977,
     "stars": 1
    },
    "shots": [
@@ -14114,22 +14117,23 @@
    "assetOs": {},
    "readme": {
     "patch": {
-     "cov": "Partial",
+     "cov": "Complete",
      "ex": {
       "gfx": true,
       "restore": true,
       "subs": true
      },
-     "mtl": true
+     "mtl": true,
+     "pct": 100
     },
     "v": 1
    },
    "readmeLure": [],
    "release": {
-    "date": "2027-01-01T02:24:39Z",
+    "date": "2027-01-02T03:30:36Z",
     "pre": true,
-    "tag": "v0.9.20-beta",
-    "url": "https://github.com/matrixblad77/mtg-dreamcast-recomp/releases/tag/v0.9.20-beta"
+    "tag": "v0.9.21-beta",
+    "url": "https://github.com/matrixblad77/mtg-dreamcast-recomp/releases/tag/v0.9.21-beta"
    },
    "repo": {
     "archived": false,
@@ -14137,8 +14141,8 @@
     "desc": "Unofficial native Windows port of Magic: The Gathering for Dreamcast. Standalone Builder and RecompLauncher support, with English or original Japanese tutorial narration.",
     "full": "matrixblad77/mtg-dreamcast-recomp",
     "lang": "C++",
-    "pushed": "2027-01-01T23:41:22Z",
-    "size": 166315,
+    "pushed": "2027-01-02T04:46:24Z",
+    "size": 166474,
     "stars": 9
    },
    "shots": [
@@ -14309,10 +14313,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-22T22:17:10Z",
+    "date": "2027-01-02T06:24:24Z",
     "pre": false,
-    "tag": "v1.0.0",
-    "url": "https://github.com/Mcm190/Linda3Recomp/releases/tag/v1.0.0"
+    "tag": "v1.0.1",
+    "url": "https://github.com/Mcm190/Linda3Recomp/releases/tag/v1.0.1"
    },
    "repo": {
     "archived": false,
@@ -14320,7 +14324,7 @@
     "desc": "Linda3 Again (PlayStation, English fan translation) as a static PC recompilation",
     "full": "Mcm190/Linda3Recomp",
     "lang": "C",
-    "pushed": "2026-12-23T10:52:10Z",
+    "pushed": "2027-01-02T06:18:49Z",
     "size": 7778,
     "stars": 7
    },
@@ -17307,10 +17311,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-13T21:09:50Z",
+    "date": "2027-01-02T04:58:42Z",
     "pre": false,
-    "tag": "v1.2",
-    "url": "https://github.com/mtlgames/tadaima-yuusha-boshuuchuu-okawari-en/releases/tag/v1.2"
+    "tag": "v1.3",
+    "url": "https://github.com/mtlgames/tadaima-yuusha-boshuuchuu-okawari-en/releases/tag/v1.3"
    },
    "repo": {
     "archived": false,
@@ -17318,8 +17322,8 @@
     "desc": "English fan translation of Tadaima Yuusha Boshuuchuu Okawari (SNES)",
     "full": "mtlgames/tadaima-yuusha-boshuuchuu-okawari-en",
     "lang": "Python",
-    "pushed": "2026-12-27T07:55:04Z",
-    "size": 3776,
+    "pushed": "2027-01-02T05:17:07Z",
+    "size": 4364,
     "stars": 1
    },
    "shots": [
@@ -21689,7 +21693,7 @@
     "lang": "Python",
     "pushed": "2026-12-27T08:04:18Z",
     "size": 6038,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -23165,7 +23169,7 @@
     "lang": null,
     "pushed": "2026-12-17T13:47:06Z",
     "size": 21593,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -24378,8 +24382,8 @@
     "desc": "Who is translating which Japanese-only Game Boy / Game Boy Color game",
     "full": "PokemonGoDB/gameboy-claims",
     "lang": "Python",
-    "pushed": "2027-01-01T22:50:07Z",
-    "size": 1305,
+    "pushed": "2027-01-02T04:48:51Z",
+    "size": 1317,
     "stars": 2
    },
    "shots": []
@@ -24931,8 +24935,8 @@
     "desc": "A work-in-progress English translation patch for the Japanese virtual pet/storytelling game, Doko Demo Issyo on the PlayStation Portable.",
     "full": "pumpkinhasapatch/dokodemo-psp-english",
     "lang": "Python",
-    "pushed": "2027-01-01T11:41:21Z",
-    "size": 8106,
+    "pushed": "2027-01-02T03:55:37Z",
+    "size": 8115,
     "stars": 104
    },
    "shots": [
@@ -25190,10 +25194,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2027-01-01T19:19:40Z",
+    "date": "2027-01-02T00:40:00Z",
     "pre": false,
-    "tag": "v1.3.5",
-    "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v1.3.5"
+    "tag": "v1.3.6",
+    "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v1.3.6"
    },
    "repo": {
     "archived": false,
@@ -25201,8 +25205,8 @@
     "desc": "Breath of Fire III (PlayStation: American, Japanese, French or German disc) as a native game for Windows, Linux and Android: fast loading, widescreen up to 48:9, sharp 3D, smooth motion, touch, save states, rewind, maps, warp, Field Guide, randomizer, Archipelago, hacks and translations. Bring your own disc.",
     "full": "rages4calm/BreathOfFire3PSXRecomp",
     "lang": "C++",
-    "pushed": "2027-01-01T23:05:06Z",
-    "size": 14680,
+    "pushed": "2027-01-02T06:47:02Z",
+    "size": 14779,
     "stars": 101
    },
    "shots": [
@@ -25282,7 +25286,7 @@
     "lang": "C++",
     "pushed": "2027-01-01T01:27:00Z",
     "size": 61837,
-    "stars": 17
+    "stars": 18
    },
    "shots": [
     "https://raw.githubusercontent.com/rams95blue/rawdanger-recomp/HEAD/docs/screenshots/gameplay-convention-center.jpg",
@@ -29512,8 +29516,8 @@
     "desc": "Hokuto no Ken (PlayStation, 1996) — English translation patch with subtitles",
     "full": "SegataKenshiro/hokuto-ps1-eng",
     "lang": null,
-    "pushed": "2026-12-30T10:05:20Z",
-    "size": 2012,
+    "pushed": "2027-01-02T02:13:59Z",
+    "size": 2014,
     "stars": 2
    },
    "shots": [
@@ -29548,8 +29552,8 @@
     "desc": "Hokuto no Ken 4: Shichisei Haken Den (NES) - English translation patch",
     "full": "SegataKenshiro/hokuto4-eng",
     "lang": null,
-    "pushed": "2026-11-29T17:06:28Z",
-    "size": 111,
+    "pushed": "2027-01-02T02:14:08Z",
+    "size": 114,
     "stars": 2
    },
    "shots": [
@@ -29582,7 +29586,7 @@
     "desc": "Hokuto no Ken 5: Tenma Ryuuseiden Ai Zesshou (Super Famicom) - English translation patch",
     "full": "SegataKenshiro/hokuto5-eng",
     "lang": null,
-    "pushed": "2026-11-30T00:44:22Z",
+    "pushed": "2027-01-02T02:14:17Z",
     "size": 88,
     "stars": 1
    },
@@ -29618,8 +29622,8 @@
     "desc": "Initial D Special Stage (PlayStation 2) - English translation patch",
     "full": "SegataKenshiro/initiald-ps2-eng",
     "lang": null,
-    "pushed": "2026-12-22T21:22:44Z",
-    "size": 8483,
+    "pushed": "2027-01-02T02:14:27Z",
+    "size": 8484,
     "stars": 2
    },
    "shots": [
@@ -29652,7 +29656,7 @@
     "desc": "Mazinger Z (Super Famicom) - English translation patch",
     "full": "SegataKenshiro/mazinga-sfc-eng",
     "lang": null,
-    "pushed": "2026-12-23T00:59:49Z",
+    "pushed": "2027-01-02T02:14:40Z",
     "size": 100,
     "stars": 0
    },
@@ -29688,7 +29692,7 @@
     "desc": "Hokuto no Ken - Raoh Gaiden - Ten no Haoh (PSP) - English translation patch (v0.9 beta)",
     "full": "SegataKenshiro/raoh-gaiden-eng",
     "lang": null,
-    "pushed": "2026-12-10T18:04:24Z",
+    "pushed": "2027-01-02T02:14:57Z",
     "size": 1363,
     "stars": 4
    },
@@ -29717,8 +29721,8 @@
     "desc": "Bishoujo Senshi Sailor Moon (PC Engine Super CD-ROM²) - Japanese / English / Italian patch - Traduzione italiana e inglese",
     "full": "SegataKenshiro/sailormoon-pce-multi-patch",
     "lang": null,
-    "pushed": "2026-12-29T11:07:28Z",
-    "size": 1476,
+    "pushed": "2027-01-02T02:15:02Z",
+    "size": 1477,
     "stars": 0
    },
    "shots": [
@@ -29754,8 +29758,8 @@
     "desc": "English translation patch for Segata Sanshiro Shinken Yugi (Sega Saturn, 1998)",
     "full": "SegataKenshiro/segata-eng",
     "lang": null,
-    "pushed": "2026-11-29T18:09:53Z",
-    "size": 1764,
+    "pushed": "2027-01-02T02:15:15Z",
+    "size": 1765,
     "stars": 2
    },
    "shots": [
@@ -29788,7 +29792,7 @@
     "desc": "From TV Animation Slam Dunk: Kyougou Makkou Taiketsu! (Mega Drive) - English translation patch",
     "full": "SegataKenshiro/slamdunk-md-eng",
     "lang": null,
-    "pushed": "2026-12-22T00:45:01Z",
+    "pushed": "2027-01-02T02:15:24Z",
     "size": 143,
     "stars": 0
    },
@@ -29844,7 +29848,7 @@
     "lang": "Python",
     "pushed": "2027-01-01T01:49:31Z",
     "size": 772,
-    "stars": 0
+    "stars": 1
    },
    "shots": []
   },
@@ -30519,7 +30523,7 @@
     "lang": "Python",
     "pushed": "2026-12-30T00:49:31Z",
     "size": 3225,
-    "stars": 0
+    "stars": 1
    },
    "shots": [
     "https://raw.githubusercontent.com/shadwolf-labs/gundam-one-year-war-ps2-en/HEAD/screenshots/title.png",
@@ -33396,7 +33400,7 @@
     "lang": null,
     "pushed": "2026-11-24T19:27:12Z",
     "size": 228,
-    "stars": 11
+    "stars": 12
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/linda3pce-english/HEAD/screenshots/01-title.png",
@@ -33542,7 +33546,7 @@
     "lang": null,
     "pushed": "2026-11-29T16:10:34Z",
     "size": 602,
-    "stars": 3
+    "stars": 4
    },
    "shots": [
     "https://raw.githubusercontent.com/suddenlythis/maten-densetsu-snes-english/HEAD/screenshots/02-hero-select.png",
@@ -34462,7 +34466,7 @@
     "full": "the-milky-man/puyo-puyo-fever-2-english",
     "lang": null,
     "pushed": "2027-01-01T23:26:35Z",
-    "size": 200,
+    "size": 202,
     "stars": 0
    },
    "shots": [
@@ -34720,6 +34724,35 @@
     "pushed": "2027-01-01T22:55:31Z",
     "size": 1266,
     "stars": 4
+   },
+   "shots": []
+  },
+  "trumisery/dragon-knight-iii-pc-engine-english-translation": {
+   "assetOs": {},
+   "readme": {
+    "patch": {
+     "ex": {
+      "subs": true
+     }
+    },
+    "v": 1
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2027-01-01T21:04:26Z",
+    "pre": false,
+    "tag": "Dragon_Knight_III_PC_Engine_English",
+    "url": "https://github.com/trumisery/Dragon-Knight-III-PC-Engine-English-Translation/releases/tag/Dragon_Knight_III_PC_Engine_English"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2027-01-01T21:00:42Z",
+    "desc": "Unofficial English translation of Dragon Knight III for the PC Engine Super CD-Rom",
+    "full": "trumisery/Dragon-Knight-III-PC-Engine-English-Translation",
+    "lang": null,
+    "pushed": "2027-01-01T21:04:25Z",
+    "size": 280,
+    "stars": 0
    },
    "shots": []
   },
@@ -36264,8 +36297,8 @@
     "desc": "Detective Conan NDS - English Fan Translation",
     "full": "yingyangtongxue/detective-conan-kakokara-nds-en-patch",
     "lang": "Python",
-    "pushed": "2026-12-31T14:52:20Z",
-    "size": 32460,
+    "pushed": "2027-01-02T06:04:33Z",
+    "size": 35420,
     "stars": 2
    },
    "shots": [
@@ -36273,7 +36306,8 @@
     "https://raw.githubusercontent.com/yingyangtongxue/detective-conan-kakokara-nds-en-patch/HEAD/docs/screenshots/1.png",
     "https://raw.githubusercontent.com/yingyangtongxue/detective-conan-kakokara-nds-en-patch/HEAD/docs/screenshots/2.png",
     "https://raw.githubusercontent.com/yingyangtongxue/detective-conan-kakokara-nds-en-patch/HEAD/docs/screenshots/3.png",
-    "https://raw.githubusercontent.com/yingyangtongxue/detective-conan-kakokara-nds-en-patch/HEAD/docs/screenshots/preview2.gif"
+    "https://raw.githubusercontent.com/yingyangtongxue/detective-conan-kakokara-nds-en-patch/HEAD/docs/screenshots/main_menu_en.png",
+    "https://raw.githubusercontent.com/yingyangtongxue/detective-conan-kakokara-nds-en-patch/HEAD/docs/screenshots/chapter_select_en.png"
    ]
   },
   "yome-cmd/harvestmoonforgirl-english": {
